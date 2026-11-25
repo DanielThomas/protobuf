@@ -12,6 +12,7 @@ import static com.google.common.truth.Truth.assertWithMessage;
 import static org.junit.Assert.assertThrows;
 
 import com.google.protobuf.ExtensionRegistryLite.LazyExtensionMode;
+import map_test.MapTestProto.TestMap;
 import proto2_unittest.UnittestCustomOptions;
 import proto2_unittest.UnittestOptimizeFor;
 import proto2_unittest.UnittestOptimizeFor.TestOptimizedForSize;
@@ -22,6 +23,7 @@ import proto2_unittest.UnittestProto.TestAllExtensions;
 import proto2_unittest.UnittestProto.TestAllTypes;
 import proto2_unittest.UnittestProto.TestEmptyMessage;
 import proto2_unittest.UnittestProto.TestMergeException;
+import proto2_unittest.UnittestProto.TestOneof2;
 import proto2_unittest.UnittestProto.TestParsingMerge;
 import proto2_unittest.UnittestProto.TestRequired;
 import java.io.ByteArrayInputStream;
@@ -29,8 +31,10 @@ import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InterruptedIOException;
+import java.nio.ByteBuffer;
 import java.util.Arrays;
 import java.util.List;
+import java.util.function.Supplier;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
@@ -300,6 +304,157 @@ public class ParserTest {
   }
 
   @Test
+  public void testParsingMergeAtInputBoundary() throws Exception {
+    TestAllTypes first = TestAllTypes.newBuilder().setOptionalInt32(1).build();
+    TestAllTypes second = TestAllTypes.newBuilder().setOptionalInt64(2).build();
+    TestAllTypes merged = first.toBuilder().mergeFrom(second).build();
+    for (boolean group : new boolean[] {false, true}) {
+      TestParsingMerge.RepeatedFieldsGenerator.Builder wire =
+          TestParsingMerge.RepeatedFieldsGenerator.newBuilder()
+              .addField1(TestAllTypes.getDefaultInstance());
+      TestParsingMerge.Builder expected =
+          TestParsingMerge.newBuilder().setRequiredAllTypes(TestAllTypes.getDefaultInstance());
+      if (group) {
+        wire.addGroup1(
+                TestParsingMerge.RepeatedFieldsGenerator.Group1.newBuilder().setField1(first))
+            .addGroup1(
+                TestParsingMerge.RepeatedFieldsGenerator.Group1.newBuilder().setField1(second));
+        expected.setOptionalGroup(
+            TestParsingMerge.OptionalGroup.newBuilder().setOptionalGroupAllTypes(merged));
+      } else {
+        wire.addField2(first).addField2(second);
+        expected.setOptionalAllTypes(merged);
+      }
+      byte[] data = wire.build().toByteArray();
+      for (boolean limited : new boolean[] {false, true}) {
+        byte[] bytes = limited ? Arrays.copyOf(data, data.length + 2) : data;
+        if (limited) {
+          bytes[data.length] = 8;
+          bytes[data.length + 1] = 7;
+        }
+        ByteBuffer direct = ByteBuffer.allocateDirect(bytes.length);
+        direct.put(bytes).flip();
+        for (CodedInputStream input :
+            Arrays.asList(
+                CodedInputStream.newInstance(bytes),
+                CodedInputStream.newInstance(ByteBuffer.wrap(bytes).asReadOnlyBuffer()),
+                CodedInputStream.newInstance(direct),
+                CodedInputStream.newInstance(new ByteArrayInputStream(bytes), 1))) {
+          int oldLimit = limited ? input.pushLimit(data.length) : 0;
+          assertThat(TestParsingMerge.parseFrom(input)).isEqualTo(expected.build());
+          assertThat(input.getLastTag()).isEqualTo(0);
+          if (limited) {
+            input.popLimit(oldLimit);
+            assertThat(input.readTag()).isEqualTo(8);
+            assertThat(input.readInt32()).isEqualTo(7);
+          }
+          assertThat(input.isAtEnd()).isTrue();
+        }
+      }
+    }
+  }
+
+  @Test
+  public void testUnfinishedMessageOmitsMessageEndedByEndGroupTag() throws Exception {
+    ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+    CodedOutputStream output = CodedOutputStream.newInstance(bytes);
+    output.writeTag(
+        TestAllTypes.OPTIONAL_NESTED_MESSAGE_FIELD_NUMBER, WireFormat.WIRETYPE_LENGTH_DELIMITED);
+    output.writeUInt32NoTag(1);
+    output.writeTag(1, WireFormat.WIRETYPE_END_GROUP);
+    output.flush();
+    byte[] data = bytes.toByteArray();
+
+    InvalidProtocolBufferException e =
+        assertThrows(InvalidProtocolBufferException.class, () -> TestAllTypes.parseFrom(data));
+    assertThat(((TestAllTypes) e.getUnfinishedMessage()).hasOptionalNestedMessage()).isFalse();
+  }
+
+  @Test
+  public void testUnfinishedMessageKeepsMapEntries() throws Exception {
+    TestMap map = TestMap.newBuilder().putInt32ToInt32Field(1, 10).build();
+    // Followed by the tag of another entry, without its length.
+    byte[] data = Arrays.copyOf(map.toByteArray(), map.getSerializedSize() + 1);
+    data[data.length - 1] =
+        (byte) WireFormat.makeTag(
+            TestMap.INT32_TO_INT32_FIELD_FIELD_NUMBER, WireFormat.WIRETYPE_LENGTH_DELIMITED);
+
+    InvalidProtocolBufferException e =
+        assertThrows(InvalidProtocolBufferException.class, () -> TestMap.parseFrom(data));
+    assertThat(e.getUnfinishedMessage()).isEqualTo(map);
+  }
+
+  @Test
+  public void testUnfinishedOneofStringFailingUtf8CheckMatchesBuilder() throws Exception {
+    byte[] data =
+        UnknownFieldSet.newBuilder()
+            .addField(
+                proto3_unittest.UnittestProto3.TestAllTypes.ONEOF_STRING_FIELD_NUMBER,
+                UnknownFieldSet.Field.newBuilder()
+                    .addLengthDelimited(ByteString.copyFrom(new byte[] {(byte) 0xff}))
+                    .build())
+            .build()
+            .toByteArray();
+    proto3_unittest.UnittestProto3.TestAllTypes.Builder builder =
+        proto3_unittest.UnittestProto3.TestAllTypes.newBuilder();
+
+    assertThrows(InvalidProtocolBufferException.class, () -> builder.mergeFrom(data));
+    InvalidProtocolBufferException e =
+        assertThrows(
+            InvalidProtocolBufferException.class,
+            () -> proto3_unittest.UnittestProto3.TestAllTypes.parseFrom(data));
+    // Only the case is compared, as getting the value fails when the Builder has set the case
+    // but not the string.
+    assertThat(
+            ((proto3_unittest.UnittestProto3.TestAllTypes) e.getUnfinishedMessage())
+                .getOneofFieldCase())
+        .isEqualTo(builder.getOneofFieldCase());
+  }
+
+  @Test
+  public void testUnfinishedOneofStringAfterMessageFailingUtf8CheckMatchesBuilder()
+      throws Exception {
+    byte[] data =
+        proto3_unittest.UnittestProto3.TestAllTypes.newBuilder()
+            .setOneofNestedMessage(
+                proto3_unittest.UnittestProto3.TestAllTypes.NestedMessage.newBuilder().setBb(1))
+            .build()
+            .toByteString()
+            .concat(
+                UnknownFieldSet.newBuilder()
+                    .addField(
+                        proto3_unittest.UnittestProto3.TestAllTypes.ONEOF_STRING_FIELD_NUMBER,
+                        UnknownFieldSet.Field.newBuilder()
+                            .addLengthDelimited(ByteString.copyFrom(new byte[] {(byte) 0xff}))
+                            .build())
+                    .build()
+                    .toByteString())
+            .toByteArray();
+    proto3_unittest.UnittestProto3.TestAllTypes.Builder builder =
+        proto3_unittest.UnittestProto3.TestAllTypes.newBuilder();
+
+    assertThrows(InvalidProtocolBufferException.class, () -> builder.mergeFrom(data));
+    InvalidProtocolBufferException e =
+        assertThrows(
+            InvalidProtocolBufferException.class,
+            () -> proto3_unittest.UnittestProto3.TestAllTypes.parseFrom(data));
+    // The Builder held the message in its field builder, not the oneof's value, so the value may
+    // be missing when the case has changed but the string failed.
+    proto3_unittest.UnittestProto3.TestAllTypes unfinished =
+        (proto3_unittest.UnittestProto3.TestAllTypes) e.getUnfinishedMessage();
+    assertThat(outcome(unfinished::getOneofString))
+        .isEqualTo(outcome(() -> builder.buildPartial().getOneofString()));
+  }
+
+  private static String outcome(Supplier<?> getter) {
+    try {
+      return "value " + getter.get();
+    } catch (RuntimeException e) {
+      return e.getClass().getName();
+    }
+  }
+
+  @Test
   public void testExceptionWhenMergingExtendedMessagesMissingRequiredFields() throws Exception {
     // create a TestMergeException message (missing required fields) that looks like
     //   all_extensions {
@@ -523,5 +678,43 @@ public class ParserTest {
         () ->
             TestMergeException.parseFrom(
                 MISSING_REQUIRED_EXTENSION_BYTES, registry.withLazyExtensionsOverride(false)));
+  }
+
+  @Test
+  public void testUnknownClosedEnumAlternativeIsUnknownField() throws Exception {
+    UnknownFieldSet unknown =
+        UnknownFieldSet.newBuilder()
+            .addField(6, UnknownFieldSet.Field.newBuilder().addVarint(99).build())
+            .build();
+
+    TestOneof2 parsed =
+        TestOneof2.parseFrom(TestEmptyMessage.newBuilder().setUnknownFields(unknown).build().toByteString());
+
+    assertThat(parsed.hasFooEnum()).isFalse();
+    assertThat(parsed.getUnknownFields()).isEqualTo(unknown);
+  }
+
+  @Test
+  public void testParseExceptionThrownByInputStreamIsUnwrapped() {
+    IOException cause = new IOException("cause");
+    InputStream input =
+        new InputStream() {
+          @Override
+          public int read() throws IOException {
+            throw new InvalidProtocolBufferException("thrown", cause);
+          }
+
+          @Override
+          public int read(byte[] b, int off, int len) throws IOException {
+            throw new InvalidProtocolBufferException("thrown", cause);
+          }
+        };
+
+    InvalidProtocolBufferException e =
+        assertThrows(
+            InvalidProtocolBufferException.class, () -> TestAllTypes.parser().parseFrom(input));
+
+    assertThat(e).hasMessageThat().isEqualTo("cause");
+    assertThat(e).hasCauseThat().isSameInstanceAs(cause);
   }
 }
