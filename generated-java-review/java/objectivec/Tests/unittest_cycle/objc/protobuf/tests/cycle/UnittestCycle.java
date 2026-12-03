@@ -438,9 +438,16 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
                 objc.protobuf.tests.cycle.UnittestCycle.Foo.class, objc.protobuf.tests.cycle.UnittestCycle.Foo.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using objc.protobuf.tests.cycle.UnittestCycle.Foo.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -988,6 +995,168 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000004;
       }
 
+      private static objc.protobuf.tests.cycle.UnittestCycle.Foo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = new Builder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        int bitField0_ = 0;
+        objc.protobuf.tests.cycle.UnittestCycle.Foo aFoo_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Foo, objc.protobuf.tests.cycle.UnittestCycle.Foo.Builder, objc.protobuf.tests.cycle.UnittestCycle.FooOrBuilder> aFooBuilder_ =
+            null;
+        objc.protobuf.tests.cycle.UnittestCycle.Bar aBar_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Bar, objc.protobuf.tests.cycle.UnittestCycle.Bar.Builder, objc.protobuf.tests.cycle.UnittestCycle.BarOrBuilder> aBarBuilder_ =
+            null;
+        objc.protobuf.tests.cycle.UnittestCycle.Baz aBaz_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Baz, objc.protobuf.tests.cycle.UnittestCycle.Baz.Builder, objc.protobuf.tests.cycle.UnittestCycle.BazOrBuilder> aBazBuilder_ =
+            null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                if (aFoo_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aFoo_ = objc.protobuf.tests.cycle.UnittestCycle.Foo.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                if (aBar_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aBar_ = objc.protobuf.tests.cycle.UnittestCycle.Bar.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                if (aBaz_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aBaz_ = objc.protobuf.tests.cycle.UnittestCycle.Baz.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        if (pendingTag != 0) {
+          Builder builder = new Builder();
+          builder.bitField0_ = bitField0_;
+          builder.aFoo_ = aFoo_;
+          builder.aBar_ = aBar_;
+          builder.aBaz_ = aBaz_;
+          if (unknownFields != null) {
+            builder.setUnknownFieldSetBuilder(unknownFields);
+          }
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        objc.protobuf.tests.cycle.UnittestCycle.Foo result = new objc.protobuf.tests.cycle.UnittestCycle.Foo(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.aFoo_ = aFooBuilder_ == null
+                ? aFoo_
+                : aFooBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.aBar_ = aBarBuilder_ == null
+                ? aBar_
+                : aBarBuilder_.build();
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.aBaz_ = aBazBuilder_ == null
+                ? aBaz_
+                : aBazBuilder_.build();
+            to_bitField0_ |= 0x00000004;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseAFooField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 18: {
+              parseABarField(input, extensionRegistry);
+              break;
+            } // case 18
+            case 26: {
+              parseABazField(input, extensionRegistry);
+              break;
+            } // case 26
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:objc.protobuf.tests.cycle.Foo)
     }
 
@@ -1008,14 +1177,8 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<Foo> parser() {
@@ -1446,9 +1609,16 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
                 objc.protobuf.tests.cycle.UnittestCycle.Bar.class, objc.protobuf.tests.cycle.UnittestCycle.Bar.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using objc.protobuf.tests.cycle.UnittestCycle.Bar.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -1996,6 +2166,168 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000004;
       }
 
+      private static objc.protobuf.tests.cycle.UnittestCycle.Bar parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = new Builder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        int bitField0_ = 0;
+        objc.protobuf.tests.cycle.UnittestCycle.Bar aBar_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Bar, objc.protobuf.tests.cycle.UnittestCycle.Bar.Builder, objc.protobuf.tests.cycle.UnittestCycle.BarOrBuilder> aBarBuilder_ =
+            null;
+        objc.protobuf.tests.cycle.UnittestCycle.Baz aBaz_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Baz, objc.protobuf.tests.cycle.UnittestCycle.Baz.Builder, objc.protobuf.tests.cycle.UnittestCycle.BazOrBuilder> aBazBuilder_ =
+            null;
+        objc.protobuf.tests.cycle.UnittestCycle.Foo aFoo_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Foo, objc.protobuf.tests.cycle.UnittestCycle.Foo.Builder, objc.protobuf.tests.cycle.UnittestCycle.FooOrBuilder> aFooBuilder_ =
+            null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                if (aBar_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aBar_ = objc.protobuf.tests.cycle.UnittestCycle.Bar.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                if (aBaz_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aBaz_ = objc.protobuf.tests.cycle.UnittestCycle.Baz.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                if (aFoo_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aFoo_ = objc.protobuf.tests.cycle.UnittestCycle.Foo.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        if (pendingTag != 0) {
+          Builder builder = new Builder();
+          builder.bitField0_ = bitField0_;
+          builder.aBar_ = aBar_;
+          builder.aBaz_ = aBaz_;
+          builder.aFoo_ = aFoo_;
+          if (unknownFields != null) {
+            builder.setUnknownFieldSetBuilder(unknownFields);
+          }
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        objc.protobuf.tests.cycle.UnittestCycle.Bar result = new objc.protobuf.tests.cycle.UnittestCycle.Bar(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.aBar_ = aBarBuilder_ == null
+                ? aBar_
+                : aBarBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.aBaz_ = aBazBuilder_ == null
+                ? aBaz_
+                : aBazBuilder_.build();
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.aFoo_ = aFooBuilder_ == null
+                ? aFoo_
+                : aFooBuilder_.build();
+            to_bitField0_ |= 0x00000004;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseABarField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 18: {
+              parseABazField(input, extensionRegistry);
+              break;
+            } // case 18
+            case 26: {
+              parseAFooField(input, extensionRegistry);
+              break;
+            } // case 26
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:objc.protobuf.tests.cycle.Bar)
     }
 
@@ -2016,14 +2348,8 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<Bar> parser() {
@@ -2454,9 +2780,16 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
                 objc.protobuf.tests.cycle.UnittestCycle.Baz.class, objc.protobuf.tests.cycle.UnittestCycle.Baz.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using objc.protobuf.tests.cycle.UnittestCycle.Baz.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -3004,6 +3337,168 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000004;
       }
 
+      private static objc.protobuf.tests.cycle.UnittestCycle.Baz parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = new Builder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        int bitField0_ = 0;
+        objc.protobuf.tests.cycle.UnittestCycle.Baz aBaz_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Baz, objc.protobuf.tests.cycle.UnittestCycle.Baz.Builder, objc.protobuf.tests.cycle.UnittestCycle.BazOrBuilder> aBazBuilder_ =
+            null;
+        objc.protobuf.tests.cycle.UnittestCycle.Foo aFoo_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Foo, objc.protobuf.tests.cycle.UnittestCycle.Foo.Builder, objc.protobuf.tests.cycle.UnittestCycle.FooOrBuilder> aFooBuilder_ =
+            null;
+        objc.protobuf.tests.cycle.UnittestCycle.Bar aBar_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            objc.protobuf.tests.cycle.UnittestCycle.Bar, objc.protobuf.tests.cycle.UnittestCycle.Bar.Builder, objc.protobuf.tests.cycle.UnittestCycle.BarOrBuilder> aBarBuilder_ =
+            null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                if (aBaz_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aBaz_ = objc.protobuf.tests.cycle.UnittestCycle.Baz.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                if (aFoo_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aFoo_ = objc.protobuf.tests.cycle.UnittestCycle.Foo.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                if (aBar_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                aBar_ = objc.protobuf.tests.cycle.UnittestCycle.Bar.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        if (pendingTag != 0) {
+          Builder builder = new Builder();
+          builder.bitField0_ = bitField0_;
+          builder.aBaz_ = aBaz_;
+          builder.aFoo_ = aFoo_;
+          builder.aBar_ = aBar_;
+          if (unknownFields != null) {
+            builder.setUnknownFieldSetBuilder(unknownFields);
+          }
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        objc.protobuf.tests.cycle.UnittestCycle.Baz result = new objc.protobuf.tests.cycle.UnittestCycle.Baz(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.aBaz_ = aBazBuilder_ == null
+                ? aBaz_
+                : aBazBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.aFoo_ = aFooBuilder_ == null
+                ? aFoo_
+                : aFooBuilder_.build();
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.aBar_ = aBarBuilder_ == null
+                ? aBar_
+                : aBarBuilder_.build();
+            to_bitField0_ |= 0x00000004;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseABazField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 18: {
+              parseAFooField(input, extensionRegistry);
+              break;
+            } // case 18
+            case 26: {
+              parseABarField(input, extensionRegistry);
+              break;
+            } // case 26
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:objc.protobuf.tests.cycle.Baz)
     }
 
@@ -3024,14 +3519,8 @@ public final class UnittestCycle extends com.google.protobuf.GeneratedFile {
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<Baz> parser() {

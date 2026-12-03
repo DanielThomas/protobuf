@@ -485,9 +485,16 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
                   foo.TestPhpNamespace.TestNamespace.NestedMessage.class, foo.TestPhpNamespace.TestNamespace.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using foo.TestPhpNamespace.TestNamespace.NestedMessage.newBuilder()
         private Builder() {
-
+          this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
         }
 
         private Builder(
@@ -634,6 +641,61 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        private static foo.TestPhpNamespace.TestNamespace.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          int bitField0_ = 0;
+          int a_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          int pendingTag = 0;
+          java.lang.Exception failure = null;
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                default: {
+                  if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            failure = e.unwrapIOException();
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          foo.TestPhpNamespace.TestNamespace.NestedMessage result = new foo.TestPhpNamespace.TestNamespace.NestedMessage(null);
+          if (bitField0_ != 0) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+              result.a_ = a_;
+              
+            }
+            result.bitField0_ |= to_bitField0_;
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:foo.TestNamespace.NestedMessage)
       }
 
@@ -654,14 +716,8 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
-        }
+          return Builder.parsePartialFrom(input, extensionRegistry);
+  }
       };
 
       public static com.google.protobuf.Parser<NestedMessage> parser() {
@@ -1110,9 +1166,16 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
                     foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage.class, foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage.newBuilder()
           private Builder() {
-
+            this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
           }
 
           private Builder(
@@ -1259,6 +1322,61 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
             return this;
           }
 
+          private static foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            int bitField0_ = 0;
+            int a_ = 0;
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            int pendingTag = 0;
+            java.lang.Exception failure = null;
+            java.util.Objects.requireNonNull(extensionRegistry);
+            try {
+              boolean done = false;
+              while (!done) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  case 8: {
+                    a_ = input.readInt32();
+                    bitField0_ |= 0x00000001;
+                    break;
+                  } // case 8
+                  default: {
+                    if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                      done = true; // was an endgroup tag
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+              failure = e.unwrapIOException();
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage result = new foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage(null);
+            if (bitField0_ != 0) {
+              int from_bitField0_ = bitField0_;
+              int to_bitField0_ = 0;
+              if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.a_ = a_;
+                
+              }
+              result.bitField0_ |= to_bitField0_;
+            }
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
           // @@protoc_insertion_point(builder_scope:foo.TestNamespace.Empty.NestedMessage)
         }
 
@@ -1279,14 +1397,8 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
-            }
-            return builder.buildPartial();
-          }
+            return Builder.parsePartialFrom(input, extensionRegistry);
+  }
         };
 
         public static com.google.protobuf.Parser<NestedMessage> parser() {
@@ -1524,9 +1636,16 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
                     foo.TestPhpNamespace.TestNamespace.Empty.ReadOnly.class, foo.TestPhpNamespace.TestNamespace.Empty.ReadOnly.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using foo.TestPhpNamespace.TestNamespace.Empty.ReadOnly.newBuilder()
           private Builder() {
-
+            this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
           }
 
           private Builder(
@@ -1619,6 +1738,45 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
             return this;
           }
 
+          private static foo.TestPhpNamespace.TestNamespace.Empty.ReadOnly parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            int pendingTag = 0;
+            java.lang.Exception failure = null;
+            java.util.Objects.requireNonNull(extensionRegistry);
+            try {
+              boolean done = false;
+              while (!done) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  default: {
+                    if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                      done = true; // was an endgroup tag
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+              failure = e.unwrapIOException();
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            foo.TestPhpNamespace.TestNamespace.Empty.ReadOnly result = new foo.TestPhpNamespace.TestNamespace.Empty.ReadOnly(null);
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
           // @@protoc_insertion_point(builder_scope:foo.TestNamespace.Empty.ReadOnly)
         }
 
@@ -1639,14 +1797,8 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
-            }
-            return builder.buildPartial();
-          }
+            return Builder.parsePartialFrom(input, extensionRegistry);
+  }
         };
 
         public static com.google.protobuf.Parser<ReadOnly> parser() {
@@ -1918,9 +2070,16 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
                   foo.TestPhpNamespace.TestNamespace.Empty.class, foo.TestPhpNamespace.TestNamespace.Empty.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using foo.TestPhpNamespace.TestNamespace.Empty.newBuilder()
         private Builder() {
-          maybeForceBuilderInitialization();
+          this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
         }
 
         private Builder(
@@ -2239,6 +2398,125 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        private static foo.TestPhpNamespace.TestNamespace.Empty parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = new Builder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              throwParseException(e, builder.buildPartial());
+            }
+            return builder.buildPartial();
+          }
+          int bitField0_ = 0;
+          foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage nestedMessage_ = null;
+          com.google.protobuf.SingleFieldBuilder<
+              foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage, foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage.Builder, foo.TestPhpNamespace.TestNamespace.Empty.NestedMessageOrBuilder> nestedMessageBuilder_ =
+              null;
+          int nestedEnum_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          int pendingTag = 0;
+          java.lang.Exception failure = null;
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  if (nestedMessage_ != null) {
+                    pendingTag = tag;
+                    done = true;
+                    break;
+                  }
+                  final int oldLimit = input.pushLimitBeforeMessage();
+                  nestedMessage_ = foo.TestPhpNamespace.TestNamespace.Empty.NestedMessage.parser().parsePartialFrom(input, extensionRegistry);
+                  input.popLimitAfterMessage(oldLimit);
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                case 16: {
+                  nestedEnum_ = input.readEnum();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                default: {
+                  if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            failure = e.unwrapIOException();
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          if (pendingTag != 0) {
+            Builder builder = new Builder();
+            builder.bitField0_ = bitField0_;
+            builder.nestedMessage_ = nestedMessage_;
+            builder.nestedEnum_ = nestedEnum_;
+            if (unknownFields != null) {
+              builder.setUnknownFieldSetBuilder(unknownFields);
+            }
+            try {
+              builder.mergeFrom(input, extensionRegistry, pendingTag);
+            } catch (java.lang.Exception e) {
+              throwParseException(e, builder.buildPartial());
+            }
+            return builder.buildPartial();
+          }
+          foo.TestPhpNamespace.TestNamespace.Empty result = new foo.TestPhpNamespace.TestNamespace.Empty(null);
+          if (bitField0_ != 0) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+              result.nestedMessage_ = nestedMessageBuilder_ == null
+                  ? nestedMessage_
+                  : nestedMessageBuilder_.build();
+              to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+              result.nestedEnum_ = nestedEnum_;
+              ;
+            }
+            result.bitField0_ |= to_bitField0_;
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 10: {
+                parseNestedMessageField(input, extensionRegistry);
+                break;
+              } // case 10
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:foo.TestNamespace.Empty)
       }
 
@@ -2259,14 +2537,8 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
-        }
+          return Builder.parsePartialFrom(input, extensionRegistry);
+  }
       };
 
       public static com.google.protobuf.Parser<Empty> parser() {
@@ -2618,9 +2890,16 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
                 foo.TestPhpNamespace.TestNamespace.class, foo.TestPhpNamespace.TestNamespace.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using foo.TestPhpNamespace.TestNamespace.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -3167,6 +3446,163 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000002;
       }
 
+      private static foo.TestPhpNamespace.TestNamespace parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = new Builder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        int bitField0_ = 0;
+        int a_ = 0;
+        foo.TestPhpNamespace.TestNamespace.NestedMessage nestedMessage_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            foo.TestPhpNamespace.TestNamespace.NestedMessage, foo.TestPhpNamespace.TestNamespace.NestedMessage.Builder, foo.TestPhpNamespace.TestNamespace.NestedMessageOrBuilder> nestedMessageBuilder_ =
+            null;
+        int nestedEnum_ = 0;
+        foo.TestPhpNamespace.TestNamespace.Empty reservedName_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            foo.TestPhpNamespace.TestNamespace.Empty, foo.TestPhpNamespace.TestNamespace.Empty.Builder, foo.TestPhpNamespace.TestNamespace.EmptyOrBuilder> reservedNameBuilder_ =
+            null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                a_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 8
+              case 18: {
+                if (nestedMessage_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                nestedMessage_ = foo.TestPhpNamespace.TestNamespace.NestedMessage.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              case 24: {
+                nestedEnum_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 24
+              case 34: {
+                if (reservedName_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                reservedName_ = foo.TestPhpNamespace.TestNamespace.Empty.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 34
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        if (pendingTag != 0) {
+          Builder builder = new Builder();
+          builder.bitField0_ = bitField0_;
+          builder.a_ = a_;
+          builder.nestedMessage_ = nestedMessage_;
+          builder.nestedEnum_ = nestedEnum_;
+          builder.reservedName_ = reservedName_;
+          if (unknownFields != null) {
+            builder.setUnknownFieldSetBuilder(unknownFields);
+          }
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        foo.TestPhpNamespace.TestNamespace result = new foo.TestPhpNamespace.TestNamespace(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.nestedMessage_ = nestedMessageBuilder_ == null
+                ? nestedMessage_
+                : nestedMessageBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.reservedName_ = reservedNameBuilder_ == null
+                ? reservedName_
+                : reservedNameBuilder_.build();
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.a_ = a_;
+            
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.nestedEnum_ = nestedEnum_;
+            ;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 18: {
+              parseNestedMessageField(input, extensionRegistry);
+              break;
+            } // case 18
+            case 34: {
+              parseReservedNameField(input, extensionRegistry);
+              break;
+            } // case 34
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:foo.TestNamespace)
     }
 
@@ -3187,14 +3623,8 @@ public final class TestPhpNamespace extends com.google.protobuf.GeneratedFile {
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<TestNamespace> parser() {

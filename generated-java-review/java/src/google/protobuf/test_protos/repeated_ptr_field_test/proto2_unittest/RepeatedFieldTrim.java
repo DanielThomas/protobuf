@@ -1253,9 +1253,16 @@ private static final long serialVersionUID = 0L;
               proto2_unittest.RepeatedFieldTrim.class, proto2_unittest.RepeatedFieldTrim.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using proto2_unittest.RepeatedFieldTrim.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -3123,6 +3130,476 @@ private static final long serialVersionUID = 0L;
       bitField0_ |= 0x00000002;
     }
 
+    private static proto2_unittest.RepeatedFieldTrim parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      com.google.protobuf.Internal.IntList fastFixed32_ = emptyIntListForParser();
+      com.google.protobuf.Internal.BooleanList fastBool_ = emptyBooleanListForParser();
+      com.google.protobuf.Internal.IntList fastEnum_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList fastPackedEnum_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList fastSmallEnum_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList fastPackedSmallEnum_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList fastPackedFixed32_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList fastPackedInt32_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList miniFixed32_ = emptyIntListForParser();
+      com.google.protobuf.Internal.LongList miniFixed64_ = emptyLongListForParser();
+      com.google.protobuf.Internal.LongList miniInt64_ = emptyLongListForParser();
+      com.google.protobuf.Internal.IntList miniPackedInt32_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList miniPackedFixed32_ = emptyIntListForParser();
+      int i32_ = 0;
+      proto2_unittest.RepeatedFieldTrim msg_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          proto2_unittest.RepeatedFieldTrim, proto2_unittest.RepeatedFieldTrim.Builder, proto2_unittest.RepeatedFieldTrimOrBuilder> msgBuilder_ =
+          null;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      int pendingTag = 0;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 13: {
+              int v = input.readFixed32();
+              bitField0_ |= 0x00000004; if (!fastFixed32_.isModifiable()) fastFixed32_ = makeMutableCopy(fastFixed32_, /* capacity= */ -1);
+              fastFixed32_.addInt(v);
+              break;
+            } // case 13
+            case 10: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000004; if (!fastFixed32_.isModifiable()) fastFixed32_ = makeMutableCopy(fastFixed32_, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                fastFixed32_.addInt(input.readFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 10
+            case 16: {
+              boolean v = input.readBool();
+              bitField0_ |= 0x00000008; if (!fastBool_.isModifiable()) fastBool_ = makeMutableCopy(fastBool_, /* capacity= */ -1);
+              fastBool_.addBoolean(v);
+              break;
+            } // case 16
+            case 18: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000008; if (!fastBool_.isModifiable()) fastBool_ = makeMutableCopy(fastBool_, alloc / 1);
+              while (input.getBytesUntilLimit() > 0) {
+                fastBool_.addBoolean(input.readBool());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 18
+            case 24: {
+              int tmpRaw = input.readEnum();
+              proto2_unittest.RepeatedFieldTrim.LargeEnum tmpValue =
+                  proto2_unittest.RepeatedFieldTrim.LargeEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(3, tmpRaw);
+              } else {
+                bitField0_ |= 0x00000010; if (!fastEnum_.isModifiable()) fastEnum_ = makeMutableCopy(fastEnum_, /* capacity= */ -1);
+                fastEnum_.addInt(tmpRaw);
+              }
+              break;
+            } // case 24
+            case 26: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000010; if (!fastEnum_.isModifiable()) fastEnum_ = makeMutableCopy(fastEnum_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                int tmpRaw = input.readEnum();
+                proto2_unittest.RepeatedFieldTrim.LargeEnum tmpValue =
+                    proto2_unittest.RepeatedFieldTrim.LargeEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(3, tmpRaw);
+                } else {
+                  fastEnum_.addInt(tmpRaw);
+                }
+              }
+              input.popLimit(limit);
+              break;
+            } // case 26
+            case 32: {
+              int tmpRaw = input.readEnum();
+              proto2_unittest.RepeatedFieldTrim.LargeEnum tmpValue =
+                  proto2_unittest.RepeatedFieldTrim.LargeEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(4, tmpRaw);
+              } else {
+                bitField0_ |= 0x00000020; if (!fastPackedEnum_.isModifiable()) fastPackedEnum_ = makeMutableCopy(fastPackedEnum_, /* capacity= */ -1);
+                fastPackedEnum_.addInt(tmpRaw);
+              }
+              break;
+            } // case 32
+            case 34: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000020; if (!fastPackedEnum_.isModifiable()) fastPackedEnum_ = makeMutableCopy(fastPackedEnum_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                int tmpRaw = input.readEnum();
+                proto2_unittest.RepeatedFieldTrim.LargeEnum tmpValue =
+                    proto2_unittest.RepeatedFieldTrim.LargeEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(4, tmpRaw);
+                } else {
+                  fastPackedEnum_.addInt(tmpRaw);
+                }
+              }
+              input.popLimit(limit);
+              break;
+            } // case 34
+            case 40: {
+              int tmpRaw = input.readEnum();
+              proto2_unittest.RepeatedFieldTrim.SmallEnum tmpValue =
+                  proto2_unittest.RepeatedFieldTrim.SmallEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(5, tmpRaw);
+              } else {
+                bitField0_ |= 0x00000040; if (!fastSmallEnum_.isModifiable()) fastSmallEnum_ = makeMutableCopy(fastSmallEnum_, /* capacity= */ -1);
+                fastSmallEnum_.addInt(tmpRaw);
+              }
+              break;
+            } // case 40
+            case 42: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000040; if (!fastSmallEnum_.isModifiable()) fastSmallEnum_ = makeMutableCopy(fastSmallEnum_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                int tmpRaw = input.readEnum();
+                proto2_unittest.RepeatedFieldTrim.SmallEnum tmpValue =
+                    proto2_unittest.RepeatedFieldTrim.SmallEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(5, tmpRaw);
+                } else {
+                  fastSmallEnum_.addInt(tmpRaw);
+                }
+              }
+              input.popLimit(limit);
+              break;
+            } // case 42
+            case 48: {
+              int tmpRaw = input.readEnum();
+              proto2_unittest.RepeatedFieldTrim.SmallEnum tmpValue =
+                  proto2_unittest.RepeatedFieldTrim.SmallEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(6, tmpRaw);
+              } else {
+                bitField0_ |= 0x00000080; if (!fastPackedSmallEnum_.isModifiable()) fastPackedSmallEnum_ = makeMutableCopy(fastPackedSmallEnum_, /* capacity= */ -1);
+                fastPackedSmallEnum_.addInt(tmpRaw);
+              }
+              break;
+            } // case 48
+            case 50: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000080; if (!fastPackedSmallEnum_.isModifiable()) fastPackedSmallEnum_ = makeMutableCopy(fastPackedSmallEnum_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                int tmpRaw = input.readEnum();
+                proto2_unittest.RepeatedFieldTrim.SmallEnum tmpValue =
+                    proto2_unittest.RepeatedFieldTrim.SmallEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(6, tmpRaw);
+                } else {
+                  fastPackedSmallEnum_.addInt(tmpRaw);
+                }
+              }
+              input.popLimit(limit);
+              break;
+            } // case 50
+            case 69: {
+              int v = input.readFixed32();
+              bitField0_ |= 0x00000100; if (!fastPackedFixed32_.isModifiable()) fastPackedFixed32_ = makeMutableCopy(fastPackedFixed32_, /* capacity= */ -1);
+              fastPackedFixed32_.addInt(v);
+              break;
+            } // case 69
+            case 66: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000100; if (!fastPackedFixed32_.isModifiable()) fastPackedFixed32_ = makeMutableCopy(fastPackedFixed32_, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                fastPackedFixed32_.addInt(input.readFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 66
+            case 72: {
+              int v = input.readInt32();
+              bitField0_ |= 0x00000200; if (!fastPackedInt32_.isModifiable()) fastPackedInt32_ = makeMutableCopy(fastPackedInt32_, /* capacity= */ -1);
+              fastPackedInt32_.addInt(v);
+              break;
+            } // case 72
+            case 74: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000200; if (!fastPackedInt32_.isModifiable()) fastPackedInt32_ = makeMutableCopy(fastPackedInt32_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                fastPackedInt32_.addInt(input.readInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 74
+            case 160: {
+              i32_ = input.readInt32();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 160
+            case 170: {
+              if (msg_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              msg_ = proto2_unittest.RepeatedFieldTrim.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 170
+            case 32773: {
+              int v = input.readFixed32();
+              bitField0_ |= 0x00000400; if (!miniFixed32_.isModifiable()) miniFixed32_ = makeMutableCopy(miniFixed32_, /* capacity= */ -1);
+              miniFixed32_.addInt(v);
+              break;
+            } // case 32773
+            case 32770: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000400; if (!miniFixed32_.isModifiable()) miniFixed32_ = makeMutableCopy(miniFixed32_, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                miniFixed32_.addInt(input.readFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 32770
+            case 32777: {
+              long v = input.readFixed64();
+              bitField0_ |= 0x00000800; if (!miniFixed64_.isModifiable()) miniFixed64_ = makeMutableCopy(miniFixed64_, /* capacity= */ -1);
+              miniFixed64_.addLong(v);
+              break;
+            } // case 32777
+            case 32778: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000800; if (!miniFixed64_.isModifiable()) miniFixed64_ = makeMutableCopy(miniFixed64_, alloc / 8);
+              while (input.getBytesUntilLimit() > 0) {
+                miniFixed64_.addLong(input.readFixed64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 32778
+            case 32784: {
+              long v = input.readInt64();
+              bitField0_ |= 0x00001000; if (!miniInt64_.isModifiable()) miniInt64_ = makeMutableCopy(miniInt64_, /* capacity= */ -1);
+              miniInt64_.addLong(v);
+              break;
+            } // case 32784
+            case 32786: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00001000; if (!miniInt64_.isModifiable()) miniInt64_ = makeMutableCopy(miniInt64_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                miniInt64_.addLong(input.readInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 32786
+            case 32792: {
+              int v = input.readInt32();
+              bitField0_ |= 0x00002000; if (!miniPackedInt32_.isModifiable()) miniPackedInt32_ = makeMutableCopy(miniPackedInt32_, /* capacity= */ -1);
+              miniPackedInt32_.addInt(v);
+              break;
+            } // case 32792
+            case 32794: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00002000; if (!miniPackedInt32_.isModifiable()) miniPackedInt32_ = makeMutableCopy(miniPackedInt32_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                miniPackedInt32_.addInt(input.readInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 32794
+            case 32813: {
+              int v = input.readFixed32();
+              bitField0_ |= 0x00004000; if (!miniPackedFixed32_.isModifiable()) miniPackedFixed32_ = makeMutableCopy(miniPackedFixed32_, /* capacity= */ -1);
+              miniPackedFixed32_.addInt(v);
+              break;
+            } // case 32813
+            case 32810: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00004000; if (!miniPackedFixed32_.isModifiable()) miniPackedFixed32_ = makeMutableCopy(miniPackedFixed32_, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                miniPackedFixed32_.addInt(input.readFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 32810
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      if (pendingTag != 0) {
+        Builder builder = new Builder();
+        builder.bitField0_ = bitField0_;
+        builder.fastFixed32_ = fastFixed32_;
+        builder.fastBool_ = fastBool_;
+        builder.fastEnum_ = fastEnum_;
+        builder.fastPackedEnum_ = fastPackedEnum_;
+        builder.fastSmallEnum_ = fastSmallEnum_;
+        builder.fastPackedSmallEnum_ = fastPackedSmallEnum_;
+        builder.fastPackedFixed32_ = fastPackedFixed32_;
+        builder.fastPackedInt32_ = fastPackedInt32_;
+        builder.miniFixed32_ = miniFixed32_;
+        builder.miniFixed64_ = miniFixed64_;
+        builder.miniInt64_ = miniInt64_;
+        builder.miniPackedInt32_ = miniPackedInt32_;
+        builder.miniPackedFixed32_ = miniPackedFixed32_;
+        builder.i32_ = i32_;
+        builder.msg_ = msg_;
+        if (unknownFields != null) {
+          builder.setUnknownFieldSetBuilder(unknownFields);
+        }
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      proto2_unittest.RepeatedFieldTrim result = new proto2_unittest.RepeatedFieldTrim(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.i32_ = i32_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.msg_ = msgBuilder_ == null
+              ? msg_
+              : msgBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          fastFixed32_.makeImmutable();
+          result.fastFixed32_ = fastFixed32_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          fastBool_.makeImmutable();
+          result.fastBool_ = fastBool_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          fastEnum_.makeImmutable();
+          result.fastEnum_ = fastEnum_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          fastPackedEnum_.makeImmutable();
+          result.fastPackedEnum_ = fastPackedEnum_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          fastSmallEnum_.makeImmutable();
+          result.fastSmallEnum_ = fastSmallEnum_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          fastPackedSmallEnum_.makeImmutable();
+          result.fastPackedSmallEnum_ = fastPackedSmallEnum_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          fastPackedFixed32_.makeImmutable();
+          result.fastPackedFixed32_ = fastPackedFixed32_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          fastPackedInt32_.makeImmutable();
+          result.fastPackedInt32_ = fastPackedInt32_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          miniFixed32_.makeImmutable();
+          result.miniFixed32_ = miniFixed32_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          miniFixed64_.makeImmutable();
+          result.miniFixed64_ = miniFixed64_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          miniInt64_.makeImmutable();
+          result.miniInt64_ = miniInt64_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          miniPackedInt32_.makeImmutable();
+          result.miniPackedInt32_ = miniPackedInt32_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          miniPackedFixed32_.makeImmutable();
+          result.miniPackedFixed32_ = miniPackedFixed32_;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 170: {
+            parseMsgField(input, extensionRegistry);
+            break;
+          } // case 170
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:proto2_unittest.RepeatedFieldTrim)
   }
 
@@ -3143,14 +3620,8 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<RepeatedFieldTrim> parser() {

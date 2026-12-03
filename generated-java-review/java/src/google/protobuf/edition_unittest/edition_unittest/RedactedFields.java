@@ -945,9 +945,16 @@ java.lang.String defaultValue) {
               edition_unittest.RedactedFields.class, edition_unittest.RedactedFields.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.RedactedFields.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -2678,6 +2685,275 @@ java.lang.String defaultValue) {
       return this;
     }
 
+    private static edition_unittest.RedactedFields parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      java.lang.Object optionalRedactedString_ = null;
+      java.lang.Object optionalUnredactedString_ = null;
+      com.google.protobuf.LazyStringArrayList repeatedRedactedString_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedUnredactedString_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      edition_unittest.TestNestedMessageRedaction optionalRedactedMessage_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          edition_unittest.TestNestedMessageRedaction, edition_unittest.TestNestedMessageRedaction.Builder, edition_unittest.TestNestedMessageRedactionOrBuilder> optionalRedactedMessageBuilder_ =
+          null;
+      edition_unittest.TestNestedMessageRedaction optionalUnredactedMessage_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          edition_unittest.TestNestedMessageRedaction, edition_unittest.TestNestedMessageRedaction.Builder, edition_unittest.TestNestedMessageRedactionOrBuilder> optionalUnredactedMessageBuilder_ =
+          null;
+      com.google.protobuf.Internal.ProtobufList<edition_unittest.TestNestedMessageRedaction> repeatedRedactedMessage_ =
+          emptyList(edition_unittest.TestNestedMessageRedaction.class);
+      com.google.protobuf.RepeatedFieldBuilder<
+          edition_unittest.TestNestedMessageRedaction, edition_unittest.TestNestedMessageRedaction.Builder, edition_unittest.TestNestedMessageRedactionOrBuilder> repeatedRedactedMessageBuilder_ =
+          null;
+      com.google.protobuf.Internal.ProtobufList<edition_unittest.TestNestedMessageRedaction> repeatedUnredactedMessage_ =
+          emptyList(edition_unittest.TestNestedMessageRedaction.class);
+      com.google.protobuf.RepeatedFieldBuilder<
+          edition_unittest.TestNestedMessageRedaction, edition_unittest.TestNestedMessageRedaction.Builder, edition_unittest.TestNestedMessageRedactionOrBuilder> repeatedUnredactedMessageBuilder_ =
+          null;
+      com.google.protobuf.MapField<
+          java.lang.String, java.lang.String> mapRedactedString_ = null;
+      com.google.protobuf.MapField<
+          java.lang.String, java.lang.String> mapUnredactedString_ = null;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      int pendingTag = 0;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              optionalRedactedString_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              optionalUnredactedString_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              bitField0_ |= 0x00000010; if (!repeatedRedactedString_.isModifiable()) repeatedRedactedString_ = new com.google.protobuf.LazyStringArrayList(repeatedRedactedString_);
+              repeatedRedactedString_.add(input.readStringRequireUtf8());
+              break;
+            } // case 26
+            case 34: {
+              bitField0_ |= 0x00000020; if (!repeatedUnredactedString_.isModifiable()) repeatedUnredactedString_ = new com.google.protobuf.LazyStringArrayList(repeatedUnredactedString_);
+              repeatedUnredactedString_.add(input.readStringRequireUtf8());
+              break;
+            } // case 34
+            case 42: {
+              if (optionalRedactedMessage_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              optionalRedactedMessage_ = edition_unittest.TestNestedMessageRedaction.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 42
+            case 50: {
+              if (optionalUnredactedMessage_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              optionalUnredactedMessage_ = edition_unittest.TestNestedMessageRedaction.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 50
+            case 58: {
+              final int oldLimit = input.pushLimitBeforeMessage();
+              edition_unittest.TestNestedMessageRedaction m = edition_unittest.TestNestedMessageRedaction.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              if (repeatedRedactedMessageBuilder_ == null) {
+                bitField0_ |= 0x00000040; if (!repeatedRedactedMessage_.isModifiable()) repeatedRedactedMessage_ = makeMutableCopy(repeatedRedactedMessage_);
+                repeatedRedactedMessage_.add(m);
+              } else {
+                repeatedRedactedMessageBuilder_.addMessage(m);
+                bitField0_ |= 0x00000040;
+
+              }
+              break;
+            } // case 58
+            case 66: {
+              final int oldLimit = input.pushLimitBeforeMessage();
+              edition_unittest.TestNestedMessageRedaction m = edition_unittest.TestNestedMessageRedaction.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              if (repeatedUnredactedMessageBuilder_ == null) {
+                bitField0_ |= 0x00000080; if (!repeatedUnredactedMessage_.isModifiable()) repeatedUnredactedMessage_ = makeMutableCopy(repeatedUnredactedMessage_);
+                repeatedUnredactedMessage_.add(m);
+              } else {
+                repeatedUnredactedMessageBuilder_.addMessage(m);
+                bitField0_ |= 0x00000080;
+
+              }
+              break;
+            } // case 66
+            case 74: {
+              com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+              mapRedactedString__ = input.readMessage(
+                  MapRedactedStringDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+              (mapRedactedString_ != null ? mapRedactedString_ : (mapRedactedString_ = com.google.protobuf.MapField.newMapField(MapRedactedStringDefaultEntryHolder.defaultEntry))).getMutableMap().put(
+                  mapRedactedString__.getKey(), mapRedactedString__.getValue());
+              bitField0_ |= 0x00000100;
+              break;
+            } // case 74
+            case 82: {
+              com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+              mapUnredactedString__ = input.readMessage(
+                  MapUnredactedStringDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+              (mapUnredactedString_ != null ? mapUnredactedString_ : (mapUnredactedString_ = com.google.protobuf.MapField.newMapField(MapUnredactedStringDefaultEntryHolder.defaultEntry))).getMutableMap().put(
+                  mapUnredactedString__.getKey(), mapUnredactedString__.getValue());
+              bitField0_ |= 0x00000200;
+              break;
+            } // case 82
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      if (pendingTag != 0) {
+        Builder builder = new Builder();
+        builder.bitField0_ = bitField0_;
+        builder.optionalRedactedString_ = optionalRedactedString_;
+        builder.optionalUnredactedString_ = optionalUnredactedString_;
+        builder.repeatedRedactedString_ = repeatedRedactedString_;
+        builder.repeatedUnredactedString_ = repeatedUnredactedString_;
+        builder.optionalRedactedMessage_ = optionalRedactedMessage_;
+        builder.optionalUnredactedMessage_ = optionalUnredactedMessage_;
+        builder.repeatedRedactedMessage_ = repeatedRedactedMessage_;
+        builder.repeatedUnredactedMessage_ = repeatedUnredactedMessage_;
+        builder.mapRedactedString_ = mapRedactedString_;
+        builder.mapUnredactedString_ = mapUnredactedString_;
+        if (unknownFields != null) {
+          builder.setUnknownFieldSetBuilder(unknownFields);
+        }
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      edition_unittest.RedactedFields result = new edition_unittest.RedactedFields(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.optionalRedactedString_ = optionalRedactedString_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.optionalUnredactedString_ = optionalUnredactedString_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.optionalRedactedMessage_ = optionalRedactedMessageBuilder_ == null
+              ? optionalRedactedMessage_
+              : optionalRedactedMessageBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.optionalUnredactedMessage_ = optionalUnredactedMessageBuilder_ == null
+              ? optionalUnredactedMessage_
+              : optionalUnredactedMessageBuilder_.build();
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          repeatedRedactedString_.makeImmutable();
+          result.repeatedRedactedString_ = repeatedRedactedString_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          repeatedUnredactedString_.makeImmutable();
+          result.repeatedUnredactedString_ = repeatedUnredactedString_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (repeatedRedactedMessageBuilder_ == null) {
+          repeatedRedactedMessage_.makeImmutable();
+          result.repeatedRedactedMessage_ = repeatedRedactedMessage_;
+        } else {
+          result.repeatedRedactedMessage_ = repeatedRedactedMessageBuilder_.buildProtobufList();
+        }
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (repeatedUnredactedMessageBuilder_ == null) {
+          repeatedUnredactedMessage_.makeImmutable();
+          result.repeatedUnredactedMessage_ = repeatedUnredactedMessage_;
+        } else {
+          result.repeatedUnredactedMessage_ = repeatedUnredactedMessageBuilder_.buildProtobufList();
+        }
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.mapRedactedString_ = mapRedactedString_;
+          result.mapRedactedString_.makeImmutable();
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.mapUnredactedString_ = mapUnredactedString_;
+          result.mapUnredactedString_.makeImmutable();
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 42: {
+            parseOptionalRedactedMessageField(input, extensionRegistry);
+            break;
+          } // case 42
+          case 50: {
+            parseOptionalUnredactedMessageField(input, extensionRegistry);
+            break;
+          } // case 50
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.RedactedFields)
   }
 
@@ -2698,14 +2974,8 @@ java.lang.String defaultValue) {
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<RedactedFields> parser() {
