@@ -1066,15 +1066,41 @@ void ImmutableMapFieldGenerator::GenerateBuildingCode(
         variables_,
         "if ($get_has_field_bit_from_local$) {\n"
         "  result.$name$_ = "
-        "internalGet$capitalized_name$().build($map_field_parameter$);\n"
+        "$map_field$.build($map_field_parameter$);\n"
         "}\n");
     return;
   }
   printer->Print(variables_,
                  "if ($get_has_field_bit_from_local$) {\n"
-                 "  result.$name$_ = internalGet$capitalized_name$();\n"
+                 "  result.$name$_ = $map_field$;\n"
                  "  result.$name$_.makeImmutable();\n"
                  "}\n");
+}
+
+void ImmutableMapFieldGenerator::GenerateStaticParsingLocals(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 GetJavaType(MapValueField(descriptor_)) == JAVATYPE_MESSAGE
+                     ? "com.google.protobuf.MapFieldBuilder<\n"
+                       "    $builder_type_parameters$> $name$_ = null;\n"
+                     : "com.google.protobuf.MapField<\n"
+                       "    $type_parameters$> $name$_ = null;\n");
+}
+
+// The static parser's map is created by its parsing, so it's mutable, and the
+// parsing code sets the bit internalGetMutable$capitalized_name$ would.
+absl::flat_hash_map<std::string, std::string>
+ImmutableMapFieldGenerator::StaticParsingCallVars() const {
+  const std::string& name = variables_.at("name");
+  std::string new_map =
+      GetJavaType(MapValueField(descriptor_)) == JAVATYPE_MESSAGE
+          ? absl::StrCat("new com.google.protobuf.MapFieldBuilder<>(", name,
+                         "Converter)")
+          : absl::StrCat("com.google.protobuf.MapField.newMapField(",
+                         variables_.at("map_field_parameter"), ")");
+  return {{"mutable_map", absl::StrCat("(", name, "_ != null ? ", name,
+                                       "_ : (", name, "_ = ", new_map, "))")},
+          {"map_field", absl::StrCat(name, "_")}};
 }
 
 void ImmutableMapFieldGenerator::GenerateBuilderParsingCode(
@@ -1087,7 +1113,7 @@ void ImmutableMapFieldGenerator::GenerateBuilderParsingCode(
         "com.google.protobuf.MapEntry<$type_parameters$>\n"
         "$name$__ = input.readMessage(\n"
         "    $default_entry$.getParserForType(), extensionRegistry);\n"
-        "internalGetMutable$capitalized_name$().ensureBuilderMap().put(\n"
+        "$mutable_map$.ensureBuilderMap().put(\n"
         "    $name$__.getKey(), $name$__.getValue());\n"
         "$set_has_field_bit$\n");
     return;
@@ -1099,9 +1125,9 @@ void ImmutableMapFieldGenerator::GenerateBuilderParsingCode(
         "com.google.protobuf.MapEntry<$type_parameters$>\n"
         "$name$__ = $default_entry$.getParserForType().parseFrom(bytes);\n"
         "if ($value_enum_type$.forNumber($name$__.getValue()) == null) {\n"
-        "  mergeUnknownLengthDelimitedField($number$, bytes);\n"
+        "  $merge_unknown_length_delimited$$number$, bytes);\n"
         "} else {\n"
-        "  internalGetMutable$capitalized_name$().getMutableMap().put(\n"
+        "  $mutable_map$.getMutableMap().put(\n"
         "      $name$__.getKey(), $name$__.getValue());\n"
         "  $set_has_field_bit$\n"
         "}\n");
@@ -1111,7 +1137,7 @@ void ImmutableMapFieldGenerator::GenerateBuilderParsingCode(
                  "com.google.protobuf.MapEntry<$type_parameters$>\n"
                  "$name$__ = input.readMessage(\n"
                  "    $default_entry$.getParserForType(), extensionRegistry);\n"
-                 "internalGetMutable$capitalized_name$().getMutableMap().put(\n"
+                 "$mutable_map$.getMutableMap().put(\n"
                  "    $name$__.getKey(), $name$__.getValue());\n"
                  "$set_has_field_bit$\n");
 }

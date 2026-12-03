@@ -33,6 +33,7 @@ class ImmutableFieldGenerator : public FieldGenerator {
   bool HasHasbit() const;
   bool IsRealOneof() const;
 
+  const FieldDescriptor* descriptor() const { return descriptor_; }
   int GetBitIndex() const { return bit_index_; }
   constexpr int GetNumBits() const { return 1; }
   virtual void GenerateInterfaceMembers(io::Printer* printer) const = 0;
@@ -45,6 +46,19 @@ class ImmutableFieldGenerator : public FieldGenerator {
   virtual void GenerateMergingCode(io::Printer* printer) const = 0;
   virtual void GenerateBuildingCode(io::Printer* printer) const = 0;
   virtual void GenerateBuilderParsingCode(io::Printer* printer) const = 0;
+  // Declares the field's Builder state as locals of the static parser.
+  virtual void GenerateStaticParsingLocals(io::Printer* printer) const = 0;
+  // The parsing code with the body of any Builder parse method it calls, for
+  // the static parser, which can't call it.
+  virtual void GenerateInlineParsingCode(io::Printer* printer) const {
+    GenerateBuilderParsingCode(printer);
+  }
+  // The static parser's steps for the Builder methods the parsing code calls,
+  // performed on its locals.
+  virtual absl::flat_hash_map<std::string, std::string> StaticParsingCallVars()
+      const {
+    return {};
+  }
   virtual void GenerateSerializedSizeCode(io::Printer* printer) const = 0;
   virtual void GenerateFieldBuilderInitializationCode(
       io::Printer* printer) const = 0;

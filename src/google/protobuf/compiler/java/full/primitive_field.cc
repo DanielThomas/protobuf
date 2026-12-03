@@ -87,6 +87,8 @@ void SetPrimitiveVariables(
         absl::StrCat("com.google.protobuf.Internal.", capitalized_type, "List");
     (*variables)["empty_list"] =
         absl::StrCat("empty", capitalized_type, "List()");
+    (*variables)["parser_empty_list"] =
+        absl::StrCat("empty", capitalized_type, "ListForParser()");
     (*variables)["repeated_get"] =
         absl::StrCat(name, "_.get", capitalized_type);
     (*variables)["repeated_add"] =
@@ -98,6 +100,8 @@ void SetPrimitiveVariables(
         "com.google.protobuf.Internal.ProtobufList<com.google.protobuf."
         "ByteString>";
     (*variables)["empty_list"] =
+        "emptyList(com.google.protobuf.ByteString.class)";
+    (*variables)["parser_empty_list"] =
         "emptyList(com.google.protobuf.ByteString.class)";
     (*variables)["repeated_get"] = absl::StrCat(name, "_.get");
     (*variables)["repeated_add"] = absl::StrCat(name, "_.add");
@@ -402,6 +406,11 @@ void ImmutablePrimitiveFieldGenerator::GenerateBuildingCode(
   printer->Print("}\n");
 }
 
+void ImmutablePrimitiveFieldGenerator::GenerateStaticParsingLocals(
+    io::Printer* printer) const {
+  printer->Print(variables_, "$field_type$ $name$_ = $builder_default$;\n");
+}
+
 void ImmutablePrimitiveFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_,
@@ -673,17 +682,25 @@ void ImmutablePrimitiveOneofFieldGenerator::GenerateBuilderParseMethod(
   printer->Print(variables_,
                  "private void parse$capitalized_name$(\n"
                  "    com.google.protobuf.CodedInputStream input)\n"
-                 "    throws java.io.IOException {\n"
-                 "  $oneof_name$_ = input.read$capitalized_type$();\n"
-                 "  switch ($oneof_name$Case_) {\n"
-                 "  default:\n"
-                 "    clear$oneof_capitalized_name$HasBits(); // fallthrough\n"
-                 "  case 0:\n"
-                 "    $set_oneof_case_message$;\n"
-                 "    $set_has_field_bit$ // fallthrough\n"
-                 "  case $number$:\n"
-                 "    break;\n"
-                 "  }\n"
+                 "    throws java.io.IOException {\n");
+  printer->Indent();
+  GenerateInlineParsingCode(printer);
+  printer->Outdent();
+  printer->Print("}\n");
+}
+
+void ImmutablePrimitiveOneofFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "$oneof_name$_ = input.read$capitalized_type$();\n"
+                 "switch ($oneof_name$Case_) {\n"
+                 "default:\n"
+                 "  $clear_oneof_has_bits$; // fallthrough\n"
+                 "case 0:\n"
+                 "  $set_oneof_case_message$;\n"
+                 "  $set_has_field_bit$ // fallthrough\n"
+                 "case $number$:\n"
+                 "  break;\n"
                  "}\n");
 }
 
@@ -834,6 +851,16 @@ void RepeatedImmutablePrimitiveFieldGenerator::GenerateEnsureIsMutableMethod(
       "  }\n"
       "  $set_has_field_bit$\n"
       "}\n");
+}
+
+// The steps of ensure$capitalized_name$IsMutable, with the bit set first so the
+// call's arguments complete the copy.
+absl::flat_hash_map<std::string, std::string>
+RepeatedImmutablePrimitiveFieldGenerator::StaticParsingCallVars() const {
+  const std::string& name = variables_.at("name");
+  return {{"ensure_mutable",
+           absl::StrCat(variables_.at("set_has_field_bit"), " if (!", name,
+                        "_.isModifiable()) ", name, "_ = ", "makeMutableCopy(", name, "_, ")}};
 }
 
 void RepeatedImmutablePrimitiveFieldGenerator::GenerateBuilderGetListMethod(
@@ -1003,11 +1030,17 @@ void RepeatedImmutablePrimitiveFieldGenerator::GenerateBuildingCode(
                  "}\n");
 }
 
+void RepeatedImmutablePrimitiveFieldGenerator::GenerateStaticParsingLocals(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "$field_list_type$ $name$_ = $parser_empty_list$;\n");
+}
+
 void RepeatedImmutablePrimitiveFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_,
                  "$type$ v = input.read$capitalized_type$();\n"
-                 "ensure$capitalized_name$IsMutable(/* capacity= */ -1);\n"
+                 "$ensure_mutable$/* capacity= */ -1);\n"
                  "$repeated_add$(v);\n");
 }
 
@@ -1063,7 +1096,7 @@ void RepeatedImmutablePrimitiveFieldGenerator::
                    "int length = input.readRawVarint32();\n"
                    "int limit = input.pushLimit(length);\n"
                    "int alloc = length > 4096 ? 4096 : length;\n"
-                   "ensure$capitalized_name$IsMutable(alloc / $fixed_size$);\n"
+                   "$ensure_mutable$alloc / $fixed_size$);\n"
                    "while (input.getBytesUntilLimit() > 0) {\n"
                    "  $repeated_add$(input.read$capitalized_type$());\n"
                    "}\n"
@@ -1073,7 +1106,7 @@ void RepeatedImmutablePrimitiveFieldGenerator::
                    "int length = input.readRawVarint32();\n"
                    "int limit = input.pushLimit(length);\n"
                    "int count = input.countPackedVarints(length);\n"
-                   "ensure$capitalized_name$IsMutable(count);\n"
+                   "$ensure_mutable$count);\n"
                    "while (input.getBytesUntilLimit() > 0) {\n"
                    "  $repeated_add$(input.read$capitalized_type$());\n"
                    "}\n"
