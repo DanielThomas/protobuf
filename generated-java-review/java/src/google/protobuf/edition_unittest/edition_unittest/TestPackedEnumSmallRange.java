@@ -411,6 +411,13 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestPackedEnumSmallRange.class, edition_unittest.TestPackedEnumSmallRange.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestPackedEnumSmallRange.newBuilder()
     private Builder() {
 
@@ -642,6 +649,92 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static edition_unittest.TestPackedEnumSmallRange parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      edition_unittest.TestPackedEnumSmallRange result = new edition_unittest.TestPackedEnumSmallRange(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              int tmpRaw = input.readEnum();
+              edition_unittest.TestPackedEnumSmallRange.NestedEnum tmpValue =
+                  edition_unittest.TestPackedEnumSmallRange.NestedEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+              } else {
+                ensureValsIsMutable(result, /* capacity= */ -1);
+                result.vals_.addInt(tmpRaw);
+              }
+              break;
+            } // case 8
+            case 10: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureValsIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                int tmpRaw = input.readEnum();
+                edition_unittest.TestPackedEnumSmallRange.NestedEnum tmpValue =
+                    edition_unittest.TestPackedEnumSmallRange.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                } else {
+                  result.vals_.addInt(tmpRaw);
+                }
+              }
+              input.popLimit(limit);
+              break;
+            } // case 10
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static edition_unittest.TestPackedEnumSmallRange finishParsing(
+        java.lang.Exception failure,
+        edition_unittest.TestPackedEnumSmallRange result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.vals_.isModifiable()) {
+        result.vals_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureValsIsMutable(
+        edition_unittest.TestPackedEnumSmallRange result, int capacity) {
+      if (!result.vals_.isModifiable()) {
+        result.vals_ = makeMutableCopy(result.vals_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestPackedEnumSmallRange)
   }
 
@@ -656,19 +749,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestPackedEnumSmallRange>
-      PARSER = new com.google.protobuf.AbstractParser<TestPackedEnumSmallRange>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestPackedEnumSmallRange>() {
     @java.lang.Override
     public TestPackedEnumSmallRange parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

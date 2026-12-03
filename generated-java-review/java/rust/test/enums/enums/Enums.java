@@ -927,6 +927,13 @@ enums.Enums.TestMapWithNestedEnum.InnerNested.NestedEnum         defaultValue);
                   enums.Enums.TestMapWithNestedEnum.InnerNested.class, enums.Enums.TestMapWithNestedEnum.InnerNested.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using enums.Enums.TestMapWithNestedEnum.InnerNested.newBuilder()
         private Builder() {
 
@@ -1022,6 +1029,52 @@ enums.Enums.TestMapWithNestedEnum.InnerNested.NestedEnum         defaultValue);
           return this;
         }
 
+        static enums.Enums.TestMapWithNestedEnum.InnerNested parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          enums.Enums.TestMapWithNestedEnum.InnerNested result = new enums.Enums.TestMapWithNestedEnum.InnerNested(null);
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, unknownFields);
+        }
+
+        private static enums.Enums.TestMapWithNestedEnum.InnerNested finishParsing(
+            java.lang.Exception failure,
+            enums.Enums.TestMapWithNestedEnum.InnerNested result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:enums.TestMapWithNestedEnum.InnerNested)
       }
 
@@ -1036,19 +1089,14 @@ enums.Enums.TestMapWithNestedEnum.InnerNested.NestedEnum         defaultValue);
       }
 
       private static final com.google.protobuf.Parser<InnerNested>
-          PARSER = new com.google.protobuf.AbstractParser<InnerNested>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<InnerNested>() {
         @java.lang.Override
         public InnerNested parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -1431,6 +1479,13 @@ enums.Enums.TestMapWithNestedEnum.InnerNested.NestedEnum defaultValue) {
                 enums.Enums.TestMapWithNestedEnum.class, enums.Enums.TestMapWithNestedEnum.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using enums.Enums.TestMapWithNestedEnum.newBuilder()
       private Builder() {
 
@@ -1763,6 +1818,78 @@ enums.Enums.TestMapWithNestedEnum.InnerNested.NestedEnum defaultValue) {
         return this;
       }
 
+      static enums.Enums.TestMapWithNestedEnum parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        enums.Enums.TestMapWithNestedEnum result = new enums.Enums.TestMapWithNestedEnum(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                stringMap__ = input.readMessage(
+                    StringMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableStringMap(result, bitField0_).getMutableMap().put(
+                    stringMap__.getKey(), stringMap__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static enums.Enums.TestMapWithNestedEnum finishParsing(
+          java.lang.Exception failure,
+          enums.Enums.TestMapWithNestedEnum result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetStringMap().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableStringMap(
+              enums.Enums.TestMapWithNestedEnum result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetStringMap();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(StringMapDefaultEntryHolder.defaultEntry);
+        result.stringMap_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:enums.TestMapWithNestedEnum)
     }
 
@@ -1777,19 +1904,23 @@ enums.Enums.TestMapWithNestedEnum.InnerNested.NestedEnum defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestMapWithNestedEnum>
-        PARSER = new com.google.protobuf.AbstractParser<TestMapWithNestedEnum>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMapWithNestedEnum>() {
       @java.lang.Override
       public TestMapWithNestedEnum parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

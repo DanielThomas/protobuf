@@ -359,6 +359,13 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestVerifyInt32Simple.class, edition_unittest.TestVerifyInt32Simple.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestVerifyInt32Simple.newBuilder()
     private Builder() {
 
@@ -675,6 +682,75 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static edition_unittest.TestVerifyInt32Simple parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      edition_unittest.TestVerifyInt32Simple result = new edition_unittest.TestVerifyInt32Simple(null);
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              result.optionalInt321_ = input.readInt32();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 16: {
+              result.optionalInt322_ = input.readInt32();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 16
+            case 504: {
+              result.optionalInt3263_ = input.readInt32();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 504
+            case 512: {
+              result.optionalInt3264_ = input.readInt32();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 512
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, unknownFields);
+    }
+
+    private static edition_unittest.TestVerifyInt32Simple finishParsing(
+        java.lang.Exception failure,
+        edition_unittest.TestVerifyInt32Simple result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0x0000000f;
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestVerifyInt32Simple)
   }
 
@@ -689,19 +765,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestVerifyInt32Simple>
-      PARSER = new com.google.protobuf.AbstractParser<TestVerifyInt32Simple>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestVerifyInt32Simple>() {
     @java.lang.Override
     public TestVerifyInt32Simple parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

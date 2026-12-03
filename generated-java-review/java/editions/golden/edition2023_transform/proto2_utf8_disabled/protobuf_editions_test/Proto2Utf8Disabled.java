@@ -545,6 +545,13 @@ java.lang.String defaultValue) {
                 protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled.class, protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled.newBuilder()
       private Builder() {
 
@@ -944,6 +951,89 @@ java.lang.String defaultValue) {
         return this;
       }
 
+      static protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled result = new protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.stringField_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 34: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+                stringMapField__ = input.readMessage(
+                    StringMapFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableStringMapField(result, bitField0_).getMutableMap().put(
+                    stringMapField__.getKey(), stringMapField__.getValue());
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 34
+              case 40: {
+                result.intField_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (((bitField0_ & 0x00000004) != 0)) {
+          result.internalGetStringMapField().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetMutableStringMapField(
+              protobuf_editions_test.Proto2Utf8Disabled.TestMessageUtf8Disabled result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          return result.internalGetStringMapField();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.String> map =
+            com.google.protobuf.MapField.newMapField(StringMapFieldDefaultEntryHolder.defaultEntry);
+        result.stringMapField_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.TestMessageUtf8Disabled)
     }
 
@@ -958,19 +1048,23 @@ java.lang.String defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestMessageUtf8Disabled>
-        PARSER = new com.google.protobuf.AbstractParser<TestMessageUtf8Disabled>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMessageUtf8Disabled>() {
       @java.lang.Override
       public TestMessageUtf8Disabled parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

@@ -330,6 +330,13 @@ private static final long serialVersionUID = 0L;
               proto2_unittest.TestRepeatedIntProxy.class, proto2_unittest.TestRepeatedIntProxy.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using proto2_unittest.TestRepeatedIntProxy.newBuilder()
     private Builder() {
 
@@ -668,6 +675,106 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static proto2_unittest.TestRepeatedIntProxy parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      proto2_unittest.TestRepeatedIntProxy result = new proto2_unittest.TestRepeatedIntProxy(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 13: {
+              int v = input.readSFixed32();
+              ensureIntsIsMutable(result, /* capacity= */ -1);
+              result.ints_.addInt(v);
+              break;
+            } // case 13
+            case 10: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureIntsIsMutable(result, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                result.ints_.addInt(input.readSFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 10
+            case 21: {
+              int v = input.readSFixed32();
+              ensureIntsProxyIsMutable(result, /* capacity= */ -1);
+              result.intsProxy_.addInt(v);
+              break;
+            } // case 21
+            case 18: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureIntsProxyIsMutable(result, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                result.intsProxy_.addInt(input.readSFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 18
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static proto2_unittest.TestRepeatedIntProxy finishParsing(
+        java.lang.Exception failure,
+        proto2_unittest.TestRepeatedIntProxy result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.ints_.isModifiable()) {
+        result.ints_.makeImmutable();
+      }
+      if (result.intsProxy_.isModifiable()) {
+        result.intsProxy_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureIntsIsMutable(
+        proto2_unittest.TestRepeatedIntProxy result, int capacity) {
+      if (!result.ints_.isModifiable()) {
+        result.ints_ = makeMutableCopy(result.ints_, capacity);
+      }
+    }
+
+    static void ensureIntsProxyIsMutable(
+        proto2_unittest.TestRepeatedIntProxy result, int capacity) {
+      if (!result.intsProxy_.isModifiable()) {
+        result.intsProxy_ = makeMutableCopy(result.intsProxy_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:proto2_unittest.TestRepeatedIntProxy)
   }
 
@@ -682,19 +789,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestRepeatedIntProxy>
-      PARSER = new com.google.protobuf.AbstractParser<TestRepeatedIntProxy>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRepeatedIntProxy>() {
     @java.lang.Override
     public TestRepeatedIntProxy parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

@@ -764,6 +764,13 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue);
                   map_test.MapTestProto.TestMap.MessageValue.class, map_test.MapTestProto.TestMap.MessageValue.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using map_test.MapTestProto.TestMap.MessageValue.newBuilder()
         private Builder() {
 
@@ -913,6 +920,57 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue);
           return this;
         }
 
+        static map_test.MapTestProto.TestMap.MessageValue parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          map_test.MapTestProto.TestMap.MessageValue result = new map_test.MapTestProto.TestMap.MessageValue(null);
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  result.value_ = input.readInt32();
+
+                  break;
+                } // case 8
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, unknownFields);
+        }
+
+        private static map_test.MapTestProto.TestMap.MessageValue finishParsing(
+            java.lang.Exception failure,
+            map_test.MapTestProto.TestMap.MessageValue result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:map_test.TestMap.MessageValue)
       }
 
@@ -927,19 +985,14 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue);
       }
 
       private static final com.google.protobuf.Parser<MessageValue>
-          PARSER = new com.google.protobuf.AbstractParser<MessageValue>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageValue>() {
         @java.lang.Override
         public MessageValue parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -2078,6 +2131,13 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue) {
         return map_test.MapTestProto.internal_static_map_test_TestMap_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 map_test.MapTestProto.TestMap.class, map_test.MapTestProto.TestMap.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using map_test.MapTestProto.TestMap.newBuilder()
@@ -3459,6 +3519,246 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue) {
         return this;
       }
 
+      static map_test.MapTestProto.TestMap parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        map_test.MapTestProto.TestMap result = new map_test.MapTestProto.TestMap(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                int32ToInt32Field__ = input.readMessage(
+                    Int32ToInt32FieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToInt32Field(result, bitField0_).getMutableMap().put(
+                    int32ToInt32Field__.getKey(), int32ToInt32Field__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.String>
+                int32ToStringField__ = input.readMessage(
+                    Int32ToStringFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToStringField(result, bitField0_).getMutableMap().put(
+                    int32ToStringField__.getKey(), int32ToStringField__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                com.google.protobuf.MapEntry<java.lang.Integer, com.google.protobuf.ByteString>
+                int32ToBytesField__ = input.readMessage(
+                    Int32ToBytesFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToBytesField(result, bitField0_).getMutableMap().put(
+                    int32ToBytesField__.getKey(), int32ToBytesField__.getValue());
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                int32ToEnumField__ = input.readMessage(
+                    Int32ToEnumFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToEnumField(result, bitField0_).getMutableMap().put(
+                    int32ToEnumField__.getKey(), int32ToEnumField__.getValue());
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                com.google.protobuf.MapEntry<java.lang.Integer, map_test.MapTestProto.TestMap.MessageValue>
+                int32ToMessageField__ = input.readMessage(
+                    Int32ToMessageFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToMessageField(result, bitField0_).getMutableMap().put(
+                    int32ToMessageField__.getKey(), int32ToMessageField__.getValue());
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                stringToInt32Field__ = input.readMessage(
+                    StringToInt32FieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableStringToInt32Field(result, bitField0_).getMutableMap().put(
+                    stringToInt32Field__.getKey(), stringToInt32Field__.getValue());
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                uint32ToInt32Field__ = input.readMessage(
+                    Uint32ToInt32FieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableUint32ToInt32Field(result, bitField0_).getMutableMap().put(
+                    uint32ToInt32Field__.getKey(), uint32ToInt32Field__.getValue());
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
+                int64ToInt32Field__ = input.readMessage(
+                    Int64ToInt32FieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt64ToInt32Field(result, bitField0_).getMutableMap().put(
+                    int64ToInt32Field__.getKey(), int64ToInt32Field__.getValue());
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static map_test.MapTestProto.TestMap finishParsing(
+          java.lang.Exception failure,
+          map_test.MapTestProto.TestMap result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetInt32ToInt32Field().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          result.internalGetInt32ToStringField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          result.internalGetInt32ToBytesField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          result.internalGetInt32ToEnumField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          result.internalGetInt32ToMessageField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+          result.internalGetStringToInt32Field().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000040) != 0)) {
+          result.internalGetUint32ToInt32Field().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000080) != 0)) {
+          result.internalGetInt64ToInt32Field().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableInt32ToInt32Field(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetInt32ToInt32Field();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Int32ToInt32FieldDefaultEntryHolder.defaultEntry);
+        result.int32ToInt32Field_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, java.lang.String>
+          internalGetMutableInt32ToStringField(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          return result.internalGetInt32ToStringField();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, java.lang.String> map =
+            com.google.protobuf.MapField.newMapField(Int32ToStringFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToStringField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, com.google.protobuf.ByteString>
+          internalGetMutableInt32ToBytesField(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          return result.internalGetInt32ToBytesField();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, com.google.protobuf.ByteString> map =
+            com.google.protobuf.MapField.newMapField(Int32ToBytesFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToBytesField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableInt32ToEnumField(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          return result.internalGetInt32ToEnumField();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Int32ToEnumFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToEnumField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, map_test.MapTestProto.TestMap.MessageValue>
+          internalGetMutableInt32ToMessageField(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          return result.internalGetInt32ToMessageField();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, map_test.MapTestProto.TestMap.MessageValue> map =
+            com.google.protobuf.MapField.newMapField(Int32ToMessageFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToMessageField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableStringToInt32Field(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          return result.internalGetStringToInt32Field();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(StringToInt32FieldDefaultEntryHolder.defaultEntry);
+        result.stringToInt32Field_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableUint32ToInt32Field(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          return result.internalGetUint32ToInt32Field();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Uint32ToInt32FieldDefaultEntryHolder.defaultEntry);
+        result.uint32ToInt32Field_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Long, java.lang.Integer>
+          internalGetMutableInt64ToInt32Field(
+              map_test.MapTestProto.TestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          return result.internalGetInt64ToInt32Field();
+        }
+        com.google.protobuf.MapField<java.lang.Long, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Int64ToInt32FieldDefaultEntryHolder.defaultEntry);
+        result.int64ToInt32Field_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:map_test.TestMap)
     }
 
@@ -3473,19 +3773,23 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestMap>
-        PARSER = new com.google.protobuf.AbstractParser<TestMap>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMap>() {
       @java.lang.Override
       public TestMap parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -3799,6 +4103,13 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue) {
                 map_test.MapTestProto.TestOnChangeEventPropagation.class, map_test.MapTestProto.TestOnChangeEventPropagation.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using map_test.MapTestProto.TestOnChangeEventPropagation.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -4055,6 +4366,121 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue) {
         bitField0_ |= 0x00000001;
       }
 
+      static map_test.MapTestProto.TestOnChangeEventPropagation parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        map_test.MapTestProto.TestOnChangeEventPropagation result = new map_test.MapTestProto.TestOnChangeEventPropagation(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseOptionalMessageField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+      }
+
+      private static map_test.MapTestProto.TestOnChangeEventPropagation finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          map_test.MapTestProto.TestOnChangeEventPropagation result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static map_test.MapTestProto.TestOnChangeEventPropagation handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          map_test.MapTestProto.TestOnChangeEventPropagation result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private map_test.MapTestProto.TestOnChangeEventPropagation buildPartial(map_test.MapTestProto.TestOnChangeEventPropagation result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseOptionalMessageField(
+          map_test.MapTestProto.TestOnChangeEventPropagation result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalMessage()) {
+          return 10;
+        }
+        result.optionalMessage_ = input.readMessage(map_test.MapTestProto.TestMap.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseOptionalMessageField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:map_test.TestOnChangeEventPropagation)
     }
 
@@ -4069,19 +4495,23 @@ map_test.MapTestProto.TestMap.MessageValue defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestOnChangeEventPropagation>
-        PARSER = new com.google.protobuf.AbstractParser<TestOnChangeEventPropagation>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestOnChangeEventPropagation>() {
       @java.lang.Override
       public TestOnChangeEventPropagation parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -5438,6 +5868,13 @@ com.google.protobuf.ByteString defaultValue) {
                 map_test.MapTestProto.BizarroTestMap.class, map_test.MapTestProto.BizarroTestMap.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using map_test.MapTestProto.BizarroTestMap.newBuilder()
       private Builder() {
 
@@ -6588,6 +7025,198 @@ com.google.protobuf.ByteString defaultValue) {
         return this;
       }
 
+      static map_test.MapTestProto.BizarroTestMap parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        map_test.MapTestProto.BizarroTestMap result = new map_test.MapTestProto.BizarroTestMap(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.Integer, com.google.protobuf.ByteString>
+                int32ToInt32Field__ = input.readMessage(
+                    Int32ToInt32FieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToInt32Field(result, bitField0_).getMutableMap().put(
+                    int32ToInt32Field__.getKey(), int32ToInt32Field__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                int32ToStringField__ = input.readMessage(
+                    Int32ToStringFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToStringField(result, bitField0_).getMutableMap().put(
+                    int32ToStringField__.getKey(), int32ToStringField__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                int32ToBytesField__ = input.readMessage(
+                    Int32ToBytesFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToBytesField(result, bitField0_).getMutableMap().put(
+                    int32ToBytesField__.getKey(), int32ToBytesField__.getValue());
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.ByteString>
+                int32ToEnumField__ = input.readMessage(
+                    Int32ToEnumFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToEnumField(result, bitField0_).getMutableMap().put(
+                    int32ToEnumField__.getKey(), int32ToEnumField__.getValue());
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.ByteString>
+                int32ToMessageField__ = input.readMessage(
+                    Int32ToMessageFieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt32ToMessageField(result, bitField0_).getMutableMap().put(
+                    int32ToMessageField__.getKey(), int32ToMessageField__.getValue());
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.ByteString>
+                stringToInt32Field__ = input.readMessage(
+                    StringToInt32FieldDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableStringToInt32Field(result, bitField0_).getMutableMap().put(
+                    stringToInt32Field__.getKey(), stringToInt32Field__.getValue());
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static map_test.MapTestProto.BizarroTestMap finishParsing(
+          java.lang.Exception failure,
+          map_test.MapTestProto.BizarroTestMap result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetInt32ToInt32Field().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          result.internalGetInt32ToStringField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          result.internalGetInt32ToBytesField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          result.internalGetInt32ToEnumField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          result.internalGetInt32ToMessageField().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+          result.internalGetStringToInt32Field().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, com.google.protobuf.ByteString>
+          internalGetMutableInt32ToInt32Field(
+              map_test.MapTestProto.BizarroTestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetInt32ToInt32Field();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, com.google.protobuf.ByteString> map =
+            com.google.protobuf.MapField.newMapField(Int32ToInt32FieldDefaultEntryHolder.defaultEntry);
+        result.int32ToInt32Field_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableInt32ToStringField(
+              map_test.MapTestProto.BizarroTestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          return result.internalGetInt32ToStringField();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Int32ToStringFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToStringField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableInt32ToBytesField(
+              map_test.MapTestProto.BizarroTestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          return result.internalGetInt32ToBytesField();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Int32ToBytesFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToBytesField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString>
+          internalGetMutableInt32ToEnumField(
+              map_test.MapTestProto.BizarroTestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          return result.internalGetInt32ToEnumField();
+        }
+        com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString> map =
+            com.google.protobuf.MapField.newMapField(Int32ToEnumFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToEnumField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString>
+          internalGetMutableInt32ToMessageField(
+              map_test.MapTestProto.BizarroTestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          return result.internalGetInt32ToMessageField();
+        }
+        com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString> map =
+            com.google.protobuf.MapField.newMapField(Int32ToMessageFieldDefaultEntryHolder.defaultEntry);
+        result.int32ToMessageField_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString>
+          internalGetMutableStringToInt32Field(
+              map_test.MapTestProto.BizarroTestMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          return result.internalGetStringToInt32Field();
+        }
+        com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString> map =
+            com.google.protobuf.MapField.newMapField(StringToInt32FieldDefaultEntryHolder.defaultEntry);
+        result.stringToInt32Field_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:map_test.BizarroTestMap)
     }
 
@@ -6602,19 +7231,23 @@ com.google.protobuf.ByteString defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<BizarroTestMap>
-        PARSER = new com.google.protobuf.AbstractParser<BizarroTestMap>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<BizarroTestMap>() {
       @java.lang.Override
       public BizarroTestMap parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -8421,6 +9054,13 @@ com.google.protobuf.ByteString defaultValue) {
                 map_test.MapTestProto.ReservedAsMapField.class, map_test.MapTestProto.ReservedAsMapField.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using map_test.MapTestProto.ReservedAsMapField.newBuilder()
       private Builder() {
 
@@ -10059,6 +10699,294 @@ com.google.protobuf.ByteString defaultValue) {
         return this;
       }
 
+      static map_test.MapTestProto.ReservedAsMapField parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        map_test.MapTestProto.ReservedAsMapField result = new map_test.MapTestProto.ReservedAsMapField(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                if__ = input.readMessage(
+                    IfDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableIf(result, bitField0_).getMutableMap().put(
+                    if__.getKey(), if__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                const__ = input.readMessage(
+                    ConstDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableConst(result, bitField0_).getMutableMap().put(
+                    const__.getKey(), const__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                private__ = input.readMessage(
+                    PrivateDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutablePrivate(result, bitField0_).getMutableMap().put(
+                    private__.getKey(), private__.getValue());
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                class___ = input.readMessage(
+                    Class_DefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableClass_(result, bitField0_).getMutableMap().put(
+                    class___.getKey(), class___.getValue());
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                int__ = input.readMessage(
+                    IntDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt(result, bitField0_).getMutableMap().put(
+                    int__.getKey(), int__.getValue());
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                void__ = input.readMessage(
+                    VoidDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableVoid(result, bitField0_).getMutableMap().put(
+                    void__.getKey(), void__.getValue());
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                string__ = input.readMessage(
+                    StringDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableString(result, bitField0_).getMutableMap().put(
+                    string__.getKey(), string__.getValue());
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                package__ = input.readMessage(
+                    PackageDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutablePackage(result, bitField0_).getMutableMap().put(
+                    package__.getKey(), package__.getValue());
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                enum__ = input.readMessage(
+                    EnumDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableEnum(result, bitField0_).getMutableMap().put(
+                    enum__.getKey(), enum__.getValue());
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                null__ = input.readMessage(
+                    NullDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableNull(result, bitField0_).getMutableMap().put(
+                    null__.getKey(), null__.getValue());
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static map_test.MapTestProto.ReservedAsMapField finishParsing(
+          java.lang.Exception failure,
+          map_test.MapTestProto.ReservedAsMapField result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetIf().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          result.internalGetConst().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          result.internalGetPrivate().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          result.internalGetClass_().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          result.internalGetInt().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+          result.internalGetVoid().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000040) != 0)) {
+          result.internalGetString().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000080) != 0)) {
+          result.internalGetPackage().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000100) != 0)) {
+          result.internalGetEnum().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000200) != 0)) {
+          result.internalGetNull().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableIf(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetIf();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(IfDefaultEntryHolder.defaultEntry);
+        result.if_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableConst(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          return result.internalGetConst();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(ConstDefaultEntryHolder.defaultEntry);
+        result.const_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutablePrivate(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          return result.internalGetPrivate();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(PrivateDefaultEntryHolder.defaultEntry);
+        result.private_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableClass_(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          return result.internalGetClass_();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Class_DefaultEntryHolder.defaultEntry);
+        result.class__ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableInt(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          return result.internalGetInt();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(IntDefaultEntryHolder.defaultEntry);
+        result.int_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableVoid(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          return result.internalGetVoid();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(VoidDefaultEntryHolder.defaultEntry);
+        result.void_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableString(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          return result.internalGetString();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(StringDefaultEntryHolder.defaultEntry);
+        result.string_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutablePackage(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          return result.internalGetPackage();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(PackageDefaultEntryHolder.defaultEntry);
+        result.package_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableEnum(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          return result.internalGetEnum();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(EnumDefaultEntryHolder.defaultEntry);
+        result.enum_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableNull(
+              map_test.MapTestProto.ReservedAsMapField result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          return result.internalGetNull();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(NullDefaultEntryHolder.defaultEntry);
+        result.null_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:map_test.ReservedAsMapField)
     }
 
@@ -10073,19 +11001,23 @@ com.google.protobuf.ByteString defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<ReservedAsMapField>
-        PARSER = new com.google.protobuf.AbstractParser<ReservedAsMapField>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<ReservedAsMapField>() {
       @java.lang.Override
       public ReservedAsMapField parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -12927,6 +13859,13 @@ map_test.MapTestProto.ReservedAsMapFieldWithEnumValue.SampleEnum defaultValue) {
                 map_test.MapTestProto.ReservedAsMapFieldWithEnumValue.class, map_test.MapTestProto.ReservedAsMapFieldWithEnumValue.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using map_test.MapTestProto.ReservedAsMapFieldWithEnumValue.newBuilder()
       private Builder() {
 
@@ -15455,6 +16394,294 @@ map_test.MapTestProto.ReservedAsMapFieldWithEnumValue.SampleEnum defaultValue) {
         return this;
       }
 
+      static map_test.MapTestProto.ReservedAsMapFieldWithEnumValue parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result = new map_test.MapTestProto.ReservedAsMapFieldWithEnumValue(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                if__ = input.readMessage(
+                    IfDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableIf(result, bitField0_).getMutableMap().put(
+                    if__.getKey(), if__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                const__ = input.readMessage(
+                    ConstDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableConst(result, bitField0_).getMutableMap().put(
+                    const__.getKey(), const__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                private__ = input.readMessage(
+                    PrivateDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutablePrivate(result, bitField0_).getMutableMap().put(
+                    private__.getKey(), private__.getValue());
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                class___ = input.readMessage(
+                    Class_DefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableClass_(result, bitField0_).getMutableMap().put(
+                    class___.getKey(), class___.getValue());
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                int__ = input.readMessage(
+                    IntDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInt(result, bitField0_).getMutableMap().put(
+                    int__.getKey(), int__.getValue());
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                void__ = input.readMessage(
+                    VoidDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableVoid(result, bitField0_).getMutableMap().put(
+                    void__.getKey(), void__.getValue());
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                string__ = input.readMessage(
+                    StringDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableString(result, bitField0_).getMutableMap().put(
+                    string__.getKey(), string__.getValue());
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                package__ = input.readMessage(
+                    PackageDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutablePackage(result, bitField0_).getMutableMap().put(
+                    package__.getKey(), package__.getValue());
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                enum__ = input.readMessage(
+                    EnumDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableEnum(result, bitField0_).getMutableMap().put(
+                    enum__.getKey(), enum__.getValue());
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+                null__ = input.readMessage(
+                    NullDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableNull(result, bitField0_).getMutableMap().put(
+                    null__.getKey(), null__.getValue());
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static map_test.MapTestProto.ReservedAsMapFieldWithEnumValue finishParsing(
+          java.lang.Exception failure,
+          map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetIf().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          result.internalGetConst().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          result.internalGetPrivate().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          result.internalGetClass_().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          result.internalGetInt().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+          result.internalGetVoid().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000040) != 0)) {
+          result.internalGetString().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000080) != 0)) {
+          result.internalGetPackage().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000100) != 0)) {
+          result.internalGetEnum().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000200) != 0)) {
+          result.internalGetNull().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableIf(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetIf();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(IfDefaultEntryHolder.defaultEntry);
+        result.if_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableConst(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          return result.internalGetConst();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(ConstDefaultEntryHolder.defaultEntry);
+        result.const_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutablePrivate(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          return result.internalGetPrivate();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(PrivateDefaultEntryHolder.defaultEntry);
+        result.private_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableClass_(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          return result.internalGetClass_();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(Class_DefaultEntryHolder.defaultEntry);
+        result.class__ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableInt(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          return result.internalGetInt();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(IntDefaultEntryHolder.defaultEntry);
+        result.int_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableVoid(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          return result.internalGetVoid();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(VoidDefaultEntryHolder.defaultEntry);
+        result.void_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableString(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          return result.internalGetString();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(StringDefaultEntryHolder.defaultEntry);
+        result.string_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutablePackage(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          return result.internalGetPackage();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(PackageDefaultEntryHolder.defaultEntry);
+        result.package_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableEnum(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          return result.internalGetEnum();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(EnumDefaultEntryHolder.defaultEntry);
+        result.enum_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.Integer>
+          internalGetMutableNull(
+              map_test.MapTestProto.ReservedAsMapFieldWithEnumValue result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          return result.internalGetNull();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.Integer> map =
+            com.google.protobuf.MapField.newMapField(NullDefaultEntryHolder.defaultEntry);
+        result.null_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:map_test.ReservedAsMapFieldWithEnumValue)
     }
 
@@ -15469,19 +16696,23 @@ map_test.MapTestProto.ReservedAsMapFieldWithEnumValue.SampleEnum defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<ReservedAsMapFieldWithEnumValue>
-        PARSER = new com.google.protobuf.AbstractParser<ReservedAsMapFieldWithEnumValue>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<ReservedAsMapFieldWithEnumValue>() {
       @java.lang.Override
       public ReservedAsMapFieldWithEnumValue parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -16046,6 +17277,13 @@ java.lang.String defaultValue) {
                 map_test.MapTestProto.MapContainer.class, map_test.MapTestProto.MapContainer.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using map_test.MapTestProto.MapContainer.newBuilder()
       private Builder() {
 
@@ -16444,6 +17682,102 @@ java.lang.String defaultValue) {
         return this;
       }
 
+      static map_test.MapTestProto.MapContainer parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        map_test.MapTestProto.MapContainer result = new map_test.MapTestProto.MapContainer(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+                myMap__ = input.readMessage(
+                    MyMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableMyMap(result, bitField0_).getMutableMap().put(
+                    myMap__.getKey(), myMap__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 26: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.String>
+                m__ = input.readMessage(
+                    MDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableM(result, bitField0_).getMutableMap().put(
+                    m__.getKey(), m__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static map_test.MapTestProto.MapContainer finishParsing(
+          java.lang.Exception failure,
+          map_test.MapTestProto.MapContainer result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetMyMap().makeImmutable();
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          result.internalGetM().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetMutableMyMap(
+              map_test.MapTestProto.MapContainer result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetMyMap();
+        }
+        com.google.protobuf.MapField<java.lang.String, java.lang.String> map =
+            com.google.protobuf.MapField.newMapField(MyMapDefaultEntryHolder.defaultEntry);
+        result.myMap_ = map;
+        return map;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, java.lang.String>
+          internalGetMutableM(
+              map_test.MapTestProto.MapContainer result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          return result.internalGetM();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, java.lang.String> map =
+            com.google.protobuf.MapField.newMapField(MDefaultEntryHolder.defaultEntry);
+        result.m_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:map_test.MapContainer)
     }
 
@@ -16458,19 +17792,23 @@ java.lang.String defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<MapContainer>
-        PARSER = new com.google.protobuf.AbstractParser<MapContainer>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MapContainer>() {
       @java.lang.Override
       public MapContainer parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

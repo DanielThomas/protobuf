@@ -323,6 +323,13 @@ public final class Edition2023NamingStyleField extends com.google.protobuf.Gener
                 protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage.class, protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage.newBuilder()
       private Builder() {
 
@@ -521,6 +528,60 @@ public final class Edition2023NamingStyleField extends com.google.protobuf.Gener
         return this;
       }
 
+      static protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage result = new protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.badFieldName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.edition2023.Edition2023NamingStyleField.BadFieldMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.edition2023.BadFieldMessage)
     }
 
@@ -535,19 +596,14 @@ public final class Edition2023NamingStyleField extends com.google.protobuf.Gener
     }
 
     private static final com.google.protobuf.Parser<BadFieldMessage>
-        PARSER = new com.google.protobuf.AbstractParser<BadFieldMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<BadFieldMessage>() {
       @java.lang.Override
       public BadFieldMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

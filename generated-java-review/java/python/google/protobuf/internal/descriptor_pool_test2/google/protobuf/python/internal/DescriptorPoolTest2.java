@@ -850,6 +850,13 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
                     google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage.class, google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage.newBuilder()
           private Builder() {
 
@@ -1109,6 +1116,72 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
             return this;
           }
 
+          static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage result = new google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage(null);
+            int bitField0_ = 0;
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            java.lang.Exception failure = null;
+            try {
+              boolean done = false;
+              while (!done) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  case 8: {
+                    int tmpRaw = input.readEnum();
+                    google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage.NestedEnum tmpValue =
+                        google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage.NestedEnum.forNumber(tmpRaw);
+                    if (tmpValue == null) {
+                      unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                    } else {
+                      result.nestedEnum_ = tmpRaw;
+                      bitField0_ |= 0x00000001;
+                    }
+                    break;
+                  } // case 8
+                  case 18: {
+                    result.nestedField_ = input.readBytes();
+                    bitField0_ |= 0x00000002;
+                    break;
+                  } // case 18
+                  default: {
+                    if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                        == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                      done = true;
+                    } else {
+                      unknownFields = mergeUnknownField(unknownFields, input, tag);
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            return finishParsing(failure, result, bitField0_, unknownFields);
+          }
+
+          private static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage finishParsing(
+              java.lang.Exception failure,
+              google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage result,
+              int bitField0_,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            result.bitField0_ |= bitField0_ & 0x00000003;
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
           // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.DescriptorPoolTest3.NestedMessage.DeepNestedMessage)
         }
 
@@ -1123,19 +1196,14 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
         }
 
         private static final com.google.protobuf.Parser<DeepNestedMessage>
-            PARSER = new com.google.protobuf.AbstractParser<DeepNestedMessage>() {
+            PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<DeepNestedMessage>() {
           @java.lang.Override
           public DeepNestedMessage parsePartialFrom(
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
-            }
-            return builder.buildPartial();
+            java.util.Objects.requireNonNull(extensionRegistry);
+            return Builder.parsePartialFrom(input, extensionRegistry);
           }
         };
 
@@ -1471,6 +1539,13 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
           return google.protobuf.python.internal.DescriptorPoolTest2.internal_static_google_protobuf_python_internal_DescriptorPoolTest3_NestedMessage_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.class, google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.Builder.class);
+        }
+
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
         }
 
         // Construct using google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.newBuilder()
@@ -1884,6 +1959,143 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
           bitField0_ |= 0x00000004;
         }
 
+        static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage result = new google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage(null);
+          int pendingTag = 0;
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  int tmpRaw = input.readEnum();
+                  google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.NestedEnum tmpValue =
+                      google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.NestedEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                  } else {
+                    result.nestedEnum_ = tmpRaw;
+                    bitField0_ |= 0x00000001;
+                  }
+                  break;
+                } // case 8
+                case 18: {
+                  result.nestedField_ = input.readBytes();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 18
+                case 26: {
+                  pendingTag = parseDeepNestedMessageField(result, input, extensionRegistry);
+                  break;
+                } // case 26
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+        }
+
+        private static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            java.lang.Exception failure,
+            google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+          }
+          result.bitField0_ |= bitField0_ & 0x00000003;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000003;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return builder.buildPartial(result);
+        }
+
+        private google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage buildPartial(google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseDeepNestedMessageField(
+            google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasDeepNestedMessage()) {
+            return 26;
+          }
+          result.deepNestedMessage_ = input.readMessage(google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.DeepNestedMessage.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00000004;
+          return 0;
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 26: {
+                parseDeepNestedMessageField(input, extensionRegistry);
+                break;
+              } // case 26
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.DescriptorPoolTest3.NestedMessage)
       }
 
@@ -1898,19 +2110,23 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -2182,6 +2398,13 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
         return google.protobuf.python.internal.DescriptorPoolTest2.internal_static_google_protobuf_python_internal_DescriptorPoolTest3_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.class, google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.newBuilder()
@@ -2500,6 +2723,138 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000002;
       }
 
+      static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 result = new google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedEnum tmpValue =
+                    google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                } else {
+                  result.nestedEnum_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              case 18: {
+                pendingTag = parseNestedMessageField(result, input, extensionRegistry);
+                break;
+              } // case 18
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 buildPartial(google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseNestedMessageField(
+          google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3 result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasNestedMessage()) {
+          return 18;
+        }
+        result.nestedMessage_ = input.readMessage(google.protobuf.python.internal.DescriptorPoolTest2.DescriptorPoolTest3.NestedMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 18: {
+              parseNestedMessageField(input, extensionRegistry);
+              break;
+            } // case 18
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.DescriptorPoolTest3)
     }
 
@@ -2514,19 +2869,23 @@ public final class DescriptorPoolTest2 extends com.google.protobuf.GeneratedFile
     }
 
     private static final com.google.protobuf.Parser<DescriptorPoolTest3>
-        PARSER = new com.google.protobuf.AbstractParser<DescriptorPoolTest3>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<DescriptorPoolTest3>() {
       @java.lang.Override
       public DescriptorPoolTest3 parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

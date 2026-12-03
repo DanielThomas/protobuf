@@ -605,6 +605,13 @@ public final class TestCheckUtf8 extends com.google.protobuf.GeneratedFile {
                 proto2_test_check_utf8.TestCheckUtf8.StringWrapper.class, proto2_test_check_utf8.TestCheckUtf8.StringWrapper.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_test_check_utf8.TestCheckUtf8.StringWrapper.newBuilder()
       private Builder() {
 
@@ -1032,6 +1039,80 @@ public final class TestCheckUtf8 extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static proto2_test_check_utf8.TestCheckUtf8.StringWrapper parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_test_check_utf8.TestCheckUtf8.StringWrapper result = new proto2_test_check_utf8.TestCheckUtf8.StringWrapper(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.req_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                result.opt_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                ensureRepIsMutable(result);
+                result.rep_.add(input.readStringRequireUtf8());
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static proto2_test_check_utf8.TestCheckUtf8.StringWrapper finishParsing(
+          java.lang.Exception failure,
+          proto2_test_check_utf8.TestCheckUtf8.StringWrapper result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (result.rep_.isModifiable()) {
+          result.rep_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureRepIsMutable(
+          proto2_test_check_utf8.TestCheckUtf8.StringWrapper result) {
+        if (!result.rep_.isModifiable()) {
+          result.rep_ = new com.google.protobuf.LazyStringArrayList(result.rep_);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_test_check_utf8.StringWrapper)
     }
 
@@ -1046,19 +1127,14 @@ public final class TestCheckUtf8 extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<StringWrapper>
-        PARSER = new com.google.protobuf.AbstractParser<StringWrapper>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<StringWrapper>() {
       @java.lang.Override
       public StringWrapper parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -1460,6 +1536,13 @@ public final class TestCheckUtf8 extends com.google.protobuf.GeneratedFile {
                 proto2_test_check_utf8.TestCheckUtf8.BytesWrapper.class, proto2_test_check_utf8.TestCheckUtf8.BytesWrapper.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_test_check_utf8.TestCheckUtf8.BytesWrapper.newBuilder()
       private Builder() {
 
@@ -1779,6 +1862,81 @@ public final class TestCheckUtf8 extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static proto2_test_check_utf8.TestCheckUtf8.BytesWrapper parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_test_check_utf8.TestCheckUtf8.BytesWrapper result = new proto2_test_check_utf8.TestCheckUtf8.BytesWrapper(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.req_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                result.opt_ = input.readBytes();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                com.google.protobuf.ByteString v = input.readBytes();
+                ensureRepIsMutable(result, /* capacity= */ -1);
+                result.rep_.add(v);
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static proto2_test_check_utf8.TestCheckUtf8.BytesWrapper finishParsing(
+          java.lang.Exception failure,
+          proto2_test_check_utf8.TestCheckUtf8.BytesWrapper result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (result.rep_.isModifiable()) {
+          result.rep_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureRepIsMutable(
+          proto2_test_check_utf8.TestCheckUtf8.BytesWrapper result, int capacity) {
+        if (!result.rep_.isModifiable()) {
+          result.rep_ = makeMutableCopy(result.rep_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_test_check_utf8.BytesWrapper)
     }
 
@@ -1793,19 +1951,14 @@ public final class TestCheckUtf8 extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<BytesWrapper>
-        PARSER = new com.google.protobuf.AbstractParser<BytesWrapper>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<BytesWrapper>() {
       @java.lang.Override
       public BytesWrapper parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

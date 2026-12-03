@@ -3481,6 +3481,13 @@ private static final long serialVersionUID = 0L;
               com.google.protobuf.test.WideMessageFields.class, com.google.protobuf.test.WideMessageFields.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protobuf.test.WideMessageFields.newBuilder()
     private Builder() {
       maybeForceBuilderInitialization();
@@ -13175,6 +13182,1467 @@ private static final long serialVersionUID = 0L;
       bitField2_ |= 0x00000001;
     }
 
+    static com.google.protobuf.test.WideMessageFields parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.google.protobuf.test.WideMessageFields result = new com.google.protobuf.test.WideMessageFields(null);
+      int pendingTag = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done && pendingTag == 0) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              pendingTag = parseValue1Field(result, input, extensionRegistry);
+              break;
+            } // case 10
+            case 18: {
+              pendingTag = parseValue2Field(result, input, extensionRegistry);
+              break;
+            } // case 18
+            case 26: {
+              pendingTag = parseValue3Field(result, input, extensionRegistry);
+              break;
+            } // case 26
+            case 34: {
+              pendingTag = parseValue4Field(result, input, extensionRegistry);
+              break;
+            } // case 34
+            case 42: {
+              pendingTag = parseValue5Field(result, input, extensionRegistry);
+              break;
+            } // case 42
+            case 50: {
+              pendingTag = parseValue6Field(result, input, extensionRegistry);
+              break;
+            } // case 50
+            case 58: {
+              pendingTag = parseValue7Field(result, input, extensionRegistry);
+              break;
+            } // case 58
+            case 66: {
+              pendingTag = parseValue8Field(result, input, extensionRegistry);
+              break;
+            } // case 66
+            case 74: {
+              pendingTag = parseValue9Field(result, input, extensionRegistry);
+              break;
+            } // case 74
+            case 82: {
+              pendingTag = parseValue10Field(result, input, extensionRegistry);
+              break;
+            } // case 82
+            case 90: {
+              pendingTag = parseValue11Field(result, input, extensionRegistry);
+              break;
+            } // case 90
+            case 98: {
+              pendingTag = parseValue12Field(result, input, extensionRegistry);
+              break;
+            } // case 98
+            case 106: {
+              pendingTag = parseValue13Field(result, input, extensionRegistry);
+              break;
+            } // case 106
+            case 114: {
+              pendingTag = parseValue14Field(result, input, extensionRegistry);
+              break;
+            } // case 114
+            case 122: {
+              pendingTag = parseValue15Field(result, input, extensionRegistry);
+              break;
+            } // case 122
+            case 130: {
+              pendingTag = parseValue16Field(result, input, extensionRegistry);
+              break;
+            } // case 130
+            case 138: {
+              pendingTag = parseValue17Field(result, input, extensionRegistry);
+              break;
+            } // case 138
+            case 146: {
+              pendingTag = parseValue18Field(result, input, extensionRegistry);
+              break;
+            } // case 146
+            case 154: {
+              pendingTag = parseValue19Field(result, input, extensionRegistry);
+              break;
+            } // case 154
+            case 162: {
+              pendingTag = parseValue20Field(result, input, extensionRegistry);
+              break;
+            } // case 162
+            case 170: {
+              pendingTag = parseValue21Field(result, input, extensionRegistry);
+              break;
+            } // case 170
+            case 178: {
+              pendingTag = parseValue22Field(result, input, extensionRegistry);
+              break;
+            } // case 178
+            case 186: {
+              pendingTag = parseValue23Field(result, input, extensionRegistry);
+              break;
+            } // case 186
+            case 194: {
+              pendingTag = parseValue24Field(result, input, extensionRegistry);
+              break;
+            } // case 194
+            case 202: {
+              pendingTag = parseValue25Field(result, input, extensionRegistry);
+              break;
+            } // case 202
+            case 210: {
+              pendingTag = parseValue26Field(result, input, extensionRegistry);
+              break;
+            } // case 210
+            case 218: {
+              pendingTag = parseValue27Field(result, input, extensionRegistry);
+              break;
+            } // case 218
+            case 226: {
+              pendingTag = parseValue28Field(result, input, extensionRegistry);
+              break;
+            } // case 226
+            case 234: {
+              pendingTag = parseValue29Field(result, input, extensionRegistry);
+              break;
+            } // case 234
+            case 242: {
+              pendingTag = parseValue30Field(result, input, extensionRegistry);
+              break;
+            } // case 242
+            case 250: {
+              pendingTag = parseValue31Field(result, input, extensionRegistry);
+              break;
+            } // case 250
+            case 258: {
+              pendingTag = parseValue32Field(result, input, extensionRegistry);
+              break;
+            } // case 258
+            case 266: {
+              pendingTag = parseValue33Field(result, input, extensionRegistry);
+              break;
+            } // case 266
+            case 274: {
+              pendingTag = parseValue34Field(result, input, extensionRegistry);
+              break;
+            } // case 274
+            case 282: {
+              pendingTag = parseValue35Field(result, input, extensionRegistry);
+              break;
+            } // case 282
+            case 290: {
+              pendingTag = parseValue36Field(result, input, extensionRegistry);
+              break;
+            } // case 290
+            case 298: {
+              pendingTag = parseValue37Field(result, input, extensionRegistry);
+              break;
+            } // case 298
+            case 306: {
+              pendingTag = parseValue38Field(result, input, extensionRegistry);
+              break;
+            } // case 306
+            case 314: {
+              pendingTag = parseValue39Field(result, input, extensionRegistry);
+              break;
+            } // case 314
+            case 322: {
+              pendingTag = parseValue40Field(result, input, extensionRegistry);
+              break;
+            } // case 322
+            case 330: {
+              pendingTag = parseValue41Field(result, input, extensionRegistry);
+              break;
+            } // case 330
+            case 338: {
+              pendingTag = parseValue42Field(result, input, extensionRegistry);
+              break;
+            } // case 338
+            case 346: {
+              pendingTag = parseValue43Field(result, input, extensionRegistry);
+              break;
+            } // case 346
+            case 354: {
+              pendingTag = parseValue44Field(result, input, extensionRegistry);
+              break;
+            } // case 354
+            case 362: {
+              pendingTag = parseValue45Field(result, input, extensionRegistry);
+              break;
+            } // case 362
+            case 370: {
+              pendingTag = parseValue46Field(result, input, extensionRegistry);
+              break;
+            } // case 370
+            case 378: {
+              pendingTag = parseValue47Field(result, input, extensionRegistry);
+              break;
+            } // case 378
+            case 386: {
+              pendingTag = parseValue48Field(result, input, extensionRegistry);
+              break;
+            } // case 386
+            case 394: {
+              pendingTag = parseValue49Field(result, input, extensionRegistry);
+              break;
+            } // case 394
+            case 402: {
+              pendingTag = parseValue50Field(result, input, extensionRegistry);
+              break;
+            } // case 402
+            case 410: {
+              pendingTag = parseValue51Field(result, input, extensionRegistry);
+              break;
+            } // case 410
+            case 418: {
+              pendingTag = parseValue52Field(result, input, extensionRegistry);
+              break;
+            } // case 418
+            case 426: {
+              pendingTag = parseValue53Field(result, input, extensionRegistry);
+              break;
+            } // case 426
+            case 434: {
+              pendingTag = parseValue54Field(result, input, extensionRegistry);
+              break;
+            } // case 434
+            case 442: {
+              pendingTag = parseValue55Field(result, input, extensionRegistry);
+              break;
+            } // case 442
+            case 450: {
+              pendingTag = parseValue56Field(result, input, extensionRegistry);
+              break;
+            } // case 450
+            case 458: {
+              pendingTag = parseValue57Field(result, input, extensionRegistry);
+              break;
+            } // case 458
+            case 466: {
+              pendingTag = parseValue58Field(result, input, extensionRegistry);
+              break;
+            } // case 466
+            case 474: {
+              pendingTag = parseValue59Field(result, input, extensionRegistry);
+              break;
+            } // case 474
+            case 482: {
+              pendingTag = parseValue60Field(result, input, extensionRegistry);
+              break;
+            } // case 482
+            case 490: {
+              pendingTag = parseValue61Field(result, input, extensionRegistry);
+              break;
+            } // case 490
+            case 498: {
+              pendingTag = parseValue62Field(result, input, extensionRegistry);
+              break;
+            } // case 498
+            case 506: {
+              pendingTag = parseValue63Field(result, input, extensionRegistry);
+              break;
+            } // case 506
+            case 514: {
+              pendingTag = parseValue64Field(result, input, extensionRegistry);
+              break;
+            } // case 514
+            case 522: {
+              pendingTag = parseValue65Field(result, input, extensionRegistry);
+              break;
+            } // case 522
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+    }
+
+    private static com.google.protobuf.test.WideMessageFields finishParsing(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        java.lang.Exception failure,
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (pendingTag != 0) {
+        return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private static com.google.protobuf.test.WideMessageFields handOver(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      Builder builder = new Builder();
+      builder.mergeFrom(result);
+      try {
+        builder.mergeFrom(input, extensionRegistry, pendingTag);
+      } catch (java.lang.Exception e) {
+        throwParseException(e, builder.buildPartial(result));
+      }
+      return builder.buildPartial(result);
+    }
+
+    private com.google.protobuf.test.WideMessageFields buildPartial(com.google.protobuf.test.WideMessageFields result) {
+      setUnknownFields(result, getUnknownFields());
+      if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+      if (bitField1_ != 0) { buildPartial_autosplit_1(result); }
+      if (bitField2_ != 0) { buildPartial_autosplit_2(result); }
+      onBuilt();
+      return result;
+    }
+
+    static int parseValue1Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue1()) {
+        return 10;
+      }
+      result.value1_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseValue2Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue2()) {
+        return 18;
+      }
+      result.value2_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseValue3Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue3()) {
+        return 26;
+      }
+      result.value3_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseValue4Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue4()) {
+        return 34;
+      }
+      result.value4_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseValue5Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue5()) {
+        return 42;
+      }
+      result.value5_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseValue6Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue6()) {
+        return 50;
+      }
+      result.value6_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseValue7Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue7()) {
+        return 58;
+      }
+      result.value7_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseValue8Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue8()) {
+        return 66;
+      }
+      result.value8_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseValue9Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue9()) {
+        return 74;
+      }
+      result.value9_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseValue10Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue10()) {
+        return 82;
+      }
+      result.value10_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseValue11Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue11()) {
+        return 90;
+      }
+      result.value11_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseValue12Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue12()) {
+        return 98;
+      }
+      result.value12_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseValue13Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue13()) {
+        return 106;
+      }
+      result.value13_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseValue14Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue14()) {
+        return 114;
+      }
+      result.value14_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseValue15Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue15()) {
+        return 122;
+      }
+      result.value15_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseValue16Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue16()) {
+        return 130;
+      }
+      result.value16_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseValue17Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue17()) {
+        return 138;
+      }
+      result.value17_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseValue18Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue18()) {
+        return 146;
+      }
+      result.value18_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseValue19Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue19()) {
+        return 154;
+      }
+      result.value19_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseValue20Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue20()) {
+        return 162;
+      }
+      result.value20_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseValue21Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue21()) {
+        return 170;
+      }
+      result.value21_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseValue22Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue22()) {
+        return 178;
+      }
+      result.value22_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseValue23Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue23()) {
+        return 186;
+      }
+      result.value23_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseValue24Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue24()) {
+        return 194;
+      }
+      result.value24_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseValue25Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue25()) {
+        return 202;
+      }
+      result.value25_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseValue26Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue26()) {
+        return 210;
+      }
+      result.value26_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseValue27Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue27()) {
+        return 218;
+      }
+      result.value27_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseValue28Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue28()) {
+        return 226;
+      }
+      result.value28_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseValue29Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue29()) {
+        return 234;
+      }
+      result.value29_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseValue30Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue30()) {
+        return 242;
+      }
+      result.value30_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseValue31Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue31()) {
+        return 250;
+      }
+      result.value31_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseValue32Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue32()) {
+        return 258;
+      }
+      result.value32_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField0_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseValue33Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue33()) {
+        return 266;
+      }
+      result.value33_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseValue34Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue34()) {
+        return 274;
+      }
+      result.value34_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseValue35Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue35()) {
+        return 282;
+      }
+      result.value35_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseValue36Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue36()) {
+        return 290;
+      }
+      result.value36_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseValue37Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue37()) {
+        return 298;
+      }
+      result.value37_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseValue38Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue38()) {
+        return 306;
+      }
+      result.value38_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseValue39Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue39()) {
+        return 314;
+      }
+      result.value39_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseValue40Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue40()) {
+        return 322;
+      }
+      result.value40_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseValue41Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue41()) {
+        return 330;
+      }
+      result.value41_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseValue42Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue42()) {
+        return 338;
+      }
+      result.value42_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseValue43Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue43()) {
+        return 346;
+      }
+      result.value43_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseValue44Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue44()) {
+        return 354;
+      }
+      result.value44_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseValue45Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue45()) {
+        return 362;
+      }
+      result.value45_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseValue46Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue46()) {
+        return 370;
+      }
+      result.value46_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseValue47Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue47()) {
+        return 378;
+      }
+      result.value47_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseValue48Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue48()) {
+        return 386;
+      }
+      result.value48_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseValue49Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue49()) {
+        return 394;
+      }
+      result.value49_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseValue50Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue50()) {
+        return 402;
+      }
+      result.value50_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseValue51Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue51()) {
+        return 410;
+      }
+      result.value51_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseValue52Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue52()) {
+        return 418;
+      }
+      result.value52_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseValue53Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue53()) {
+        return 426;
+      }
+      result.value53_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseValue54Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue54()) {
+        return 434;
+      }
+      result.value54_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseValue55Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue55()) {
+        return 442;
+      }
+      result.value55_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseValue56Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue56()) {
+        return 450;
+      }
+      result.value56_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseValue57Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue57()) {
+        return 458;
+      }
+      result.value57_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseValue58Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue58()) {
+        return 466;
+      }
+      result.value58_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseValue59Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue59()) {
+        return 474;
+      }
+      result.value59_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseValue60Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue60()) {
+        return 482;
+      }
+      result.value60_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseValue61Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue61()) {
+        return 490;
+      }
+      result.value61_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseValue62Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue62()) {
+        return 498;
+      }
+      result.value62_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseValue63Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue63()) {
+        return 506;
+      }
+      result.value63_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseValue64Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue64()) {
+        return 514;
+      }
+      result.value64_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField1_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseValue65Field(
+        com.google.protobuf.test.WideMessageFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasValue65()) {
+        return 522;
+      }
+      result.value65_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      result.bitField2_ |= 0x00000001;
+      return 0;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 10: {
+            parseValue1Field(input, extensionRegistry);
+            break;
+          } // case 10
+          case 18: {
+            parseValue2Field(input, extensionRegistry);
+            break;
+          } // case 18
+          case 26: {
+            parseValue3Field(input, extensionRegistry);
+            break;
+          } // case 26
+          case 34: {
+            parseValue4Field(input, extensionRegistry);
+            break;
+          } // case 34
+          case 42: {
+            parseValue5Field(input, extensionRegistry);
+            break;
+          } // case 42
+          case 50: {
+            parseValue6Field(input, extensionRegistry);
+            break;
+          } // case 50
+          case 58: {
+            parseValue7Field(input, extensionRegistry);
+            break;
+          } // case 58
+          case 66: {
+            parseValue8Field(input, extensionRegistry);
+            break;
+          } // case 66
+          case 74: {
+            parseValue9Field(input, extensionRegistry);
+            break;
+          } // case 74
+          case 82: {
+            parseValue10Field(input, extensionRegistry);
+            break;
+          } // case 82
+          case 90: {
+            parseValue11Field(input, extensionRegistry);
+            break;
+          } // case 90
+          case 98: {
+            parseValue12Field(input, extensionRegistry);
+            break;
+          } // case 98
+          case 106: {
+            parseValue13Field(input, extensionRegistry);
+            break;
+          } // case 106
+          case 114: {
+            parseValue14Field(input, extensionRegistry);
+            break;
+          } // case 114
+          case 122: {
+            parseValue15Field(input, extensionRegistry);
+            break;
+          } // case 122
+          case 130: {
+            parseValue16Field(input, extensionRegistry);
+            break;
+          } // case 130
+          case 138: {
+            parseValue17Field(input, extensionRegistry);
+            break;
+          } // case 138
+          case 146: {
+            parseValue18Field(input, extensionRegistry);
+            break;
+          } // case 146
+          case 154: {
+            parseValue19Field(input, extensionRegistry);
+            break;
+          } // case 154
+          case 162: {
+            parseValue20Field(input, extensionRegistry);
+            break;
+          } // case 162
+          case 170: {
+            parseValue21Field(input, extensionRegistry);
+            break;
+          } // case 170
+          case 178: {
+            parseValue22Field(input, extensionRegistry);
+            break;
+          } // case 178
+          case 186: {
+            parseValue23Field(input, extensionRegistry);
+            break;
+          } // case 186
+          case 194: {
+            parseValue24Field(input, extensionRegistry);
+            break;
+          } // case 194
+          case 202: {
+            parseValue25Field(input, extensionRegistry);
+            break;
+          } // case 202
+          case 210: {
+            parseValue26Field(input, extensionRegistry);
+            break;
+          } // case 210
+          case 218: {
+            parseValue27Field(input, extensionRegistry);
+            break;
+          } // case 218
+          case 226: {
+            parseValue28Field(input, extensionRegistry);
+            break;
+          } // case 226
+          case 234: {
+            parseValue29Field(input, extensionRegistry);
+            break;
+          } // case 234
+          case 242: {
+            parseValue30Field(input, extensionRegistry);
+            break;
+          } // case 242
+          case 250: {
+            parseValue31Field(input, extensionRegistry);
+            break;
+          } // case 250
+          case 258: {
+            parseValue32Field(input, extensionRegistry);
+            break;
+          } // case 258
+          case 266: {
+            parseValue33Field(input, extensionRegistry);
+            break;
+          } // case 266
+          case 274: {
+            parseValue34Field(input, extensionRegistry);
+            break;
+          } // case 274
+          case 282: {
+            parseValue35Field(input, extensionRegistry);
+            break;
+          } // case 282
+          case 290: {
+            parseValue36Field(input, extensionRegistry);
+            break;
+          } // case 290
+          case 298: {
+            parseValue37Field(input, extensionRegistry);
+            break;
+          } // case 298
+          case 306: {
+            parseValue38Field(input, extensionRegistry);
+            break;
+          } // case 306
+          case 314: {
+            parseValue39Field(input, extensionRegistry);
+            break;
+          } // case 314
+          case 322: {
+            parseValue40Field(input, extensionRegistry);
+            break;
+          } // case 322
+          case 330: {
+            parseValue41Field(input, extensionRegistry);
+            break;
+          } // case 330
+          case 338: {
+            parseValue42Field(input, extensionRegistry);
+            break;
+          } // case 338
+          case 346: {
+            parseValue43Field(input, extensionRegistry);
+            break;
+          } // case 346
+          case 354: {
+            parseValue44Field(input, extensionRegistry);
+            break;
+          } // case 354
+          case 362: {
+            parseValue45Field(input, extensionRegistry);
+            break;
+          } // case 362
+          case 370: {
+            parseValue46Field(input, extensionRegistry);
+            break;
+          } // case 370
+          case 378: {
+            parseValue47Field(input, extensionRegistry);
+            break;
+          } // case 378
+          case 386: {
+            parseValue48Field(input, extensionRegistry);
+            break;
+          } // case 386
+          case 394: {
+            parseValue49Field(input, extensionRegistry);
+            break;
+          } // case 394
+          case 402: {
+            parseValue50Field(input, extensionRegistry);
+            break;
+          } // case 402
+          case 410: {
+            parseValue51Field(input, extensionRegistry);
+            break;
+          } // case 410
+          case 418: {
+            parseValue52Field(input, extensionRegistry);
+            break;
+          } // case 418
+          case 426: {
+            parseValue53Field(input, extensionRegistry);
+            break;
+          } // case 426
+          case 434: {
+            parseValue54Field(input, extensionRegistry);
+            break;
+          } // case 434
+          case 442: {
+            parseValue55Field(input, extensionRegistry);
+            break;
+          } // case 442
+          case 450: {
+            parseValue56Field(input, extensionRegistry);
+            break;
+          } // case 450
+          case 458: {
+            parseValue57Field(input, extensionRegistry);
+            break;
+          } // case 458
+          case 466: {
+            parseValue58Field(input, extensionRegistry);
+            break;
+          } // case 466
+          case 474: {
+            parseValue59Field(input, extensionRegistry);
+            break;
+          } // case 474
+          case 482: {
+            parseValue60Field(input, extensionRegistry);
+            break;
+          } // case 482
+          case 490: {
+            parseValue61Field(input, extensionRegistry);
+            break;
+          } // case 490
+          case 498: {
+            parseValue62Field(input, extensionRegistry);
+            break;
+          } // case 498
+          case 506: {
+            parseValue63Field(input, extensionRegistry);
+            break;
+          } // case 506
+          case 514: {
+            parseValue64Field(input, extensionRegistry);
+            break;
+          } // case 514
+          case 522: {
+            parseValue65Field(input, extensionRegistry);
+            break;
+          } // case 522
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:generated_code_size_test.WideMessageFields)
   }
 
@@ -13189,19 +14657,23 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<WideMessageFields>
-      PARSER = new com.google.protobuf.AbstractParser<WideMessageFields>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<WideMessageFields>() {
     @java.lang.Override
     public WideMessageFields parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
+      java.util.Objects.requireNonNull(extensionRegistry);
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          wrapAndThrowParseException(e, builder);
+        }
+        return builder.buildPartial();
       }
-      return builder.buildPartial();
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

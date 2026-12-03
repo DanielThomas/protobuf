@@ -31100,6 +31100,13 @@ private static final long serialVersionUID = 0L;
               com.google.protobuf.test.WideClosedEnum.class, com.google.protobuf.test.WideClosedEnum.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protobuf.test.WideClosedEnum.newBuilder()
     private Builder() {
 
@@ -85572,6 +85579,10939 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static com.google.protobuf.test.WideClosedEnum parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.google.protobuf.test.WideClosedEnum result = new com.google.protobuf.test.WideClosedEnum(null);
+      int bitField0_ = 0;
+      int bitField1_ = 0;
+      int bitField2_ = 0;
+      int bitField3_ = 0;
+      int bitField4_ = 0;
+      int bitField5_ = 0;
+      int bitField6_ = 0;
+      int bitField7_ = 0;
+      int bitField8_ = 0;
+      int bitField9_ = 0;
+      int bitField10_ = 0;
+      int bitField11_ = 0;
+      int bitField12_ = 0;
+      int bitField13_ = 0;
+      int bitField14_ = 0;
+      int bitField15_ = 0;
+      int bitField16_ = 0;
+      int bitField17_ = 0;
+      int bitField18_ = 0;
+      int bitField19_ = 0;
+      int bitField20_ = 0;
+      int bitField21_ = 0;
+      int bitField22_ = 0;
+      int bitField23_ = 0;
+      int bitField24_ = 0;
+      int bitField25_ = 0;
+      int bitField26_ = 0;
+      int bitField27_ = 0;
+      int bitField28_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+              } else {
+                result.state1_ = tmpRaw;
+                bitField0_ |= 0x00000001;
+              }
+              break;
+            } // case 8
+            case 16: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+              } else {
+                result.state2_ = tmpRaw;
+                bitField0_ |= 0x00000002;
+              }
+              break;
+            } // case 16
+            case 24: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+              } else {
+                result.state3_ = tmpRaw;
+                bitField0_ |= 0x00000004;
+              }
+              break;
+            } // case 24
+            case 32: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 4, tmpRaw);
+              } else {
+                result.state4_ = tmpRaw;
+                bitField0_ |= 0x00000008;
+              }
+              break;
+            } // case 32
+            case 40: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 5, tmpRaw);
+              } else {
+                result.state5_ = tmpRaw;
+                bitField0_ |= 0x00000010;
+              }
+              break;
+            } // case 40
+            case 48: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 6, tmpRaw);
+              } else {
+                result.state6_ = tmpRaw;
+                bitField0_ |= 0x00000020;
+              }
+              break;
+            } // case 48
+            case 56: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 7, tmpRaw);
+              } else {
+                result.state7_ = tmpRaw;
+                bitField0_ |= 0x00000040;
+              }
+              break;
+            } // case 56
+            case 64: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 8, tmpRaw);
+              } else {
+                result.state8_ = tmpRaw;
+                bitField0_ |= 0x00000080;
+              }
+              break;
+            } // case 64
+            case 72: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 9, tmpRaw);
+              } else {
+                result.state9_ = tmpRaw;
+                bitField0_ |= 0x00000100;
+              }
+              break;
+            } // case 72
+            case 80: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 10, tmpRaw);
+              } else {
+                result.state10_ = tmpRaw;
+                bitField0_ |= 0x00000200;
+              }
+              break;
+            } // case 80
+            case 88: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 11, tmpRaw);
+              } else {
+                result.state11_ = tmpRaw;
+                bitField0_ |= 0x00000400;
+              }
+              break;
+            } // case 88
+            case 96: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 12, tmpRaw);
+              } else {
+                result.state12_ = tmpRaw;
+                bitField0_ |= 0x00000800;
+              }
+              break;
+            } // case 96
+            case 104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 13, tmpRaw);
+              } else {
+                result.state13_ = tmpRaw;
+                bitField0_ |= 0x00001000;
+              }
+              break;
+            } // case 104
+            case 112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 14, tmpRaw);
+              } else {
+                result.state14_ = tmpRaw;
+                bitField0_ |= 0x00002000;
+              }
+              break;
+            } // case 112
+            case 120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 15, tmpRaw);
+              } else {
+                result.state15_ = tmpRaw;
+                bitField0_ |= 0x00004000;
+              }
+              break;
+            } // case 120
+            case 128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 16, tmpRaw);
+              } else {
+                result.state16_ = tmpRaw;
+                bitField0_ |= 0x00008000;
+              }
+              break;
+            } // case 128
+            case 136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 17, tmpRaw);
+              } else {
+                result.state17_ = tmpRaw;
+                bitField0_ |= 0x00010000;
+              }
+              break;
+            } // case 136
+            case 144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 18, tmpRaw);
+              } else {
+                result.state18_ = tmpRaw;
+                bitField0_ |= 0x00020000;
+              }
+              break;
+            } // case 144
+            case 152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 19, tmpRaw);
+              } else {
+                result.state19_ = tmpRaw;
+                bitField0_ |= 0x00040000;
+              }
+              break;
+            } // case 152
+            case 160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 20, tmpRaw);
+              } else {
+                result.state20_ = tmpRaw;
+                bitField0_ |= 0x00080000;
+              }
+              break;
+            } // case 160
+            case 168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 21, tmpRaw);
+              } else {
+                result.state21_ = tmpRaw;
+                bitField0_ |= 0x00100000;
+              }
+              break;
+            } // case 168
+            case 176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 22, tmpRaw);
+              } else {
+                result.state22_ = tmpRaw;
+                bitField0_ |= 0x00200000;
+              }
+              break;
+            } // case 176
+            case 184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 23, tmpRaw);
+              } else {
+                result.state23_ = tmpRaw;
+                bitField0_ |= 0x00400000;
+              }
+              break;
+            } // case 184
+            case 192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 24, tmpRaw);
+              } else {
+                result.state24_ = tmpRaw;
+                bitField0_ |= 0x00800000;
+              }
+              break;
+            } // case 192
+            case 200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 25, tmpRaw);
+              } else {
+                result.state25_ = tmpRaw;
+                bitField0_ |= 0x01000000;
+              }
+              break;
+            } // case 200
+            case 208: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 26, tmpRaw);
+              } else {
+                result.state26_ = tmpRaw;
+                bitField0_ |= 0x02000000;
+              }
+              break;
+            } // case 208
+            case 216: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 27, tmpRaw);
+              } else {
+                result.state27_ = tmpRaw;
+                bitField0_ |= 0x04000000;
+              }
+              break;
+            } // case 216
+            case 224: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 28, tmpRaw);
+              } else {
+                result.state28_ = tmpRaw;
+                bitField0_ |= 0x08000000;
+              }
+              break;
+            } // case 224
+            case 232: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 29, tmpRaw);
+              } else {
+                result.state29_ = tmpRaw;
+                bitField0_ |= 0x10000000;
+              }
+              break;
+            } // case 232
+            case 240: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 30, tmpRaw);
+              } else {
+                result.state30_ = tmpRaw;
+                bitField0_ |= 0x20000000;
+              }
+              break;
+            } // case 240
+            case 248: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 31, tmpRaw);
+              } else {
+                result.state31_ = tmpRaw;
+                bitField0_ |= 0x40000000;
+              }
+              break;
+            } // case 248
+            case 256: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 32, tmpRaw);
+              } else {
+                result.state32_ = tmpRaw;
+                bitField0_ |= 0x80000000;
+              }
+              break;
+            } // case 256
+            case 264: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 33, tmpRaw);
+              } else {
+                result.state33_ = tmpRaw;
+                bitField1_ |= 0x00000001;
+              }
+              break;
+            } // case 264
+            case 272: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 34, tmpRaw);
+              } else {
+                result.state34_ = tmpRaw;
+                bitField1_ |= 0x00000002;
+              }
+              break;
+            } // case 272
+            case 280: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 35, tmpRaw);
+              } else {
+                result.state35_ = tmpRaw;
+                bitField1_ |= 0x00000004;
+              }
+              break;
+            } // case 280
+            case 288: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 36, tmpRaw);
+              } else {
+                result.state36_ = tmpRaw;
+                bitField1_ |= 0x00000008;
+              }
+              break;
+            } // case 288
+            case 296: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 37, tmpRaw);
+              } else {
+                result.state37_ = tmpRaw;
+                bitField1_ |= 0x00000010;
+              }
+              break;
+            } // case 296
+            case 304: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 38, tmpRaw);
+              } else {
+                result.state38_ = tmpRaw;
+                bitField1_ |= 0x00000020;
+              }
+              break;
+            } // case 304
+            case 312: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 39, tmpRaw);
+              } else {
+                result.state39_ = tmpRaw;
+                bitField1_ |= 0x00000040;
+              }
+              break;
+            } // case 312
+            case 320: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 40, tmpRaw);
+              } else {
+                result.state40_ = tmpRaw;
+                bitField1_ |= 0x00000080;
+              }
+              break;
+            } // case 320
+            case 328: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 41, tmpRaw);
+              } else {
+                result.state41_ = tmpRaw;
+                bitField1_ |= 0x00000100;
+              }
+              break;
+            } // case 328
+            case 336: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 42, tmpRaw);
+              } else {
+                result.state42_ = tmpRaw;
+                bitField1_ |= 0x00000200;
+              }
+              break;
+            } // case 336
+            case 344: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 43, tmpRaw);
+              } else {
+                result.state43_ = tmpRaw;
+                bitField1_ |= 0x00000400;
+              }
+              break;
+            } // case 344
+            case 352: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 44, tmpRaw);
+              } else {
+                result.state44_ = tmpRaw;
+                bitField1_ |= 0x00000800;
+              }
+              break;
+            } // case 352
+            case 360: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 45, tmpRaw);
+              } else {
+                result.state45_ = tmpRaw;
+                bitField1_ |= 0x00001000;
+              }
+              break;
+            } // case 360
+            case 368: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 46, tmpRaw);
+              } else {
+                result.state46_ = tmpRaw;
+                bitField1_ |= 0x00002000;
+              }
+              break;
+            } // case 368
+            case 376: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 47, tmpRaw);
+              } else {
+                result.state47_ = tmpRaw;
+                bitField1_ |= 0x00004000;
+              }
+              break;
+            } // case 376
+            case 384: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 48, tmpRaw);
+              } else {
+                result.state48_ = tmpRaw;
+                bitField1_ |= 0x00008000;
+              }
+              break;
+            } // case 384
+            case 392: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 49, tmpRaw);
+              } else {
+                result.state49_ = tmpRaw;
+                bitField1_ |= 0x00010000;
+              }
+              break;
+            } // case 392
+            case 400: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 50, tmpRaw);
+              } else {
+                result.state50_ = tmpRaw;
+                bitField1_ |= 0x00020000;
+              }
+              break;
+            } // case 400
+            case 408: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 51, tmpRaw);
+              } else {
+                result.state51_ = tmpRaw;
+                bitField1_ |= 0x00040000;
+              }
+              break;
+            } // case 408
+            case 416: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 52, tmpRaw);
+              } else {
+                result.state52_ = tmpRaw;
+                bitField1_ |= 0x00080000;
+              }
+              break;
+            } // case 416
+            case 424: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 53, tmpRaw);
+              } else {
+                result.state53_ = tmpRaw;
+                bitField1_ |= 0x00100000;
+              }
+              break;
+            } // case 424
+            case 432: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 54, tmpRaw);
+              } else {
+                result.state54_ = tmpRaw;
+                bitField1_ |= 0x00200000;
+              }
+              break;
+            } // case 432
+            case 440: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 55, tmpRaw);
+              } else {
+                result.state55_ = tmpRaw;
+                bitField1_ |= 0x00400000;
+              }
+              break;
+            } // case 440
+            case 448: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 56, tmpRaw);
+              } else {
+                result.state56_ = tmpRaw;
+                bitField1_ |= 0x00800000;
+              }
+              break;
+            } // case 448
+            case 456: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 57, tmpRaw);
+              } else {
+                result.state57_ = tmpRaw;
+                bitField1_ |= 0x01000000;
+              }
+              break;
+            } // case 456
+            case 464: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 58, tmpRaw);
+              } else {
+                result.state58_ = tmpRaw;
+                bitField1_ |= 0x02000000;
+              }
+              break;
+            } // case 464
+            case 472: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 59, tmpRaw);
+              } else {
+                result.state59_ = tmpRaw;
+                bitField1_ |= 0x04000000;
+              }
+              break;
+            } // case 472
+            case 480: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 60, tmpRaw);
+              } else {
+                result.state60_ = tmpRaw;
+                bitField1_ |= 0x08000000;
+              }
+              break;
+            } // case 480
+            case 488: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 61, tmpRaw);
+              } else {
+                result.state61_ = tmpRaw;
+                bitField1_ |= 0x10000000;
+              }
+              break;
+            } // case 488
+            case 496: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 62, tmpRaw);
+              } else {
+                result.state62_ = tmpRaw;
+                bitField1_ |= 0x20000000;
+              }
+              break;
+            } // case 496
+            case 504: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 63, tmpRaw);
+              } else {
+                result.state63_ = tmpRaw;
+                bitField1_ |= 0x40000000;
+              }
+              break;
+            } // case 504
+            case 512: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 64, tmpRaw);
+              } else {
+                result.state64_ = tmpRaw;
+                bitField1_ |= 0x80000000;
+              }
+              break;
+            } // case 512
+            case 520: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 65, tmpRaw);
+              } else {
+                result.state65_ = tmpRaw;
+                bitField2_ |= 0x00000001;
+              }
+              break;
+            } // case 520
+            case 528: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 66, tmpRaw);
+              } else {
+                result.state66_ = tmpRaw;
+                bitField2_ |= 0x00000002;
+              }
+              break;
+            } // case 528
+            case 536: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 67, tmpRaw);
+              } else {
+                result.state67_ = tmpRaw;
+                bitField2_ |= 0x00000004;
+              }
+              break;
+            } // case 536
+            case 544: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 68, tmpRaw);
+              } else {
+                result.state68_ = tmpRaw;
+                bitField2_ |= 0x00000008;
+              }
+              break;
+            } // case 544
+            case 552: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 69, tmpRaw);
+              } else {
+                result.state69_ = tmpRaw;
+                bitField2_ |= 0x00000010;
+              }
+              break;
+            } // case 552
+            case 560: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 70, tmpRaw);
+              } else {
+                result.state70_ = tmpRaw;
+                bitField2_ |= 0x00000020;
+              }
+              break;
+            } // case 560
+            case 568: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 71, tmpRaw);
+              } else {
+                result.state71_ = tmpRaw;
+                bitField2_ |= 0x00000040;
+              }
+              break;
+            } // case 568
+            case 576: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 72, tmpRaw);
+              } else {
+                result.state72_ = tmpRaw;
+                bitField2_ |= 0x00000080;
+              }
+              break;
+            } // case 576
+            case 584: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 73, tmpRaw);
+              } else {
+                result.state73_ = tmpRaw;
+                bitField2_ |= 0x00000100;
+              }
+              break;
+            } // case 584
+            case 592: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 74, tmpRaw);
+              } else {
+                result.state74_ = tmpRaw;
+                bitField2_ |= 0x00000200;
+              }
+              break;
+            } // case 592
+            case 600: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 75, tmpRaw);
+              } else {
+                result.state75_ = tmpRaw;
+                bitField2_ |= 0x00000400;
+              }
+              break;
+            } // case 600
+            case 608: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 76, tmpRaw);
+              } else {
+                result.state76_ = tmpRaw;
+                bitField2_ |= 0x00000800;
+              }
+              break;
+            } // case 608
+            case 616: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 77, tmpRaw);
+              } else {
+                result.state77_ = tmpRaw;
+                bitField2_ |= 0x00001000;
+              }
+              break;
+            } // case 616
+            case 624: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 78, tmpRaw);
+              } else {
+                result.state78_ = tmpRaw;
+                bitField2_ |= 0x00002000;
+              }
+              break;
+            } // case 624
+            case 632: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 79, tmpRaw);
+              } else {
+                result.state79_ = tmpRaw;
+                bitField2_ |= 0x00004000;
+              }
+              break;
+            } // case 632
+            case 640: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 80, tmpRaw);
+              } else {
+                result.state80_ = tmpRaw;
+                bitField2_ |= 0x00008000;
+              }
+              break;
+            } // case 640
+            case 648: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 81, tmpRaw);
+              } else {
+                result.state81_ = tmpRaw;
+                bitField2_ |= 0x00010000;
+              }
+              break;
+            } // case 648
+            case 656: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 82, tmpRaw);
+              } else {
+                result.state82_ = tmpRaw;
+                bitField2_ |= 0x00020000;
+              }
+              break;
+            } // case 656
+            case 664: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 83, tmpRaw);
+              } else {
+                result.state83_ = tmpRaw;
+                bitField2_ |= 0x00040000;
+              }
+              break;
+            } // case 664
+            case 672: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 84, tmpRaw);
+              } else {
+                result.state84_ = tmpRaw;
+                bitField2_ |= 0x00080000;
+              }
+              break;
+            } // case 672
+            case 680: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 85, tmpRaw);
+              } else {
+                result.state85_ = tmpRaw;
+                bitField2_ |= 0x00100000;
+              }
+              break;
+            } // case 680
+            case 688: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 86, tmpRaw);
+              } else {
+                result.state86_ = tmpRaw;
+                bitField2_ |= 0x00200000;
+              }
+              break;
+            } // case 688
+            case 696: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 87, tmpRaw);
+              } else {
+                result.state87_ = tmpRaw;
+                bitField2_ |= 0x00400000;
+              }
+              break;
+            } // case 696
+            case 704: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 88, tmpRaw);
+              } else {
+                result.state88_ = tmpRaw;
+                bitField2_ |= 0x00800000;
+              }
+              break;
+            } // case 704
+            case 712: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 89, tmpRaw);
+              } else {
+                result.state89_ = tmpRaw;
+                bitField2_ |= 0x01000000;
+              }
+              break;
+            } // case 712
+            case 720: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 90, tmpRaw);
+              } else {
+                result.state90_ = tmpRaw;
+                bitField2_ |= 0x02000000;
+              }
+              break;
+            } // case 720
+            case 728: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 91, tmpRaw);
+              } else {
+                result.state91_ = tmpRaw;
+                bitField2_ |= 0x04000000;
+              }
+              break;
+            } // case 728
+            case 736: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 92, tmpRaw);
+              } else {
+                result.state92_ = tmpRaw;
+                bitField2_ |= 0x08000000;
+              }
+              break;
+            } // case 736
+            case 744: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 93, tmpRaw);
+              } else {
+                result.state93_ = tmpRaw;
+                bitField2_ |= 0x10000000;
+              }
+              break;
+            } // case 744
+            case 752: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 94, tmpRaw);
+              } else {
+                result.state94_ = tmpRaw;
+                bitField2_ |= 0x20000000;
+              }
+              break;
+            } // case 752
+            case 760: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 95, tmpRaw);
+              } else {
+                result.state95_ = tmpRaw;
+                bitField2_ |= 0x40000000;
+              }
+              break;
+            } // case 760
+            case 768: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 96, tmpRaw);
+              } else {
+                result.state96_ = tmpRaw;
+                bitField2_ |= 0x80000000;
+              }
+              break;
+            } // case 768
+            case 776: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 97, tmpRaw);
+              } else {
+                result.state97_ = tmpRaw;
+                bitField3_ |= 0x00000001;
+              }
+              break;
+            } // case 776
+            case 784: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 98, tmpRaw);
+              } else {
+                result.state98_ = tmpRaw;
+                bitField3_ |= 0x00000002;
+              }
+              break;
+            } // case 784
+            case 792: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 99, tmpRaw);
+              } else {
+                result.state99_ = tmpRaw;
+                bitField3_ |= 0x00000004;
+              }
+              break;
+            } // case 792
+            case 800: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 100, tmpRaw);
+              } else {
+                result.state100_ = tmpRaw;
+                bitField3_ |= 0x00000008;
+              }
+              break;
+            } // case 800
+            case 808: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 101, tmpRaw);
+              } else {
+                result.state101_ = tmpRaw;
+                bitField3_ |= 0x00000010;
+              }
+              break;
+            } // case 808
+            case 816: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 102, tmpRaw);
+              } else {
+                result.state102_ = tmpRaw;
+                bitField3_ |= 0x00000020;
+              }
+              break;
+            } // case 816
+            case 824: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 103, tmpRaw);
+              } else {
+                result.state103_ = tmpRaw;
+                bitField3_ |= 0x00000040;
+              }
+              break;
+            } // case 824
+            case 832: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 104, tmpRaw);
+              } else {
+                result.state104_ = tmpRaw;
+                bitField3_ |= 0x00000080;
+              }
+              break;
+            } // case 832
+            case 840: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 105, tmpRaw);
+              } else {
+                result.state105_ = tmpRaw;
+                bitField3_ |= 0x00000100;
+              }
+              break;
+            } // case 840
+            case 848: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 106, tmpRaw);
+              } else {
+                result.state106_ = tmpRaw;
+                bitField3_ |= 0x00000200;
+              }
+              break;
+            } // case 848
+            case 856: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 107, tmpRaw);
+              } else {
+                result.state107_ = tmpRaw;
+                bitField3_ |= 0x00000400;
+              }
+              break;
+            } // case 856
+            case 864: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 108, tmpRaw);
+              } else {
+                result.state108_ = tmpRaw;
+                bitField3_ |= 0x00000800;
+              }
+              break;
+            } // case 864
+            case 872: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 109, tmpRaw);
+              } else {
+                result.state109_ = tmpRaw;
+                bitField3_ |= 0x00001000;
+              }
+              break;
+            } // case 872
+            case 880: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 110, tmpRaw);
+              } else {
+                result.state110_ = tmpRaw;
+                bitField3_ |= 0x00002000;
+              }
+              break;
+            } // case 880
+            case 888: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 111, tmpRaw);
+              } else {
+                result.state111_ = tmpRaw;
+                bitField3_ |= 0x00004000;
+              }
+              break;
+            } // case 888
+            case 896: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 112, tmpRaw);
+              } else {
+                result.state112_ = tmpRaw;
+                bitField3_ |= 0x00008000;
+              }
+              break;
+            } // case 896
+            case 904: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 113, tmpRaw);
+              } else {
+                result.state113_ = tmpRaw;
+                bitField3_ |= 0x00010000;
+              }
+              break;
+            } // case 904
+            case 912: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 114, tmpRaw);
+              } else {
+                result.state114_ = tmpRaw;
+                bitField3_ |= 0x00020000;
+              }
+              break;
+            } // case 912
+            case 920: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 115, tmpRaw);
+              } else {
+                result.state115_ = tmpRaw;
+                bitField3_ |= 0x00040000;
+              }
+              break;
+            } // case 920
+            case 928: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 116, tmpRaw);
+              } else {
+                result.state116_ = tmpRaw;
+                bitField3_ |= 0x00080000;
+              }
+              break;
+            } // case 928
+            case 936: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 117, tmpRaw);
+              } else {
+                result.state117_ = tmpRaw;
+                bitField3_ |= 0x00100000;
+              }
+              break;
+            } // case 936
+            case 944: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 118, tmpRaw);
+              } else {
+                result.state118_ = tmpRaw;
+                bitField3_ |= 0x00200000;
+              }
+              break;
+            } // case 944
+            case 952: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 119, tmpRaw);
+              } else {
+                result.state119_ = tmpRaw;
+                bitField3_ |= 0x00400000;
+              }
+              break;
+            } // case 952
+            case 960: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 120, tmpRaw);
+              } else {
+                result.state120_ = tmpRaw;
+                bitField3_ |= 0x00800000;
+              }
+              break;
+            } // case 960
+            case 968: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 121, tmpRaw);
+              } else {
+                result.state121_ = tmpRaw;
+                bitField3_ |= 0x01000000;
+              }
+              break;
+            } // case 968
+            case 976: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 122, tmpRaw);
+              } else {
+                result.state122_ = tmpRaw;
+                bitField3_ |= 0x02000000;
+              }
+              break;
+            } // case 976
+            case 984: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 123, tmpRaw);
+              } else {
+                result.state123_ = tmpRaw;
+                bitField3_ |= 0x04000000;
+              }
+              break;
+            } // case 984
+            case 992: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 124, tmpRaw);
+              } else {
+                result.state124_ = tmpRaw;
+                bitField3_ |= 0x08000000;
+              }
+              break;
+            } // case 992
+            case 1000: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 125, tmpRaw);
+              } else {
+                result.state125_ = tmpRaw;
+                bitField3_ |= 0x10000000;
+              }
+              break;
+            } // case 1000
+            case 1008: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 126, tmpRaw);
+              } else {
+                result.state126_ = tmpRaw;
+                bitField3_ |= 0x20000000;
+              }
+              break;
+            } // case 1008
+            case 1016: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 127, tmpRaw);
+              } else {
+                result.state127_ = tmpRaw;
+                bitField3_ |= 0x40000000;
+              }
+              break;
+            } // case 1016
+            case 1024: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 128, tmpRaw);
+              } else {
+                result.state128_ = tmpRaw;
+                bitField3_ |= 0x80000000;
+              }
+              break;
+            } // case 1024
+            case 1032: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 129, tmpRaw);
+              } else {
+                result.state129_ = tmpRaw;
+                bitField4_ |= 0x00000001;
+              }
+              break;
+            } // case 1032
+            case 1040: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 130, tmpRaw);
+              } else {
+                result.state130_ = tmpRaw;
+                bitField4_ |= 0x00000002;
+              }
+              break;
+            } // case 1040
+            case 1048: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 131, tmpRaw);
+              } else {
+                result.state131_ = tmpRaw;
+                bitField4_ |= 0x00000004;
+              }
+              break;
+            } // case 1048
+            case 1056: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 132, tmpRaw);
+              } else {
+                result.state132_ = tmpRaw;
+                bitField4_ |= 0x00000008;
+              }
+              break;
+            } // case 1056
+            case 1064: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 133, tmpRaw);
+              } else {
+                result.state133_ = tmpRaw;
+                bitField4_ |= 0x00000010;
+              }
+              break;
+            } // case 1064
+            case 1072: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 134, tmpRaw);
+              } else {
+                result.state134_ = tmpRaw;
+                bitField4_ |= 0x00000020;
+              }
+              break;
+            } // case 1072
+            case 1080: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 135, tmpRaw);
+              } else {
+                result.state135_ = tmpRaw;
+                bitField4_ |= 0x00000040;
+              }
+              break;
+            } // case 1080
+            case 1088: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 136, tmpRaw);
+              } else {
+                result.state136_ = tmpRaw;
+                bitField4_ |= 0x00000080;
+              }
+              break;
+            } // case 1088
+            case 1096: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 137, tmpRaw);
+              } else {
+                result.state137_ = tmpRaw;
+                bitField4_ |= 0x00000100;
+              }
+              break;
+            } // case 1096
+            case 1104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 138, tmpRaw);
+              } else {
+                result.state138_ = tmpRaw;
+                bitField4_ |= 0x00000200;
+              }
+              break;
+            } // case 1104
+            case 1112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 139, tmpRaw);
+              } else {
+                result.state139_ = tmpRaw;
+                bitField4_ |= 0x00000400;
+              }
+              break;
+            } // case 1112
+            case 1120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 140, tmpRaw);
+              } else {
+                result.state140_ = tmpRaw;
+                bitField4_ |= 0x00000800;
+              }
+              break;
+            } // case 1120
+            case 1128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 141, tmpRaw);
+              } else {
+                result.state141_ = tmpRaw;
+                bitField4_ |= 0x00001000;
+              }
+              break;
+            } // case 1128
+            case 1136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 142, tmpRaw);
+              } else {
+                result.state142_ = tmpRaw;
+                bitField4_ |= 0x00002000;
+              }
+              break;
+            } // case 1136
+            case 1144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 143, tmpRaw);
+              } else {
+                result.state143_ = tmpRaw;
+                bitField4_ |= 0x00004000;
+              }
+              break;
+            } // case 1144
+            case 1152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 144, tmpRaw);
+              } else {
+                result.state144_ = tmpRaw;
+                bitField4_ |= 0x00008000;
+              }
+              break;
+            } // case 1152
+            case 1160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 145, tmpRaw);
+              } else {
+                result.state145_ = tmpRaw;
+                bitField4_ |= 0x00010000;
+              }
+              break;
+            } // case 1160
+            case 1168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 146, tmpRaw);
+              } else {
+                result.state146_ = tmpRaw;
+                bitField4_ |= 0x00020000;
+              }
+              break;
+            } // case 1168
+            case 1176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 147, tmpRaw);
+              } else {
+                result.state147_ = tmpRaw;
+                bitField4_ |= 0x00040000;
+              }
+              break;
+            } // case 1176
+            case 1184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 148, tmpRaw);
+              } else {
+                result.state148_ = tmpRaw;
+                bitField4_ |= 0x00080000;
+              }
+              break;
+            } // case 1184
+            case 1192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 149, tmpRaw);
+              } else {
+                result.state149_ = tmpRaw;
+                bitField4_ |= 0x00100000;
+              }
+              break;
+            } // case 1192
+            case 1200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 150, tmpRaw);
+              } else {
+                result.state150_ = tmpRaw;
+                bitField4_ |= 0x00200000;
+              }
+              break;
+            } // case 1200
+            case 1208: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 151, tmpRaw);
+              } else {
+                result.state151_ = tmpRaw;
+                bitField4_ |= 0x00400000;
+              }
+              break;
+            } // case 1208
+            case 1216: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 152, tmpRaw);
+              } else {
+                result.state152_ = tmpRaw;
+                bitField4_ |= 0x00800000;
+              }
+              break;
+            } // case 1216
+            case 1224: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 153, tmpRaw);
+              } else {
+                result.state153_ = tmpRaw;
+                bitField4_ |= 0x01000000;
+              }
+              break;
+            } // case 1224
+            case 1232: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 154, tmpRaw);
+              } else {
+                result.state154_ = tmpRaw;
+                bitField4_ |= 0x02000000;
+              }
+              break;
+            } // case 1232
+            case 1240: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 155, tmpRaw);
+              } else {
+                result.state155_ = tmpRaw;
+                bitField4_ |= 0x04000000;
+              }
+              break;
+            } // case 1240
+            case 1248: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 156, tmpRaw);
+              } else {
+                result.state156_ = tmpRaw;
+                bitField4_ |= 0x08000000;
+              }
+              break;
+            } // case 1248
+            case 1256: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 157, tmpRaw);
+              } else {
+                result.state157_ = tmpRaw;
+                bitField4_ |= 0x10000000;
+              }
+              break;
+            } // case 1256
+            case 1264: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 158, tmpRaw);
+              } else {
+                result.state158_ = tmpRaw;
+                bitField4_ |= 0x20000000;
+              }
+              break;
+            } // case 1264
+            case 1272: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 159, tmpRaw);
+              } else {
+                result.state159_ = tmpRaw;
+                bitField4_ |= 0x40000000;
+              }
+              break;
+            } // case 1272
+            case 1280: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 160, tmpRaw);
+              } else {
+                result.state160_ = tmpRaw;
+                bitField4_ |= 0x80000000;
+              }
+              break;
+            } // case 1280
+            case 1288: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 161, tmpRaw);
+              } else {
+                result.state161_ = tmpRaw;
+                bitField5_ |= 0x00000001;
+              }
+              break;
+            } // case 1288
+            case 1296: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 162, tmpRaw);
+              } else {
+                result.state162_ = tmpRaw;
+                bitField5_ |= 0x00000002;
+              }
+              break;
+            } // case 1296
+            case 1304: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 163, tmpRaw);
+              } else {
+                result.state163_ = tmpRaw;
+                bitField5_ |= 0x00000004;
+              }
+              break;
+            } // case 1304
+            case 1312: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 164, tmpRaw);
+              } else {
+                result.state164_ = tmpRaw;
+                bitField5_ |= 0x00000008;
+              }
+              break;
+            } // case 1312
+            case 1320: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 165, tmpRaw);
+              } else {
+                result.state165_ = tmpRaw;
+                bitField5_ |= 0x00000010;
+              }
+              break;
+            } // case 1320
+            case 1328: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 166, tmpRaw);
+              } else {
+                result.state166_ = tmpRaw;
+                bitField5_ |= 0x00000020;
+              }
+              break;
+            } // case 1328
+            case 1336: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 167, tmpRaw);
+              } else {
+                result.state167_ = tmpRaw;
+                bitField5_ |= 0x00000040;
+              }
+              break;
+            } // case 1336
+            case 1344: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 168, tmpRaw);
+              } else {
+                result.state168_ = tmpRaw;
+                bitField5_ |= 0x00000080;
+              }
+              break;
+            } // case 1344
+            case 1352: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 169, tmpRaw);
+              } else {
+                result.state169_ = tmpRaw;
+                bitField5_ |= 0x00000100;
+              }
+              break;
+            } // case 1352
+            case 1360: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 170, tmpRaw);
+              } else {
+                result.state170_ = tmpRaw;
+                bitField5_ |= 0x00000200;
+              }
+              break;
+            } // case 1360
+            case 1368: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 171, tmpRaw);
+              } else {
+                result.state171_ = tmpRaw;
+                bitField5_ |= 0x00000400;
+              }
+              break;
+            } // case 1368
+            case 1376: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 172, tmpRaw);
+              } else {
+                result.state172_ = tmpRaw;
+                bitField5_ |= 0x00000800;
+              }
+              break;
+            } // case 1376
+            case 1384: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 173, tmpRaw);
+              } else {
+                result.state173_ = tmpRaw;
+                bitField5_ |= 0x00001000;
+              }
+              break;
+            } // case 1384
+            case 1392: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 174, tmpRaw);
+              } else {
+                result.state174_ = tmpRaw;
+                bitField5_ |= 0x00002000;
+              }
+              break;
+            } // case 1392
+            case 1400: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 175, tmpRaw);
+              } else {
+                result.state175_ = tmpRaw;
+                bitField5_ |= 0x00004000;
+              }
+              break;
+            } // case 1400
+            case 1408: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 176, tmpRaw);
+              } else {
+                result.state176_ = tmpRaw;
+                bitField5_ |= 0x00008000;
+              }
+              break;
+            } // case 1408
+            case 1416: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 177, tmpRaw);
+              } else {
+                result.state177_ = tmpRaw;
+                bitField5_ |= 0x00010000;
+              }
+              break;
+            } // case 1416
+            case 1424: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 178, tmpRaw);
+              } else {
+                result.state178_ = tmpRaw;
+                bitField5_ |= 0x00020000;
+              }
+              break;
+            } // case 1424
+            case 1432: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 179, tmpRaw);
+              } else {
+                result.state179_ = tmpRaw;
+                bitField5_ |= 0x00040000;
+              }
+              break;
+            } // case 1432
+            case 1440: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 180, tmpRaw);
+              } else {
+                result.state180_ = tmpRaw;
+                bitField5_ |= 0x00080000;
+              }
+              break;
+            } // case 1440
+            case 1448: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 181, tmpRaw);
+              } else {
+                result.state181_ = tmpRaw;
+                bitField5_ |= 0x00100000;
+              }
+              break;
+            } // case 1448
+            case 1456: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 182, tmpRaw);
+              } else {
+                result.state182_ = tmpRaw;
+                bitField5_ |= 0x00200000;
+              }
+              break;
+            } // case 1456
+            case 1464: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 183, tmpRaw);
+              } else {
+                result.state183_ = tmpRaw;
+                bitField5_ |= 0x00400000;
+              }
+              break;
+            } // case 1464
+            case 1472: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 184, tmpRaw);
+              } else {
+                result.state184_ = tmpRaw;
+                bitField5_ |= 0x00800000;
+              }
+              break;
+            } // case 1472
+            case 1480: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 185, tmpRaw);
+              } else {
+                result.state185_ = tmpRaw;
+                bitField5_ |= 0x01000000;
+              }
+              break;
+            } // case 1480
+            case 1488: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 186, tmpRaw);
+              } else {
+                result.state186_ = tmpRaw;
+                bitField5_ |= 0x02000000;
+              }
+              break;
+            } // case 1488
+            case 1496: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 187, tmpRaw);
+              } else {
+                result.state187_ = tmpRaw;
+                bitField5_ |= 0x04000000;
+              }
+              break;
+            } // case 1496
+            case 1504: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 188, tmpRaw);
+              } else {
+                result.state188_ = tmpRaw;
+                bitField5_ |= 0x08000000;
+              }
+              break;
+            } // case 1504
+            case 1512: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 189, tmpRaw);
+              } else {
+                result.state189_ = tmpRaw;
+                bitField5_ |= 0x10000000;
+              }
+              break;
+            } // case 1512
+            case 1520: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 190, tmpRaw);
+              } else {
+                result.state190_ = tmpRaw;
+                bitField5_ |= 0x20000000;
+              }
+              break;
+            } // case 1520
+            case 1528: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 191, tmpRaw);
+              } else {
+                result.state191_ = tmpRaw;
+                bitField5_ |= 0x40000000;
+              }
+              break;
+            } // case 1528
+            case 1536: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 192, tmpRaw);
+              } else {
+                result.state192_ = tmpRaw;
+                bitField5_ |= 0x80000000;
+              }
+              break;
+            } // case 1536
+            case 1544: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 193, tmpRaw);
+              } else {
+                result.state193_ = tmpRaw;
+                bitField6_ |= 0x00000001;
+              }
+              break;
+            } // case 1544
+            case 1552: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 194, tmpRaw);
+              } else {
+                result.state194_ = tmpRaw;
+                bitField6_ |= 0x00000002;
+              }
+              break;
+            } // case 1552
+            case 1560: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 195, tmpRaw);
+              } else {
+                result.state195_ = tmpRaw;
+                bitField6_ |= 0x00000004;
+              }
+              break;
+            } // case 1560
+            case 1568: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 196, tmpRaw);
+              } else {
+                result.state196_ = tmpRaw;
+                bitField6_ |= 0x00000008;
+              }
+              break;
+            } // case 1568
+            case 1576: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 197, tmpRaw);
+              } else {
+                result.state197_ = tmpRaw;
+                bitField6_ |= 0x00000010;
+              }
+              break;
+            } // case 1576
+            case 1584: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 198, tmpRaw);
+              } else {
+                result.state198_ = tmpRaw;
+                bitField6_ |= 0x00000020;
+              }
+              break;
+            } // case 1584
+            case 1592: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 199, tmpRaw);
+              } else {
+                result.state199_ = tmpRaw;
+                bitField6_ |= 0x00000040;
+              }
+              break;
+            } // case 1592
+            case 1600: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 200, tmpRaw);
+              } else {
+                result.state200_ = tmpRaw;
+                bitField6_ |= 0x00000080;
+              }
+              break;
+            } // case 1600
+            case 1608: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 201, tmpRaw);
+              } else {
+                result.state201_ = tmpRaw;
+                bitField6_ |= 0x00000100;
+              }
+              break;
+            } // case 1608
+            case 1616: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 202, tmpRaw);
+              } else {
+                result.state202_ = tmpRaw;
+                bitField6_ |= 0x00000200;
+              }
+              break;
+            } // case 1616
+            case 1624: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 203, tmpRaw);
+              } else {
+                result.state203_ = tmpRaw;
+                bitField6_ |= 0x00000400;
+              }
+              break;
+            } // case 1624
+            case 1632: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 204, tmpRaw);
+              } else {
+                result.state204_ = tmpRaw;
+                bitField6_ |= 0x00000800;
+              }
+              break;
+            } // case 1632
+            case 1640: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 205, tmpRaw);
+              } else {
+                result.state205_ = tmpRaw;
+                bitField6_ |= 0x00001000;
+              }
+              break;
+            } // case 1640
+            case 1648: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 206, tmpRaw);
+              } else {
+                result.state206_ = tmpRaw;
+                bitField6_ |= 0x00002000;
+              }
+              break;
+            } // case 1648
+            case 1656: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 207, tmpRaw);
+              } else {
+                result.state207_ = tmpRaw;
+                bitField6_ |= 0x00004000;
+              }
+              break;
+            } // case 1656
+            case 1664: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 208, tmpRaw);
+              } else {
+                result.state208_ = tmpRaw;
+                bitField6_ |= 0x00008000;
+              }
+              break;
+            } // case 1664
+            case 1672: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 209, tmpRaw);
+              } else {
+                result.state209_ = tmpRaw;
+                bitField6_ |= 0x00010000;
+              }
+              break;
+            } // case 1672
+            case 1680: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 210, tmpRaw);
+              } else {
+                result.state210_ = tmpRaw;
+                bitField6_ |= 0x00020000;
+              }
+              break;
+            } // case 1680
+            case 1688: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 211, tmpRaw);
+              } else {
+                result.state211_ = tmpRaw;
+                bitField6_ |= 0x00040000;
+              }
+              break;
+            } // case 1688
+            case 1696: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 212, tmpRaw);
+              } else {
+                result.state212_ = tmpRaw;
+                bitField6_ |= 0x00080000;
+              }
+              break;
+            } // case 1696
+            case 1704: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 213, tmpRaw);
+              } else {
+                result.state213_ = tmpRaw;
+                bitField6_ |= 0x00100000;
+              }
+              break;
+            } // case 1704
+            case 1712: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 214, tmpRaw);
+              } else {
+                result.state214_ = tmpRaw;
+                bitField6_ |= 0x00200000;
+              }
+              break;
+            } // case 1712
+            case 1720: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 215, tmpRaw);
+              } else {
+                result.state215_ = tmpRaw;
+                bitField6_ |= 0x00400000;
+              }
+              break;
+            } // case 1720
+            case 1728: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 216, tmpRaw);
+              } else {
+                result.state216_ = tmpRaw;
+                bitField6_ |= 0x00800000;
+              }
+              break;
+            } // case 1728
+            case 1736: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 217, tmpRaw);
+              } else {
+                result.state217_ = tmpRaw;
+                bitField6_ |= 0x01000000;
+              }
+              break;
+            } // case 1736
+            case 1744: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 218, tmpRaw);
+              } else {
+                result.state218_ = tmpRaw;
+                bitField6_ |= 0x02000000;
+              }
+              break;
+            } // case 1744
+            case 1752: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 219, tmpRaw);
+              } else {
+                result.state219_ = tmpRaw;
+                bitField6_ |= 0x04000000;
+              }
+              break;
+            } // case 1752
+            case 1760: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 220, tmpRaw);
+              } else {
+                result.state220_ = tmpRaw;
+                bitField6_ |= 0x08000000;
+              }
+              break;
+            } // case 1760
+            case 1768: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 221, tmpRaw);
+              } else {
+                result.state221_ = tmpRaw;
+                bitField6_ |= 0x10000000;
+              }
+              break;
+            } // case 1768
+            case 1776: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 222, tmpRaw);
+              } else {
+                result.state222_ = tmpRaw;
+                bitField6_ |= 0x20000000;
+              }
+              break;
+            } // case 1776
+            case 1784: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 223, tmpRaw);
+              } else {
+                result.state223_ = tmpRaw;
+                bitField6_ |= 0x40000000;
+              }
+              break;
+            } // case 1784
+            case 1792: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 224, tmpRaw);
+              } else {
+                result.state224_ = tmpRaw;
+                bitField6_ |= 0x80000000;
+              }
+              break;
+            } // case 1792
+            case 1800: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 225, tmpRaw);
+              } else {
+                result.state225_ = tmpRaw;
+                bitField7_ |= 0x00000001;
+              }
+              break;
+            } // case 1800
+            case 1808: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 226, tmpRaw);
+              } else {
+                result.state226_ = tmpRaw;
+                bitField7_ |= 0x00000002;
+              }
+              break;
+            } // case 1808
+            case 1816: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 227, tmpRaw);
+              } else {
+                result.state227_ = tmpRaw;
+                bitField7_ |= 0x00000004;
+              }
+              break;
+            } // case 1816
+            case 1824: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 228, tmpRaw);
+              } else {
+                result.state228_ = tmpRaw;
+                bitField7_ |= 0x00000008;
+              }
+              break;
+            } // case 1824
+            case 1832: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 229, tmpRaw);
+              } else {
+                result.state229_ = tmpRaw;
+                bitField7_ |= 0x00000010;
+              }
+              break;
+            } // case 1832
+            case 1840: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 230, tmpRaw);
+              } else {
+                result.state230_ = tmpRaw;
+                bitField7_ |= 0x00000020;
+              }
+              break;
+            } // case 1840
+            case 1848: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 231, tmpRaw);
+              } else {
+                result.state231_ = tmpRaw;
+                bitField7_ |= 0x00000040;
+              }
+              break;
+            } // case 1848
+            case 1856: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 232, tmpRaw);
+              } else {
+                result.state232_ = tmpRaw;
+                bitField7_ |= 0x00000080;
+              }
+              break;
+            } // case 1856
+            case 1864: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 233, tmpRaw);
+              } else {
+                result.state233_ = tmpRaw;
+                bitField7_ |= 0x00000100;
+              }
+              break;
+            } // case 1864
+            case 1872: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 234, tmpRaw);
+              } else {
+                result.state234_ = tmpRaw;
+                bitField7_ |= 0x00000200;
+              }
+              break;
+            } // case 1872
+            case 1880: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 235, tmpRaw);
+              } else {
+                result.state235_ = tmpRaw;
+                bitField7_ |= 0x00000400;
+              }
+              break;
+            } // case 1880
+            case 1888: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 236, tmpRaw);
+              } else {
+                result.state236_ = tmpRaw;
+                bitField7_ |= 0x00000800;
+              }
+              break;
+            } // case 1888
+            case 1896: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 237, tmpRaw);
+              } else {
+                result.state237_ = tmpRaw;
+                bitField7_ |= 0x00001000;
+              }
+              break;
+            } // case 1896
+            case 1904: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 238, tmpRaw);
+              } else {
+                result.state238_ = tmpRaw;
+                bitField7_ |= 0x00002000;
+              }
+              break;
+            } // case 1904
+            case 1912: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 239, tmpRaw);
+              } else {
+                result.state239_ = tmpRaw;
+                bitField7_ |= 0x00004000;
+              }
+              break;
+            } // case 1912
+            case 1920: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 240, tmpRaw);
+              } else {
+                result.state240_ = tmpRaw;
+                bitField7_ |= 0x00008000;
+              }
+              break;
+            } // case 1920
+            case 1928: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 241, tmpRaw);
+              } else {
+                result.state241_ = tmpRaw;
+                bitField7_ |= 0x00010000;
+              }
+              break;
+            } // case 1928
+            case 1936: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 242, tmpRaw);
+              } else {
+                result.state242_ = tmpRaw;
+                bitField7_ |= 0x00020000;
+              }
+              break;
+            } // case 1936
+            case 1944: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 243, tmpRaw);
+              } else {
+                result.state243_ = tmpRaw;
+                bitField7_ |= 0x00040000;
+              }
+              break;
+            } // case 1944
+            case 1952: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 244, tmpRaw);
+              } else {
+                result.state244_ = tmpRaw;
+                bitField7_ |= 0x00080000;
+              }
+              break;
+            } // case 1952
+            case 1960: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 245, tmpRaw);
+              } else {
+                result.state245_ = tmpRaw;
+                bitField7_ |= 0x00100000;
+              }
+              break;
+            } // case 1960
+            case 1968: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 246, tmpRaw);
+              } else {
+                result.state246_ = tmpRaw;
+                bitField7_ |= 0x00200000;
+              }
+              break;
+            } // case 1968
+            case 1976: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 247, tmpRaw);
+              } else {
+                result.state247_ = tmpRaw;
+                bitField7_ |= 0x00400000;
+              }
+              break;
+            } // case 1976
+            case 1984: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 248, tmpRaw);
+              } else {
+                result.state248_ = tmpRaw;
+                bitField7_ |= 0x00800000;
+              }
+              break;
+            } // case 1984
+            case 1992: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 249, tmpRaw);
+              } else {
+                result.state249_ = tmpRaw;
+                bitField7_ |= 0x01000000;
+              }
+              break;
+            } // case 1992
+            case 2000: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 250, tmpRaw);
+              } else {
+                result.state250_ = tmpRaw;
+                bitField7_ |= 0x02000000;
+              }
+              break;
+            } // case 2000
+            case 2008: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 251, tmpRaw);
+              } else {
+                result.state251_ = tmpRaw;
+                bitField7_ |= 0x04000000;
+              }
+              break;
+            } // case 2008
+            case 2016: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 252, tmpRaw);
+              } else {
+                result.state252_ = tmpRaw;
+                bitField7_ |= 0x08000000;
+              }
+              break;
+            } // case 2016
+            case 2024: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 253, tmpRaw);
+              } else {
+                result.state253_ = tmpRaw;
+                bitField7_ |= 0x10000000;
+              }
+              break;
+            } // case 2024
+            case 2032: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 254, tmpRaw);
+              } else {
+                result.state254_ = tmpRaw;
+                bitField7_ |= 0x20000000;
+              }
+              break;
+            } // case 2032
+            case 2040: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 255, tmpRaw);
+              } else {
+                result.state255_ = tmpRaw;
+                bitField7_ |= 0x40000000;
+              }
+              break;
+            } // case 2040
+            case 2048: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 256, tmpRaw);
+              } else {
+                result.state256_ = tmpRaw;
+                bitField7_ |= 0x80000000;
+              }
+              break;
+            } // case 2048
+            case 2056: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 257, tmpRaw);
+              } else {
+                result.state257_ = tmpRaw;
+                bitField8_ |= 0x00000001;
+              }
+              break;
+            } // case 2056
+            case 2064: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 258, tmpRaw);
+              } else {
+                result.state258_ = tmpRaw;
+                bitField8_ |= 0x00000002;
+              }
+              break;
+            } // case 2064
+            case 2072: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 259, tmpRaw);
+              } else {
+                result.state259_ = tmpRaw;
+                bitField8_ |= 0x00000004;
+              }
+              break;
+            } // case 2072
+            case 2080: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 260, tmpRaw);
+              } else {
+                result.state260_ = tmpRaw;
+                bitField8_ |= 0x00000008;
+              }
+              break;
+            } // case 2080
+            case 2088: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 261, tmpRaw);
+              } else {
+                result.state261_ = tmpRaw;
+                bitField8_ |= 0x00000010;
+              }
+              break;
+            } // case 2088
+            case 2096: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 262, tmpRaw);
+              } else {
+                result.state262_ = tmpRaw;
+                bitField8_ |= 0x00000020;
+              }
+              break;
+            } // case 2096
+            case 2104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 263, tmpRaw);
+              } else {
+                result.state263_ = tmpRaw;
+                bitField8_ |= 0x00000040;
+              }
+              break;
+            } // case 2104
+            case 2112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 264, tmpRaw);
+              } else {
+                result.state264_ = tmpRaw;
+                bitField8_ |= 0x00000080;
+              }
+              break;
+            } // case 2112
+            case 2120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 265, tmpRaw);
+              } else {
+                result.state265_ = tmpRaw;
+                bitField8_ |= 0x00000100;
+              }
+              break;
+            } // case 2120
+            case 2128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 266, tmpRaw);
+              } else {
+                result.state266_ = tmpRaw;
+                bitField8_ |= 0x00000200;
+              }
+              break;
+            } // case 2128
+            case 2136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 267, tmpRaw);
+              } else {
+                result.state267_ = tmpRaw;
+                bitField8_ |= 0x00000400;
+              }
+              break;
+            } // case 2136
+            case 2144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 268, tmpRaw);
+              } else {
+                result.state268_ = tmpRaw;
+                bitField8_ |= 0x00000800;
+              }
+              break;
+            } // case 2144
+            case 2152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 269, tmpRaw);
+              } else {
+                result.state269_ = tmpRaw;
+                bitField8_ |= 0x00001000;
+              }
+              break;
+            } // case 2152
+            case 2160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 270, tmpRaw);
+              } else {
+                result.state270_ = tmpRaw;
+                bitField8_ |= 0x00002000;
+              }
+              break;
+            } // case 2160
+            case 2168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 271, tmpRaw);
+              } else {
+                result.state271_ = tmpRaw;
+                bitField8_ |= 0x00004000;
+              }
+              break;
+            } // case 2168
+            case 2176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 272, tmpRaw);
+              } else {
+                result.state272_ = tmpRaw;
+                bitField8_ |= 0x00008000;
+              }
+              break;
+            } // case 2176
+            case 2184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 273, tmpRaw);
+              } else {
+                result.state273_ = tmpRaw;
+                bitField8_ |= 0x00010000;
+              }
+              break;
+            } // case 2184
+            case 2192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 274, tmpRaw);
+              } else {
+                result.state274_ = tmpRaw;
+                bitField8_ |= 0x00020000;
+              }
+              break;
+            } // case 2192
+            case 2200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 275, tmpRaw);
+              } else {
+                result.state275_ = tmpRaw;
+                bitField8_ |= 0x00040000;
+              }
+              break;
+            } // case 2200
+            case 2208: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 276, tmpRaw);
+              } else {
+                result.state276_ = tmpRaw;
+                bitField8_ |= 0x00080000;
+              }
+              break;
+            } // case 2208
+            case 2216: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 277, tmpRaw);
+              } else {
+                result.state277_ = tmpRaw;
+                bitField8_ |= 0x00100000;
+              }
+              break;
+            } // case 2216
+            case 2224: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 278, tmpRaw);
+              } else {
+                result.state278_ = tmpRaw;
+                bitField8_ |= 0x00200000;
+              }
+              break;
+            } // case 2224
+            case 2232: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 279, tmpRaw);
+              } else {
+                result.state279_ = tmpRaw;
+                bitField8_ |= 0x00400000;
+              }
+              break;
+            } // case 2232
+            case 2240: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 280, tmpRaw);
+              } else {
+                result.state280_ = tmpRaw;
+                bitField8_ |= 0x00800000;
+              }
+              break;
+            } // case 2240
+            case 2248: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 281, tmpRaw);
+              } else {
+                result.state281_ = tmpRaw;
+                bitField8_ |= 0x01000000;
+              }
+              break;
+            } // case 2248
+            case 2256: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 282, tmpRaw);
+              } else {
+                result.state282_ = tmpRaw;
+                bitField8_ |= 0x02000000;
+              }
+              break;
+            } // case 2256
+            case 2264: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 283, tmpRaw);
+              } else {
+                result.state283_ = tmpRaw;
+                bitField8_ |= 0x04000000;
+              }
+              break;
+            } // case 2264
+            case 2272: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 284, tmpRaw);
+              } else {
+                result.state284_ = tmpRaw;
+                bitField8_ |= 0x08000000;
+              }
+              break;
+            } // case 2272
+            case 2280: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 285, tmpRaw);
+              } else {
+                result.state285_ = tmpRaw;
+                bitField8_ |= 0x10000000;
+              }
+              break;
+            } // case 2280
+            case 2288: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 286, tmpRaw);
+              } else {
+                result.state286_ = tmpRaw;
+                bitField8_ |= 0x20000000;
+              }
+              break;
+            } // case 2288
+            case 2296: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 287, tmpRaw);
+              } else {
+                result.state287_ = tmpRaw;
+                bitField8_ |= 0x40000000;
+              }
+              break;
+            } // case 2296
+            case 2304: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 288, tmpRaw);
+              } else {
+                result.state288_ = tmpRaw;
+                bitField8_ |= 0x80000000;
+              }
+              break;
+            } // case 2304
+            case 2312: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 289, tmpRaw);
+              } else {
+                result.state289_ = tmpRaw;
+                bitField9_ |= 0x00000001;
+              }
+              break;
+            } // case 2312
+            case 2320: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 290, tmpRaw);
+              } else {
+                result.state290_ = tmpRaw;
+                bitField9_ |= 0x00000002;
+              }
+              break;
+            } // case 2320
+            case 2328: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 291, tmpRaw);
+              } else {
+                result.state291_ = tmpRaw;
+                bitField9_ |= 0x00000004;
+              }
+              break;
+            } // case 2328
+            case 2336: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 292, tmpRaw);
+              } else {
+                result.state292_ = tmpRaw;
+                bitField9_ |= 0x00000008;
+              }
+              break;
+            } // case 2336
+            case 2344: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 293, tmpRaw);
+              } else {
+                result.state293_ = tmpRaw;
+                bitField9_ |= 0x00000010;
+              }
+              break;
+            } // case 2344
+            case 2352: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 294, tmpRaw);
+              } else {
+                result.state294_ = tmpRaw;
+                bitField9_ |= 0x00000020;
+              }
+              break;
+            } // case 2352
+            case 2360: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 295, tmpRaw);
+              } else {
+                result.state295_ = tmpRaw;
+                bitField9_ |= 0x00000040;
+              }
+              break;
+            } // case 2360
+            case 2368: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 296, tmpRaw);
+              } else {
+                result.state296_ = tmpRaw;
+                bitField9_ |= 0x00000080;
+              }
+              break;
+            } // case 2368
+            case 2376: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 297, tmpRaw);
+              } else {
+                result.state297_ = tmpRaw;
+                bitField9_ |= 0x00000100;
+              }
+              break;
+            } // case 2376
+            case 2384: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 298, tmpRaw);
+              } else {
+                result.state298_ = tmpRaw;
+                bitField9_ |= 0x00000200;
+              }
+              break;
+            } // case 2384
+            case 2392: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 299, tmpRaw);
+              } else {
+                result.state299_ = tmpRaw;
+                bitField9_ |= 0x00000400;
+              }
+              break;
+            } // case 2392
+            case 2400: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 300, tmpRaw);
+              } else {
+                result.state300_ = tmpRaw;
+                bitField9_ |= 0x00000800;
+              }
+              break;
+            } // case 2400
+            case 2408: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 301, tmpRaw);
+              } else {
+                result.state301_ = tmpRaw;
+                bitField9_ |= 0x00001000;
+              }
+              break;
+            } // case 2408
+            case 2416: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 302, tmpRaw);
+              } else {
+                result.state302_ = tmpRaw;
+                bitField9_ |= 0x00002000;
+              }
+              break;
+            } // case 2416
+            case 2424: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 303, tmpRaw);
+              } else {
+                result.state303_ = tmpRaw;
+                bitField9_ |= 0x00004000;
+              }
+              break;
+            } // case 2424
+            case 2432: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 304, tmpRaw);
+              } else {
+                result.state304_ = tmpRaw;
+                bitField9_ |= 0x00008000;
+              }
+              break;
+            } // case 2432
+            case 2440: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 305, tmpRaw);
+              } else {
+                result.state305_ = tmpRaw;
+                bitField9_ |= 0x00010000;
+              }
+              break;
+            } // case 2440
+            case 2448: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 306, tmpRaw);
+              } else {
+                result.state306_ = tmpRaw;
+                bitField9_ |= 0x00020000;
+              }
+              break;
+            } // case 2448
+            case 2456: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 307, tmpRaw);
+              } else {
+                result.state307_ = tmpRaw;
+                bitField9_ |= 0x00040000;
+              }
+              break;
+            } // case 2456
+            case 2464: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 308, tmpRaw);
+              } else {
+                result.state308_ = tmpRaw;
+                bitField9_ |= 0x00080000;
+              }
+              break;
+            } // case 2464
+            case 2472: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 309, tmpRaw);
+              } else {
+                result.state309_ = tmpRaw;
+                bitField9_ |= 0x00100000;
+              }
+              break;
+            } // case 2472
+            case 2480: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 310, tmpRaw);
+              } else {
+                result.state310_ = tmpRaw;
+                bitField9_ |= 0x00200000;
+              }
+              break;
+            } // case 2480
+            case 2488: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 311, tmpRaw);
+              } else {
+                result.state311_ = tmpRaw;
+                bitField9_ |= 0x00400000;
+              }
+              break;
+            } // case 2488
+            case 2496: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 312, tmpRaw);
+              } else {
+                result.state312_ = tmpRaw;
+                bitField9_ |= 0x00800000;
+              }
+              break;
+            } // case 2496
+            case 2504: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 313, tmpRaw);
+              } else {
+                result.state313_ = tmpRaw;
+                bitField9_ |= 0x01000000;
+              }
+              break;
+            } // case 2504
+            case 2512: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 314, tmpRaw);
+              } else {
+                result.state314_ = tmpRaw;
+                bitField9_ |= 0x02000000;
+              }
+              break;
+            } // case 2512
+            case 2520: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 315, tmpRaw);
+              } else {
+                result.state315_ = tmpRaw;
+                bitField9_ |= 0x04000000;
+              }
+              break;
+            } // case 2520
+            case 2528: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 316, tmpRaw);
+              } else {
+                result.state316_ = tmpRaw;
+                bitField9_ |= 0x08000000;
+              }
+              break;
+            } // case 2528
+            case 2536: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 317, tmpRaw);
+              } else {
+                result.state317_ = tmpRaw;
+                bitField9_ |= 0x10000000;
+              }
+              break;
+            } // case 2536
+            case 2544: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 318, tmpRaw);
+              } else {
+                result.state318_ = tmpRaw;
+                bitField9_ |= 0x20000000;
+              }
+              break;
+            } // case 2544
+            case 2552: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 319, tmpRaw);
+              } else {
+                result.state319_ = tmpRaw;
+                bitField9_ |= 0x40000000;
+              }
+              break;
+            } // case 2552
+            case 2560: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 320, tmpRaw);
+              } else {
+                result.state320_ = tmpRaw;
+                bitField9_ |= 0x80000000;
+              }
+              break;
+            } // case 2560
+            case 2568: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 321, tmpRaw);
+              } else {
+                result.state321_ = tmpRaw;
+                bitField10_ |= 0x00000001;
+              }
+              break;
+            } // case 2568
+            case 2576: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 322, tmpRaw);
+              } else {
+                result.state322_ = tmpRaw;
+                bitField10_ |= 0x00000002;
+              }
+              break;
+            } // case 2576
+            case 2584: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 323, tmpRaw);
+              } else {
+                result.state323_ = tmpRaw;
+                bitField10_ |= 0x00000004;
+              }
+              break;
+            } // case 2584
+            case 2592: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 324, tmpRaw);
+              } else {
+                result.state324_ = tmpRaw;
+                bitField10_ |= 0x00000008;
+              }
+              break;
+            } // case 2592
+            case 2600: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 325, tmpRaw);
+              } else {
+                result.state325_ = tmpRaw;
+                bitField10_ |= 0x00000010;
+              }
+              break;
+            } // case 2600
+            case 2608: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 326, tmpRaw);
+              } else {
+                result.state326_ = tmpRaw;
+                bitField10_ |= 0x00000020;
+              }
+              break;
+            } // case 2608
+            case 2616: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 327, tmpRaw);
+              } else {
+                result.state327_ = tmpRaw;
+                bitField10_ |= 0x00000040;
+              }
+              break;
+            } // case 2616
+            case 2624: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 328, tmpRaw);
+              } else {
+                result.state328_ = tmpRaw;
+                bitField10_ |= 0x00000080;
+              }
+              break;
+            } // case 2624
+            case 2632: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 329, tmpRaw);
+              } else {
+                result.state329_ = tmpRaw;
+                bitField10_ |= 0x00000100;
+              }
+              break;
+            } // case 2632
+            case 2640: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 330, tmpRaw);
+              } else {
+                result.state330_ = tmpRaw;
+                bitField10_ |= 0x00000200;
+              }
+              break;
+            } // case 2640
+            case 2648: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 331, tmpRaw);
+              } else {
+                result.state331_ = tmpRaw;
+                bitField10_ |= 0x00000400;
+              }
+              break;
+            } // case 2648
+            case 2656: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 332, tmpRaw);
+              } else {
+                result.state332_ = tmpRaw;
+                bitField10_ |= 0x00000800;
+              }
+              break;
+            } // case 2656
+            case 2664: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 333, tmpRaw);
+              } else {
+                result.state333_ = tmpRaw;
+                bitField10_ |= 0x00001000;
+              }
+              break;
+            } // case 2664
+            case 2672: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 334, tmpRaw);
+              } else {
+                result.state334_ = tmpRaw;
+                bitField10_ |= 0x00002000;
+              }
+              break;
+            } // case 2672
+            case 2680: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 335, tmpRaw);
+              } else {
+                result.state335_ = tmpRaw;
+                bitField10_ |= 0x00004000;
+              }
+              break;
+            } // case 2680
+            case 2688: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 336, tmpRaw);
+              } else {
+                result.state336_ = tmpRaw;
+                bitField10_ |= 0x00008000;
+              }
+              break;
+            } // case 2688
+            case 2696: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 337, tmpRaw);
+              } else {
+                result.state337_ = tmpRaw;
+                bitField10_ |= 0x00010000;
+              }
+              break;
+            } // case 2696
+            case 2704: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 338, tmpRaw);
+              } else {
+                result.state338_ = tmpRaw;
+                bitField10_ |= 0x00020000;
+              }
+              break;
+            } // case 2704
+            case 2712: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 339, tmpRaw);
+              } else {
+                result.state339_ = tmpRaw;
+                bitField10_ |= 0x00040000;
+              }
+              break;
+            } // case 2712
+            case 2720: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 340, tmpRaw);
+              } else {
+                result.state340_ = tmpRaw;
+                bitField10_ |= 0x00080000;
+              }
+              break;
+            } // case 2720
+            case 2728: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 341, tmpRaw);
+              } else {
+                result.state341_ = tmpRaw;
+                bitField10_ |= 0x00100000;
+              }
+              break;
+            } // case 2728
+            case 2736: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 342, tmpRaw);
+              } else {
+                result.state342_ = tmpRaw;
+                bitField10_ |= 0x00200000;
+              }
+              break;
+            } // case 2736
+            case 2744: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 343, tmpRaw);
+              } else {
+                result.state343_ = tmpRaw;
+                bitField10_ |= 0x00400000;
+              }
+              break;
+            } // case 2744
+            case 2752: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 344, tmpRaw);
+              } else {
+                result.state344_ = tmpRaw;
+                bitField10_ |= 0x00800000;
+              }
+              break;
+            } // case 2752
+            case 2760: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 345, tmpRaw);
+              } else {
+                result.state345_ = tmpRaw;
+                bitField10_ |= 0x01000000;
+              }
+              break;
+            } // case 2760
+            case 2768: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 346, tmpRaw);
+              } else {
+                result.state346_ = tmpRaw;
+                bitField10_ |= 0x02000000;
+              }
+              break;
+            } // case 2768
+            case 2776: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 347, tmpRaw);
+              } else {
+                result.state347_ = tmpRaw;
+                bitField10_ |= 0x04000000;
+              }
+              break;
+            } // case 2776
+            case 2784: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 348, tmpRaw);
+              } else {
+                result.state348_ = tmpRaw;
+                bitField10_ |= 0x08000000;
+              }
+              break;
+            } // case 2784
+            case 2792: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 349, tmpRaw);
+              } else {
+                result.state349_ = tmpRaw;
+                bitField10_ |= 0x10000000;
+              }
+              break;
+            } // case 2792
+            case 2800: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 350, tmpRaw);
+              } else {
+                result.state350_ = tmpRaw;
+                bitField10_ |= 0x20000000;
+              }
+              break;
+            } // case 2800
+            case 2808: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 351, tmpRaw);
+              } else {
+                result.state351_ = tmpRaw;
+                bitField10_ |= 0x40000000;
+              }
+              break;
+            } // case 2808
+            case 2816: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 352, tmpRaw);
+              } else {
+                result.state352_ = tmpRaw;
+                bitField10_ |= 0x80000000;
+              }
+              break;
+            } // case 2816
+            case 2824: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 353, tmpRaw);
+              } else {
+                result.state353_ = tmpRaw;
+                bitField11_ |= 0x00000001;
+              }
+              break;
+            } // case 2824
+            case 2832: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 354, tmpRaw);
+              } else {
+                result.state354_ = tmpRaw;
+                bitField11_ |= 0x00000002;
+              }
+              break;
+            } // case 2832
+            case 2840: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 355, tmpRaw);
+              } else {
+                result.state355_ = tmpRaw;
+                bitField11_ |= 0x00000004;
+              }
+              break;
+            } // case 2840
+            case 2848: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 356, tmpRaw);
+              } else {
+                result.state356_ = tmpRaw;
+                bitField11_ |= 0x00000008;
+              }
+              break;
+            } // case 2848
+            case 2856: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 357, tmpRaw);
+              } else {
+                result.state357_ = tmpRaw;
+                bitField11_ |= 0x00000010;
+              }
+              break;
+            } // case 2856
+            case 2864: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 358, tmpRaw);
+              } else {
+                result.state358_ = tmpRaw;
+                bitField11_ |= 0x00000020;
+              }
+              break;
+            } // case 2864
+            case 2872: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 359, tmpRaw);
+              } else {
+                result.state359_ = tmpRaw;
+                bitField11_ |= 0x00000040;
+              }
+              break;
+            } // case 2872
+            case 2880: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 360, tmpRaw);
+              } else {
+                result.state360_ = tmpRaw;
+                bitField11_ |= 0x00000080;
+              }
+              break;
+            } // case 2880
+            case 2888: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 361, tmpRaw);
+              } else {
+                result.state361_ = tmpRaw;
+                bitField11_ |= 0x00000100;
+              }
+              break;
+            } // case 2888
+            case 2896: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 362, tmpRaw);
+              } else {
+                result.state362_ = tmpRaw;
+                bitField11_ |= 0x00000200;
+              }
+              break;
+            } // case 2896
+            case 2904: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 363, tmpRaw);
+              } else {
+                result.state363_ = tmpRaw;
+                bitField11_ |= 0x00000400;
+              }
+              break;
+            } // case 2904
+            case 2912: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 364, tmpRaw);
+              } else {
+                result.state364_ = tmpRaw;
+                bitField11_ |= 0x00000800;
+              }
+              break;
+            } // case 2912
+            case 2920: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 365, tmpRaw);
+              } else {
+                result.state365_ = tmpRaw;
+                bitField11_ |= 0x00001000;
+              }
+              break;
+            } // case 2920
+            case 2928: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 366, tmpRaw);
+              } else {
+                result.state366_ = tmpRaw;
+                bitField11_ |= 0x00002000;
+              }
+              break;
+            } // case 2928
+            case 2936: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 367, tmpRaw);
+              } else {
+                result.state367_ = tmpRaw;
+                bitField11_ |= 0x00004000;
+              }
+              break;
+            } // case 2936
+            case 2944: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 368, tmpRaw);
+              } else {
+                result.state368_ = tmpRaw;
+                bitField11_ |= 0x00008000;
+              }
+              break;
+            } // case 2944
+            case 2952: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 369, tmpRaw);
+              } else {
+                result.state369_ = tmpRaw;
+                bitField11_ |= 0x00010000;
+              }
+              break;
+            } // case 2952
+            case 2960: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 370, tmpRaw);
+              } else {
+                result.state370_ = tmpRaw;
+                bitField11_ |= 0x00020000;
+              }
+              break;
+            } // case 2960
+            case 2968: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 371, tmpRaw);
+              } else {
+                result.state371_ = tmpRaw;
+                bitField11_ |= 0x00040000;
+              }
+              break;
+            } // case 2968
+            case 2976: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 372, tmpRaw);
+              } else {
+                result.state372_ = tmpRaw;
+                bitField11_ |= 0x00080000;
+              }
+              break;
+            } // case 2976
+            case 2984: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 373, tmpRaw);
+              } else {
+                result.state373_ = tmpRaw;
+                bitField11_ |= 0x00100000;
+              }
+              break;
+            } // case 2984
+            case 2992: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 374, tmpRaw);
+              } else {
+                result.state374_ = tmpRaw;
+                bitField11_ |= 0x00200000;
+              }
+              break;
+            } // case 2992
+            case 3000: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 375, tmpRaw);
+              } else {
+                result.state375_ = tmpRaw;
+                bitField11_ |= 0x00400000;
+              }
+              break;
+            } // case 3000
+            case 3008: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 376, tmpRaw);
+              } else {
+                result.state376_ = tmpRaw;
+                bitField11_ |= 0x00800000;
+              }
+              break;
+            } // case 3008
+            case 3016: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 377, tmpRaw);
+              } else {
+                result.state377_ = tmpRaw;
+                bitField11_ |= 0x01000000;
+              }
+              break;
+            } // case 3016
+            case 3024: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 378, tmpRaw);
+              } else {
+                result.state378_ = tmpRaw;
+                bitField11_ |= 0x02000000;
+              }
+              break;
+            } // case 3024
+            case 3032: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 379, tmpRaw);
+              } else {
+                result.state379_ = tmpRaw;
+                bitField11_ |= 0x04000000;
+              }
+              break;
+            } // case 3032
+            case 3040: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 380, tmpRaw);
+              } else {
+                result.state380_ = tmpRaw;
+                bitField11_ |= 0x08000000;
+              }
+              break;
+            } // case 3040
+            case 3048: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 381, tmpRaw);
+              } else {
+                result.state381_ = tmpRaw;
+                bitField11_ |= 0x10000000;
+              }
+              break;
+            } // case 3048
+            case 3056: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 382, tmpRaw);
+              } else {
+                result.state382_ = tmpRaw;
+                bitField11_ |= 0x20000000;
+              }
+              break;
+            } // case 3056
+            case 3064: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 383, tmpRaw);
+              } else {
+                result.state383_ = tmpRaw;
+                bitField11_ |= 0x40000000;
+              }
+              break;
+            } // case 3064
+            case 3072: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 384, tmpRaw);
+              } else {
+                result.state384_ = tmpRaw;
+                bitField11_ |= 0x80000000;
+              }
+              break;
+            } // case 3072
+            case 3080: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 385, tmpRaw);
+              } else {
+                result.state385_ = tmpRaw;
+                bitField12_ |= 0x00000001;
+              }
+              break;
+            } // case 3080
+            case 3088: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 386, tmpRaw);
+              } else {
+                result.state386_ = tmpRaw;
+                bitField12_ |= 0x00000002;
+              }
+              break;
+            } // case 3088
+            case 3096: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 387, tmpRaw);
+              } else {
+                result.state387_ = tmpRaw;
+                bitField12_ |= 0x00000004;
+              }
+              break;
+            } // case 3096
+            case 3104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 388, tmpRaw);
+              } else {
+                result.state388_ = tmpRaw;
+                bitField12_ |= 0x00000008;
+              }
+              break;
+            } // case 3104
+            case 3112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 389, tmpRaw);
+              } else {
+                result.state389_ = tmpRaw;
+                bitField12_ |= 0x00000010;
+              }
+              break;
+            } // case 3112
+            case 3120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 390, tmpRaw);
+              } else {
+                result.state390_ = tmpRaw;
+                bitField12_ |= 0x00000020;
+              }
+              break;
+            } // case 3120
+            case 3128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 391, tmpRaw);
+              } else {
+                result.state391_ = tmpRaw;
+                bitField12_ |= 0x00000040;
+              }
+              break;
+            } // case 3128
+            case 3136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 392, tmpRaw);
+              } else {
+                result.state392_ = tmpRaw;
+                bitField12_ |= 0x00000080;
+              }
+              break;
+            } // case 3136
+            case 3144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 393, tmpRaw);
+              } else {
+                result.state393_ = tmpRaw;
+                bitField12_ |= 0x00000100;
+              }
+              break;
+            } // case 3144
+            case 3152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 394, tmpRaw);
+              } else {
+                result.state394_ = tmpRaw;
+                bitField12_ |= 0x00000200;
+              }
+              break;
+            } // case 3152
+            case 3160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 395, tmpRaw);
+              } else {
+                result.state395_ = tmpRaw;
+                bitField12_ |= 0x00000400;
+              }
+              break;
+            } // case 3160
+            case 3168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 396, tmpRaw);
+              } else {
+                result.state396_ = tmpRaw;
+                bitField12_ |= 0x00000800;
+              }
+              break;
+            } // case 3168
+            case 3176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 397, tmpRaw);
+              } else {
+                result.state397_ = tmpRaw;
+                bitField12_ |= 0x00001000;
+              }
+              break;
+            } // case 3176
+            case 3184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 398, tmpRaw);
+              } else {
+                result.state398_ = tmpRaw;
+                bitField12_ |= 0x00002000;
+              }
+              break;
+            } // case 3184
+            case 3192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 399, tmpRaw);
+              } else {
+                result.state399_ = tmpRaw;
+                bitField12_ |= 0x00004000;
+              }
+              break;
+            } // case 3192
+            case 3200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 400, tmpRaw);
+              } else {
+                result.state400_ = tmpRaw;
+                bitField12_ |= 0x00008000;
+              }
+              break;
+            } // case 3200
+            case 3208: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 401, tmpRaw);
+              } else {
+                result.state401_ = tmpRaw;
+                bitField12_ |= 0x00010000;
+              }
+              break;
+            } // case 3208
+            case 3216: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 402, tmpRaw);
+              } else {
+                result.state402_ = tmpRaw;
+                bitField12_ |= 0x00020000;
+              }
+              break;
+            } // case 3216
+            case 3224: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 403, tmpRaw);
+              } else {
+                result.state403_ = tmpRaw;
+                bitField12_ |= 0x00040000;
+              }
+              break;
+            } // case 3224
+            case 3232: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 404, tmpRaw);
+              } else {
+                result.state404_ = tmpRaw;
+                bitField12_ |= 0x00080000;
+              }
+              break;
+            } // case 3232
+            case 3240: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 405, tmpRaw);
+              } else {
+                result.state405_ = tmpRaw;
+                bitField12_ |= 0x00100000;
+              }
+              break;
+            } // case 3240
+            case 3248: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 406, tmpRaw);
+              } else {
+                result.state406_ = tmpRaw;
+                bitField12_ |= 0x00200000;
+              }
+              break;
+            } // case 3248
+            case 3256: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 407, tmpRaw);
+              } else {
+                result.state407_ = tmpRaw;
+                bitField12_ |= 0x00400000;
+              }
+              break;
+            } // case 3256
+            case 3264: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 408, tmpRaw);
+              } else {
+                result.state408_ = tmpRaw;
+                bitField12_ |= 0x00800000;
+              }
+              break;
+            } // case 3264
+            case 3272: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 409, tmpRaw);
+              } else {
+                result.state409_ = tmpRaw;
+                bitField12_ |= 0x01000000;
+              }
+              break;
+            } // case 3272
+            case 3280: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 410, tmpRaw);
+              } else {
+                result.state410_ = tmpRaw;
+                bitField12_ |= 0x02000000;
+              }
+              break;
+            } // case 3280
+            case 3288: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 411, tmpRaw);
+              } else {
+                result.state411_ = tmpRaw;
+                bitField12_ |= 0x04000000;
+              }
+              break;
+            } // case 3288
+            case 3296: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 412, tmpRaw);
+              } else {
+                result.state412_ = tmpRaw;
+                bitField12_ |= 0x08000000;
+              }
+              break;
+            } // case 3296
+            case 3304: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 413, tmpRaw);
+              } else {
+                result.state413_ = tmpRaw;
+                bitField12_ |= 0x10000000;
+              }
+              break;
+            } // case 3304
+            case 3312: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 414, tmpRaw);
+              } else {
+                result.state414_ = tmpRaw;
+                bitField12_ |= 0x20000000;
+              }
+              break;
+            } // case 3312
+            case 3320: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 415, tmpRaw);
+              } else {
+                result.state415_ = tmpRaw;
+                bitField12_ |= 0x40000000;
+              }
+              break;
+            } // case 3320
+            case 3328: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 416, tmpRaw);
+              } else {
+                result.state416_ = tmpRaw;
+                bitField12_ |= 0x80000000;
+              }
+              break;
+            } // case 3328
+            case 3336: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 417, tmpRaw);
+              } else {
+                result.state417_ = tmpRaw;
+                bitField13_ |= 0x00000001;
+              }
+              break;
+            } // case 3336
+            case 3344: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 418, tmpRaw);
+              } else {
+                result.state418_ = tmpRaw;
+                bitField13_ |= 0x00000002;
+              }
+              break;
+            } // case 3344
+            case 3352: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 419, tmpRaw);
+              } else {
+                result.state419_ = tmpRaw;
+                bitField13_ |= 0x00000004;
+              }
+              break;
+            } // case 3352
+            case 3360: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 420, tmpRaw);
+              } else {
+                result.state420_ = tmpRaw;
+                bitField13_ |= 0x00000008;
+              }
+              break;
+            } // case 3360
+            case 3368: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 421, tmpRaw);
+              } else {
+                result.state421_ = tmpRaw;
+                bitField13_ |= 0x00000010;
+              }
+              break;
+            } // case 3368
+            case 3376: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 422, tmpRaw);
+              } else {
+                result.state422_ = tmpRaw;
+                bitField13_ |= 0x00000020;
+              }
+              break;
+            } // case 3376
+            case 3384: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 423, tmpRaw);
+              } else {
+                result.state423_ = tmpRaw;
+                bitField13_ |= 0x00000040;
+              }
+              break;
+            } // case 3384
+            case 3392: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 424, tmpRaw);
+              } else {
+                result.state424_ = tmpRaw;
+                bitField13_ |= 0x00000080;
+              }
+              break;
+            } // case 3392
+            case 3400: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 425, tmpRaw);
+              } else {
+                result.state425_ = tmpRaw;
+                bitField13_ |= 0x00000100;
+              }
+              break;
+            } // case 3400
+            case 3408: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 426, tmpRaw);
+              } else {
+                result.state426_ = tmpRaw;
+                bitField13_ |= 0x00000200;
+              }
+              break;
+            } // case 3408
+            case 3416: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 427, tmpRaw);
+              } else {
+                result.state427_ = tmpRaw;
+                bitField13_ |= 0x00000400;
+              }
+              break;
+            } // case 3416
+            case 3424: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 428, tmpRaw);
+              } else {
+                result.state428_ = tmpRaw;
+                bitField13_ |= 0x00000800;
+              }
+              break;
+            } // case 3424
+            case 3432: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 429, tmpRaw);
+              } else {
+                result.state429_ = tmpRaw;
+                bitField13_ |= 0x00001000;
+              }
+              break;
+            } // case 3432
+            case 3440: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 430, tmpRaw);
+              } else {
+                result.state430_ = tmpRaw;
+                bitField13_ |= 0x00002000;
+              }
+              break;
+            } // case 3440
+            case 3448: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 431, tmpRaw);
+              } else {
+                result.state431_ = tmpRaw;
+                bitField13_ |= 0x00004000;
+              }
+              break;
+            } // case 3448
+            case 3456: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 432, tmpRaw);
+              } else {
+                result.state432_ = tmpRaw;
+                bitField13_ |= 0x00008000;
+              }
+              break;
+            } // case 3456
+            case 3464: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 433, tmpRaw);
+              } else {
+                result.state433_ = tmpRaw;
+                bitField13_ |= 0x00010000;
+              }
+              break;
+            } // case 3464
+            case 3472: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 434, tmpRaw);
+              } else {
+                result.state434_ = tmpRaw;
+                bitField13_ |= 0x00020000;
+              }
+              break;
+            } // case 3472
+            case 3480: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 435, tmpRaw);
+              } else {
+                result.state435_ = tmpRaw;
+                bitField13_ |= 0x00040000;
+              }
+              break;
+            } // case 3480
+            case 3488: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 436, tmpRaw);
+              } else {
+                result.state436_ = tmpRaw;
+                bitField13_ |= 0x00080000;
+              }
+              break;
+            } // case 3488
+            case 3496: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 437, tmpRaw);
+              } else {
+                result.state437_ = tmpRaw;
+                bitField13_ |= 0x00100000;
+              }
+              break;
+            } // case 3496
+            case 3504: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 438, tmpRaw);
+              } else {
+                result.state438_ = tmpRaw;
+                bitField13_ |= 0x00200000;
+              }
+              break;
+            } // case 3504
+            case 3512: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 439, tmpRaw);
+              } else {
+                result.state439_ = tmpRaw;
+                bitField13_ |= 0x00400000;
+              }
+              break;
+            } // case 3512
+            case 3520: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 440, tmpRaw);
+              } else {
+                result.state440_ = tmpRaw;
+                bitField13_ |= 0x00800000;
+              }
+              break;
+            } // case 3520
+            case 3528: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 441, tmpRaw);
+              } else {
+                result.state441_ = tmpRaw;
+                bitField13_ |= 0x01000000;
+              }
+              break;
+            } // case 3528
+            case 3536: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 442, tmpRaw);
+              } else {
+                result.state442_ = tmpRaw;
+                bitField13_ |= 0x02000000;
+              }
+              break;
+            } // case 3536
+            case 3544: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 443, tmpRaw);
+              } else {
+                result.state443_ = tmpRaw;
+                bitField13_ |= 0x04000000;
+              }
+              break;
+            } // case 3544
+            case 3552: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 444, tmpRaw);
+              } else {
+                result.state444_ = tmpRaw;
+                bitField13_ |= 0x08000000;
+              }
+              break;
+            } // case 3552
+            case 3560: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 445, tmpRaw);
+              } else {
+                result.state445_ = tmpRaw;
+                bitField13_ |= 0x10000000;
+              }
+              break;
+            } // case 3560
+            case 3568: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 446, tmpRaw);
+              } else {
+                result.state446_ = tmpRaw;
+                bitField13_ |= 0x20000000;
+              }
+              break;
+            } // case 3568
+            case 3576: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 447, tmpRaw);
+              } else {
+                result.state447_ = tmpRaw;
+                bitField13_ |= 0x40000000;
+              }
+              break;
+            } // case 3576
+            case 3584: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 448, tmpRaw);
+              } else {
+                result.state448_ = tmpRaw;
+                bitField13_ |= 0x80000000;
+              }
+              break;
+            } // case 3584
+            case 3592: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 449, tmpRaw);
+              } else {
+                result.state449_ = tmpRaw;
+                bitField14_ |= 0x00000001;
+              }
+              break;
+            } // case 3592
+            case 3600: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 450, tmpRaw);
+              } else {
+                result.state450_ = tmpRaw;
+                bitField14_ |= 0x00000002;
+              }
+              break;
+            } // case 3600
+            case 3608: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 451, tmpRaw);
+              } else {
+                result.state451_ = tmpRaw;
+                bitField14_ |= 0x00000004;
+              }
+              break;
+            } // case 3608
+            case 3616: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 452, tmpRaw);
+              } else {
+                result.state452_ = tmpRaw;
+                bitField14_ |= 0x00000008;
+              }
+              break;
+            } // case 3616
+            case 3624: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 453, tmpRaw);
+              } else {
+                result.state453_ = tmpRaw;
+                bitField14_ |= 0x00000010;
+              }
+              break;
+            } // case 3624
+            case 3632: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 454, tmpRaw);
+              } else {
+                result.state454_ = tmpRaw;
+                bitField14_ |= 0x00000020;
+              }
+              break;
+            } // case 3632
+            case 3640: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 455, tmpRaw);
+              } else {
+                result.state455_ = tmpRaw;
+                bitField14_ |= 0x00000040;
+              }
+              break;
+            } // case 3640
+            case 3648: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 456, tmpRaw);
+              } else {
+                result.state456_ = tmpRaw;
+                bitField14_ |= 0x00000080;
+              }
+              break;
+            } // case 3648
+            case 3656: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 457, tmpRaw);
+              } else {
+                result.state457_ = tmpRaw;
+                bitField14_ |= 0x00000100;
+              }
+              break;
+            } // case 3656
+            case 3664: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 458, tmpRaw);
+              } else {
+                result.state458_ = tmpRaw;
+                bitField14_ |= 0x00000200;
+              }
+              break;
+            } // case 3664
+            case 3672: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 459, tmpRaw);
+              } else {
+                result.state459_ = tmpRaw;
+                bitField14_ |= 0x00000400;
+              }
+              break;
+            } // case 3672
+            case 3680: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 460, tmpRaw);
+              } else {
+                result.state460_ = tmpRaw;
+                bitField14_ |= 0x00000800;
+              }
+              break;
+            } // case 3680
+            case 3688: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 461, tmpRaw);
+              } else {
+                result.state461_ = tmpRaw;
+                bitField14_ |= 0x00001000;
+              }
+              break;
+            } // case 3688
+            case 3696: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 462, tmpRaw);
+              } else {
+                result.state462_ = tmpRaw;
+                bitField14_ |= 0x00002000;
+              }
+              break;
+            } // case 3696
+            case 3704: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 463, tmpRaw);
+              } else {
+                result.state463_ = tmpRaw;
+                bitField14_ |= 0x00004000;
+              }
+              break;
+            } // case 3704
+            case 3712: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 464, tmpRaw);
+              } else {
+                result.state464_ = tmpRaw;
+                bitField14_ |= 0x00008000;
+              }
+              break;
+            } // case 3712
+            case 3720: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 465, tmpRaw);
+              } else {
+                result.state465_ = tmpRaw;
+                bitField14_ |= 0x00010000;
+              }
+              break;
+            } // case 3720
+            case 3728: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 466, tmpRaw);
+              } else {
+                result.state466_ = tmpRaw;
+                bitField14_ |= 0x00020000;
+              }
+              break;
+            } // case 3728
+            case 3736: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 467, tmpRaw);
+              } else {
+                result.state467_ = tmpRaw;
+                bitField14_ |= 0x00040000;
+              }
+              break;
+            } // case 3736
+            case 3744: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 468, tmpRaw);
+              } else {
+                result.state468_ = tmpRaw;
+                bitField14_ |= 0x00080000;
+              }
+              break;
+            } // case 3744
+            case 3752: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 469, tmpRaw);
+              } else {
+                result.state469_ = tmpRaw;
+                bitField14_ |= 0x00100000;
+              }
+              break;
+            } // case 3752
+            case 3760: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 470, tmpRaw);
+              } else {
+                result.state470_ = tmpRaw;
+                bitField14_ |= 0x00200000;
+              }
+              break;
+            } // case 3760
+            case 3768: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 471, tmpRaw);
+              } else {
+                result.state471_ = tmpRaw;
+                bitField14_ |= 0x00400000;
+              }
+              break;
+            } // case 3768
+            case 3776: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 472, tmpRaw);
+              } else {
+                result.state472_ = tmpRaw;
+                bitField14_ |= 0x00800000;
+              }
+              break;
+            } // case 3776
+            case 3784: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 473, tmpRaw);
+              } else {
+                result.state473_ = tmpRaw;
+                bitField14_ |= 0x01000000;
+              }
+              break;
+            } // case 3784
+            case 3792: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 474, tmpRaw);
+              } else {
+                result.state474_ = tmpRaw;
+                bitField14_ |= 0x02000000;
+              }
+              break;
+            } // case 3792
+            case 3800: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 475, tmpRaw);
+              } else {
+                result.state475_ = tmpRaw;
+                bitField14_ |= 0x04000000;
+              }
+              break;
+            } // case 3800
+            case 3808: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 476, tmpRaw);
+              } else {
+                result.state476_ = tmpRaw;
+                bitField14_ |= 0x08000000;
+              }
+              break;
+            } // case 3808
+            case 3816: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 477, tmpRaw);
+              } else {
+                result.state477_ = tmpRaw;
+                bitField14_ |= 0x10000000;
+              }
+              break;
+            } // case 3816
+            case 3824: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 478, tmpRaw);
+              } else {
+                result.state478_ = tmpRaw;
+                bitField14_ |= 0x20000000;
+              }
+              break;
+            } // case 3824
+            case 3832: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 479, tmpRaw);
+              } else {
+                result.state479_ = tmpRaw;
+                bitField14_ |= 0x40000000;
+              }
+              break;
+            } // case 3832
+            case 3840: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 480, tmpRaw);
+              } else {
+                result.state480_ = tmpRaw;
+                bitField14_ |= 0x80000000;
+              }
+              break;
+            } // case 3840
+            case 3848: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 481, tmpRaw);
+              } else {
+                result.state481_ = tmpRaw;
+                bitField15_ |= 0x00000001;
+              }
+              break;
+            } // case 3848
+            case 3856: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 482, tmpRaw);
+              } else {
+                result.state482_ = tmpRaw;
+                bitField15_ |= 0x00000002;
+              }
+              break;
+            } // case 3856
+            case 3864: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 483, tmpRaw);
+              } else {
+                result.state483_ = tmpRaw;
+                bitField15_ |= 0x00000004;
+              }
+              break;
+            } // case 3864
+            case 3872: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 484, tmpRaw);
+              } else {
+                result.state484_ = tmpRaw;
+                bitField15_ |= 0x00000008;
+              }
+              break;
+            } // case 3872
+            case 3880: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 485, tmpRaw);
+              } else {
+                result.state485_ = tmpRaw;
+                bitField15_ |= 0x00000010;
+              }
+              break;
+            } // case 3880
+            case 3888: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 486, tmpRaw);
+              } else {
+                result.state486_ = tmpRaw;
+                bitField15_ |= 0x00000020;
+              }
+              break;
+            } // case 3888
+            case 3896: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 487, tmpRaw);
+              } else {
+                result.state487_ = tmpRaw;
+                bitField15_ |= 0x00000040;
+              }
+              break;
+            } // case 3896
+            case 3904: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 488, tmpRaw);
+              } else {
+                result.state488_ = tmpRaw;
+                bitField15_ |= 0x00000080;
+              }
+              break;
+            } // case 3904
+            case 3912: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 489, tmpRaw);
+              } else {
+                result.state489_ = tmpRaw;
+                bitField15_ |= 0x00000100;
+              }
+              break;
+            } // case 3912
+            case 3920: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 490, tmpRaw);
+              } else {
+                result.state490_ = tmpRaw;
+                bitField15_ |= 0x00000200;
+              }
+              break;
+            } // case 3920
+            case 3928: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 491, tmpRaw);
+              } else {
+                result.state491_ = tmpRaw;
+                bitField15_ |= 0x00000400;
+              }
+              break;
+            } // case 3928
+            case 3936: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 492, tmpRaw);
+              } else {
+                result.state492_ = tmpRaw;
+                bitField15_ |= 0x00000800;
+              }
+              break;
+            } // case 3936
+            case 3944: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 493, tmpRaw);
+              } else {
+                result.state493_ = tmpRaw;
+                bitField15_ |= 0x00001000;
+              }
+              break;
+            } // case 3944
+            case 3952: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 494, tmpRaw);
+              } else {
+                result.state494_ = tmpRaw;
+                bitField15_ |= 0x00002000;
+              }
+              break;
+            } // case 3952
+            case 3960: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 495, tmpRaw);
+              } else {
+                result.state495_ = tmpRaw;
+                bitField15_ |= 0x00004000;
+              }
+              break;
+            } // case 3960
+            case 3968: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 496, tmpRaw);
+              } else {
+                result.state496_ = tmpRaw;
+                bitField15_ |= 0x00008000;
+              }
+              break;
+            } // case 3968
+            case 3976: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 497, tmpRaw);
+              } else {
+                result.state497_ = tmpRaw;
+                bitField15_ |= 0x00010000;
+              }
+              break;
+            } // case 3976
+            case 3984: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 498, tmpRaw);
+              } else {
+                result.state498_ = tmpRaw;
+                bitField15_ |= 0x00020000;
+              }
+              break;
+            } // case 3984
+            case 3992: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 499, tmpRaw);
+              } else {
+                result.state499_ = tmpRaw;
+                bitField15_ |= 0x00040000;
+              }
+              break;
+            } // case 3992
+            case 4000: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 500, tmpRaw);
+              } else {
+                result.state500_ = tmpRaw;
+                bitField15_ |= 0x00080000;
+              }
+              break;
+            } // case 4000
+            case 4008: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 501, tmpRaw);
+              } else {
+                result.state501_ = tmpRaw;
+                bitField15_ |= 0x00100000;
+              }
+              break;
+            } // case 4008
+            case 4016: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 502, tmpRaw);
+              } else {
+                result.state502_ = tmpRaw;
+                bitField15_ |= 0x00200000;
+              }
+              break;
+            } // case 4016
+            case 4024: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 503, tmpRaw);
+              } else {
+                result.state503_ = tmpRaw;
+                bitField15_ |= 0x00400000;
+              }
+              break;
+            } // case 4024
+            case 4032: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 504, tmpRaw);
+              } else {
+                result.state504_ = tmpRaw;
+                bitField15_ |= 0x00800000;
+              }
+              break;
+            } // case 4032
+            case 4040: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 505, tmpRaw);
+              } else {
+                result.state505_ = tmpRaw;
+                bitField15_ |= 0x01000000;
+              }
+              break;
+            } // case 4040
+            case 4048: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 506, tmpRaw);
+              } else {
+                result.state506_ = tmpRaw;
+                bitField15_ |= 0x02000000;
+              }
+              break;
+            } // case 4048
+            case 4056: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 507, tmpRaw);
+              } else {
+                result.state507_ = tmpRaw;
+                bitField15_ |= 0x04000000;
+              }
+              break;
+            } // case 4056
+            case 4064: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 508, tmpRaw);
+              } else {
+                result.state508_ = tmpRaw;
+                bitField15_ |= 0x08000000;
+              }
+              break;
+            } // case 4064
+            case 4072: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 509, tmpRaw);
+              } else {
+                result.state509_ = tmpRaw;
+                bitField15_ |= 0x10000000;
+              }
+              break;
+            } // case 4072
+            case 4080: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 510, tmpRaw);
+              } else {
+                result.state510_ = tmpRaw;
+                bitField15_ |= 0x20000000;
+              }
+              break;
+            } // case 4080
+            case 4088: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 511, tmpRaw);
+              } else {
+                result.state511_ = tmpRaw;
+                bitField15_ |= 0x40000000;
+              }
+              break;
+            } // case 4088
+            case 4096: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 512, tmpRaw);
+              } else {
+                result.state512_ = tmpRaw;
+                bitField15_ |= 0x80000000;
+              }
+              break;
+            } // case 4096
+            case 4104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 513, tmpRaw);
+              } else {
+                result.state513_ = tmpRaw;
+                bitField16_ |= 0x00000001;
+              }
+              break;
+            } // case 4104
+            case 4112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 514, tmpRaw);
+              } else {
+                result.state514_ = tmpRaw;
+                bitField16_ |= 0x00000002;
+              }
+              break;
+            } // case 4112
+            case 4120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 515, tmpRaw);
+              } else {
+                result.state515_ = tmpRaw;
+                bitField16_ |= 0x00000004;
+              }
+              break;
+            } // case 4120
+            case 4128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 516, tmpRaw);
+              } else {
+                result.state516_ = tmpRaw;
+                bitField16_ |= 0x00000008;
+              }
+              break;
+            } // case 4128
+            case 4136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 517, tmpRaw);
+              } else {
+                result.state517_ = tmpRaw;
+                bitField16_ |= 0x00000010;
+              }
+              break;
+            } // case 4136
+            case 4144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 518, tmpRaw);
+              } else {
+                result.state518_ = tmpRaw;
+                bitField16_ |= 0x00000020;
+              }
+              break;
+            } // case 4144
+            case 4152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 519, tmpRaw);
+              } else {
+                result.state519_ = tmpRaw;
+                bitField16_ |= 0x00000040;
+              }
+              break;
+            } // case 4152
+            case 4160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 520, tmpRaw);
+              } else {
+                result.state520_ = tmpRaw;
+                bitField16_ |= 0x00000080;
+              }
+              break;
+            } // case 4160
+            case 4168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 521, tmpRaw);
+              } else {
+                result.state521_ = tmpRaw;
+                bitField16_ |= 0x00000100;
+              }
+              break;
+            } // case 4168
+            case 4176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 522, tmpRaw);
+              } else {
+                result.state522_ = tmpRaw;
+                bitField16_ |= 0x00000200;
+              }
+              break;
+            } // case 4176
+            case 4184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 523, tmpRaw);
+              } else {
+                result.state523_ = tmpRaw;
+                bitField16_ |= 0x00000400;
+              }
+              break;
+            } // case 4184
+            case 4192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 524, tmpRaw);
+              } else {
+                result.state524_ = tmpRaw;
+                bitField16_ |= 0x00000800;
+              }
+              break;
+            } // case 4192
+            case 4200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 525, tmpRaw);
+              } else {
+                result.state525_ = tmpRaw;
+                bitField16_ |= 0x00001000;
+              }
+              break;
+            } // case 4200
+            case 4208: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 526, tmpRaw);
+              } else {
+                result.state526_ = tmpRaw;
+                bitField16_ |= 0x00002000;
+              }
+              break;
+            } // case 4208
+            case 4216: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 527, tmpRaw);
+              } else {
+                result.state527_ = tmpRaw;
+                bitField16_ |= 0x00004000;
+              }
+              break;
+            } // case 4216
+            case 4224: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 528, tmpRaw);
+              } else {
+                result.state528_ = tmpRaw;
+                bitField16_ |= 0x00008000;
+              }
+              break;
+            } // case 4224
+            case 4232: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 529, tmpRaw);
+              } else {
+                result.state529_ = tmpRaw;
+                bitField16_ |= 0x00010000;
+              }
+              break;
+            } // case 4232
+            case 4240: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 530, tmpRaw);
+              } else {
+                result.state530_ = tmpRaw;
+                bitField16_ |= 0x00020000;
+              }
+              break;
+            } // case 4240
+            case 4248: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 531, tmpRaw);
+              } else {
+                result.state531_ = tmpRaw;
+                bitField16_ |= 0x00040000;
+              }
+              break;
+            } // case 4248
+            case 4256: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 532, tmpRaw);
+              } else {
+                result.state532_ = tmpRaw;
+                bitField16_ |= 0x00080000;
+              }
+              break;
+            } // case 4256
+            case 4264: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 533, tmpRaw);
+              } else {
+                result.state533_ = tmpRaw;
+                bitField16_ |= 0x00100000;
+              }
+              break;
+            } // case 4264
+            case 4272: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 534, tmpRaw);
+              } else {
+                result.state534_ = tmpRaw;
+                bitField16_ |= 0x00200000;
+              }
+              break;
+            } // case 4272
+            case 4280: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 535, tmpRaw);
+              } else {
+                result.state535_ = tmpRaw;
+                bitField16_ |= 0x00400000;
+              }
+              break;
+            } // case 4280
+            case 4288: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 536, tmpRaw);
+              } else {
+                result.state536_ = tmpRaw;
+                bitField16_ |= 0x00800000;
+              }
+              break;
+            } // case 4288
+            case 4296: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 537, tmpRaw);
+              } else {
+                result.state537_ = tmpRaw;
+                bitField16_ |= 0x01000000;
+              }
+              break;
+            } // case 4296
+            case 4304: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 538, tmpRaw);
+              } else {
+                result.state538_ = tmpRaw;
+                bitField16_ |= 0x02000000;
+              }
+              break;
+            } // case 4304
+            case 4312: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 539, tmpRaw);
+              } else {
+                result.state539_ = tmpRaw;
+                bitField16_ |= 0x04000000;
+              }
+              break;
+            } // case 4312
+            case 4320: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 540, tmpRaw);
+              } else {
+                result.state540_ = tmpRaw;
+                bitField16_ |= 0x08000000;
+              }
+              break;
+            } // case 4320
+            case 4328: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 541, tmpRaw);
+              } else {
+                result.state541_ = tmpRaw;
+                bitField16_ |= 0x10000000;
+              }
+              break;
+            } // case 4328
+            case 4336: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 542, tmpRaw);
+              } else {
+                result.state542_ = tmpRaw;
+                bitField16_ |= 0x20000000;
+              }
+              break;
+            } // case 4336
+            case 4344: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 543, tmpRaw);
+              } else {
+                result.state543_ = tmpRaw;
+                bitField16_ |= 0x40000000;
+              }
+              break;
+            } // case 4344
+            case 4352: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 544, tmpRaw);
+              } else {
+                result.state544_ = tmpRaw;
+                bitField16_ |= 0x80000000;
+              }
+              break;
+            } // case 4352
+            case 4360: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 545, tmpRaw);
+              } else {
+                result.state545_ = tmpRaw;
+                bitField17_ |= 0x00000001;
+              }
+              break;
+            } // case 4360
+            case 4368: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 546, tmpRaw);
+              } else {
+                result.state546_ = tmpRaw;
+                bitField17_ |= 0x00000002;
+              }
+              break;
+            } // case 4368
+            case 4376: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 547, tmpRaw);
+              } else {
+                result.state547_ = tmpRaw;
+                bitField17_ |= 0x00000004;
+              }
+              break;
+            } // case 4376
+            case 4384: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 548, tmpRaw);
+              } else {
+                result.state548_ = tmpRaw;
+                bitField17_ |= 0x00000008;
+              }
+              break;
+            } // case 4384
+            case 4392: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 549, tmpRaw);
+              } else {
+                result.state549_ = tmpRaw;
+                bitField17_ |= 0x00000010;
+              }
+              break;
+            } // case 4392
+            case 4400: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 550, tmpRaw);
+              } else {
+                result.state550_ = tmpRaw;
+                bitField17_ |= 0x00000020;
+              }
+              break;
+            } // case 4400
+            case 4408: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 551, tmpRaw);
+              } else {
+                result.state551_ = tmpRaw;
+                bitField17_ |= 0x00000040;
+              }
+              break;
+            } // case 4408
+            case 4416: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 552, tmpRaw);
+              } else {
+                result.state552_ = tmpRaw;
+                bitField17_ |= 0x00000080;
+              }
+              break;
+            } // case 4416
+            case 4424: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 553, tmpRaw);
+              } else {
+                result.state553_ = tmpRaw;
+                bitField17_ |= 0x00000100;
+              }
+              break;
+            } // case 4424
+            case 4432: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 554, tmpRaw);
+              } else {
+                result.state554_ = tmpRaw;
+                bitField17_ |= 0x00000200;
+              }
+              break;
+            } // case 4432
+            case 4440: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 555, tmpRaw);
+              } else {
+                result.state555_ = tmpRaw;
+                bitField17_ |= 0x00000400;
+              }
+              break;
+            } // case 4440
+            case 4448: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 556, tmpRaw);
+              } else {
+                result.state556_ = tmpRaw;
+                bitField17_ |= 0x00000800;
+              }
+              break;
+            } // case 4448
+            case 4456: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 557, tmpRaw);
+              } else {
+                result.state557_ = tmpRaw;
+                bitField17_ |= 0x00001000;
+              }
+              break;
+            } // case 4456
+            case 4464: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 558, tmpRaw);
+              } else {
+                result.state558_ = tmpRaw;
+                bitField17_ |= 0x00002000;
+              }
+              break;
+            } // case 4464
+            case 4472: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 559, tmpRaw);
+              } else {
+                result.state559_ = tmpRaw;
+                bitField17_ |= 0x00004000;
+              }
+              break;
+            } // case 4472
+            case 4480: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 560, tmpRaw);
+              } else {
+                result.state560_ = tmpRaw;
+                bitField17_ |= 0x00008000;
+              }
+              break;
+            } // case 4480
+            case 4488: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 561, tmpRaw);
+              } else {
+                result.state561_ = tmpRaw;
+                bitField17_ |= 0x00010000;
+              }
+              break;
+            } // case 4488
+            case 4496: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 562, tmpRaw);
+              } else {
+                result.state562_ = tmpRaw;
+                bitField17_ |= 0x00020000;
+              }
+              break;
+            } // case 4496
+            case 4504: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 563, tmpRaw);
+              } else {
+                result.state563_ = tmpRaw;
+                bitField17_ |= 0x00040000;
+              }
+              break;
+            } // case 4504
+            case 4512: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 564, tmpRaw);
+              } else {
+                result.state564_ = tmpRaw;
+                bitField17_ |= 0x00080000;
+              }
+              break;
+            } // case 4512
+            case 4520: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 565, tmpRaw);
+              } else {
+                result.state565_ = tmpRaw;
+                bitField17_ |= 0x00100000;
+              }
+              break;
+            } // case 4520
+            case 4528: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 566, tmpRaw);
+              } else {
+                result.state566_ = tmpRaw;
+                bitField17_ |= 0x00200000;
+              }
+              break;
+            } // case 4528
+            case 4536: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 567, tmpRaw);
+              } else {
+                result.state567_ = tmpRaw;
+                bitField17_ |= 0x00400000;
+              }
+              break;
+            } // case 4536
+            case 4544: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 568, tmpRaw);
+              } else {
+                result.state568_ = tmpRaw;
+                bitField17_ |= 0x00800000;
+              }
+              break;
+            } // case 4544
+            case 4552: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 569, tmpRaw);
+              } else {
+                result.state569_ = tmpRaw;
+                bitField17_ |= 0x01000000;
+              }
+              break;
+            } // case 4552
+            case 4560: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 570, tmpRaw);
+              } else {
+                result.state570_ = tmpRaw;
+                bitField17_ |= 0x02000000;
+              }
+              break;
+            } // case 4560
+            case 4568: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 571, tmpRaw);
+              } else {
+                result.state571_ = tmpRaw;
+                bitField17_ |= 0x04000000;
+              }
+              break;
+            } // case 4568
+            case 4576: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 572, tmpRaw);
+              } else {
+                result.state572_ = tmpRaw;
+                bitField17_ |= 0x08000000;
+              }
+              break;
+            } // case 4576
+            case 4584: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 573, tmpRaw);
+              } else {
+                result.state573_ = tmpRaw;
+                bitField17_ |= 0x10000000;
+              }
+              break;
+            } // case 4584
+            case 4592: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 574, tmpRaw);
+              } else {
+                result.state574_ = tmpRaw;
+                bitField17_ |= 0x20000000;
+              }
+              break;
+            } // case 4592
+            case 4600: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 575, tmpRaw);
+              } else {
+                result.state575_ = tmpRaw;
+                bitField17_ |= 0x40000000;
+              }
+              break;
+            } // case 4600
+            case 4608: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 576, tmpRaw);
+              } else {
+                result.state576_ = tmpRaw;
+                bitField17_ |= 0x80000000;
+              }
+              break;
+            } // case 4608
+            case 4616: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 577, tmpRaw);
+              } else {
+                result.state577_ = tmpRaw;
+                bitField18_ |= 0x00000001;
+              }
+              break;
+            } // case 4616
+            case 4624: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 578, tmpRaw);
+              } else {
+                result.state578_ = tmpRaw;
+                bitField18_ |= 0x00000002;
+              }
+              break;
+            } // case 4624
+            case 4632: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 579, tmpRaw);
+              } else {
+                result.state579_ = tmpRaw;
+                bitField18_ |= 0x00000004;
+              }
+              break;
+            } // case 4632
+            case 4640: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 580, tmpRaw);
+              } else {
+                result.state580_ = tmpRaw;
+                bitField18_ |= 0x00000008;
+              }
+              break;
+            } // case 4640
+            case 4648: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 581, tmpRaw);
+              } else {
+                result.state581_ = tmpRaw;
+                bitField18_ |= 0x00000010;
+              }
+              break;
+            } // case 4648
+            case 4656: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 582, tmpRaw);
+              } else {
+                result.state582_ = tmpRaw;
+                bitField18_ |= 0x00000020;
+              }
+              break;
+            } // case 4656
+            case 4664: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 583, tmpRaw);
+              } else {
+                result.state583_ = tmpRaw;
+                bitField18_ |= 0x00000040;
+              }
+              break;
+            } // case 4664
+            case 4672: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 584, tmpRaw);
+              } else {
+                result.state584_ = tmpRaw;
+                bitField18_ |= 0x00000080;
+              }
+              break;
+            } // case 4672
+            case 4680: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 585, tmpRaw);
+              } else {
+                result.state585_ = tmpRaw;
+                bitField18_ |= 0x00000100;
+              }
+              break;
+            } // case 4680
+            case 4688: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 586, tmpRaw);
+              } else {
+                result.state586_ = tmpRaw;
+                bitField18_ |= 0x00000200;
+              }
+              break;
+            } // case 4688
+            case 4696: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 587, tmpRaw);
+              } else {
+                result.state587_ = tmpRaw;
+                bitField18_ |= 0x00000400;
+              }
+              break;
+            } // case 4696
+            case 4704: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 588, tmpRaw);
+              } else {
+                result.state588_ = tmpRaw;
+                bitField18_ |= 0x00000800;
+              }
+              break;
+            } // case 4704
+            case 4712: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 589, tmpRaw);
+              } else {
+                result.state589_ = tmpRaw;
+                bitField18_ |= 0x00001000;
+              }
+              break;
+            } // case 4712
+            case 4720: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 590, tmpRaw);
+              } else {
+                result.state590_ = tmpRaw;
+                bitField18_ |= 0x00002000;
+              }
+              break;
+            } // case 4720
+            case 4728: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 591, tmpRaw);
+              } else {
+                result.state591_ = tmpRaw;
+                bitField18_ |= 0x00004000;
+              }
+              break;
+            } // case 4728
+            case 4736: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 592, tmpRaw);
+              } else {
+                result.state592_ = tmpRaw;
+                bitField18_ |= 0x00008000;
+              }
+              break;
+            } // case 4736
+            case 4744: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 593, tmpRaw);
+              } else {
+                result.state593_ = tmpRaw;
+                bitField18_ |= 0x00010000;
+              }
+              break;
+            } // case 4744
+            case 4752: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 594, tmpRaw);
+              } else {
+                result.state594_ = tmpRaw;
+                bitField18_ |= 0x00020000;
+              }
+              break;
+            } // case 4752
+            case 4760: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 595, tmpRaw);
+              } else {
+                result.state595_ = tmpRaw;
+                bitField18_ |= 0x00040000;
+              }
+              break;
+            } // case 4760
+            case 4768: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 596, tmpRaw);
+              } else {
+                result.state596_ = tmpRaw;
+                bitField18_ |= 0x00080000;
+              }
+              break;
+            } // case 4768
+            case 4776: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 597, tmpRaw);
+              } else {
+                result.state597_ = tmpRaw;
+                bitField18_ |= 0x00100000;
+              }
+              break;
+            } // case 4776
+            case 4784: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 598, tmpRaw);
+              } else {
+                result.state598_ = tmpRaw;
+                bitField18_ |= 0x00200000;
+              }
+              break;
+            } // case 4784
+            case 4792: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 599, tmpRaw);
+              } else {
+                result.state599_ = tmpRaw;
+                bitField18_ |= 0x00400000;
+              }
+              break;
+            } // case 4792
+            case 4800: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 600, tmpRaw);
+              } else {
+                result.state600_ = tmpRaw;
+                bitField18_ |= 0x00800000;
+              }
+              break;
+            } // case 4800
+            case 4808: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 601, tmpRaw);
+              } else {
+                result.state601_ = tmpRaw;
+                bitField18_ |= 0x01000000;
+              }
+              break;
+            } // case 4808
+            case 4816: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 602, tmpRaw);
+              } else {
+                result.state602_ = tmpRaw;
+                bitField18_ |= 0x02000000;
+              }
+              break;
+            } // case 4816
+            case 4824: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 603, tmpRaw);
+              } else {
+                result.state603_ = tmpRaw;
+                bitField18_ |= 0x04000000;
+              }
+              break;
+            } // case 4824
+            case 4832: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 604, tmpRaw);
+              } else {
+                result.state604_ = tmpRaw;
+                bitField18_ |= 0x08000000;
+              }
+              break;
+            } // case 4832
+            case 4840: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 605, tmpRaw);
+              } else {
+                result.state605_ = tmpRaw;
+                bitField18_ |= 0x10000000;
+              }
+              break;
+            } // case 4840
+            case 4848: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 606, tmpRaw);
+              } else {
+                result.state606_ = tmpRaw;
+                bitField18_ |= 0x20000000;
+              }
+              break;
+            } // case 4848
+            case 4856: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 607, tmpRaw);
+              } else {
+                result.state607_ = tmpRaw;
+                bitField18_ |= 0x40000000;
+              }
+              break;
+            } // case 4856
+            case 4864: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 608, tmpRaw);
+              } else {
+                result.state608_ = tmpRaw;
+                bitField18_ |= 0x80000000;
+              }
+              break;
+            } // case 4864
+            case 4872: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 609, tmpRaw);
+              } else {
+                result.state609_ = tmpRaw;
+                bitField19_ |= 0x00000001;
+              }
+              break;
+            } // case 4872
+            case 4880: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 610, tmpRaw);
+              } else {
+                result.state610_ = tmpRaw;
+                bitField19_ |= 0x00000002;
+              }
+              break;
+            } // case 4880
+            case 4888: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 611, tmpRaw);
+              } else {
+                result.state611_ = tmpRaw;
+                bitField19_ |= 0x00000004;
+              }
+              break;
+            } // case 4888
+            case 4896: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 612, tmpRaw);
+              } else {
+                result.state612_ = tmpRaw;
+                bitField19_ |= 0x00000008;
+              }
+              break;
+            } // case 4896
+            case 4904: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 613, tmpRaw);
+              } else {
+                result.state613_ = tmpRaw;
+                bitField19_ |= 0x00000010;
+              }
+              break;
+            } // case 4904
+            case 4912: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 614, tmpRaw);
+              } else {
+                result.state614_ = tmpRaw;
+                bitField19_ |= 0x00000020;
+              }
+              break;
+            } // case 4912
+            case 4920: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 615, tmpRaw);
+              } else {
+                result.state615_ = tmpRaw;
+                bitField19_ |= 0x00000040;
+              }
+              break;
+            } // case 4920
+            case 4928: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 616, tmpRaw);
+              } else {
+                result.state616_ = tmpRaw;
+                bitField19_ |= 0x00000080;
+              }
+              break;
+            } // case 4928
+            case 4936: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 617, tmpRaw);
+              } else {
+                result.state617_ = tmpRaw;
+                bitField19_ |= 0x00000100;
+              }
+              break;
+            } // case 4936
+            case 4944: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 618, tmpRaw);
+              } else {
+                result.state618_ = tmpRaw;
+                bitField19_ |= 0x00000200;
+              }
+              break;
+            } // case 4944
+            case 4952: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 619, tmpRaw);
+              } else {
+                result.state619_ = tmpRaw;
+                bitField19_ |= 0x00000400;
+              }
+              break;
+            } // case 4952
+            case 4960: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 620, tmpRaw);
+              } else {
+                result.state620_ = tmpRaw;
+                bitField19_ |= 0x00000800;
+              }
+              break;
+            } // case 4960
+            case 4968: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 621, tmpRaw);
+              } else {
+                result.state621_ = tmpRaw;
+                bitField19_ |= 0x00001000;
+              }
+              break;
+            } // case 4968
+            case 4976: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 622, tmpRaw);
+              } else {
+                result.state622_ = tmpRaw;
+                bitField19_ |= 0x00002000;
+              }
+              break;
+            } // case 4976
+            case 4984: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 623, tmpRaw);
+              } else {
+                result.state623_ = tmpRaw;
+                bitField19_ |= 0x00004000;
+              }
+              break;
+            } // case 4984
+            case 4992: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 624, tmpRaw);
+              } else {
+                result.state624_ = tmpRaw;
+                bitField19_ |= 0x00008000;
+              }
+              break;
+            } // case 4992
+            case 5000: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 625, tmpRaw);
+              } else {
+                result.state625_ = tmpRaw;
+                bitField19_ |= 0x00010000;
+              }
+              break;
+            } // case 5000
+            case 5008: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 626, tmpRaw);
+              } else {
+                result.state626_ = tmpRaw;
+                bitField19_ |= 0x00020000;
+              }
+              break;
+            } // case 5008
+            case 5016: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 627, tmpRaw);
+              } else {
+                result.state627_ = tmpRaw;
+                bitField19_ |= 0x00040000;
+              }
+              break;
+            } // case 5016
+            case 5024: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 628, tmpRaw);
+              } else {
+                result.state628_ = tmpRaw;
+                bitField19_ |= 0x00080000;
+              }
+              break;
+            } // case 5024
+            case 5032: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 629, tmpRaw);
+              } else {
+                result.state629_ = tmpRaw;
+                bitField19_ |= 0x00100000;
+              }
+              break;
+            } // case 5032
+            case 5040: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 630, tmpRaw);
+              } else {
+                result.state630_ = tmpRaw;
+                bitField19_ |= 0x00200000;
+              }
+              break;
+            } // case 5040
+            case 5048: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 631, tmpRaw);
+              } else {
+                result.state631_ = tmpRaw;
+                bitField19_ |= 0x00400000;
+              }
+              break;
+            } // case 5048
+            case 5056: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 632, tmpRaw);
+              } else {
+                result.state632_ = tmpRaw;
+                bitField19_ |= 0x00800000;
+              }
+              break;
+            } // case 5056
+            case 5064: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 633, tmpRaw);
+              } else {
+                result.state633_ = tmpRaw;
+                bitField19_ |= 0x01000000;
+              }
+              break;
+            } // case 5064
+            case 5072: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 634, tmpRaw);
+              } else {
+                result.state634_ = tmpRaw;
+                bitField19_ |= 0x02000000;
+              }
+              break;
+            } // case 5072
+            case 5080: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 635, tmpRaw);
+              } else {
+                result.state635_ = tmpRaw;
+                bitField19_ |= 0x04000000;
+              }
+              break;
+            } // case 5080
+            case 5088: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 636, tmpRaw);
+              } else {
+                result.state636_ = tmpRaw;
+                bitField19_ |= 0x08000000;
+              }
+              break;
+            } // case 5088
+            case 5096: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 637, tmpRaw);
+              } else {
+                result.state637_ = tmpRaw;
+                bitField19_ |= 0x10000000;
+              }
+              break;
+            } // case 5096
+            case 5104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 638, tmpRaw);
+              } else {
+                result.state638_ = tmpRaw;
+                bitField19_ |= 0x20000000;
+              }
+              break;
+            } // case 5104
+            case 5112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 639, tmpRaw);
+              } else {
+                result.state639_ = tmpRaw;
+                bitField19_ |= 0x40000000;
+              }
+              break;
+            } // case 5112
+            case 5120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 640, tmpRaw);
+              } else {
+                result.state640_ = tmpRaw;
+                bitField19_ |= 0x80000000;
+              }
+              break;
+            } // case 5120
+            case 5128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 641, tmpRaw);
+              } else {
+                result.state641_ = tmpRaw;
+                bitField20_ |= 0x00000001;
+              }
+              break;
+            } // case 5128
+            case 5136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 642, tmpRaw);
+              } else {
+                result.state642_ = tmpRaw;
+                bitField20_ |= 0x00000002;
+              }
+              break;
+            } // case 5136
+            case 5144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 643, tmpRaw);
+              } else {
+                result.state643_ = tmpRaw;
+                bitField20_ |= 0x00000004;
+              }
+              break;
+            } // case 5144
+            case 5152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 644, tmpRaw);
+              } else {
+                result.state644_ = tmpRaw;
+                bitField20_ |= 0x00000008;
+              }
+              break;
+            } // case 5152
+            case 5160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 645, tmpRaw);
+              } else {
+                result.state645_ = tmpRaw;
+                bitField20_ |= 0x00000010;
+              }
+              break;
+            } // case 5160
+            case 5168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 646, tmpRaw);
+              } else {
+                result.state646_ = tmpRaw;
+                bitField20_ |= 0x00000020;
+              }
+              break;
+            } // case 5168
+            case 5176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 647, tmpRaw);
+              } else {
+                result.state647_ = tmpRaw;
+                bitField20_ |= 0x00000040;
+              }
+              break;
+            } // case 5176
+            case 5184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 648, tmpRaw);
+              } else {
+                result.state648_ = tmpRaw;
+                bitField20_ |= 0x00000080;
+              }
+              break;
+            } // case 5184
+            case 5192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 649, tmpRaw);
+              } else {
+                result.state649_ = tmpRaw;
+                bitField20_ |= 0x00000100;
+              }
+              break;
+            } // case 5192
+            case 5200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 650, tmpRaw);
+              } else {
+                result.state650_ = tmpRaw;
+                bitField20_ |= 0x00000200;
+              }
+              break;
+            } // case 5200
+            case 5208: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 651, tmpRaw);
+              } else {
+                result.state651_ = tmpRaw;
+                bitField20_ |= 0x00000400;
+              }
+              break;
+            } // case 5208
+            case 5216: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 652, tmpRaw);
+              } else {
+                result.state652_ = tmpRaw;
+                bitField20_ |= 0x00000800;
+              }
+              break;
+            } // case 5216
+            case 5224: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 653, tmpRaw);
+              } else {
+                result.state653_ = tmpRaw;
+                bitField20_ |= 0x00001000;
+              }
+              break;
+            } // case 5224
+            case 5232: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 654, tmpRaw);
+              } else {
+                result.state654_ = tmpRaw;
+                bitField20_ |= 0x00002000;
+              }
+              break;
+            } // case 5232
+            case 5240: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 655, tmpRaw);
+              } else {
+                result.state655_ = tmpRaw;
+                bitField20_ |= 0x00004000;
+              }
+              break;
+            } // case 5240
+            case 5248: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 656, tmpRaw);
+              } else {
+                result.state656_ = tmpRaw;
+                bitField20_ |= 0x00008000;
+              }
+              break;
+            } // case 5248
+            case 5256: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 657, tmpRaw);
+              } else {
+                result.state657_ = tmpRaw;
+                bitField20_ |= 0x00010000;
+              }
+              break;
+            } // case 5256
+            case 5264: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 658, tmpRaw);
+              } else {
+                result.state658_ = tmpRaw;
+                bitField20_ |= 0x00020000;
+              }
+              break;
+            } // case 5264
+            case 5272: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 659, tmpRaw);
+              } else {
+                result.state659_ = tmpRaw;
+                bitField20_ |= 0x00040000;
+              }
+              break;
+            } // case 5272
+            case 5280: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 660, tmpRaw);
+              } else {
+                result.state660_ = tmpRaw;
+                bitField20_ |= 0x00080000;
+              }
+              break;
+            } // case 5280
+            case 5288: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 661, tmpRaw);
+              } else {
+                result.state661_ = tmpRaw;
+                bitField20_ |= 0x00100000;
+              }
+              break;
+            } // case 5288
+            case 5296: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 662, tmpRaw);
+              } else {
+                result.state662_ = tmpRaw;
+                bitField20_ |= 0x00200000;
+              }
+              break;
+            } // case 5296
+            case 5304: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 663, tmpRaw);
+              } else {
+                result.state663_ = tmpRaw;
+                bitField20_ |= 0x00400000;
+              }
+              break;
+            } // case 5304
+            case 5312: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 664, tmpRaw);
+              } else {
+                result.state664_ = tmpRaw;
+                bitField20_ |= 0x00800000;
+              }
+              break;
+            } // case 5312
+            case 5320: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 665, tmpRaw);
+              } else {
+                result.state665_ = tmpRaw;
+                bitField20_ |= 0x01000000;
+              }
+              break;
+            } // case 5320
+            case 5328: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 666, tmpRaw);
+              } else {
+                result.state666_ = tmpRaw;
+                bitField20_ |= 0x02000000;
+              }
+              break;
+            } // case 5328
+            case 5336: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 667, tmpRaw);
+              } else {
+                result.state667_ = tmpRaw;
+                bitField20_ |= 0x04000000;
+              }
+              break;
+            } // case 5336
+            case 5344: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 668, tmpRaw);
+              } else {
+                result.state668_ = tmpRaw;
+                bitField20_ |= 0x08000000;
+              }
+              break;
+            } // case 5344
+            case 5352: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 669, tmpRaw);
+              } else {
+                result.state669_ = tmpRaw;
+                bitField20_ |= 0x10000000;
+              }
+              break;
+            } // case 5352
+            case 5360: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 670, tmpRaw);
+              } else {
+                result.state670_ = tmpRaw;
+                bitField20_ |= 0x20000000;
+              }
+              break;
+            } // case 5360
+            case 5368: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 671, tmpRaw);
+              } else {
+                result.state671_ = tmpRaw;
+                bitField20_ |= 0x40000000;
+              }
+              break;
+            } // case 5368
+            case 5376: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 672, tmpRaw);
+              } else {
+                result.state672_ = tmpRaw;
+                bitField20_ |= 0x80000000;
+              }
+              break;
+            } // case 5376
+            case 5384: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 673, tmpRaw);
+              } else {
+                result.state673_ = tmpRaw;
+                bitField21_ |= 0x00000001;
+              }
+              break;
+            } // case 5384
+            case 5392: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 674, tmpRaw);
+              } else {
+                result.state674_ = tmpRaw;
+                bitField21_ |= 0x00000002;
+              }
+              break;
+            } // case 5392
+            case 5400: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 675, tmpRaw);
+              } else {
+                result.state675_ = tmpRaw;
+                bitField21_ |= 0x00000004;
+              }
+              break;
+            } // case 5400
+            case 5408: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 676, tmpRaw);
+              } else {
+                result.state676_ = tmpRaw;
+                bitField21_ |= 0x00000008;
+              }
+              break;
+            } // case 5408
+            case 5416: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 677, tmpRaw);
+              } else {
+                result.state677_ = tmpRaw;
+                bitField21_ |= 0x00000010;
+              }
+              break;
+            } // case 5416
+            case 5424: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 678, tmpRaw);
+              } else {
+                result.state678_ = tmpRaw;
+                bitField21_ |= 0x00000020;
+              }
+              break;
+            } // case 5424
+            case 5432: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 679, tmpRaw);
+              } else {
+                result.state679_ = tmpRaw;
+                bitField21_ |= 0x00000040;
+              }
+              break;
+            } // case 5432
+            case 5440: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 680, tmpRaw);
+              } else {
+                result.state680_ = tmpRaw;
+                bitField21_ |= 0x00000080;
+              }
+              break;
+            } // case 5440
+            case 5448: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 681, tmpRaw);
+              } else {
+                result.state681_ = tmpRaw;
+                bitField21_ |= 0x00000100;
+              }
+              break;
+            } // case 5448
+            case 5456: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 682, tmpRaw);
+              } else {
+                result.state682_ = tmpRaw;
+                bitField21_ |= 0x00000200;
+              }
+              break;
+            } // case 5456
+            case 5464: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 683, tmpRaw);
+              } else {
+                result.state683_ = tmpRaw;
+                bitField21_ |= 0x00000400;
+              }
+              break;
+            } // case 5464
+            case 5472: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 684, tmpRaw);
+              } else {
+                result.state684_ = tmpRaw;
+                bitField21_ |= 0x00000800;
+              }
+              break;
+            } // case 5472
+            case 5480: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 685, tmpRaw);
+              } else {
+                result.state685_ = tmpRaw;
+                bitField21_ |= 0x00001000;
+              }
+              break;
+            } // case 5480
+            case 5488: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 686, tmpRaw);
+              } else {
+                result.state686_ = tmpRaw;
+                bitField21_ |= 0x00002000;
+              }
+              break;
+            } // case 5488
+            case 5496: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 687, tmpRaw);
+              } else {
+                result.state687_ = tmpRaw;
+                bitField21_ |= 0x00004000;
+              }
+              break;
+            } // case 5496
+            case 5504: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 688, tmpRaw);
+              } else {
+                result.state688_ = tmpRaw;
+                bitField21_ |= 0x00008000;
+              }
+              break;
+            } // case 5504
+            case 5512: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 689, tmpRaw);
+              } else {
+                result.state689_ = tmpRaw;
+                bitField21_ |= 0x00010000;
+              }
+              break;
+            } // case 5512
+            case 5520: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 690, tmpRaw);
+              } else {
+                result.state690_ = tmpRaw;
+                bitField21_ |= 0x00020000;
+              }
+              break;
+            } // case 5520
+            case 5528: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 691, tmpRaw);
+              } else {
+                result.state691_ = tmpRaw;
+                bitField21_ |= 0x00040000;
+              }
+              break;
+            } // case 5528
+            case 5536: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 692, tmpRaw);
+              } else {
+                result.state692_ = tmpRaw;
+                bitField21_ |= 0x00080000;
+              }
+              break;
+            } // case 5536
+            case 5544: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 693, tmpRaw);
+              } else {
+                result.state693_ = tmpRaw;
+                bitField21_ |= 0x00100000;
+              }
+              break;
+            } // case 5544
+            case 5552: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 694, tmpRaw);
+              } else {
+                result.state694_ = tmpRaw;
+                bitField21_ |= 0x00200000;
+              }
+              break;
+            } // case 5552
+            case 5560: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 695, tmpRaw);
+              } else {
+                result.state695_ = tmpRaw;
+                bitField21_ |= 0x00400000;
+              }
+              break;
+            } // case 5560
+            case 5568: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 696, tmpRaw);
+              } else {
+                result.state696_ = tmpRaw;
+                bitField21_ |= 0x00800000;
+              }
+              break;
+            } // case 5568
+            case 5576: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 697, tmpRaw);
+              } else {
+                result.state697_ = tmpRaw;
+                bitField21_ |= 0x01000000;
+              }
+              break;
+            } // case 5576
+            case 5584: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 698, tmpRaw);
+              } else {
+                result.state698_ = tmpRaw;
+                bitField21_ |= 0x02000000;
+              }
+              break;
+            } // case 5584
+            case 5592: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 699, tmpRaw);
+              } else {
+                result.state699_ = tmpRaw;
+                bitField21_ |= 0x04000000;
+              }
+              break;
+            } // case 5592
+            case 5600: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 700, tmpRaw);
+              } else {
+                result.state700_ = tmpRaw;
+                bitField21_ |= 0x08000000;
+              }
+              break;
+            } // case 5600
+            case 5608: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 701, tmpRaw);
+              } else {
+                result.state701_ = tmpRaw;
+                bitField21_ |= 0x10000000;
+              }
+              break;
+            } // case 5608
+            case 5616: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 702, tmpRaw);
+              } else {
+                result.state702_ = tmpRaw;
+                bitField21_ |= 0x20000000;
+              }
+              break;
+            } // case 5616
+            case 5624: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 703, tmpRaw);
+              } else {
+                result.state703_ = tmpRaw;
+                bitField21_ |= 0x40000000;
+              }
+              break;
+            } // case 5624
+            case 5632: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 704, tmpRaw);
+              } else {
+                result.state704_ = tmpRaw;
+                bitField21_ |= 0x80000000;
+              }
+              break;
+            } // case 5632
+            case 5640: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 705, tmpRaw);
+              } else {
+                result.state705_ = tmpRaw;
+                bitField22_ |= 0x00000001;
+              }
+              break;
+            } // case 5640
+            case 5648: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 706, tmpRaw);
+              } else {
+                result.state706_ = tmpRaw;
+                bitField22_ |= 0x00000002;
+              }
+              break;
+            } // case 5648
+            case 5656: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 707, tmpRaw);
+              } else {
+                result.state707_ = tmpRaw;
+                bitField22_ |= 0x00000004;
+              }
+              break;
+            } // case 5656
+            case 5664: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 708, tmpRaw);
+              } else {
+                result.state708_ = tmpRaw;
+                bitField22_ |= 0x00000008;
+              }
+              break;
+            } // case 5664
+            case 5672: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 709, tmpRaw);
+              } else {
+                result.state709_ = tmpRaw;
+                bitField22_ |= 0x00000010;
+              }
+              break;
+            } // case 5672
+            case 5680: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 710, tmpRaw);
+              } else {
+                result.state710_ = tmpRaw;
+                bitField22_ |= 0x00000020;
+              }
+              break;
+            } // case 5680
+            case 5688: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 711, tmpRaw);
+              } else {
+                result.state711_ = tmpRaw;
+                bitField22_ |= 0x00000040;
+              }
+              break;
+            } // case 5688
+            case 5696: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 712, tmpRaw);
+              } else {
+                result.state712_ = tmpRaw;
+                bitField22_ |= 0x00000080;
+              }
+              break;
+            } // case 5696
+            case 5704: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 713, tmpRaw);
+              } else {
+                result.state713_ = tmpRaw;
+                bitField22_ |= 0x00000100;
+              }
+              break;
+            } // case 5704
+            case 5712: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 714, tmpRaw);
+              } else {
+                result.state714_ = tmpRaw;
+                bitField22_ |= 0x00000200;
+              }
+              break;
+            } // case 5712
+            case 5720: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 715, tmpRaw);
+              } else {
+                result.state715_ = tmpRaw;
+                bitField22_ |= 0x00000400;
+              }
+              break;
+            } // case 5720
+            case 5728: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 716, tmpRaw);
+              } else {
+                result.state716_ = tmpRaw;
+                bitField22_ |= 0x00000800;
+              }
+              break;
+            } // case 5728
+            case 5736: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 717, tmpRaw);
+              } else {
+                result.state717_ = tmpRaw;
+                bitField22_ |= 0x00001000;
+              }
+              break;
+            } // case 5736
+            case 5744: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 718, tmpRaw);
+              } else {
+                result.state718_ = tmpRaw;
+                bitField22_ |= 0x00002000;
+              }
+              break;
+            } // case 5744
+            case 5752: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 719, tmpRaw);
+              } else {
+                result.state719_ = tmpRaw;
+                bitField22_ |= 0x00004000;
+              }
+              break;
+            } // case 5752
+            case 5760: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 720, tmpRaw);
+              } else {
+                result.state720_ = tmpRaw;
+                bitField22_ |= 0x00008000;
+              }
+              break;
+            } // case 5760
+            case 5768: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 721, tmpRaw);
+              } else {
+                result.state721_ = tmpRaw;
+                bitField22_ |= 0x00010000;
+              }
+              break;
+            } // case 5768
+            case 5776: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 722, tmpRaw);
+              } else {
+                result.state722_ = tmpRaw;
+                bitField22_ |= 0x00020000;
+              }
+              break;
+            } // case 5776
+            case 5784: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 723, tmpRaw);
+              } else {
+                result.state723_ = tmpRaw;
+                bitField22_ |= 0x00040000;
+              }
+              break;
+            } // case 5784
+            case 5792: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 724, tmpRaw);
+              } else {
+                result.state724_ = tmpRaw;
+                bitField22_ |= 0x00080000;
+              }
+              break;
+            } // case 5792
+            case 5800: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 725, tmpRaw);
+              } else {
+                result.state725_ = tmpRaw;
+                bitField22_ |= 0x00100000;
+              }
+              break;
+            } // case 5800
+            case 5808: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 726, tmpRaw);
+              } else {
+                result.state726_ = tmpRaw;
+                bitField22_ |= 0x00200000;
+              }
+              break;
+            } // case 5808
+            case 5816: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 727, tmpRaw);
+              } else {
+                result.state727_ = tmpRaw;
+                bitField22_ |= 0x00400000;
+              }
+              break;
+            } // case 5816
+            case 5824: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 728, tmpRaw);
+              } else {
+                result.state728_ = tmpRaw;
+                bitField22_ |= 0x00800000;
+              }
+              break;
+            } // case 5824
+            case 5832: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 729, tmpRaw);
+              } else {
+                result.state729_ = tmpRaw;
+                bitField22_ |= 0x01000000;
+              }
+              break;
+            } // case 5832
+            case 5840: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 730, tmpRaw);
+              } else {
+                result.state730_ = tmpRaw;
+                bitField22_ |= 0x02000000;
+              }
+              break;
+            } // case 5840
+            case 5848: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 731, tmpRaw);
+              } else {
+                result.state731_ = tmpRaw;
+                bitField22_ |= 0x04000000;
+              }
+              break;
+            } // case 5848
+            case 5856: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 732, tmpRaw);
+              } else {
+                result.state732_ = tmpRaw;
+                bitField22_ |= 0x08000000;
+              }
+              break;
+            } // case 5856
+            case 5864: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 733, tmpRaw);
+              } else {
+                result.state733_ = tmpRaw;
+                bitField22_ |= 0x10000000;
+              }
+              break;
+            } // case 5864
+            case 5872: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 734, tmpRaw);
+              } else {
+                result.state734_ = tmpRaw;
+                bitField22_ |= 0x20000000;
+              }
+              break;
+            } // case 5872
+            case 5880: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 735, tmpRaw);
+              } else {
+                result.state735_ = tmpRaw;
+                bitField22_ |= 0x40000000;
+              }
+              break;
+            } // case 5880
+            case 5888: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 736, tmpRaw);
+              } else {
+                result.state736_ = tmpRaw;
+                bitField22_ |= 0x80000000;
+              }
+              break;
+            } // case 5888
+            case 5896: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 737, tmpRaw);
+              } else {
+                result.state737_ = tmpRaw;
+                bitField23_ |= 0x00000001;
+              }
+              break;
+            } // case 5896
+            case 5904: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 738, tmpRaw);
+              } else {
+                result.state738_ = tmpRaw;
+                bitField23_ |= 0x00000002;
+              }
+              break;
+            } // case 5904
+            case 5912: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 739, tmpRaw);
+              } else {
+                result.state739_ = tmpRaw;
+                bitField23_ |= 0x00000004;
+              }
+              break;
+            } // case 5912
+            case 5920: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 740, tmpRaw);
+              } else {
+                result.state740_ = tmpRaw;
+                bitField23_ |= 0x00000008;
+              }
+              break;
+            } // case 5920
+            case 5928: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 741, tmpRaw);
+              } else {
+                result.state741_ = tmpRaw;
+                bitField23_ |= 0x00000010;
+              }
+              break;
+            } // case 5928
+            case 5936: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 742, tmpRaw);
+              } else {
+                result.state742_ = tmpRaw;
+                bitField23_ |= 0x00000020;
+              }
+              break;
+            } // case 5936
+            case 5944: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 743, tmpRaw);
+              } else {
+                result.state743_ = tmpRaw;
+                bitField23_ |= 0x00000040;
+              }
+              break;
+            } // case 5944
+            case 5952: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 744, tmpRaw);
+              } else {
+                result.state744_ = tmpRaw;
+                bitField23_ |= 0x00000080;
+              }
+              break;
+            } // case 5952
+            case 5960: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 745, tmpRaw);
+              } else {
+                result.state745_ = tmpRaw;
+                bitField23_ |= 0x00000100;
+              }
+              break;
+            } // case 5960
+            case 5968: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 746, tmpRaw);
+              } else {
+                result.state746_ = tmpRaw;
+                bitField23_ |= 0x00000200;
+              }
+              break;
+            } // case 5968
+            case 5976: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 747, tmpRaw);
+              } else {
+                result.state747_ = tmpRaw;
+                bitField23_ |= 0x00000400;
+              }
+              break;
+            } // case 5976
+            case 5984: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 748, tmpRaw);
+              } else {
+                result.state748_ = tmpRaw;
+                bitField23_ |= 0x00000800;
+              }
+              break;
+            } // case 5984
+            case 5992: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 749, tmpRaw);
+              } else {
+                result.state749_ = tmpRaw;
+                bitField23_ |= 0x00001000;
+              }
+              break;
+            } // case 5992
+            case 6000: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 750, tmpRaw);
+              } else {
+                result.state750_ = tmpRaw;
+                bitField23_ |= 0x00002000;
+              }
+              break;
+            } // case 6000
+            case 6008: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 751, tmpRaw);
+              } else {
+                result.state751_ = tmpRaw;
+                bitField23_ |= 0x00004000;
+              }
+              break;
+            } // case 6008
+            case 6016: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 752, tmpRaw);
+              } else {
+                result.state752_ = tmpRaw;
+                bitField23_ |= 0x00008000;
+              }
+              break;
+            } // case 6016
+            case 6024: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 753, tmpRaw);
+              } else {
+                result.state753_ = tmpRaw;
+                bitField23_ |= 0x00010000;
+              }
+              break;
+            } // case 6024
+            case 6032: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 754, tmpRaw);
+              } else {
+                result.state754_ = tmpRaw;
+                bitField23_ |= 0x00020000;
+              }
+              break;
+            } // case 6032
+            case 6040: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 755, tmpRaw);
+              } else {
+                result.state755_ = tmpRaw;
+                bitField23_ |= 0x00040000;
+              }
+              break;
+            } // case 6040
+            case 6048: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 756, tmpRaw);
+              } else {
+                result.state756_ = tmpRaw;
+                bitField23_ |= 0x00080000;
+              }
+              break;
+            } // case 6048
+            case 6056: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 757, tmpRaw);
+              } else {
+                result.state757_ = tmpRaw;
+                bitField23_ |= 0x00100000;
+              }
+              break;
+            } // case 6056
+            case 6064: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 758, tmpRaw);
+              } else {
+                result.state758_ = tmpRaw;
+                bitField23_ |= 0x00200000;
+              }
+              break;
+            } // case 6064
+            case 6072: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 759, tmpRaw);
+              } else {
+                result.state759_ = tmpRaw;
+                bitField23_ |= 0x00400000;
+              }
+              break;
+            } // case 6072
+            case 6080: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 760, tmpRaw);
+              } else {
+                result.state760_ = tmpRaw;
+                bitField23_ |= 0x00800000;
+              }
+              break;
+            } // case 6080
+            case 6088: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 761, tmpRaw);
+              } else {
+                result.state761_ = tmpRaw;
+                bitField23_ |= 0x01000000;
+              }
+              break;
+            } // case 6088
+            case 6096: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 762, tmpRaw);
+              } else {
+                result.state762_ = tmpRaw;
+                bitField23_ |= 0x02000000;
+              }
+              break;
+            } // case 6096
+            case 6104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 763, tmpRaw);
+              } else {
+                result.state763_ = tmpRaw;
+                bitField23_ |= 0x04000000;
+              }
+              break;
+            } // case 6104
+            case 6112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 764, tmpRaw);
+              } else {
+                result.state764_ = tmpRaw;
+                bitField23_ |= 0x08000000;
+              }
+              break;
+            } // case 6112
+            case 6120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 765, tmpRaw);
+              } else {
+                result.state765_ = tmpRaw;
+                bitField23_ |= 0x10000000;
+              }
+              break;
+            } // case 6120
+            case 6128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 766, tmpRaw);
+              } else {
+                result.state766_ = tmpRaw;
+                bitField23_ |= 0x20000000;
+              }
+              break;
+            } // case 6128
+            case 6136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 767, tmpRaw);
+              } else {
+                result.state767_ = tmpRaw;
+                bitField23_ |= 0x40000000;
+              }
+              break;
+            } // case 6136
+            case 6144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 768, tmpRaw);
+              } else {
+                result.state768_ = tmpRaw;
+                bitField23_ |= 0x80000000;
+              }
+              break;
+            } // case 6144
+            case 6152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 769, tmpRaw);
+              } else {
+                result.state769_ = tmpRaw;
+                bitField24_ |= 0x00000001;
+              }
+              break;
+            } // case 6152
+            case 6160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 770, tmpRaw);
+              } else {
+                result.state770_ = tmpRaw;
+                bitField24_ |= 0x00000002;
+              }
+              break;
+            } // case 6160
+            case 6168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 771, tmpRaw);
+              } else {
+                result.state771_ = tmpRaw;
+                bitField24_ |= 0x00000004;
+              }
+              break;
+            } // case 6168
+            case 6176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 772, tmpRaw);
+              } else {
+                result.state772_ = tmpRaw;
+                bitField24_ |= 0x00000008;
+              }
+              break;
+            } // case 6176
+            case 6184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 773, tmpRaw);
+              } else {
+                result.state773_ = tmpRaw;
+                bitField24_ |= 0x00000010;
+              }
+              break;
+            } // case 6184
+            case 6192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 774, tmpRaw);
+              } else {
+                result.state774_ = tmpRaw;
+                bitField24_ |= 0x00000020;
+              }
+              break;
+            } // case 6192
+            case 6200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 775, tmpRaw);
+              } else {
+                result.state775_ = tmpRaw;
+                bitField24_ |= 0x00000040;
+              }
+              break;
+            } // case 6200
+            case 6208: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 776, tmpRaw);
+              } else {
+                result.state776_ = tmpRaw;
+                bitField24_ |= 0x00000080;
+              }
+              break;
+            } // case 6208
+            case 6216: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 777, tmpRaw);
+              } else {
+                result.state777_ = tmpRaw;
+                bitField24_ |= 0x00000100;
+              }
+              break;
+            } // case 6216
+            case 6224: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 778, tmpRaw);
+              } else {
+                result.state778_ = tmpRaw;
+                bitField24_ |= 0x00000200;
+              }
+              break;
+            } // case 6224
+            case 6232: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 779, tmpRaw);
+              } else {
+                result.state779_ = tmpRaw;
+                bitField24_ |= 0x00000400;
+              }
+              break;
+            } // case 6232
+            case 6240: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 780, tmpRaw);
+              } else {
+                result.state780_ = tmpRaw;
+                bitField24_ |= 0x00000800;
+              }
+              break;
+            } // case 6240
+            case 6248: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 781, tmpRaw);
+              } else {
+                result.state781_ = tmpRaw;
+                bitField24_ |= 0x00001000;
+              }
+              break;
+            } // case 6248
+            case 6256: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 782, tmpRaw);
+              } else {
+                result.state782_ = tmpRaw;
+                bitField24_ |= 0x00002000;
+              }
+              break;
+            } // case 6256
+            case 6264: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 783, tmpRaw);
+              } else {
+                result.state783_ = tmpRaw;
+                bitField24_ |= 0x00004000;
+              }
+              break;
+            } // case 6264
+            case 6272: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 784, tmpRaw);
+              } else {
+                result.state784_ = tmpRaw;
+                bitField24_ |= 0x00008000;
+              }
+              break;
+            } // case 6272
+            case 6280: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 785, tmpRaw);
+              } else {
+                result.state785_ = tmpRaw;
+                bitField24_ |= 0x00010000;
+              }
+              break;
+            } // case 6280
+            case 6288: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 786, tmpRaw);
+              } else {
+                result.state786_ = tmpRaw;
+                bitField24_ |= 0x00020000;
+              }
+              break;
+            } // case 6288
+            case 6296: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 787, tmpRaw);
+              } else {
+                result.state787_ = tmpRaw;
+                bitField24_ |= 0x00040000;
+              }
+              break;
+            } // case 6296
+            case 6304: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 788, tmpRaw);
+              } else {
+                result.state788_ = tmpRaw;
+                bitField24_ |= 0x00080000;
+              }
+              break;
+            } // case 6304
+            case 6312: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 789, tmpRaw);
+              } else {
+                result.state789_ = tmpRaw;
+                bitField24_ |= 0x00100000;
+              }
+              break;
+            } // case 6312
+            case 6320: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 790, tmpRaw);
+              } else {
+                result.state790_ = tmpRaw;
+                bitField24_ |= 0x00200000;
+              }
+              break;
+            } // case 6320
+            case 6328: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 791, tmpRaw);
+              } else {
+                result.state791_ = tmpRaw;
+                bitField24_ |= 0x00400000;
+              }
+              break;
+            } // case 6328
+            case 6336: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 792, tmpRaw);
+              } else {
+                result.state792_ = tmpRaw;
+                bitField24_ |= 0x00800000;
+              }
+              break;
+            } // case 6336
+            case 6344: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 793, tmpRaw);
+              } else {
+                result.state793_ = tmpRaw;
+                bitField24_ |= 0x01000000;
+              }
+              break;
+            } // case 6344
+            case 6352: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 794, tmpRaw);
+              } else {
+                result.state794_ = tmpRaw;
+                bitField24_ |= 0x02000000;
+              }
+              break;
+            } // case 6352
+            case 6360: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 795, tmpRaw);
+              } else {
+                result.state795_ = tmpRaw;
+                bitField24_ |= 0x04000000;
+              }
+              break;
+            } // case 6360
+            case 6368: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 796, tmpRaw);
+              } else {
+                result.state796_ = tmpRaw;
+                bitField24_ |= 0x08000000;
+              }
+              break;
+            } // case 6368
+            case 6376: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 797, tmpRaw);
+              } else {
+                result.state797_ = tmpRaw;
+                bitField24_ |= 0x10000000;
+              }
+              break;
+            } // case 6376
+            case 6384: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 798, tmpRaw);
+              } else {
+                result.state798_ = tmpRaw;
+                bitField24_ |= 0x20000000;
+              }
+              break;
+            } // case 6384
+            case 6392: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 799, tmpRaw);
+              } else {
+                result.state799_ = tmpRaw;
+                bitField24_ |= 0x40000000;
+              }
+              break;
+            } // case 6392
+            case 6400: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 800, tmpRaw);
+              } else {
+                result.state800_ = tmpRaw;
+                bitField24_ |= 0x80000000;
+              }
+              break;
+            } // case 6400
+            case 6408: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 801, tmpRaw);
+              } else {
+                result.state801_ = tmpRaw;
+                bitField25_ |= 0x00000001;
+              }
+              break;
+            } // case 6408
+            case 6416: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 802, tmpRaw);
+              } else {
+                result.state802_ = tmpRaw;
+                bitField25_ |= 0x00000002;
+              }
+              break;
+            } // case 6416
+            case 6424: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 803, tmpRaw);
+              } else {
+                result.state803_ = tmpRaw;
+                bitField25_ |= 0x00000004;
+              }
+              break;
+            } // case 6424
+            case 6432: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 804, tmpRaw);
+              } else {
+                result.state804_ = tmpRaw;
+                bitField25_ |= 0x00000008;
+              }
+              break;
+            } // case 6432
+            case 6440: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 805, tmpRaw);
+              } else {
+                result.state805_ = tmpRaw;
+                bitField25_ |= 0x00000010;
+              }
+              break;
+            } // case 6440
+            case 6448: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 806, tmpRaw);
+              } else {
+                result.state806_ = tmpRaw;
+                bitField25_ |= 0x00000020;
+              }
+              break;
+            } // case 6448
+            case 6456: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 807, tmpRaw);
+              } else {
+                result.state807_ = tmpRaw;
+                bitField25_ |= 0x00000040;
+              }
+              break;
+            } // case 6456
+            case 6464: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 808, tmpRaw);
+              } else {
+                result.state808_ = tmpRaw;
+                bitField25_ |= 0x00000080;
+              }
+              break;
+            } // case 6464
+            case 6472: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 809, tmpRaw);
+              } else {
+                result.state809_ = tmpRaw;
+                bitField25_ |= 0x00000100;
+              }
+              break;
+            } // case 6472
+            case 6480: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 810, tmpRaw);
+              } else {
+                result.state810_ = tmpRaw;
+                bitField25_ |= 0x00000200;
+              }
+              break;
+            } // case 6480
+            case 6488: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 811, tmpRaw);
+              } else {
+                result.state811_ = tmpRaw;
+                bitField25_ |= 0x00000400;
+              }
+              break;
+            } // case 6488
+            case 6496: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 812, tmpRaw);
+              } else {
+                result.state812_ = tmpRaw;
+                bitField25_ |= 0x00000800;
+              }
+              break;
+            } // case 6496
+            case 6504: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 813, tmpRaw);
+              } else {
+                result.state813_ = tmpRaw;
+                bitField25_ |= 0x00001000;
+              }
+              break;
+            } // case 6504
+            case 6512: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 814, tmpRaw);
+              } else {
+                result.state814_ = tmpRaw;
+                bitField25_ |= 0x00002000;
+              }
+              break;
+            } // case 6512
+            case 6520: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 815, tmpRaw);
+              } else {
+                result.state815_ = tmpRaw;
+                bitField25_ |= 0x00004000;
+              }
+              break;
+            } // case 6520
+            case 6528: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 816, tmpRaw);
+              } else {
+                result.state816_ = tmpRaw;
+                bitField25_ |= 0x00008000;
+              }
+              break;
+            } // case 6528
+            case 6536: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 817, tmpRaw);
+              } else {
+                result.state817_ = tmpRaw;
+                bitField25_ |= 0x00010000;
+              }
+              break;
+            } // case 6536
+            case 6544: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 818, tmpRaw);
+              } else {
+                result.state818_ = tmpRaw;
+                bitField25_ |= 0x00020000;
+              }
+              break;
+            } // case 6544
+            case 6552: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 819, tmpRaw);
+              } else {
+                result.state819_ = tmpRaw;
+                bitField25_ |= 0x00040000;
+              }
+              break;
+            } // case 6552
+            case 6560: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 820, tmpRaw);
+              } else {
+                result.state820_ = tmpRaw;
+                bitField25_ |= 0x00080000;
+              }
+              break;
+            } // case 6560
+            case 6568: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 821, tmpRaw);
+              } else {
+                result.state821_ = tmpRaw;
+                bitField25_ |= 0x00100000;
+              }
+              break;
+            } // case 6568
+            case 6576: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 822, tmpRaw);
+              } else {
+                result.state822_ = tmpRaw;
+                bitField25_ |= 0x00200000;
+              }
+              break;
+            } // case 6576
+            case 6584: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 823, tmpRaw);
+              } else {
+                result.state823_ = tmpRaw;
+                bitField25_ |= 0x00400000;
+              }
+              break;
+            } // case 6584
+            case 6592: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 824, tmpRaw);
+              } else {
+                result.state824_ = tmpRaw;
+                bitField25_ |= 0x00800000;
+              }
+              break;
+            } // case 6592
+            case 6600: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 825, tmpRaw);
+              } else {
+                result.state825_ = tmpRaw;
+                bitField25_ |= 0x01000000;
+              }
+              break;
+            } // case 6600
+            case 6608: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 826, tmpRaw);
+              } else {
+                result.state826_ = tmpRaw;
+                bitField25_ |= 0x02000000;
+              }
+              break;
+            } // case 6608
+            case 6616: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 827, tmpRaw);
+              } else {
+                result.state827_ = tmpRaw;
+                bitField25_ |= 0x04000000;
+              }
+              break;
+            } // case 6616
+            case 6624: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 828, tmpRaw);
+              } else {
+                result.state828_ = tmpRaw;
+                bitField25_ |= 0x08000000;
+              }
+              break;
+            } // case 6624
+            case 6632: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 829, tmpRaw);
+              } else {
+                result.state829_ = tmpRaw;
+                bitField25_ |= 0x10000000;
+              }
+              break;
+            } // case 6632
+            case 6640: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 830, tmpRaw);
+              } else {
+                result.state830_ = tmpRaw;
+                bitField25_ |= 0x20000000;
+              }
+              break;
+            } // case 6640
+            case 6648: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 831, tmpRaw);
+              } else {
+                result.state831_ = tmpRaw;
+                bitField25_ |= 0x40000000;
+              }
+              break;
+            } // case 6648
+            case 6656: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 832, tmpRaw);
+              } else {
+                result.state832_ = tmpRaw;
+                bitField25_ |= 0x80000000;
+              }
+              break;
+            } // case 6656
+            case 6664: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 833, tmpRaw);
+              } else {
+                result.state833_ = tmpRaw;
+                bitField26_ |= 0x00000001;
+              }
+              break;
+            } // case 6664
+            case 6672: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 834, tmpRaw);
+              } else {
+                result.state834_ = tmpRaw;
+                bitField26_ |= 0x00000002;
+              }
+              break;
+            } // case 6672
+            case 6680: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 835, tmpRaw);
+              } else {
+                result.state835_ = tmpRaw;
+                bitField26_ |= 0x00000004;
+              }
+              break;
+            } // case 6680
+            case 6688: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 836, tmpRaw);
+              } else {
+                result.state836_ = tmpRaw;
+                bitField26_ |= 0x00000008;
+              }
+              break;
+            } // case 6688
+            case 6696: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 837, tmpRaw);
+              } else {
+                result.state837_ = tmpRaw;
+                bitField26_ |= 0x00000010;
+              }
+              break;
+            } // case 6696
+            case 6704: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 838, tmpRaw);
+              } else {
+                result.state838_ = tmpRaw;
+                bitField26_ |= 0x00000020;
+              }
+              break;
+            } // case 6704
+            case 6712: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 839, tmpRaw);
+              } else {
+                result.state839_ = tmpRaw;
+                bitField26_ |= 0x00000040;
+              }
+              break;
+            } // case 6712
+            case 6720: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 840, tmpRaw);
+              } else {
+                result.state840_ = tmpRaw;
+                bitField26_ |= 0x00000080;
+              }
+              break;
+            } // case 6720
+            case 6728: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 841, tmpRaw);
+              } else {
+                result.state841_ = tmpRaw;
+                bitField26_ |= 0x00000100;
+              }
+              break;
+            } // case 6728
+            case 6736: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 842, tmpRaw);
+              } else {
+                result.state842_ = tmpRaw;
+                bitField26_ |= 0x00000200;
+              }
+              break;
+            } // case 6736
+            case 6744: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 843, tmpRaw);
+              } else {
+                result.state843_ = tmpRaw;
+                bitField26_ |= 0x00000400;
+              }
+              break;
+            } // case 6744
+            case 6752: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 844, tmpRaw);
+              } else {
+                result.state844_ = tmpRaw;
+                bitField26_ |= 0x00000800;
+              }
+              break;
+            } // case 6752
+            case 6760: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 845, tmpRaw);
+              } else {
+                result.state845_ = tmpRaw;
+                bitField26_ |= 0x00001000;
+              }
+              break;
+            } // case 6760
+            case 6768: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 846, tmpRaw);
+              } else {
+                result.state846_ = tmpRaw;
+                bitField26_ |= 0x00002000;
+              }
+              break;
+            } // case 6768
+            case 6776: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 847, tmpRaw);
+              } else {
+                result.state847_ = tmpRaw;
+                bitField26_ |= 0x00004000;
+              }
+              break;
+            } // case 6776
+            case 6784: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 848, tmpRaw);
+              } else {
+                result.state848_ = tmpRaw;
+                bitField26_ |= 0x00008000;
+              }
+              break;
+            } // case 6784
+            case 6792: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 849, tmpRaw);
+              } else {
+                result.state849_ = tmpRaw;
+                bitField26_ |= 0x00010000;
+              }
+              break;
+            } // case 6792
+            case 6800: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 850, tmpRaw);
+              } else {
+                result.state850_ = tmpRaw;
+                bitField26_ |= 0x00020000;
+              }
+              break;
+            } // case 6800
+            case 6808: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 851, tmpRaw);
+              } else {
+                result.state851_ = tmpRaw;
+                bitField26_ |= 0x00040000;
+              }
+              break;
+            } // case 6808
+            case 6816: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 852, tmpRaw);
+              } else {
+                result.state852_ = tmpRaw;
+                bitField26_ |= 0x00080000;
+              }
+              break;
+            } // case 6816
+            case 6824: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 853, tmpRaw);
+              } else {
+                result.state853_ = tmpRaw;
+                bitField26_ |= 0x00100000;
+              }
+              break;
+            } // case 6824
+            case 6832: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 854, tmpRaw);
+              } else {
+                result.state854_ = tmpRaw;
+                bitField26_ |= 0x00200000;
+              }
+              break;
+            } // case 6832
+            case 6840: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 855, tmpRaw);
+              } else {
+                result.state855_ = tmpRaw;
+                bitField26_ |= 0x00400000;
+              }
+              break;
+            } // case 6840
+            case 6848: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 856, tmpRaw);
+              } else {
+                result.state856_ = tmpRaw;
+                bitField26_ |= 0x00800000;
+              }
+              break;
+            } // case 6848
+            case 6856: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 857, tmpRaw);
+              } else {
+                result.state857_ = tmpRaw;
+                bitField26_ |= 0x01000000;
+              }
+              break;
+            } // case 6856
+            case 6864: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 858, tmpRaw);
+              } else {
+                result.state858_ = tmpRaw;
+                bitField26_ |= 0x02000000;
+              }
+              break;
+            } // case 6864
+            case 6872: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 859, tmpRaw);
+              } else {
+                result.state859_ = tmpRaw;
+                bitField26_ |= 0x04000000;
+              }
+              break;
+            } // case 6872
+            case 6880: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 860, tmpRaw);
+              } else {
+                result.state860_ = tmpRaw;
+                bitField26_ |= 0x08000000;
+              }
+              break;
+            } // case 6880
+            case 6888: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 861, tmpRaw);
+              } else {
+                result.state861_ = tmpRaw;
+                bitField26_ |= 0x10000000;
+              }
+              break;
+            } // case 6888
+            case 6896: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 862, tmpRaw);
+              } else {
+                result.state862_ = tmpRaw;
+                bitField26_ |= 0x20000000;
+              }
+              break;
+            } // case 6896
+            case 6904: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 863, tmpRaw);
+              } else {
+                result.state863_ = tmpRaw;
+                bitField26_ |= 0x40000000;
+              }
+              break;
+            } // case 6904
+            case 6912: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 864, tmpRaw);
+              } else {
+                result.state864_ = tmpRaw;
+                bitField26_ |= 0x80000000;
+              }
+              break;
+            } // case 6912
+            case 6920: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 865, tmpRaw);
+              } else {
+                result.state865_ = tmpRaw;
+                bitField27_ |= 0x00000001;
+              }
+              break;
+            } // case 6920
+            case 6928: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 866, tmpRaw);
+              } else {
+                result.state866_ = tmpRaw;
+                bitField27_ |= 0x00000002;
+              }
+              break;
+            } // case 6928
+            case 6936: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 867, tmpRaw);
+              } else {
+                result.state867_ = tmpRaw;
+                bitField27_ |= 0x00000004;
+              }
+              break;
+            } // case 6936
+            case 6944: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 868, tmpRaw);
+              } else {
+                result.state868_ = tmpRaw;
+                bitField27_ |= 0x00000008;
+              }
+              break;
+            } // case 6944
+            case 6952: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 869, tmpRaw);
+              } else {
+                result.state869_ = tmpRaw;
+                bitField27_ |= 0x00000010;
+              }
+              break;
+            } // case 6952
+            case 6960: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 870, tmpRaw);
+              } else {
+                result.state870_ = tmpRaw;
+                bitField27_ |= 0x00000020;
+              }
+              break;
+            } // case 6960
+            case 6968: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 871, tmpRaw);
+              } else {
+                result.state871_ = tmpRaw;
+                bitField27_ |= 0x00000040;
+              }
+              break;
+            } // case 6968
+            case 6976: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 872, tmpRaw);
+              } else {
+                result.state872_ = tmpRaw;
+                bitField27_ |= 0x00000080;
+              }
+              break;
+            } // case 6976
+            case 6984: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 873, tmpRaw);
+              } else {
+                result.state873_ = tmpRaw;
+                bitField27_ |= 0x00000100;
+              }
+              break;
+            } // case 6984
+            case 6992: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 874, tmpRaw);
+              } else {
+                result.state874_ = tmpRaw;
+                bitField27_ |= 0x00000200;
+              }
+              break;
+            } // case 6992
+            case 7000: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 875, tmpRaw);
+              } else {
+                result.state875_ = tmpRaw;
+                bitField27_ |= 0x00000400;
+              }
+              break;
+            } // case 7000
+            case 7008: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 876, tmpRaw);
+              } else {
+                result.state876_ = tmpRaw;
+                bitField27_ |= 0x00000800;
+              }
+              break;
+            } // case 7008
+            case 7016: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 877, tmpRaw);
+              } else {
+                result.state877_ = tmpRaw;
+                bitField27_ |= 0x00001000;
+              }
+              break;
+            } // case 7016
+            case 7024: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 878, tmpRaw);
+              } else {
+                result.state878_ = tmpRaw;
+                bitField27_ |= 0x00002000;
+              }
+              break;
+            } // case 7024
+            case 7032: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 879, tmpRaw);
+              } else {
+                result.state879_ = tmpRaw;
+                bitField27_ |= 0x00004000;
+              }
+              break;
+            } // case 7032
+            case 7040: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 880, tmpRaw);
+              } else {
+                result.state880_ = tmpRaw;
+                bitField27_ |= 0x00008000;
+              }
+              break;
+            } // case 7040
+            case 7048: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 881, tmpRaw);
+              } else {
+                result.state881_ = tmpRaw;
+                bitField27_ |= 0x00010000;
+              }
+              break;
+            } // case 7048
+            case 7056: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 882, tmpRaw);
+              } else {
+                result.state882_ = tmpRaw;
+                bitField27_ |= 0x00020000;
+              }
+              break;
+            } // case 7056
+            case 7064: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 883, tmpRaw);
+              } else {
+                result.state883_ = tmpRaw;
+                bitField27_ |= 0x00040000;
+              }
+              break;
+            } // case 7064
+            case 7072: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 884, tmpRaw);
+              } else {
+                result.state884_ = tmpRaw;
+                bitField27_ |= 0x00080000;
+              }
+              break;
+            } // case 7072
+            case 7080: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 885, tmpRaw);
+              } else {
+                result.state885_ = tmpRaw;
+                bitField27_ |= 0x00100000;
+              }
+              break;
+            } // case 7080
+            case 7088: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 886, tmpRaw);
+              } else {
+                result.state886_ = tmpRaw;
+                bitField27_ |= 0x00200000;
+              }
+              break;
+            } // case 7088
+            case 7096: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 887, tmpRaw);
+              } else {
+                result.state887_ = tmpRaw;
+                bitField27_ |= 0x00400000;
+              }
+              break;
+            } // case 7096
+            case 7104: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 888, tmpRaw);
+              } else {
+                result.state888_ = tmpRaw;
+                bitField27_ |= 0x00800000;
+              }
+              break;
+            } // case 7104
+            case 7112: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 889, tmpRaw);
+              } else {
+                result.state889_ = tmpRaw;
+                bitField27_ |= 0x01000000;
+              }
+              break;
+            } // case 7112
+            case 7120: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 890, tmpRaw);
+              } else {
+                result.state890_ = tmpRaw;
+                bitField27_ |= 0x02000000;
+              }
+              break;
+            } // case 7120
+            case 7128: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 891, tmpRaw);
+              } else {
+                result.state891_ = tmpRaw;
+                bitField27_ |= 0x04000000;
+              }
+              break;
+            } // case 7128
+            case 7136: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 892, tmpRaw);
+              } else {
+                result.state892_ = tmpRaw;
+                bitField27_ |= 0x08000000;
+              }
+              break;
+            } // case 7136
+            case 7144: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 893, tmpRaw);
+              } else {
+                result.state893_ = tmpRaw;
+                bitField27_ |= 0x10000000;
+              }
+              break;
+            } // case 7144
+            case 7152: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 894, tmpRaw);
+              } else {
+                result.state894_ = tmpRaw;
+                bitField27_ |= 0x20000000;
+              }
+              break;
+            } // case 7152
+            case 7160: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 895, tmpRaw);
+              } else {
+                result.state895_ = tmpRaw;
+                bitField27_ |= 0x40000000;
+              }
+              break;
+            } // case 7160
+            case 7168: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 896, tmpRaw);
+              } else {
+                result.state896_ = tmpRaw;
+                bitField27_ |= 0x80000000;
+              }
+              break;
+            } // case 7168
+            case 7176: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 897, tmpRaw);
+              } else {
+                result.state897_ = tmpRaw;
+                bitField28_ |= 0x00000001;
+              }
+              break;
+            } // case 7176
+            case 7184: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 898, tmpRaw);
+              } else {
+                result.state898_ = tmpRaw;
+                bitField28_ |= 0x00000002;
+              }
+              break;
+            } // case 7184
+            case 7192: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 899, tmpRaw);
+              } else {
+                result.state899_ = tmpRaw;
+                bitField28_ |= 0x00000004;
+              }
+              break;
+            } // case 7192
+            case 7200: {
+              int tmpRaw = input.readEnum();
+              com.google.protobuf.test.WideClosedEnum.Status tmpValue =
+                  com.google.protobuf.test.WideClosedEnum.Status.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 900, tmpRaw);
+              } else {
+                result.state900_ = tmpRaw;
+                bitField28_ |= 0x00000008;
+              }
+              break;
+            } // case 7200
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, bitField1_, bitField2_, bitField3_, bitField4_, bitField5_, bitField6_, bitField7_, bitField8_, bitField9_, bitField10_, bitField11_, bitField12_, bitField13_, bitField14_, bitField15_, bitField16_, bitField17_, bitField18_, bitField19_, bitField20_, bitField21_, bitField22_, bitField23_, bitField24_, bitField25_, bitField26_, bitField27_, bitField28_, unknownFields);
+    }
+
+    private static com.google.protobuf.test.WideClosedEnum finishParsing(
+        java.lang.Exception failure,
+        com.google.protobuf.test.WideClosedEnum result,
+        int bitField0_,
+        int bitField1_,
+        int bitField2_,
+        int bitField3_,
+        int bitField4_,
+        int bitField5_,
+        int bitField6_,
+        int bitField7_,
+        int bitField8_,
+        int bitField9_,
+        int bitField10_,
+        int bitField11_,
+        int bitField12_,
+        int bitField13_,
+        int bitField14_,
+        int bitField15_,
+        int bitField16_,
+        int bitField17_,
+        int bitField18_,
+        int bitField19_,
+        int bitField20_,
+        int bitField21_,
+        int bitField22_,
+        int bitField23_,
+        int bitField24_,
+        int bitField25_,
+        int bitField26_,
+        int bitField27_,
+        int bitField28_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0xffffffff;
+      result.bitField1_ |= bitField1_ & 0xffffffff;
+      result.bitField2_ |= bitField2_ & 0xffffffff;
+      result.bitField3_ |= bitField3_ & 0xffffffff;
+      result.bitField4_ |= bitField4_ & 0xffffffff;
+      result.bitField5_ |= bitField5_ & 0xffffffff;
+      result.bitField6_ |= bitField6_ & 0xffffffff;
+      result.bitField7_ |= bitField7_ & 0xffffffff;
+      result.bitField8_ |= bitField8_ & 0xffffffff;
+      result.bitField9_ |= bitField9_ & 0xffffffff;
+      result.bitField10_ |= bitField10_ & 0xffffffff;
+      result.bitField11_ |= bitField11_ & 0xffffffff;
+      result.bitField12_ |= bitField12_ & 0xffffffff;
+      result.bitField13_ |= bitField13_ & 0xffffffff;
+      result.bitField14_ |= bitField14_ & 0xffffffff;
+      result.bitField15_ |= bitField15_ & 0xffffffff;
+      result.bitField16_ |= bitField16_ & 0xffffffff;
+      result.bitField17_ |= bitField17_ & 0xffffffff;
+      result.bitField18_ |= bitField18_ & 0xffffffff;
+      result.bitField19_ |= bitField19_ & 0xffffffff;
+      result.bitField20_ |= bitField20_ & 0xffffffff;
+      result.bitField21_ |= bitField21_ & 0xffffffff;
+      result.bitField22_ |= bitField22_ & 0xffffffff;
+      result.bitField23_ |= bitField23_ & 0xffffffff;
+      result.bitField24_ |= bitField24_ & 0xffffffff;
+      result.bitField25_ |= bitField25_ & 0xffffffff;
+      result.bitField26_ |= bitField26_ & 0xffffffff;
+      result.bitField27_ |= bitField27_ & 0xffffffff;
+      result.bitField28_ |= bitField28_ & 0x0000000f;
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:generated_code_size_test.WideClosedEnum)
   }
 
@@ -85586,19 +96526,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<WideClosedEnum>
-      PARSER = new com.google.protobuf.AbstractParser<WideClosedEnum>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<WideClosedEnum>() {
     @java.lang.Override
     public WideClosedEnum parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

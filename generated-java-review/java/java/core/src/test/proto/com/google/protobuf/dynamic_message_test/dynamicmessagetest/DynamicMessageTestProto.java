@@ -237,6 +237,13 @@ public final class DynamicMessageTestProto extends com.google.protobuf.Generated
                 dynamicmessagetest.DynamicMessageTestProto.EmptyMessage.class, dynamicmessagetest.DynamicMessageTestProto.EmptyMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using dynamicmessagetest.DynamicMessageTestProto.EmptyMessage.newBuilder()
       private Builder() {
 
@@ -332,6 +339,52 @@ public final class DynamicMessageTestProto extends com.google.protobuf.Generated
         return this;
       }
 
+      static dynamicmessagetest.DynamicMessageTestProto.EmptyMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        dynamicmessagetest.DynamicMessageTestProto.EmptyMessage result = new dynamicmessagetest.DynamicMessageTestProto.EmptyMessage(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static dynamicmessagetest.DynamicMessageTestProto.EmptyMessage finishParsing(
+          java.lang.Exception failure,
+          dynamicmessagetest.DynamicMessageTestProto.EmptyMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:dynamic_message_test.EmptyMessage)
     }
 
@@ -346,19 +399,14 @@ public final class DynamicMessageTestProto extends com.google.protobuf.Generated
     }
 
     private static final com.google.protobuf.Parser<EmptyMessage>
-        PARSER = new com.google.protobuf.AbstractParser<EmptyMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<EmptyMessage>() {
       @java.lang.Override
       public EmptyMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -769,6 +817,13 @@ dynamicmessagetest.DynamicMessageTestProto.EmptyMessage defaultValue) {
                 dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields.class, dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields.newBuilder()
       private Builder() {
 
@@ -1046,6 +1101,78 @@ dynamicmessagetest.DynamicMessageTestProto.EmptyMessage defaultValue) {
         return (dynamicmessagetest.DynamicMessageTestProto.EmptyMessage.Builder) entry;
       }
 
+      static dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields result = new dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.String, dynamicmessagetest.DynamicMessageTestProto.EmptyMessage>
+                stringMessageMap__ = input.readMessage(
+                    StringMessageMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableStringMessageMap(result, bitField0_).getMutableMap().put(
+                    stringMessageMap__.getKey(), stringMessageMap__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields finishParsing(
+          java.lang.Exception failure,
+          dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetStringMessageMap().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.String, dynamicmessagetest.DynamicMessageTestProto.EmptyMessage>
+          internalGetMutableStringMessageMap(
+              dynamicmessagetest.DynamicMessageTestProto.MessageWithMapFields result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetStringMessageMap();
+        }
+        com.google.protobuf.MapField<java.lang.String, dynamicmessagetest.DynamicMessageTestProto.EmptyMessage> map =
+            com.google.protobuf.MapField.newMapField(StringMessageMapDefaultEntryHolder.defaultEntry);
+        result.stringMessageMap_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:dynamic_message_test.MessageWithMapFields)
     }
 
@@ -1060,19 +1187,23 @@ dynamicmessagetest.DynamicMessageTestProto.EmptyMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<MessageWithMapFields>
-        PARSER = new com.google.protobuf.AbstractParser<MessageWithMapFields>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageWithMapFields>() {
       @java.lang.Override
       public MessageWithMapFields parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

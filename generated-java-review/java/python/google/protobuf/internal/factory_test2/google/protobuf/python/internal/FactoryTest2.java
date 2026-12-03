@@ -457,6 +457,7 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
     // Use Factory2Message.newBuilder() to construct.
     private Factory2Message(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
       super(builder);
+      bytesWithDefault_ = DEFAULT_INSTANCE.bytesWithDefault_;
     }
     private Factory2Message() {
       factory2Enum_ = 0;
@@ -896,6 +897,13 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
                   google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message.class, google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message.newBuilder()
         private Builder() {
 
@@ -1095,6 +1103,60 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message result = new google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  result.value_ = input.readBytes();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message finishParsing(
+            java.lang.Exception failure,
+            google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.Factory2Message.NestedFactory2Message)
       }
 
@@ -1109,19 +1171,14 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<NestedFactory2Message>
-          PARSER = new com.google.protobuf.AbstractParser<NestedFactory2Message>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedFactory2Message>() {
         @java.lang.Override
         public NestedFactory2Message parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -1522,6 +1579,13 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
                   google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped.class, google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped.newBuilder()
         private Builder() {
 
@@ -1816,6 +1880,65 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped result = new google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 106: {
+                  result.part1_ = input.readBytes();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 106
+                case 114: {
+                  result.part2_ = input.readBytes();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 114
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped finishParsing(
+            java.lang.Exception failure,
+            google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000003;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.Factory2Message.Grouped)
       }
 
@@ -1830,19 +1953,14 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<Grouped>
-          PARSER = new com.google.protobuf.AbstractParser<Grouped>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Grouped>() {
         @java.lang.Override
         public Grouped parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -2425,7 +2543,7 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int BYTES_WITH_DEFAULT_FIELD_NUMBER = 21;
-    private com.google.protobuf.ByteString bytesWithDefault_ = com.google.protobuf.Internal.bytesDefaultValue("a\373\000c");
+    private com.google.protobuf.ByteString bytesWithDefault_;
     /**
      * <code>optional bytes bytes_with_default = 21 [default = "a&#92;373&#92;000c"];</code>
      * @return Whether the bytesWithDefault field is set.
@@ -3043,14 +3161,23 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.FactoryTest2.Factory2Message.class, google.protobuf.python.internal.FactoryTest2.Factory2Message.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.FactoryTest2.Factory2Message.newBuilder()
       private Builder() {
+        bytesWithDefault_ = getDefaultInstance().getBytesWithDefault();
         maybeForceBuilderInitialization();
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
+        bytesWithDefault_ = getDefaultInstance().getBytesWithDefault();
         maybeForceBuilderInitialization();
       }
       private void maybeForceBuilderInitialization() {
@@ -3113,7 +3240,7 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
         stringWithDefault_ = "hello world";
         boolWithDefault_ = false;
         enumWithDefault_ = 1;
-        bytesWithDefault_ = com.google.protobuf.Internal.bytesDefaultValue("a\373\000c");
+        bytesWithDefault_ = getDefaultInstance().getBytesWithDefault();
         oneofFieldCase_ = 0;
         oneofField_ = null;
         bitField0_ = (bitField0_ & ~0x00180000);
@@ -5102,7 +5229,7 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.ByteString bytesWithDefault_ = com.google.protobuf.Internal.bytesDefaultValue("a\373\000c");
+      private com.google.protobuf.ByteString bytesWithDefault_;
       /**
        * <code>optional bytes bytes_with_default = 21 [default = "a&#92;373&#92;000c"];</code>
        * @return Whether the bytesWithDefault field is set.
@@ -5329,6 +5456,422 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
         oneofField_ = bs;
       }
 
+      static google.protobuf.python.internal.FactoryTest2.Factory2MessageOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.FactoryTest2.Factory2Message result = new google.protobuf.python.internal.FactoryTest2.Factory2Message(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.mandatory_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.FactoryTest2.Factory2Enum tmpValue =
+                    google.protobuf.python.internal.FactoryTest2.Factory2Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+                } else {
+                  result.factory2Enum_ = tmpRaw;
+                  bitField0_ |= 0x00000002;
+                }
+                break;
+              } // case 16
+              case 24: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Enum tmpValue =
+                    google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+                } else {
+                  result.nestedFactory2Enum_ = tmpRaw;
+                  bitField0_ |= 0x00000004;
+                }
+                break;
+              } // case 24
+              case 34: {
+                pendingTag = parseNestedFactory2MessageField(result, input, extensionRegistry);
+                break;
+              } // case 34
+              case 42: {
+                pendingTag = parseFactory1MessageField(result, input, extensionRegistry);
+                break;
+              } // case 42
+              case 48: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.FactoryTest1.Factory1Enum tmpValue =
+                    google.protobuf.python.internal.FactoryTest1.Factory1Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 6, tmpRaw);
+                } else {
+                  result.factory1Enum_ = tmpRaw;
+                  bitField0_ |= 0x00000020;
+                }
+                break;
+              } // case 48
+              case 56: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.FactoryTest1.Factory1Message.NestedFactory1Enum tmpValue =
+                    google.protobuf.python.internal.FactoryTest1.Factory1Message.NestedFactory1Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 7, tmpRaw);
+                } else {
+                  result.nestedFactory1Enum_ = tmpRaw;
+                  bitField0_ |= 0x00000040;
+                }
+                break;
+              } // case 56
+              case 66: {
+                pendingTag = parseNestedFactory1MessageField(result, input, extensionRegistry);
+                break;
+              } // case 66
+              case 74: {
+                pendingTag = parseCircularMessageField(result, input, extensionRegistry);
+                break;
+              } // case 74
+              case 82: {
+                result.scalarValue_ = input.readBytes();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureListValueIsMutable(result);
+                result.listValue_.add(bs);
+                break;
+              } // case 90
+              case 99: {
+                google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped m = input.readGroup(12,
+                    google.protobuf.python.internal.FactoryTest2.Factory2Message.Grouped.parser(), extensionRegistry);
+                ensureGroupedIsMutable(result);
+                result.grouped_.add(m);
+                break;
+              } // case 99
+              case 122: {
+                pendingTag = parseLoopField(result, input, extensionRegistry);
+                break;
+              } // case 122
+              case 128: {
+                result.intWithDefault_ = input.readInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 128
+              case 137: {
+                result.doubleWithDefault_ = input.readDouble();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 137
+              case 146: {
+                result.stringWithDefault_ = input.readBytes();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 146
+              case 152: {
+                result.boolWithDefault_ = input.readBool();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 152
+              case 160: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.FactoryTest2.Factory2Enum tmpValue =
+                    google.protobuf.python.internal.FactoryTest2.Factory2Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 20, tmpRaw);
+                } else {
+                  result.enumWithDefault_ = tmpRaw;
+                  bitField0_ |= 0x00008000;
+                }
+                break;
+              } // case 160
+              case 170: {
+                result.bytesWithDefault_ = input.readBytes();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 170
+              case 176: {
+                pendingTag = parseOneofInt(result, input);
+                break;
+              } // case 176
+              case 186: {
+                pendingTag = parseOneofString(result, input);
+                break;
+              } // case 186
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.FactoryTest2.Factory2MessageOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x0001fa67;
+        if (result.listValue_.isModifiable()) {
+          result.listValue_.makeImmutable();
+        }
+        if (result.grouped_.isModifiable()) {
+          result.grouped_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static google.protobuf.python.internal.FactoryTest2.Factory2MessageOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x0001fa67;
+        if (result.listValue_.isModifiable()) {
+          result.listValue_.makeImmutable();
+        }
+        if (result.grouped_.isModifiable()) {
+          result.grouped_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private google.protobuf.python.internal.FactoryTest2.Factory2Message buildPartial(google.protobuf.python.internal.FactoryTest2.Factory2Message result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseNestedFactory2MessageField(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasNestedFactory2Message()) {
+          return 34;
+        }
+        result.nestedFactory2Message_ = input.readMessage(google.protobuf.python.internal.FactoryTest2.Factory2Message.NestedFactory2Message.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000008;
+        return 0;
+      }
+
+      static int parseFactory1MessageField(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasFactory1Message()) {
+          return 42;
+        }
+        result.factory1Message_ = input.readMessage(google.protobuf.python.internal.FactoryTest1.Factory1Message.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000010;
+        return 0;
+      }
+
+      static int parseNestedFactory1MessageField(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasNestedFactory1Message()) {
+          return 66;
+        }
+        result.nestedFactory1Message_ = input.readMessage(google.protobuf.python.internal.FactoryTest1.Factory1Message.NestedFactory1Message.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000080;
+        return 0;
+      }
+
+      static int parseCircularMessageField(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasCircularMessage()) {
+          return 74;
+        }
+        result.circularMessage_ = input.readMessage(google.protobuf.python.internal.FactoryTest2.Factory2Message.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000100;
+        return 0;
+      }
+
+      static void ensureListValueIsMutable(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result) {
+        if (!result.listValue_.isModifiable()) {
+          result.listValue_ = new com.google.protobuf.LazyStringArrayList(result.listValue_);
+        }
+      }
+
+      static void ensureGroupedIsMutable(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result) {
+        if (!result.grouped_.isModifiable()) {
+          result.grouped_ = makeMutableCopy(result.grouped_);
+        }
+      }
+
+      static int parseLoopField(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasLoop()) {
+          return 122;
+        }
+        result.loop_ = input.readMessage(google.protobuf.python.internal.FactoryTest2.LoopMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000400;
+        return 0;
+      }
+
+      static int parseOneofInt(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return 176;
+        }
+        result.oneofField_ = input.readInt32();
+        result.oneofFieldCase_ = 22;
+        result.bitField0_ |= 0x00080000;
+        return 0;
+      }
+
+      static int parseOneofString(
+          google.protobuf.python.internal.FactoryTest2.Factory2Message result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return 186;
+        }
+        result.oneofField_ = input.readBytes();
+        result.oneofFieldCase_ = 23;
+        result.bitField0_ |= 0x00100000;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        oneofFieldCase_ = parsed.oneofFieldCase_;
+        oneofField_ = parsed.oneofField_;
+        mandatory_ = parsed.mandatory_;
+        factory2Enum_ = parsed.factory2Enum_;
+        nestedFactory2Enum_ = parsed.nestedFactory2Enum_;
+        nestedFactory2Message_ = parsed.nestedFactory2Message_;
+        nestedFactory2MessageBuilder_ = parsed.nestedFactory2MessageBuilder_;
+        factory1Message_ = parsed.factory1Message_;
+        factory1MessageBuilder_ = parsed.factory1MessageBuilder_;
+        factory1Enum_ = parsed.factory1Enum_;
+        nestedFactory1Enum_ = parsed.nestedFactory1Enum_;
+        nestedFactory1Message_ = parsed.nestedFactory1Message_;
+        nestedFactory1MessageBuilder_ = parsed.nestedFactory1MessageBuilder_;
+        circularMessage_ = parsed.circularMessage_;
+        circularMessageBuilder_ = parsed.circularMessageBuilder_;
+        scalarValue_ = parsed.scalarValue_;
+        listValue_ = parsed.listValue_;
+        grouped_ = parsed.grouped_;
+        groupedBuilder_ = parsed.groupedBuilder_;
+        loop_ = parsed.loop_;
+        loopBuilder_ = parsed.loopBuilder_;
+        intWithDefault_ = parsed.intWithDefault_;
+        doubleWithDefault_ = parsed.doubleWithDefault_;
+        stringWithDefault_ = parsed.stringWithDefault_;
+        boolWithDefault_ = parsed.boolWithDefault_;
+        enumWithDefault_ = parsed.enumWithDefault_;
+        bytesWithDefault_ = parsed.bytesWithDefault_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 34: {
+              parseNestedFactory2MessageField(input, extensionRegistry);
+              break;
+            } // case 34
+            case 42: {
+              parseFactory1MessageField(input, extensionRegistry);
+              break;
+            } // case 42
+            case 66: {
+              parseNestedFactory1MessageField(input, extensionRegistry);
+              break;
+            } // case 66
+            case 74: {
+              parseCircularMessageField(input, extensionRegistry);
+              break;
+            } // case 74
+            case 122: {
+              parseLoopField(input, extensionRegistry);
+              break;
+            } // case 122
+            case 176: {
+              parseOneofInt(input);
+              break;
+            } // case 176
+            case 186: {
+              parseOneofString(input);
+              break;
+            } // case 186
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.Factory2Message)
     }
 
@@ -5343,19 +5886,44 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<Factory2Message>
-        PARSER = new com.google.protobuf.AbstractParser<Factory2Message>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Factory2Message>() {
       @java.lang.Override
       public Factory2Message parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (Factory2Message) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -5676,6 +6244,13 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.FactoryTest2.LoopMessage.class, google.protobuf.python.internal.FactoryTest2.LoopMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.FactoryTest2.LoopMessage.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -5937,6 +6512,132 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
 
+      static google.protobuf.python.internal.FactoryTest2.LoopMessageOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.FactoryTest2.LoopMessage result = new google.protobuf.python.internal.FactoryTest2.LoopMessage(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseLoopField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.FactoryTest2.LoopMessageOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          google.protobuf.python.internal.FactoryTest2.LoopMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static google.protobuf.python.internal.FactoryTest2.LoopMessageOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          google.protobuf.python.internal.FactoryTest2.LoopMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private google.protobuf.python.internal.FactoryTest2.LoopMessage buildPartial(google.protobuf.python.internal.FactoryTest2.LoopMessage result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseLoopField(
+          google.protobuf.python.internal.FactoryTest2.LoopMessage result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasLoop()) {
+          return 10;
+        }
+        result.loop_ = input.readMessage(google.protobuf.python.internal.FactoryTest2.Factory2Message.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        loop_ = parsed.loop_;
+        loopBuilder_ = parsed.loopBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseLoopField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.LoopMessage)
     }
 
@@ -5951,19 +6652,44 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<LoopMessage>
-        PARSER = new com.google.protobuf.AbstractParser<LoopMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<LoopMessage>() {
       @java.lang.Override
       public LoopMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (LoopMessage) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -6290,6 +7016,13 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly.class, google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly.newBuilder()
       private Builder() {
 
@@ -6385,6 +7118,52 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly result = new google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly finishParsing(
+          java.lang.Exception failure,
+          google.protobuf.python.internal.FactoryTest2.MessageWithNestedEnumOnly result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.MessageWithNestedEnumOnly)
     }
 
@@ -6399,19 +7178,14 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<MessageWithNestedEnumOnly>
-        PARSER = new com.google.protobuf.AbstractParser<MessageWithNestedEnumOnly>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageWithNestedEnumOnly>() {
       @java.lang.Override
       public MessageWithNestedEnumOnly parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -6684,6 +7458,13 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.FactoryTest2.MessageWithOption.class, google.protobuf.python.internal.FactoryTest2.MessageWithOption.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.FactoryTest2.MessageWithOption.newBuilder()
       private Builder() {
 
@@ -6841,6 +7622,60 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static google.protobuf.python.internal.FactoryTest2.MessageWithOption parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.FactoryTest2.MessageWithOption result = new google.protobuf.python.internal.FactoryTest2.MessageWithOption(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.field1_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.FactoryTest2.MessageWithOption finishParsing(
+          java.lang.Exception failure,
+          google.protobuf.python.internal.FactoryTest2.MessageWithOption result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.MessageWithOption)
     }
 
@@ -6855,19 +7690,14 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<MessageWithOption>
-        PARSER = new com.google.protobuf.AbstractParser<MessageWithOption>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageWithOption>() {
       @java.lang.Override
       public MessageWithOption parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -7150,6 +7980,13 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension.class, google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension.newBuilder()
       private Builder() {
 
@@ -7307,6 +8144,60 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension result = new google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.a_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension finishParsing(
+          java.lang.Exception failure,
+          google.protobuf.python.internal.FactoryTest2.FactoryMessageExtension result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.FactoryMessageExtension)
     }
 
@@ -7321,19 +8212,14 @@ public final class FactoryTest2 extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<FactoryMessageExtension>
-        PARSER = new com.google.protobuf.AbstractParser<FactoryMessageExtension>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FactoryMessageExtension>() {
       @java.lang.Override
       public FactoryMessageExtension parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

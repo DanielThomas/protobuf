@@ -313,6 +313,13 @@ private static final long serialVersionUID = 0L;
               upb.test.convert.MessageWithKnownEnum.class, upb.test.convert.MessageWithKnownEnum.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using upb.test.convert.MessageWithKnownEnum.newBuilder()
     private Builder() {
 
@@ -604,6 +611,107 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static upb.test.convert.MessageWithKnownEnum parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      upb.test.convert.MessageWithKnownEnum result = new upb.test.convert.MessageWithKnownEnum(null);
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 16000: {
+              int tmpRaw = input.readEnum();
+              upb.test.convert.Proto2EnumMessage.NestedEnum tmpValue =
+                  upb.test.convert.Proto2EnumMessage.NestedEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 2000, tmpRaw);
+              } else {
+                result.extEnum_ = tmpRaw;
+                bitField0_ |= 0x00000001;
+              }
+              break;
+            } // case 16000
+            case 16008: {
+              int tmpRaw = input.readEnum();
+              upb.test.convert.Proto2EnumMessage.NestedEnum tmpValue =
+                  upb.test.convert.Proto2EnumMessage.NestedEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 2001, tmpRaw);
+              } else {
+                ensureExtRepeatedEnumIsMutable(result, /* capacity= */ -1);
+                result.extRepeatedEnum_.addInt(tmpRaw);
+              }
+              break;
+            } // case 16008
+            case 16010: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureExtRepeatedEnumIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                int tmpRaw = input.readEnum();
+                upb.test.convert.Proto2EnumMessage.NestedEnum tmpValue =
+                    upb.test.convert.Proto2EnumMessage.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2001, tmpRaw);
+                } else {
+                  result.extRepeatedEnum_.addInt(tmpRaw);
+                }
+              }
+              input.popLimit(limit);
+              break;
+            } // case 16010
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, unknownFields);
+    }
+
+    private static upb.test.convert.MessageWithKnownEnum finishParsing(
+        java.lang.Exception failure,
+        upb.test.convert.MessageWithKnownEnum result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0x00000001;
+      if (result.extRepeatedEnum_.isModifiable()) {
+        result.extRepeatedEnum_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureExtRepeatedEnumIsMutable(
+        upb.test.convert.MessageWithKnownEnum result, int capacity) {
+      if (!result.extRepeatedEnum_.isModifiable()) {
+        result.extRepeatedEnum_ = makeMutableCopy(result.extRepeatedEnum_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:upb.test.convert.MessageWithKnownEnum)
   }
 
@@ -618,19 +726,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<MessageWithKnownEnum>
-      PARSER = new com.google.protobuf.AbstractParser<MessageWithKnownEnum>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageWithKnownEnum>() {
     @java.lang.Override
     public MessageWithKnownEnum parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

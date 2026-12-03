@@ -287,6 +287,13 @@ private static final long serialVersionUID = 0L;
               upb.test.convert.MessageWithKnownRepeatedMsgClone.class, upb.test.convert.MessageWithKnownRepeatedMsgClone.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using upb.test.convert.MessageWithKnownRepeatedMsgClone.newBuilder()
     private Builder() {
 
@@ -682,6 +689,68 @@ private static final long serialVersionUID = 0L;
       return knownRepeatedMsgBuilder_;
     }
 
+    static upb.test.convert.MessageWithKnownRepeatedMsgClone parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      upb.test.convert.MessageWithKnownRepeatedMsgClone result = new upb.test.convert.MessageWithKnownRepeatedMsgClone(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8010: {
+              upb.test.convert.MessageWithInt32Clone m = input.readMessage(upb.test.convert.MessageWithInt32Clone.parser(), extensionRegistry);
+              ensureKnownRepeatedMsgIsMutable(result);
+              result.knownRepeatedMsg_.add(m);
+              break;
+            } // case 8010
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static upb.test.convert.MessageWithKnownRepeatedMsgClone finishParsing(
+        java.lang.Exception failure,
+        upb.test.convert.MessageWithKnownRepeatedMsgClone result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.knownRepeatedMsg_.isModifiable()) {
+        result.knownRepeatedMsg_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureKnownRepeatedMsgIsMutable(
+        upb.test.convert.MessageWithKnownRepeatedMsgClone result) {
+      if (!result.knownRepeatedMsg_.isModifiable()) {
+        result.knownRepeatedMsg_ = makeMutableCopy(result.knownRepeatedMsg_);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:upb.test.convert.MessageWithKnownRepeatedMsgClone)
   }
 
@@ -696,19 +765,23 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<MessageWithKnownRepeatedMsgClone>
-      PARSER = new com.google.protobuf.AbstractParser<MessageWithKnownRepeatedMsgClone>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageWithKnownRepeatedMsgClone>() {
     @java.lang.Override
     public MessageWithKnownRepeatedMsgClone parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
+      java.util.Objects.requireNonNull(extensionRegistry);
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          wrapAndThrowParseException(e, builder);
+        }
+        return builder.buildPartial();
       }
-      return builder.buildPartial();
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

@@ -333,6 +333,13 @@ public final class Proto2Proto3Enum extends com.google.protobuf.GeneratedFile {
                 protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage.class, protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage.newBuilder()
       private Builder() {
 
@@ -559,6 +566,79 @@ public final class Proto2Proto3Enum extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage result = new protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                protobuf_editions_test.proto3.Proto3EnumOuterClass.Proto3Enum tmpValue =
+                    protobuf_editions_test.proto3.Proto3EnumOuterClass.Proto3Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                } else {
+                  result.enumField_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              case 16: {
+                int tmpRaw = input.readEnum();
+                protobuf_editions_test.proto3.Proto3EnumOuterClass.Proto3Enum tmpValue =
+                    protobuf_editions_test.proto3.Proto3EnumOuterClass.Proto3Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+                } else {
+                  result.enumFieldDefault_ = tmpRaw;
+                  bitField0_ |= 0x00000002;
+                }
+                break;
+              } // case 16
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.proto2.Proto2Proto3Enum.Proto2ImportedEnumMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.proto2.Proto2ImportedEnumMessage)
     }
 
@@ -573,19 +653,14 @@ public final class Proto2Proto3Enum extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<Proto2ImportedEnumMessage>
-        PARSER = new com.google.protobuf.AbstractParser<Proto2ImportedEnumMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Proto2ImportedEnumMessage>() {
       @java.lang.Override
       public Proto2ImportedEnumMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

@@ -2721,6 +2721,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     // Use TestAllTypes.newBuilder() to construct.
     private TestAllTypes(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
       super(builder);
+      defaultBytes_ = DEFAULT_INSTANCE.defaultBytes_;
     }
     private TestAllTypes() {
       optionalString_ = "";
@@ -3216,6 +3217,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.class, protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.newBuilder()
         private Builder() {
 
@@ -3397,6 +3405,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage result = new protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  result.bb_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestAllTypes.NestedMessage)
       }
 
@@ -3411,19 +3473,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -3706,6 +3763,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup.class, protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup.newBuilder()
         private Builder() {
 
@@ -3863,6 +3927,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup result = new protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 136: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 136
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestAllTypes.OptionalGroup)
       }
 
@@ -3877,19 +3995,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<OptionalGroup>
-          PARSER = new com.google.protobuf.AbstractParser<OptionalGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionalGroup>() {
         @java.lang.Override
         public OptionalGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -4172,6 +4285,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup.class, protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup.newBuilder()
         private Builder() {
 
@@ -4329,6 +4449,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup result = new protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 376: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 376
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestAllTypes.RepeatedGroup)
       }
 
@@ -4343,19 +4517,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<RepeatedGroup>
-          PARSER = new com.google.protobuf.AbstractParser<RepeatedGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<RepeatedGroup>() {
         @java.lang.Override
         public RepeatedGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -6318,7 +6487,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int DEFAULT_BYTES_FIELD_NUMBER = 75;
-    private com.google.protobuf.ByteString defaultBytes_ = com.google.protobuf.Internal.bytesDefaultValue("world");
+    private com.google.protobuf.ByteString defaultBytes_;
     /**
      * <code>optional bytes default_bytes = 75 [default = "world"];</code>
      * @return Whether the defaultBytes field is set.
@@ -8067,14 +8236,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestAllTypes.class, protobuf_unittest_proto2.Unittest.TestAllTypes.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestAllTypes.newBuilder()
       private Builder() {
+        defaultBytes_ = getDefaultInstance().getDefaultBytes();
         maybeForceBuilderInitialization();
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
+        defaultBytes_ = getDefaultInstance().getDefaultBytes();
         maybeForceBuilderInitialization();
       }
       private void maybeForceBuilderInitialization() {
@@ -8221,7 +8399,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         defaultDouble_ = 52000D;
         defaultBool_ = true;
         defaultString_ = "hello";
-        defaultBytes_ = com.google.protobuf.Internal.bytesDefaultValue("world");
+        defaultBytes_ = getDefaultInstance().getDefaultBytes();
         defaultNestedEnum_ = 2;
         defaultForeignEnum_ = 5;
         defaultImportEnum_ = 8;
@@ -15229,7 +15407,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.ByteString defaultBytes_ = com.google.protobuf.Internal.bytesDefaultValue("world");
+      private com.google.protobuf.ByteString defaultBytes_;
       /**
        * <code>optional bytes default_bytes = 75 [default = "world"];</code>
        * @return Whether the defaultBytes field is set.
@@ -15978,6 +16156,1369 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         }
       }
 
+      static protobuf_unittest_proto2.Unittest.TestAllTypesOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestAllTypes result = new protobuf_unittest_proto2.Unittest.TestAllTypes(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        int bitField1_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.optionalInt32_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.optionalInt64_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                result.optionalUint32_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                result.optionalUint64_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                result.optionalSint32_ = input.readSInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                result.optionalSint64_ = input.readSInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 61: {
+                result.optionalFixed32_ = input.readFixed32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 61
+              case 65: {
+                result.optionalFixed64_ = input.readFixed64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 65
+              case 77: {
+                result.optionalSfixed32_ = input.readSFixed32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 77
+              case 81: {
+                result.optionalSfixed64_ = input.readSFixed64();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 81
+              case 93: {
+                result.optionalFloat_ = input.readFloat();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 93
+              case 97: {
+                result.optionalDouble_ = input.readDouble();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 97
+              case 104: {
+                result.optionalBool_ = input.readBool();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
+              case 114: {
+                result.optionalString_ = input.readBytes();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                result.optionalBytes_ = input.readBytes();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
+              case 131: {
+                pendingTag = parseOptionalGroupField(result, input, extensionRegistry);
+                break;
+              } // case 131
+              case 146: {
+                pendingTag = parseOptionalNestedMessageField(result, input, extensionRegistry);
+                break;
+              } // case 146
+              case 154: {
+                pendingTag = parseOptionalForeignMessageField(result, input, extensionRegistry);
+                break;
+              } // case 154
+              case 162: {
+                pendingTag = parseOptionalImportMessageField(result, input, extensionRegistry);
+                break;
+              } // case 162
+              case 168: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 21, tmpRaw);
+                } else {
+                  result.optionalNestedEnum_ = tmpRaw;
+                  bitField0_ |= 0x00080000;
+                }
+                break;
+              } // case 168
+              case 176: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 22, tmpRaw);
+                } else {
+                  result.optionalForeignEnum_ = tmpRaw;
+                  bitField0_ |= 0x00100000;
+                }
+                break;
+              } // case 176
+              case 184: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_import_proto2.UnittestImport.ImportEnum tmpValue =
+                    protobuf_unittest_import_proto2.UnittestImport.ImportEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 23, tmpRaw);
+                } else {
+                  result.optionalImportEnum_ = tmpRaw;
+                  bitField0_ |= 0x00200000;
+                }
+                break;
+              } // case 184
+              case 194: {
+                result.optionalStringPiece_ = input.readBytes();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 194
+              case 202: {
+                result.optionalCord_ = input.readBytes();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 202
+              case 210: {
+                pendingTag = parseOptionalPublicImportMessageField(result, input, extensionRegistry);
+                break;
+              } // case 210
+              case 218: {
+                pendingTag = parseOptionalLazyMessageField(result, input, extensionRegistry);
+                break;
+              } // case 218
+              case 248: {
+                int v = input.readInt32();
+                ensureRepeatedInt32IsMutable(result, /* capacity= */ -1);
+                result.repeatedInt32_.addInt(v);
+                break;
+              } // case 248
+              case 250: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedInt32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedInt32_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 250
+              case 256: {
+                long v = input.readInt64();
+                ensureRepeatedInt64IsMutable(result, /* capacity= */ -1);
+                result.repeatedInt64_.addLong(v);
+                break;
+              } // case 256
+              case 258: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedInt64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedInt64_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 258
+              case 264: {
+                int v = input.readUInt32();
+                ensureRepeatedUint32IsMutable(result, /* capacity= */ -1);
+                result.repeatedUint32_.addInt(v);
+                break;
+              } // case 264
+              case 266: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedUint32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedUint32_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 266
+              case 272: {
+                long v = input.readUInt64();
+                ensureRepeatedUint64IsMutable(result, /* capacity= */ -1);
+                result.repeatedUint64_.addLong(v);
+                break;
+              } // case 272
+              case 274: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedUint64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedUint64_.addLong(input.readUInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 274
+              case 280: {
+                int v = input.readSInt32();
+                ensureRepeatedSint32IsMutable(result, /* capacity= */ -1);
+                result.repeatedSint32_.addInt(v);
+                break;
+              } // case 280
+              case 282: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedSint32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedSint32_.addInt(input.readSInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 282
+              case 288: {
+                long v = input.readSInt64();
+                ensureRepeatedSint64IsMutable(result, /* capacity= */ -1);
+                result.repeatedSint64_.addLong(v);
+                break;
+              } // case 288
+              case 290: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedSint64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedSint64_.addLong(input.readSInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 290
+              case 301: {
+                int v = input.readFixed32();
+                ensureRepeatedFixed32IsMutable(result, /* capacity= */ -1);
+                result.repeatedFixed32_.addInt(v);
+                break;
+              } // case 301
+              case 298: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedFixed32IsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedFixed32_.addInt(input.readFixed32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 298
+              case 305: {
+                long v = input.readFixed64();
+                ensureRepeatedFixed64IsMutable(result, /* capacity= */ -1);
+                result.repeatedFixed64_.addLong(v);
+                break;
+              } // case 305
+              case 306: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedFixed64IsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedFixed64_.addLong(input.readFixed64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 306
+              case 317: {
+                int v = input.readSFixed32();
+                ensureRepeatedSfixed32IsMutable(result, /* capacity= */ -1);
+                result.repeatedSfixed32_.addInt(v);
+                break;
+              } // case 317
+              case 314: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedSfixed32IsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedSfixed32_.addInt(input.readSFixed32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 314
+              case 321: {
+                long v = input.readSFixed64();
+                ensureRepeatedSfixed64IsMutable(result, /* capacity= */ -1);
+                result.repeatedSfixed64_.addLong(v);
+                break;
+              } // case 321
+              case 322: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedSfixed64IsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedSfixed64_.addLong(input.readSFixed64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 322
+              case 333: {
+                float v = input.readFloat();
+                ensureRepeatedFloatIsMutable(result, /* capacity= */ -1);
+                result.repeatedFloat_.addFloat(v);
+                break;
+              } // case 333
+              case 330: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedFloatIsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedFloat_.addFloat(input.readFloat());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 330
+              case 337: {
+                double v = input.readDouble();
+                ensureRepeatedDoubleIsMutable(result, /* capacity= */ -1);
+                result.repeatedDouble_.addDouble(v);
+                break;
+              } // case 337
+              case 338: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedDoubleIsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedDouble_.addDouble(input.readDouble());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 338
+              case 344: {
+                boolean v = input.readBool();
+                ensureRepeatedBoolIsMutable(result, /* capacity= */ -1);
+                result.repeatedBool_.addBoolean(v);
+                break;
+              } // case 344
+              case 346: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedBoolIsMutable(result, alloc / 1);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedBool_.addBoolean(input.readBool());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 346
+              case 354: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureRepeatedStringIsMutable(result);
+                result.repeatedString_.add(bs);
+                break;
+              } // case 354
+              case 362: {
+                com.google.protobuf.ByteString v = input.readBytes();
+                ensureRepeatedBytesIsMutable(result, /* capacity= */ -1);
+                result.repeatedBytes_.add(v);
+                break;
+              } // case 362
+              case 371: {
+                protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup m = input.readGroup(46,
+                    protobuf_unittest_proto2.Unittest.TestAllTypes.RepeatedGroup.parser(), extensionRegistry);
+                ensureRepeatedGroupIsMutable(result);
+                result.repeatedGroup_.add(m);
+                break;
+              } // case 371
+              case 386: {
+                protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage m = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.parser(), extensionRegistry);
+                ensureRepeatedNestedMessageIsMutable(result);
+                result.repeatedNestedMessage_.add(m);
+                break;
+              } // case 386
+              case 394: {
+                protobuf_unittest_proto2.Unittest.ForeignMessage m = input.readMessage(protobuf_unittest_proto2.Unittest.ForeignMessage.parser(), extensionRegistry);
+                ensureRepeatedForeignMessageIsMutable(result);
+                result.repeatedForeignMessage_.add(m);
+                break;
+              } // case 394
+              case 402: {
+                protobuf_unittest_import_proto2.UnittestImport.ImportMessage m = input.readMessage(protobuf_unittest_import_proto2.UnittestImport.ImportMessage.parser(), extensionRegistry);
+                ensureRepeatedImportMessageIsMutable(result);
+                result.repeatedImportMessage_.add(m);
+                break;
+              } // case 402
+              case 408: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 51, tmpRaw);
+                } else {
+                  ensureRepeatedNestedEnumIsMutable(result, /* capacity= */ -1);
+                  result.repeatedNestedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 408
+              case 410: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedNestedEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum tmpValue =
+                      protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 51, tmpRaw);
+                  } else {
+                    result.repeatedNestedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 410
+              case 416: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 52, tmpRaw);
+                } else {
+                  ensureRepeatedForeignEnumIsMutable(result, /* capacity= */ -1);
+                  result.repeatedForeignEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 416
+              case 418: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedForeignEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                      protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 52, tmpRaw);
+                  } else {
+                    result.repeatedForeignEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 418
+              case 424: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_import_proto2.UnittestImport.ImportEnum tmpValue =
+                    protobuf_unittest_import_proto2.UnittestImport.ImportEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 53, tmpRaw);
+                } else {
+                  ensureRepeatedImportEnumIsMutable(result, /* capacity= */ -1);
+                  result.repeatedImportEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 424
+              case 426: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedImportEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  protobuf_unittest_import_proto2.UnittestImport.ImportEnum tmpValue =
+                      protobuf_unittest_import_proto2.UnittestImport.ImportEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 53, tmpRaw);
+                  } else {
+                    result.repeatedImportEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 426
+              case 434: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureRepeatedStringPieceIsMutable(result);
+                result.repeatedStringPiece_.add(bs);
+                break;
+              } // case 434
+              case 442: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureRepeatedCordIsMutable(result);
+                result.repeatedCord_.add(bs);
+                break;
+              } // case 442
+              case 458: {
+                protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage m = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.parser(), extensionRegistry);
+                ensureRepeatedLazyMessageIsMutable(result);
+                result.repeatedLazyMessage_.add(m);
+                break;
+              } // case 458
+              case 488: {
+                result.defaultInt32_ = input.readInt32();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 488
+              case 496: {
+                result.defaultInt64_ = input.readInt64();
+                bitField0_ |= 0x08000000;
+                break;
+              } // case 496
+              case 504: {
+                result.defaultUint32_ = input.readUInt32();
+                bitField0_ |= 0x10000000;
+                break;
+              } // case 504
+              case 512: {
+                result.defaultUint64_ = input.readUInt64();
+                bitField0_ |= 0x20000000;
+                break;
+              } // case 512
+              case 520: {
+                result.defaultSint32_ = input.readSInt32();
+                bitField0_ |= 0x40000000;
+                break;
+              } // case 520
+              case 528: {
+                result.defaultSint64_ = input.readSInt64();
+                bitField0_ |= 0x80000000;
+                break;
+              } // case 528
+              case 541: {
+                result.defaultFixed32_ = input.readFixed32();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 541
+              case 545: {
+                result.defaultFixed64_ = input.readFixed64();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 545
+              case 557: {
+                result.defaultSfixed32_ = input.readSFixed32();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 557
+              case 561: {
+                result.defaultSfixed64_ = input.readSFixed64();
+                bitField1_ |= 0x00000008;
+                break;
+              } // case 561
+              case 573: {
+                result.defaultFloat_ = input.readFloat();
+                bitField1_ |= 0x00000010;
+                break;
+              } // case 573
+              case 577: {
+                result.defaultDouble_ = input.readDouble();
+                bitField1_ |= 0x00000020;
+                break;
+              } // case 577
+              case 584: {
+                result.defaultBool_ = input.readBool();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 584
+              case 594: {
+                result.defaultString_ = input.readBytes();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 594
+              case 602: {
+                result.defaultBytes_ = input.readBytes();
+                bitField1_ |= 0x00000100;
+                break;
+              } // case 602
+              case 648: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.TestAllTypes.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 81, tmpRaw);
+                } else {
+                  result.defaultNestedEnum_ = tmpRaw;
+                  bitField1_ |= 0x00000200;
+                }
+                break;
+              } // case 648
+              case 656: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 82, tmpRaw);
+                } else {
+                  result.defaultForeignEnum_ = tmpRaw;
+                  bitField1_ |= 0x00000400;
+                }
+                break;
+              } // case 656
+              case 664: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_import_proto2.UnittestImport.ImportEnum tmpValue =
+                    protobuf_unittest_import_proto2.UnittestImport.ImportEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 83, tmpRaw);
+                } else {
+                  result.defaultImportEnum_ = tmpRaw;
+                  bitField1_ |= 0x00000800;
+                }
+                break;
+              } // case 664
+              case 674: {
+                result.defaultStringPiece_ = input.readBytes();
+                bitField1_ |= 0x00001000;
+                break;
+              } // case 674
+              case 682: {
+                result.defaultCord_ = input.readBytes();
+                bitField1_ |= 0x00002000;
+                break;
+              } // case 682
+              case 888: {
+                pendingTag = parseOneofUint32(result, input);
+                break;
+              } // case 888
+              case 898: {
+                pendingTag = parseOneofNestedMessage(result, input, extensionRegistry);
+                break;
+              } // case 898
+              case 906: {
+                pendingTag = parseOneofString(result, input);
+                break;
+              } // case 906
+              case 914: {
+                pendingTag = parseOneofBytes(result, input);
+                break;
+              } // case 914
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, bitField0_, bitField1_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestAllTypesOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          int bitField0_,
+          int bitField1_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, bitField0_, bitField1_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0xfcf87fff;
+        result.bitField1_ |= bitField1_ & 0x00003fff;
+        if (result.repeatedInt32_.isModifiable()) {
+          result.repeatedInt32_.makeImmutable();
+        }
+        if (result.repeatedInt64_.isModifiable()) {
+          result.repeatedInt64_.makeImmutable();
+        }
+        if (result.repeatedUint32_.isModifiable()) {
+          result.repeatedUint32_.makeImmutable();
+        }
+        if (result.repeatedUint64_.isModifiable()) {
+          result.repeatedUint64_.makeImmutable();
+        }
+        if (result.repeatedSint32_.isModifiable()) {
+          result.repeatedSint32_.makeImmutable();
+        }
+        if (result.repeatedSint64_.isModifiable()) {
+          result.repeatedSint64_.makeImmutable();
+        }
+        if (result.repeatedFixed32_.isModifiable()) {
+          result.repeatedFixed32_.makeImmutable();
+        }
+        if (result.repeatedFixed64_.isModifiable()) {
+          result.repeatedFixed64_.makeImmutable();
+        }
+        if (result.repeatedSfixed32_.isModifiable()) {
+          result.repeatedSfixed32_.makeImmutable();
+        }
+        if (result.repeatedSfixed64_.isModifiable()) {
+          result.repeatedSfixed64_.makeImmutable();
+        }
+        if (result.repeatedFloat_.isModifiable()) {
+          result.repeatedFloat_.makeImmutable();
+        }
+        if (result.repeatedDouble_.isModifiable()) {
+          result.repeatedDouble_.makeImmutable();
+        }
+        if (result.repeatedBool_.isModifiable()) {
+          result.repeatedBool_.makeImmutable();
+        }
+        if (result.repeatedString_.isModifiable()) {
+          result.repeatedString_.makeImmutable();
+        }
+        if (result.repeatedBytes_.isModifiable()) {
+          result.repeatedBytes_.makeImmutable();
+        }
+        if (result.repeatedGroup_.isModifiable()) {
+          result.repeatedGroup_.makeImmutable();
+        }
+        if (result.repeatedNestedMessage_.isModifiable()) {
+          result.repeatedNestedMessage_.makeImmutable();
+        }
+        if (result.repeatedForeignMessage_.isModifiable()) {
+          result.repeatedForeignMessage_.makeImmutable();
+        }
+        if (result.repeatedImportMessage_.isModifiable()) {
+          result.repeatedImportMessage_.makeImmutable();
+        }
+        if (result.repeatedNestedEnum_.isModifiable()) {
+          result.repeatedNestedEnum_.makeImmutable();
+        }
+        if (result.repeatedForeignEnum_.isModifiable()) {
+          result.repeatedForeignEnum_.makeImmutable();
+        }
+        if (result.repeatedImportEnum_.isModifiable()) {
+          result.repeatedImportEnum_.makeImmutable();
+        }
+        if (result.repeatedStringPiece_.isModifiable()) {
+          result.repeatedStringPiece_.makeImmutable();
+        }
+        if (result.repeatedCord_.isModifiable()) {
+          result.repeatedCord_.makeImmutable();
+        }
+        if (result.repeatedLazyMessage_.isModifiable()) {
+          result.repeatedLazyMessage_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestAllTypesOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          int bitField0_,
+          int bitField1_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0xfcf87fff;
+        result.bitField1_ |= bitField1_ & 0x00003fff;
+        if (result.repeatedInt32_.isModifiable()) {
+          result.repeatedInt32_.makeImmutable();
+        }
+        if (result.repeatedInt64_.isModifiable()) {
+          result.repeatedInt64_.makeImmutable();
+        }
+        if (result.repeatedUint32_.isModifiable()) {
+          result.repeatedUint32_.makeImmutable();
+        }
+        if (result.repeatedUint64_.isModifiable()) {
+          result.repeatedUint64_.makeImmutable();
+        }
+        if (result.repeatedSint32_.isModifiable()) {
+          result.repeatedSint32_.makeImmutable();
+        }
+        if (result.repeatedSint64_.isModifiable()) {
+          result.repeatedSint64_.makeImmutable();
+        }
+        if (result.repeatedFixed32_.isModifiable()) {
+          result.repeatedFixed32_.makeImmutable();
+        }
+        if (result.repeatedFixed64_.isModifiable()) {
+          result.repeatedFixed64_.makeImmutable();
+        }
+        if (result.repeatedSfixed32_.isModifiable()) {
+          result.repeatedSfixed32_.makeImmutable();
+        }
+        if (result.repeatedSfixed64_.isModifiable()) {
+          result.repeatedSfixed64_.makeImmutable();
+        }
+        if (result.repeatedFloat_.isModifiable()) {
+          result.repeatedFloat_.makeImmutable();
+        }
+        if (result.repeatedDouble_.isModifiable()) {
+          result.repeatedDouble_.makeImmutable();
+        }
+        if (result.repeatedBool_.isModifiable()) {
+          result.repeatedBool_.makeImmutable();
+        }
+        if (result.repeatedString_.isModifiable()) {
+          result.repeatedString_.makeImmutable();
+        }
+        if (result.repeatedBytes_.isModifiable()) {
+          result.repeatedBytes_.makeImmutable();
+        }
+        if (result.repeatedGroup_.isModifiable()) {
+          result.repeatedGroup_.makeImmutable();
+        }
+        if (result.repeatedNestedMessage_.isModifiable()) {
+          result.repeatedNestedMessage_.makeImmutable();
+        }
+        if (result.repeatedForeignMessage_.isModifiable()) {
+          result.repeatedForeignMessage_.makeImmutable();
+        }
+        if (result.repeatedImportMessage_.isModifiable()) {
+          result.repeatedImportMessage_.makeImmutable();
+        }
+        if (result.repeatedNestedEnum_.isModifiable()) {
+          result.repeatedNestedEnum_.makeImmutable();
+        }
+        if (result.repeatedForeignEnum_.isModifiable()) {
+          result.repeatedForeignEnum_.makeImmutable();
+        }
+        if (result.repeatedImportEnum_.isModifiable()) {
+          result.repeatedImportEnum_.makeImmutable();
+        }
+        if (result.repeatedStringPiece_.isModifiable()) {
+          result.repeatedStringPiece_.makeImmutable();
+        }
+        if (result.repeatedCord_.isModifiable()) {
+          result.repeatedCord_.makeImmutable();
+        }
+        if (result.repeatedLazyMessage_.isModifiable()) {
+          result.repeatedLazyMessage_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        builder.retainParsedAlternatives();
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestAllTypes buildPartial(protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        if (bitField1_ != 0) { buildPartial_autosplit_1(result); }
+        if (bitField2_ != 0) { buildPartial_autosplit_2(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseOptionalGroupField(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalGroup()) {
+          return 131;
+        }
+        result.optionalGroup_ = input.readGroup(16, protobuf_unittest_proto2.Unittest.TestAllTypes.OptionalGroup.parser(),
+            extensionRegistry);
+        result.bitField0_ |= 0x00008000;
+        return 0;
+      }
+
+      static int parseOptionalNestedMessageField(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalNestedMessage()) {
+          return 146;
+        }
+        result.optionalNestedMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00010000;
+        return 0;
+      }
+
+      static int parseOptionalForeignMessageField(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalForeignMessage()) {
+          return 154;
+        }
+        result.optionalForeignMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.ForeignMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00020000;
+        return 0;
+      }
+
+      static int parseOptionalImportMessageField(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalImportMessage()) {
+          return 162;
+        }
+        result.optionalImportMessage_ = input.readMessage(protobuf_unittest_import_proto2.UnittestImport.ImportMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00040000;
+        return 0;
+      }
+
+      static int parseOptionalPublicImportMessageField(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalPublicImportMessage()) {
+          return 210;
+        }
+        result.optionalPublicImportMessage_ = input.readMessage(protobuf_unittest_import_proto2.UnittestImportPublic.PublicImportMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x01000000;
+        return 0;
+      }
+
+      static int parseOptionalLazyMessageField(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalLazyMessage()) {
+          return 218;
+        }
+        result.optionalLazyMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x02000000;
+        return 0;
+      }
+
+      static void ensureRepeatedInt32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedInt32_.isModifiable()) {
+          result.repeatedInt32_ = makeMutableCopy(result.repeatedInt32_, capacity);
+        }
+      }
+
+      static void ensureRepeatedInt64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedInt64_.isModifiable()) {
+          result.repeatedInt64_ = makeMutableCopy(result.repeatedInt64_, capacity);
+        }
+      }
+
+      static void ensureRepeatedUint32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedUint32_.isModifiable()) {
+          result.repeatedUint32_ = makeMutableCopy(result.repeatedUint32_, capacity);
+        }
+      }
+
+      static void ensureRepeatedUint64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedUint64_.isModifiable()) {
+          result.repeatedUint64_ = makeMutableCopy(result.repeatedUint64_, capacity);
+        }
+      }
+
+      static void ensureRepeatedSint32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedSint32_.isModifiable()) {
+          result.repeatedSint32_ = makeMutableCopy(result.repeatedSint32_, capacity);
+        }
+      }
+
+      static void ensureRepeatedSint64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedSint64_.isModifiable()) {
+          result.repeatedSint64_ = makeMutableCopy(result.repeatedSint64_, capacity);
+        }
+      }
+
+      static void ensureRepeatedFixed32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedFixed32_.isModifiable()) {
+          result.repeatedFixed32_ = makeMutableCopy(result.repeatedFixed32_, capacity);
+        }
+      }
+
+      static void ensureRepeatedFixed64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedFixed64_.isModifiable()) {
+          result.repeatedFixed64_ = makeMutableCopy(result.repeatedFixed64_, capacity);
+        }
+      }
+
+      static void ensureRepeatedSfixed32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedSfixed32_.isModifiable()) {
+          result.repeatedSfixed32_ = makeMutableCopy(result.repeatedSfixed32_, capacity);
+        }
+      }
+
+      static void ensureRepeatedSfixed64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedSfixed64_.isModifiable()) {
+          result.repeatedSfixed64_ = makeMutableCopy(result.repeatedSfixed64_, capacity);
+        }
+      }
+
+      static void ensureRepeatedFloatIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedFloat_.isModifiable()) {
+          result.repeatedFloat_ = makeMutableCopy(result.repeatedFloat_, capacity);
+        }
+      }
+
+      static void ensureRepeatedDoubleIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedDouble_.isModifiable()) {
+          result.repeatedDouble_ = makeMutableCopy(result.repeatedDouble_, capacity);
+        }
+      }
+
+      static void ensureRepeatedBoolIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedBool_.isModifiable()) {
+          result.repeatedBool_ = makeMutableCopy(result.repeatedBool_, capacity);
+        }
+      }
+
+      static void ensureRepeatedStringIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedString_.isModifiable()) {
+          result.repeatedString_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString_);
+        }
+      }
+
+      static void ensureRepeatedBytesIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedBytes_.isModifiable()) {
+          result.repeatedBytes_ = makeMutableCopy(result.repeatedBytes_, capacity);
+        }
+      }
+
+      static void ensureRepeatedGroupIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedGroup_.isModifiable()) {
+          result.repeatedGroup_ = makeMutableCopy(result.repeatedGroup_);
+        }
+      }
+
+      static void ensureRepeatedNestedMessageIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedNestedMessage_.isModifiable()) {
+          result.repeatedNestedMessage_ = makeMutableCopy(result.repeatedNestedMessage_);
+        }
+      }
+
+      static void ensureRepeatedForeignMessageIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedForeignMessage_.isModifiable()) {
+          result.repeatedForeignMessage_ = makeMutableCopy(result.repeatedForeignMessage_);
+        }
+      }
+
+      static void ensureRepeatedImportMessageIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedImportMessage_.isModifiable()) {
+          result.repeatedImportMessage_ = makeMutableCopy(result.repeatedImportMessage_);
+        }
+      }
+
+      static void ensureRepeatedNestedEnumIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedNestedEnum_.isModifiable()) {
+          result.repeatedNestedEnum_ = makeMutableCopy(result.repeatedNestedEnum_, capacity);
+        }
+      }
+
+      static void ensureRepeatedForeignEnumIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedForeignEnum_.isModifiable()) {
+          result.repeatedForeignEnum_ = makeMutableCopy(result.repeatedForeignEnum_, capacity);
+        }
+      }
+
+      static void ensureRepeatedImportEnumIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result, int capacity) {
+        if (!result.repeatedImportEnum_.isModifiable()) {
+          result.repeatedImportEnum_ = makeMutableCopy(result.repeatedImportEnum_, capacity);
+        }
+      }
+
+      static void ensureRepeatedStringPieceIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedStringPiece_.isModifiable()) {
+          result.repeatedStringPiece_ = new com.google.protobuf.LazyStringArrayList(result.repeatedStringPiece_);
+        }
+      }
+
+      static void ensureRepeatedCordIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedCord_.isModifiable()) {
+          result.repeatedCord_ = new com.google.protobuf.LazyStringArrayList(result.repeatedCord_);
+        }
+      }
+
+      static void ensureRepeatedLazyMessageIsMutable(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result) {
+        if (!result.repeatedLazyMessage_.isModifiable()) {
+          result.repeatedLazyMessage_ = makeMutableCopy(result.repeatedLazyMessage_);
+        }
+      }
+
+      static int parseOneofUint32(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return 888;
+        }
+        result.oneofField_ = input.readUInt32();
+        result.oneofFieldCase_ = 111;
+        result.bitField2_ |= 0x00000080;
+        return 0;
+      }
+
+      static int parseOneofNestedMessage(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return 898;
+        }
+        result.oneofFieldCase_ = 112;
+        result.oneofField_ = protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.getDefaultInstance();
+        try {
+          result.oneofField_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.parser(), extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.oneofField_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        return 0;
+      }
+
+      static int parseOneofString(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return 906;
+        }
+        result.oneofField_ = input.readBytes();
+        result.oneofFieldCase_ = 113;
+        result.bitField2_ |= 0x00000200;
+        return 0;
+      }
+
+      static int parseOneofBytes(
+          protobuf_unittest_proto2.Unittest.TestAllTypes result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return 914;
+        }
+        result.oneofField_ = input.readBytes();
+        result.oneofFieldCase_ = 114;
+        result.bitField2_ |= 0x00000400;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        bitField1_ = parsed.bitField1_;
+        bitField2_ = parsed.bitField2_;
+        oneofFieldCase_ = parsed.oneofFieldCase_;
+        oneofField_ = parsed.oneofField_;
+        optionalInt32_ = parsed.optionalInt32_;
+        optionalInt64_ = parsed.optionalInt64_;
+        optionalUint32_ = parsed.optionalUint32_;
+        optionalUint64_ = parsed.optionalUint64_;
+        optionalSint32_ = parsed.optionalSint32_;
+        optionalSint64_ = parsed.optionalSint64_;
+        optionalFixed32_ = parsed.optionalFixed32_;
+        optionalFixed64_ = parsed.optionalFixed64_;
+        optionalSfixed32_ = parsed.optionalSfixed32_;
+        optionalSfixed64_ = parsed.optionalSfixed64_;
+        optionalFloat_ = parsed.optionalFloat_;
+        optionalDouble_ = parsed.optionalDouble_;
+        optionalBool_ = parsed.optionalBool_;
+        optionalString_ = parsed.optionalString_;
+        optionalBytes_ = parsed.optionalBytes_;
+        optionalGroup_ = parsed.optionalGroup_;
+        optionalGroupBuilder_ = parsed.optionalGroupBuilder_;
+        optionalNestedMessage_ = parsed.optionalNestedMessage_;
+        optionalNestedMessageBuilder_ = parsed.optionalNestedMessageBuilder_;
+        optionalForeignMessage_ = parsed.optionalForeignMessage_;
+        optionalForeignMessageBuilder_ = parsed.optionalForeignMessageBuilder_;
+        optionalImportMessage_ = parsed.optionalImportMessage_;
+        optionalImportMessageBuilder_ = parsed.optionalImportMessageBuilder_;
+        optionalNestedEnum_ = parsed.optionalNestedEnum_;
+        optionalForeignEnum_ = parsed.optionalForeignEnum_;
+        optionalImportEnum_ = parsed.optionalImportEnum_;
+        optionalStringPiece_ = parsed.optionalStringPiece_;
+        optionalCord_ = parsed.optionalCord_;
+        optionalPublicImportMessage_ = parsed.optionalPublicImportMessage_;
+        optionalPublicImportMessageBuilder_ = parsed.optionalPublicImportMessageBuilder_;
+        optionalLazyMessage_ = parsed.optionalLazyMessage_;
+        optionalLazyMessageBuilder_ = parsed.optionalLazyMessageBuilder_;
+        repeatedInt32_ = parsed.repeatedInt32_;
+        repeatedInt64_ = parsed.repeatedInt64_;
+        repeatedUint32_ = parsed.repeatedUint32_;
+        repeatedUint64_ = parsed.repeatedUint64_;
+        repeatedSint32_ = parsed.repeatedSint32_;
+        repeatedSint64_ = parsed.repeatedSint64_;
+        repeatedFixed32_ = parsed.repeatedFixed32_;
+        repeatedFixed64_ = parsed.repeatedFixed64_;
+        repeatedSfixed32_ = parsed.repeatedSfixed32_;
+        repeatedSfixed64_ = parsed.repeatedSfixed64_;
+        repeatedFloat_ = parsed.repeatedFloat_;
+        repeatedDouble_ = parsed.repeatedDouble_;
+        repeatedBool_ = parsed.repeatedBool_;
+        repeatedString_ = parsed.repeatedString_;
+        repeatedBytes_ = parsed.repeatedBytes_;
+        repeatedGroup_ = parsed.repeatedGroup_;
+        repeatedGroupBuilder_ = parsed.repeatedGroupBuilder_;
+        repeatedNestedMessage_ = parsed.repeatedNestedMessage_;
+        repeatedNestedMessageBuilder_ = parsed.repeatedNestedMessageBuilder_;
+        repeatedForeignMessage_ = parsed.repeatedForeignMessage_;
+        repeatedForeignMessageBuilder_ = parsed.repeatedForeignMessageBuilder_;
+        repeatedImportMessage_ = parsed.repeatedImportMessage_;
+        repeatedImportMessageBuilder_ = parsed.repeatedImportMessageBuilder_;
+        repeatedNestedEnum_ = parsed.repeatedNestedEnum_;
+        repeatedForeignEnum_ = parsed.repeatedForeignEnum_;
+        repeatedImportEnum_ = parsed.repeatedImportEnum_;
+        repeatedStringPiece_ = parsed.repeatedStringPiece_;
+        repeatedCord_ = parsed.repeatedCord_;
+        repeatedLazyMessage_ = parsed.repeatedLazyMessage_;
+        repeatedLazyMessageBuilder_ = parsed.repeatedLazyMessageBuilder_;
+        defaultInt32_ = parsed.defaultInt32_;
+        defaultInt64_ = parsed.defaultInt64_;
+        defaultUint32_ = parsed.defaultUint32_;
+        defaultUint64_ = parsed.defaultUint64_;
+        defaultSint32_ = parsed.defaultSint32_;
+        defaultSint64_ = parsed.defaultSint64_;
+        defaultFixed32_ = parsed.defaultFixed32_;
+        defaultFixed64_ = parsed.defaultFixed64_;
+        defaultSfixed32_ = parsed.defaultSfixed32_;
+        defaultSfixed64_ = parsed.defaultSfixed64_;
+        defaultFloat_ = parsed.defaultFloat_;
+        defaultDouble_ = parsed.defaultDouble_;
+        defaultBool_ = parsed.defaultBool_;
+        defaultString_ = parsed.defaultString_;
+        defaultBytes_ = parsed.defaultBytes_;
+        defaultNestedEnum_ = parsed.defaultNestedEnum_;
+        defaultForeignEnum_ = parsed.defaultForeignEnum_;
+        defaultImportEnum_ = parsed.defaultImportEnum_;
+        defaultStringPiece_ = parsed.defaultStringPiece_;
+        defaultCord_ = parsed.defaultCord_;
+        oneofNestedMessageBuilder_ = parsed.oneofNestedMessageBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 131: {
+              parseOptionalGroupField(input, extensionRegistry);
+              break;
+            } // case 131
+            case 146: {
+              parseOptionalNestedMessageField(input, extensionRegistry);
+              break;
+            } // case 146
+            case 154: {
+              parseOptionalForeignMessageField(input, extensionRegistry);
+              break;
+            } // case 154
+            case 162: {
+              parseOptionalImportMessageField(input, extensionRegistry);
+              break;
+            } // case 162
+            case 210: {
+              parseOptionalPublicImportMessageField(input, extensionRegistry);
+              break;
+            } // case 210
+            case 218: {
+              parseOptionalLazyMessageField(input, extensionRegistry);
+              break;
+            } // case 218
+            case 888: {
+              parseOneofUint32(input);
+              break;
+            } // case 888
+            case 898: {
+              parseOneofNestedMessage(input, extensionRegistry);
+              break;
+            } // case 898
+            case 906: {
+              parseOneofString(input);
+              break;
+            } // case 906
+            case 914: {
+              parseOneofBytes(input);
+              break;
+            } // case 914
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
+      private void retainParsedAlternatives() {
+        switch (oneofFieldCase_) {
+          case 112:
+            internalGetOneofNestedMessageFieldBuilder();
+            break;
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestAllTypes)
     }
 
@@ -15992,19 +17533,45 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestAllTypes>
-        PARSER = new com.google.protobuf.AbstractParser<TestAllTypes>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestAllTypes>() {
       @java.lang.Override
       public TestAllTypes parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestAllTypes) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
+        ((Builder) builder).retainParsedAlternatives();
       }
     };
 
@@ -16469,6 +18036,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_NestedTestAllTypes_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.NestedTestAllTypes.class, protobuf_unittest_proto2.Unittest.NestedTestAllTypes.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.NestedTestAllTypes.newBuilder()
@@ -17166,6 +18740,176 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return repeatedChildBuilder_;
       }
 
+      static protobuf_unittest_proto2.Unittest.NestedTestAllTypesOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.NestedTestAllTypes result = new protobuf_unittest_proto2.Unittest.NestedTestAllTypes(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseChildField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 18: {
+                pendingTag = parsePayloadField(result, input, extensionRegistry);
+                break;
+              } // case 18
+              case 26: {
+                protobuf_unittest_proto2.Unittest.NestedTestAllTypes m = input.readMessage(protobuf_unittest_proto2.Unittest.NestedTestAllTypes.parser(), extensionRegistry);
+                ensureRepeatedChildIsMutable(result);
+                result.repeatedChild_.add(m);
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.NestedTestAllTypesOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.NestedTestAllTypes result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+        }
+        if (result.repeatedChild_.isModifiable()) {
+          result.repeatedChild_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.NestedTestAllTypesOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.NestedTestAllTypes result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.repeatedChild_.isModifiable()) {
+          result.repeatedChild_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.NestedTestAllTypes buildPartial(protobuf_unittest_proto2.Unittest.NestedTestAllTypes result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseChildField(
+          protobuf_unittest_proto2.Unittest.NestedTestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasChild()) {
+          return 10;
+        }
+        result.child_ = input.readMessage(protobuf_unittest_proto2.Unittest.NestedTestAllTypes.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static int parsePayloadField(
+          protobuf_unittest_proto2.Unittest.NestedTestAllTypes result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasPayload()) {
+          return 18;
+        }
+        result.payload_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      static void ensureRepeatedChildIsMutable(
+          protobuf_unittest_proto2.Unittest.NestedTestAllTypes result) {
+        if (!result.repeatedChild_.isModifiable()) {
+          result.repeatedChild_ = makeMutableCopy(result.repeatedChild_);
+        }
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        child_ = parsed.child_;
+        childBuilder_ = parsed.childBuilder_;
+        payload_ = parsed.payload_;
+        payloadBuilder_ = parsed.payloadBuilder_;
+        repeatedChild_ = parsed.repeatedChild_;
+        repeatedChildBuilder_ = parsed.repeatedChildBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseChildField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 18: {
+              parsePayloadField(input, extensionRegistry);
+              break;
+            } // case 18
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.NestedTestAllTypes)
     }
 
@@ -17180,19 +18924,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<NestedTestAllTypes>
-        PARSER = new com.google.protobuf.AbstractParser<NestedTestAllTypes>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedTestAllTypes>() {
       @java.lang.Override
       public NestedTestAllTypes parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (NestedTestAllTypes) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -17591,6 +19360,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestDeprecatedFields.class, protobuf_unittest_proto2.Unittest.TestDeprecatedFields.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestDeprecatedFields.newBuilder()
       private Builder() {
 
@@ -17871,6 +19647,131 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         }
       }
 
+      static protobuf_unittest_proto2.Unittest.TestDeprecatedFields parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestDeprecatedFields result = new protobuf_unittest_proto2.Unittest.TestDeprecatedFields(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.deprecatedInt32_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                pendingTag = parseDeprecatedInt32InOneof(result, input);
+                break;
+              } // case 16
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestDeprecatedFields finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestDeprecatedFields result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestDeprecatedFields handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestDeprecatedFields result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestDeprecatedFields buildPartial(protobuf_unittest_proto2.Unittest.TestDeprecatedFields result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseDeprecatedInt32InOneof(
+          protobuf_unittest_proto2.Unittest.TestDeprecatedFields result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getOneofFieldsCase().getNumber() != 0) {
+          return 16;
+        }
+        result.oneofFields_ = input.readInt32();
+        result.oneofFieldsCase_ = 2;
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 16: {
+              parseDeprecatedInt32InOneof(input);
+              break;
+            } // case 16
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestDeprecatedFields)
     }
 
@@ -17885,19 +19786,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestDeprecatedFields>
-        PARSER = new com.google.protobuf.AbstractParser<TestDeprecatedFields>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestDeprecatedFields>() {
       @java.lang.Override
       public TestDeprecatedFields parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -18128,6 +20024,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestDeprecatedMessage.class, protobuf_unittest_proto2.Unittest.TestDeprecatedMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestDeprecatedMessage.newBuilder()
       private Builder() {
 
@@ -18223,6 +20126,52 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestDeprecatedMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestDeprecatedMessage result = new protobuf_unittest_proto2.Unittest.TestDeprecatedMessage(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestDeprecatedMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestDeprecatedMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestDeprecatedMessage)
     }
 
@@ -18237,19 +20186,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestDeprecatedMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestDeprecatedMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestDeprecatedMessage>() {
       @java.lang.Override
       public TestDeprecatedMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -18588,6 +20532,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.ForeignMessage.class, protobuf_unittest_proto2.Unittest.ForeignMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.ForeignMessage.newBuilder()
       private Builder() {
 
@@ -18798,6 +20749,65 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.ForeignMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.ForeignMessage result = new protobuf_unittest_proto2.Unittest.ForeignMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.c_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.d_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.ForeignMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.ForeignMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.ForeignMessage)
     }
 
@@ -18812,19 +20822,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<ForeignMessage>
-        PARSER = new com.google.protobuf.AbstractParser<ForeignMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<ForeignMessage>() {
       @java.lang.Override
       public ForeignMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -19055,6 +21060,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestReservedFields.class, protobuf_unittest_proto2.Unittest.TestReservedFields.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestReservedFields.newBuilder()
       private Builder() {
 
@@ -19150,6 +21162,52 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestReservedFields parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestReservedFields result = new protobuf_unittest_proto2.Unittest.TestReservedFields(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestReservedFields finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestReservedFields result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestReservedFields)
     }
 
@@ -19164,19 +21222,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestReservedFields>
-        PARSER = new com.google.protobuf.AbstractParser<TestReservedFields>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestReservedFields>() {
       @java.lang.Override
       public TestReservedFields parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -19419,6 +21472,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestAllExtensions_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestAllExtensions.class, protobuf_unittest_proto2.Unittest.TestAllExtensions.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestAllExtensions.newBuilder()
@@ -19852,6 +21912,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.OptionalGroup_extension.class, protobuf_unittest_proto2.Unittest.OptionalGroup_extension.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.OptionalGroup_extension.newBuilder()
       private Builder() {
 
@@ -20009,6 +22076,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.OptionalGroup_extension parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.OptionalGroup_extension result = new protobuf_unittest_proto2.Unittest.OptionalGroup_extension(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 136: {
+                result.a_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 136
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.OptionalGroup_extension finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.OptionalGroup_extension result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.OptionalGroup_extension)
     }
 
@@ -20023,19 +22144,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<OptionalGroup_extension>
-        PARSER = new com.google.protobuf.AbstractParser<OptionalGroup_extension>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionalGroup_extension>() {
       @java.lang.Override
       public OptionalGroup_extension parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -20318,6 +22434,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.RepeatedGroup_extension.class, protobuf_unittest_proto2.Unittest.RepeatedGroup_extension.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.RepeatedGroup_extension.newBuilder()
       private Builder() {
 
@@ -20475,6 +22598,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.RepeatedGroup_extension parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.RepeatedGroup_extension result = new protobuf_unittest_proto2.Unittest.RepeatedGroup_extension(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 376: {
+                result.a_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 376
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.RepeatedGroup_extension finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.RepeatedGroup_extension result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.RepeatedGroup_extension)
     }
 
@@ -20489,19 +22666,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<RepeatedGroup_extension>
-        PARSER = new com.google.protobuf.AbstractParser<RepeatedGroup_extension>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<RepeatedGroup_extension>() {
       @java.lang.Override
       public RepeatedGroup_extension parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -20857,6 +23029,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup.class, protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup.newBuilder()
         private Builder() {
 
@@ -21014,6 +23193,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup result = new protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 136: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 136
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestGroup.OptionalGroup)
       }
 
@@ -21028,19 +23261,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<OptionalGroup>
-          PARSER = new com.google.protobuf.AbstractParser<OptionalGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionalGroup>() {
         @java.lang.Override
         public OptionalGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -21309,6 +23537,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestGroup_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestGroup.class, protobuf_unittest_proto2.Unittest.TestGroup.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestGroup.newBuilder()
@@ -21627,6 +23862,139 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestGroup parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestGroup result = new protobuf_unittest_proto2.Unittest.TestGroup(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 131: {
+                pendingTag = parseOptionalGroupField(result, input, extensionRegistry);
+                break;
+              } // case 131
+              case 176: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 22, tmpRaw);
+                } else {
+                  result.optionalForeignEnum_ = tmpRaw;
+                  bitField0_ |= 0x00000002;
+                }
+                break;
+              } // case 176
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestGroup finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestGroup result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestGroup handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestGroup result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestGroup buildPartial(protobuf_unittest_proto2.Unittest.TestGroup result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseOptionalGroupField(
+          protobuf_unittest_proto2.Unittest.TestGroup result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalGroup()) {
+          return 131;
+        }
+        result.optionalGroup_ = input.readGroup(16, protobuf_unittest_proto2.Unittest.TestGroup.OptionalGroup.parser(),
+            extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 131: {
+              parseOptionalGroupField(input, extensionRegistry);
+              break;
+            } // case 131
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestGroup)
     }
 
@@ -21641,19 +24009,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestGroup>
-        PARSER = new com.google.protobuf.AbstractParser<TestGroup>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestGroup>() {
       @java.lang.Override
       public TestGroup parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -21896,6 +24268,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestGroupExtension_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestGroupExtension.class, protobuf_unittest_proto2.Unittest.TestGroupExtension.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestGroupExtension.newBuilder()
@@ -22375,6 +24754,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension.class, protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension.newBuilder()
         private Builder() {
 
@@ -22532,6 +24918,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension result = new protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 136: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 136
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestNestedExtension.OptionalGroup_extension result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestNestedExtension.OptionalGroup_extension)
       }
 
@@ -22546,19 +24986,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<OptionalGroup_extension>
-          PARSER = new com.google.protobuf.AbstractParser<OptionalGroup_extension>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionalGroup_extension>() {
         @java.lang.Override
         public OptionalGroup_extension parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -22743,6 +25178,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestNestedExtension.class, protobuf_unittest_proto2.Unittest.TestNestedExtension.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestNestedExtension.newBuilder()
       private Builder() {
 
@@ -22838,6 +25280,52 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestNestedExtension parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestNestedExtension result = new protobuf_unittest_proto2.Unittest.TestNestedExtension(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestNestedExtension finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestNestedExtension result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestNestedExtension)
     }
 
@@ -22852,19 +25340,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestNestedExtension>
-        PARSER = new com.google.protobuf.AbstractParser<TestNestedExtension>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestNestedExtension>() {
       @java.lang.Override
       public TestNestedExtension parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -24733,6 +27216,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestRequired_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestRequired.class, protobuf_unittest_proto2.Unittest.TestRequired.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestRequired.newBuilder()
@@ -26634,6 +29124,223 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestRequired parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestRequired result = new protobuf_unittest_proto2.Unittest.TestRequired(null);
+        int bitField0_ = 0;
+        int bitField1_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.a_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.dummy2_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                result.b_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                result.dummy4_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                result.dummy5_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                result.dummy6_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                result.dummy7_ = input.readInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 64: {
+                result.dummy8_ = input.readInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 72: {
+                result.dummy9_ = input.readInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
+              case 80: {
+                result.dummy10_ = input.readInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
+              case 88: {
+                result.dummy11_ = input.readInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
+              case 96: {
+                result.dummy12_ = input.readInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 104: {
+                result.dummy13_ = input.readInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
+              case 112: {
+                result.dummy14_ = input.readInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 112
+              case 120: {
+                result.dummy15_ = input.readInt32();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 120
+              case 128: {
+                result.dummy16_ = input.readInt32();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 128
+              case 136: {
+                result.dummy17_ = input.readInt32();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 136
+              case 144: {
+                result.dummy18_ = input.readInt32();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 144
+              case 152: {
+                result.dummy19_ = input.readInt32();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 152
+              case 160: {
+                result.dummy20_ = input.readInt32();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 160
+              case 168: {
+                result.dummy21_ = input.readInt32();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 168
+              case 176: {
+                result.dummy22_ = input.readInt32();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 176
+              case 184: {
+                result.dummy23_ = input.readInt32();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 184
+              case 192: {
+                result.dummy24_ = input.readInt32();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 192
+              case 200: {
+                result.dummy25_ = input.readInt32();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 200
+              case 208: {
+                result.dummy26_ = input.readInt32();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 208
+              case 216: {
+                result.dummy27_ = input.readInt32();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 216
+              case 224: {
+                result.dummy28_ = input.readInt32();
+                bitField0_ |= 0x08000000;
+                break;
+              } // case 224
+              case 232: {
+                result.dummy29_ = input.readInt32();
+                bitField0_ |= 0x10000000;
+                break;
+              } // case 232
+              case 240: {
+                result.dummy30_ = input.readInt32();
+                bitField0_ |= 0x20000000;
+                break;
+              } // case 240
+              case 248: {
+                result.dummy31_ = input.readInt32();
+                bitField0_ |= 0x40000000;
+                break;
+              } // case 248
+              case 256: {
+                result.dummy32_ = input.readInt32();
+                bitField0_ |= 0x80000000;
+                break;
+              } // case 256
+              case 264: {
+                result.c_ = input.readInt32();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 264
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, bitField1_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequired finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestRequired result,
+          int bitField0_,
+          int bitField1_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0xffffffff;
+        result.bitField1_ |= bitField1_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRequired)
     }
 
@@ -26648,19 +29355,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestRequired>
-        PARSER = new com.google.protobuf.AbstractParser<TestRequired>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRequired>() {
       @java.lang.Override
       public TestRequired parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -27136,6 +29838,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestRequiredForeign_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestRequiredForeign.class, protobuf_unittest_proto2.Unittest.TestRequiredForeign.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestRequiredForeign.newBuilder()
@@ -27749,6 +30458,150 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestRequiredForeign parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestRequiredForeign result = new protobuf_unittest_proto2.Unittest.TestRequiredForeign(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseOptionalMessageField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 18: {
+                protobuf_unittest_proto2.Unittest.TestRequired m = input.readMessage(protobuf_unittest_proto2.Unittest.TestRequired.parser(), extensionRegistry);
+                ensureRepeatedMessageIsMutable(result);
+                result.repeatedMessage_.add(m);
+                break;
+              } // case 18
+              case 24: {
+                result.dummy_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequiredForeign finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestRequiredForeign result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (result.repeatedMessage_.isModifiable()) {
+          result.repeatedMessage_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequiredForeign handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestRequiredForeign result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (result.repeatedMessage_.isModifiable()) {
+          result.repeatedMessage_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestRequiredForeign buildPartial(protobuf_unittest_proto2.Unittest.TestRequiredForeign result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseOptionalMessageField(
+          protobuf_unittest_proto2.Unittest.TestRequiredForeign result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalMessage()) {
+          return 10;
+        }
+        result.optionalMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestRequired.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static void ensureRepeatedMessageIsMutable(
+          protobuf_unittest_proto2.Unittest.TestRequiredForeign result) {
+        if (!result.repeatedMessage_.isModifiable()) {
+          result.repeatedMessage_ = makeMutableCopy(result.repeatedMessage_);
+        }
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseOptionalMessageField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRequiredForeign)
     }
 
@@ -27763,19 +30616,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestRequiredForeign>
-        PARSER = new com.google.protobuf.AbstractParser<TestRequiredForeign>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRequiredForeign>() {
       @java.lang.Override
       public TestRequiredForeign parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -28252,6 +31109,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestRequiredMessage_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestRequiredMessage.class, protobuf_unittest_proto2.Unittest.TestRequiredMessage.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestRequiredMessage.newBuilder()
@@ -28965,6 +31829,161 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000002;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestRequiredMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestRequiredMessage result = new protobuf_unittest_proto2.Unittest.TestRequiredMessage(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseOptionalMessageField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 18: {
+                protobuf_unittest_proto2.Unittest.TestRequired m = input.readMessage(protobuf_unittest_proto2.Unittest.TestRequired.parser(), extensionRegistry);
+                ensureRepeatedMessageIsMutable(result);
+                result.repeatedMessage_.add(m);
+                break;
+              } // case 18
+              case 26: {
+                pendingTag = parseRequiredMessageField(result, input, extensionRegistry);
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequiredMessage finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestRequiredMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+        }
+        if (result.repeatedMessage_.isModifiable()) {
+          result.repeatedMessage_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequiredMessage handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestRequiredMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.repeatedMessage_.isModifiable()) {
+          result.repeatedMessage_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestRequiredMessage buildPartial(protobuf_unittest_proto2.Unittest.TestRequiredMessage result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseOptionalMessageField(
+          protobuf_unittest_proto2.Unittest.TestRequiredMessage result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalMessage()) {
+          return 10;
+        }
+        result.optionalMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestRequired.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static void ensureRepeatedMessageIsMutable(
+          protobuf_unittest_proto2.Unittest.TestRequiredMessage result) {
+        if (!result.repeatedMessage_.isModifiable()) {
+          result.repeatedMessage_ = makeMutableCopy(result.repeatedMessage_);
+        }
+      }
+
+      static int parseRequiredMessageField(
+          protobuf_unittest_proto2.Unittest.TestRequiredMessage result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasRequiredMessage()) {
+          return 26;
+        }
+        result.requiredMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestRequired.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseOptionalMessageField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 26: {
+              parseRequiredMessageField(input, extensionRegistry);
+              break;
+            } // case 26
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRequiredMessage)
     }
 
@@ -28979,19 +31998,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestRequiredMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestRequiredMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRequiredMessage>() {
       @java.lang.Override
       public TestRequiredMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -29301,6 +32324,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestForeignNested.class, protobuf_unittest_proto2.Unittest.TestForeignNested.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestForeignNested.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -29557,6 +32587,121 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestForeignNested parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestForeignNested result = new protobuf_unittest_proto2.Unittest.TestForeignNested(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseForeignNestedField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestForeignNested finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestForeignNested result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestForeignNested handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestForeignNested result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestForeignNested buildPartial(protobuf_unittest_proto2.Unittest.TestForeignNested result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseForeignNestedField(
+          protobuf_unittest_proto2.Unittest.TestForeignNested result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasForeignNested()) {
+          return 10;
+        }
+        result.foreignNested_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.NestedMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseForeignNestedField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestForeignNested)
     }
 
@@ -29571,19 +32716,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestForeignNested>
-        PARSER = new com.google.protobuf.AbstractParser<TestForeignNested>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestForeignNested>() {
       @java.lang.Override
       public TestForeignNested parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -29822,6 +32971,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestEmptyMessage.class, protobuf_unittest_proto2.Unittest.TestEmptyMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestEmptyMessage.newBuilder()
       private Builder() {
 
@@ -29917,6 +33073,52 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestEmptyMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestEmptyMessage result = new protobuf_unittest_proto2.Unittest.TestEmptyMessage(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestEmptyMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestEmptyMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestEmptyMessage)
     }
 
@@ -29931,19 +33133,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestEmptyMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestEmptyMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestEmptyMessage>() {
       @java.lang.Override
       public TestEmptyMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -30196,6 +33393,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestEmptyMessageWithExtensions_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestEmptyMessageWithExtensions.class, protobuf_unittest_proto2.Unittest.TestEmptyMessageWithExtensions.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestEmptyMessageWithExtensions.newBuilder()
@@ -30589,6 +33793,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestMultipleExtensionRanges_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestMultipleExtensionRanges.class, protobuf_unittest_proto2.Unittest.TestMultipleExtensionRanges.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestMultipleExtensionRanges.newBuilder()
@@ -31096,6 +34307,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber.class, protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber.newBuilder()
       private Builder() {
 
@@ -31326,6 +34544,65 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber result = new protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.a_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 2147483640: {
+                result.bb_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 2147483640
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestReallyLargeTagNumber result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestReallyLargeTagNumber)
     }
 
@@ -31340,19 +34617,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestReallyLargeTagNumber>
-        PARSER = new com.google.protobuf.AbstractParser<TestReallyLargeTagNumber>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestReallyLargeTagNumber>() {
       @java.lang.Override
       public TestReallyLargeTagNumber parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -31700,6 +34972,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestRecursiveMessage.class, protobuf_unittest_proto2.Unittest.TestRecursiveMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestRecursiveMessage.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -32009,6 +35288,131 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestRecursiveMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestRecursiveMessage result = new protobuf_unittest_proto2.Unittest.TestRecursiveMessage(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseAField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 16: {
+                result.i_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRecursiveMessage finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestRecursiveMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRecursiveMessage handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestRecursiveMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestRecursiveMessage buildPartial(protobuf_unittest_proto2.Unittest.TestRecursiveMessage result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseAField(
+          protobuf_unittest_proto2.Unittest.TestRecursiveMessage result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasA()) {
+          return 10;
+        }
+        result.a_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestRecursiveMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseAField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRecursiveMessage)
     }
 
@@ -32023,19 +35427,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestRecursiveMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestRecursiveMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRecursiveMessage>() {
       @java.lang.Override
       public TestRecursiveMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -32417,6 +35825,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage.class, protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage.newBuilder()
         private Builder() {
           maybeForceBuilderInitialization();
@@ -32673,6 +36088,132 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           bitField0_ |= 0x00000001;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessageOrBuilder parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            boolean hosted)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage result = new protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage(null);
+          int pendingTag = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  pendingTag = parseBField(result, input, extensionRegistry);
+                  break;
+                } // case 10
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessageOrBuilder finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessageOrBuilder handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return hosted ? builder : builder.buildPartial(result);
+        }
+
+        private protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage buildPartial(protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseBField(
+            protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasB()) {
+            return 10;
+          }
+          result.b_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestMutualRecursionB.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00000001;
+          return 0;
+        }
+
+        private void adopt(Builder parsed) {
+          bitField0_ = parsed.bitField0_;
+          b_ = parsed.b_;
+          bBuilder_ = parsed.bBuilder_;
+          setUnknownFields(parsed.getUnknownFields());
+          onChanged();
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 10: {
+                parseBField(input, extensionRegistry);
+                break;
+              } // case 10
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestMutualRecursionA.SubMessage)
       }
 
@@ -32687,19 +36228,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<SubMessage>
-          PARSER = new com.google.protobuf.AbstractParser<SubMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<SubMessage>() {
         @java.lang.Override
         public SubMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return (SubMessage) Builder.parsePartialFrom(
+              input, extensionRegistry, false);
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.MessageOrBuilder parseAlternative(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          return Builder.parsePartialFrom(input, extensionRegistry, true);
+        }
+
+        @java.lang.Override
+        protected void adopt(
+            com.google.protobuf.Message.Builder builder,
+            com.google.protobuf.Message.Builder parsed) {
+          ((Builder) builder).adopt((Builder) parsed);
+        }
+
+        @java.lang.Override
+        protected void retainParsedAlternatives(
+            com.google.protobuf.Message.Builder builder) {
         }
       };
 
@@ -33088,6 +36654,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestMutualRecursionA_SubGroup_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup.class, protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup.Builder.class);
+        }
+
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
         }
 
         // Construct using protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup.newBuilder()
@@ -33529,6 +37102,155 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           bitField0_ |= 0x00000002;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroupOrBuilder parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            boolean hosted)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup result = new protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup(null);
+          int pendingTag = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 26: {
+                  pendingTag = parseSubMessageField(result, input, extensionRegistry);
+                  break;
+                } // case 26
+                case 34: {
+                  pendingTag = parseNotInThisSccField(result, input, extensionRegistry);
+                  break;
+                } // case 34
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroupOrBuilder finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroupOrBuilder handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return hosted ? builder : builder.buildPartial(result);
+        }
+
+        private protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup buildPartial(protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseSubMessageField(
+            protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasSubMessage()) {
+            return 26;
+          }
+          result.subMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubMessage.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00000001;
+          return 0;
+        }
+
+        static int parseNotInThisSccField(
+            protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasNotInThisScc()) {
+            return 34;
+          }
+          result.notInThisScc_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00000002;
+          return 0;
+        }
+
+        private void adopt(Builder parsed) {
+          bitField0_ = parsed.bitField0_;
+          subMessage_ = parsed.subMessage_;
+          subMessageBuilder_ = parsed.subMessageBuilder_;
+          notInThisScc_ = parsed.notInThisScc_;
+          notInThisSccBuilder_ = parsed.notInThisSccBuilder_;
+          setUnknownFields(parsed.getUnknownFields());
+          onChanged();
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 26: {
+                parseSubMessageField(input, extensionRegistry);
+                break;
+              } // case 26
+              case 34: {
+                parseNotInThisSccField(input, extensionRegistry);
+                break;
+              } // case 34
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestMutualRecursionA.SubGroup)
       }
 
@@ -33543,19 +37265,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<SubGroup>
-          PARSER = new com.google.protobuf.AbstractParser<SubGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<SubGroup>() {
         @java.lang.Override
         public SubGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return (SubGroup) Builder.parsePartialFrom(
+              input, extensionRegistry, false);
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.MessageOrBuilder parseAlternative(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          return Builder.parsePartialFrom(input, extensionRegistry, true);
+        }
+
+        @java.lang.Override
+        protected void adopt(
+            com.google.protobuf.Message.Builder builder,
+            com.google.protobuf.Message.Builder parsed) {
+          ((Builder) builder).adopt((Builder) parsed);
+        }
+
+        @java.lang.Override
+        protected void retainParsedAlternatives(
+            com.google.protobuf.Message.Builder builder) {
         }
       };
 
@@ -33845,6 +37592,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestMutualRecursionA_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestMutualRecursionA.class, protobuf_unittest_proto2.Unittest.TestMutualRecursionA.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestMutualRecursionA.newBuilder()
@@ -34250,6 +38004,156 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000002;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestMutualRecursionAOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestMutualRecursionA result = new protobuf_unittest_proto2.Unittest.TestMutualRecursionA(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseBbField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 19: {
+                pendingTag = parseSubGroupField(result, input, extensionRegistry);
+                break;
+              } // case 19
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestMutualRecursionAOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionA result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestMutualRecursionAOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionA result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestMutualRecursionA buildPartial(protobuf_unittest_proto2.Unittest.TestMutualRecursionA result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseBbField(
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionA result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasBb()) {
+          return 10;
+        }
+        result.bb_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestMutualRecursionB.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static int parseSubGroupField(
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionA result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasSubGroup()) {
+          return 19;
+        }
+        result.subGroup_ = input.readGroup(2, protobuf_unittest_proto2.Unittest.TestMutualRecursionA.SubGroup.parser(),
+            extensionRegistry);
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        bb_ = parsed.bb_;
+        bbBuilder_ = parsed.bbBuilder_;
+        subGroup_ = parsed.subGroup_;
+        subGroupBuilder_ = parsed.subGroupBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseBbField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 19: {
+              parseSubGroupField(input, extensionRegistry);
+              break;
+            } // case 19
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestMutualRecursionA)
     }
 
@@ -34264,19 +38168,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestMutualRecursionA>
-        PARSER = new com.google.protobuf.AbstractParser<TestMutualRecursionA>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMutualRecursionA>() {
       @java.lang.Override
       public TestMutualRecursionA parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestMutualRecursionA) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -34624,6 +38553,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestMutualRecursionB.class, protobuf_unittest_proto2.Unittest.TestMutualRecursionB.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestMutualRecursionB.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -34933,6 +38869,143 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestMutualRecursionBOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestMutualRecursionB result = new protobuf_unittest_proto2.Unittest.TestMutualRecursionB(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseAField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 16: {
+                result.optionalInt32_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestMutualRecursionBOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionB result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestMutualRecursionBOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionB result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestMutualRecursionB buildPartial(protobuf_unittest_proto2.Unittest.TestMutualRecursionB result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseAField(
+          protobuf_unittest_proto2.Unittest.TestMutualRecursionB result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasA()) {
+          return 10;
+        }
+        result.a_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestMutualRecursionA.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        a_ = parsed.a_;
+        aBuilder_ = parsed.aBuilder_;
+        optionalInt32_ = parsed.optionalInt32_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseAField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestMutualRecursionB)
     }
 
@@ -34947,19 +39020,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestMutualRecursionB>
-        PARSER = new com.google.protobuf.AbstractParser<TestMutualRecursionB>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMutualRecursionB>() {
       @java.lang.Override
       public TestMutualRecursionB parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestMutualRecursionB) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -35368,6 +39466,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                     protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup.class, protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup.newBuilder()
           private Builder() {
 
@@ -35528,6 +39633,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
             return this;
           }
 
+          static protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup result = new protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup(null);
+            int bitField0_ = 0;
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            java.lang.Exception failure = null;
+            try {
+              boolean done = false;
+              while (!done) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  case 16: {
+                    result.i_ = input.readInt32();
+                    bitField0_ |= 0x00000001;
+                    break;
+                  } // case 16
+                  default: {
+                    if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                        == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                      done = true;
+                    } else {
+                      unknownFields = mergeUnknownField(unknownFields, input, tag);
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            return finishParsing(failure, result, bitField0_, unknownFields);
+          }
+
+          private static protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup finishParsing(
+              java.lang.Exception failure,
+              protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup result,
+              int bitField0_,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            result.bitField0_ |= bitField0_ & 0x00000001;
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
           // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestIsInitialized.SubMessage.SubGroup)
         }
 
@@ -35542,19 +39701,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         }
 
         private static final com.google.protobuf.Parser<SubGroup>
-            PARSER = new com.google.protobuf.AbstractParser<SubGroup>() {
+            PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<SubGroup>() {
           @java.lang.Override
           public SubGroup parsePartialFrom(
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
-            }
-            return builder.buildPartial();
+            java.util.Objects.requireNonNull(extensionRegistry);
+            return Builder.parsePartialFrom(input, extensionRegistry);
           }
         };
 
@@ -35796,6 +39950,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestIsInitialized_SubMessage_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.class, protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.Builder.class);
+        }
+
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
         }
 
         // Construct using protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.newBuilder()
@@ -36059,6 +40220,122 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           bitField0_ |= 0x00000001;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage result = new protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage(null);
+          int pendingTag = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 11: {
+                  pendingTag = parseSubGroupField(result, input, extensionRegistry);
+                  break;
+                } // case 11
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return builder.buildPartial(result);
+        }
+
+        private protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage buildPartial(protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseSubGroupField(
+            protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasSubGroup()) {
+            return 11;
+          }
+          result.subGroup_ = input.readGroup(1, protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.SubGroup.parser(),
+              extensionRegistry);
+          result.bitField0_ |= 0x00000001;
+          return 0;
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 11: {
+                parseSubGroupField(input, extensionRegistry);
+                break;
+              } // case 11
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestIsInitialized.SubMessage)
       }
 
@@ -36073,19 +40350,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<SubMessage>
-          PARSER = new com.google.protobuf.AbstractParser<SubMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<SubMessage>() {
         @java.lang.Override
         public SubMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -36330,6 +40611,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestIsInitialized_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestIsInitialized.class, protobuf_unittest_proto2.Unittest.TestIsInitialized.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestIsInitialized.newBuilder()
@@ -36593,6 +40881,121 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestIsInitialized parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestIsInitialized result = new protobuf_unittest_proto2.Unittest.TestIsInitialized(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseSubMessageField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestIsInitialized finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestIsInitialized result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestIsInitialized handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestIsInitialized result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestIsInitialized buildPartial(protobuf_unittest_proto2.Unittest.TestIsInitialized result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseSubMessageField(
+          protobuf_unittest_proto2.Unittest.TestIsInitialized result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasSubMessage()) {
+          return 10;
+        }
+        result.subMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestIsInitialized.SubMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseSubMessageField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestIsInitialized)
     }
 
@@ -36607,19 +41010,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestIsInitialized>
-        PARSER = new com.google.protobuf.AbstractParser<TestIsInitialized>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestIsInitialized>() {
       @java.lang.Override
       public TestIsInitialized parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -37004,6 +41411,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo.class, protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo.newBuilder()
         private Builder() {
 
@@ -37161,6 +41575,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo result = new protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestDupFieldNumber.Foo)
       }
 
@@ -37175,19 +41643,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<Foo>
-          PARSER = new com.google.protobuf.AbstractParser<Foo>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Foo>() {
         @java.lang.Override
         public Foo parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -37470,6 +41933,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar.class, protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar.newBuilder()
         private Builder() {
 
@@ -37627,6 +42097,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar result = new protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestDupFieldNumber.Bar)
       }
 
@@ -37641,19 +42165,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<Bar>
-          PARSER = new com.google.protobuf.AbstractParser<Bar>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Bar>() {
         @java.lang.Override
         public Bar parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -37986,6 +42505,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestDupFieldNumber_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestDupFieldNumber.class, protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestDupFieldNumber.newBuilder()
@@ -38460,6 +42986,154 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000004;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestDupFieldNumber parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestDupFieldNumber result = new protobuf_unittest_proto2.Unittest.TestDupFieldNumber(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.a_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 19: {
+                pendingTag = parseFooField(result, input, extensionRegistry);
+                break;
+              } // case 19
+              case 27: {
+                pendingTag = parseBarField(result, input, extensionRegistry);
+                break;
+              } // case 27
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestDupFieldNumber finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestDupFieldNumber result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestDupFieldNumber handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestDupFieldNumber result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestDupFieldNumber buildPartial(protobuf_unittest_proto2.Unittest.TestDupFieldNumber result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseFooField(
+          protobuf_unittest_proto2.Unittest.TestDupFieldNumber result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasFoo()) {
+          return 19;
+        }
+        result.foo_ = input.readGroup(2, protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Foo.parser(),
+            extensionRegistry);
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      static int parseBarField(
+          protobuf_unittest_proto2.Unittest.TestDupFieldNumber result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasBar()) {
+          return 27;
+        }
+        result.bar_ = input.readGroup(3, protobuf_unittest_proto2.Unittest.TestDupFieldNumber.Bar.parser(),
+            extensionRegistry);
+        result.bitField0_ |= 0x00000004;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 19: {
+              parseFooField(input, extensionRegistry);
+              break;
+            } // case 19
+            case 27: {
+              parseBarField(input, extensionRegistry);
+              break;
+            } // case 27
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestDupFieldNumber)
     }
 
@@ -38474,19 +43148,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestDupFieldNumber>
-        PARSER = new com.google.protobuf.AbstractParser<TestDupFieldNumber>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestDupFieldNumber>() {
       @java.lang.Override
       public TestDupFieldNumber parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -38796,6 +43474,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestEagerMessage.class, protobuf_unittest_proto2.Unittest.TestEagerMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestEagerMessage.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -39052,6 +43737,132 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestEagerMessageOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestEagerMessage result = new protobuf_unittest_proto2.Unittest.TestEagerMessage(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseSubMessageField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestEagerMessageOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestEagerMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestEagerMessageOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestEagerMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestEagerMessage buildPartial(protobuf_unittest_proto2.Unittest.TestEagerMessage result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseSubMessageField(
+          protobuf_unittest_proto2.Unittest.TestEagerMessage result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasSubMessage()) {
+          return 10;
+        }
+        result.subMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        subMessage_ = parsed.subMessage_;
+        subMessageBuilder_ = parsed.subMessageBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseSubMessageField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestEagerMessage)
     }
 
@@ -39066,19 +43877,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestEagerMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestEagerMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestEagerMessage>() {
       @java.lang.Override
       public TestEagerMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestEagerMessage) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -39380,6 +44216,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestLazyMessage.class, protobuf_unittest_proto2.Unittest.TestLazyMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestLazyMessage.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -39636,6 +44479,132 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestLazyMessageOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestLazyMessage result = new protobuf_unittest_proto2.Unittest.TestLazyMessage(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseSubMessageField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestLazyMessageOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestLazyMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestLazyMessageOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestLazyMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestLazyMessage buildPartial(protobuf_unittest_proto2.Unittest.TestLazyMessage result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseSubMessageField(
+          protobuf_unittest_proto2.Unittest.TestLazyMessage result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasSubMessage()) {
+          return 10;
+        }
+        result.subMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        subMessage_ = parsed.subMessage_;
+        subMessageBuilder_ = parsed.subMessageBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseSubMessageField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestLazyMessage)
     }
 
@@ -39650,19 +44619,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestLazyMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestLazyMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestLazyMessage>() {
       @java.lang.Override
       public TestLazyMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestLazyMessage) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -40121,6 +45115,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestNestedMessageHasBits_NestedMessage_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage.class, protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage.Builder.class);
+        }
+
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
         }
 
         // Construct using protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage.newBuilder()
@@ -40635,6 +45636,95 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return nestedmessageRepeatedForeignmessageBuilder_;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage result = new protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage(null);
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  int v = input.readInt32();
+                  ensureNestedmessageRepeatedInt32IsMutable(result, /* capacity= */ -1);
+                  result.nestedmessageRepeatedInt32_.addInt(v);
+                  break;
+                } // case 8
+                case 10: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  int count = input.countPackedVarints(length);
+                  ensureNestedmessageRepeatedInt32IsMutable(result, count);
+                  while (input.getBytesUntilLimit() > 0) {
+                    result.nestedmessageRepeatedInt32_.addInt(input.readInt32());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 10
+                case 18: {
+                  protobuf_unittest_proto2.Unittest.ForeignMessage m = input.readMessage(protobuf_unittest_proto2.Unittest.ForeignMessage.parser(), extensionRegistry);
+                  ensureNestedmessageRepeatedForeignmessageIsMutable(result);
+                  result.nestedmessageRepeatedForeignmessage_.add(m);
+                  break;
+                } // case 18
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (result.nestedmessageRepeatedInt32_.isModifiable()) {
+            result.nestedmessageRepeatedInt32_.makeImmutable();
+          }
+          if (result.nestedmessageRepeatedForeignmessage_.isModifiable()) {
+            result.nestedmessageRepeatedForeignmessage_.makeImmutable();
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        static void ensureNestedmessageRepeatedInt32IsMutable(
+            protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage result, int capacity) {
+          if (!result.nestedmessageRepeatedInt32_.isModifiable()) {
+            result.nestedmessageRepeatedInt32_ = makeMutableCopy(result.nestedmessageRepeatedInt32_, capacity);
+          }
+        }
+
+        static void ensureNestedmessageRepeatedForeignmessageIsMutable(
+            protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage result) {
+          if (!result.nestedmessageRepeatedForeignmessage_.isModifiable()) {
+            result.nestedmessageRepeatedForeignmessage_ = makeMutableCopy(result.nestedmessageRepeatedForeignmessage_);
+          }
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestNestedMessageHasBits.NestedMessage)
       }
 
@@ -40649,19 +45739,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -40904,6 +45998,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestNestedMessageHasBits_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.class, protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.newBuilder()
@@ -41162,6 +46263,121 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits result = new protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseOptionalNestedMessageField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits buildPartial(protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseOptionalNestedMessageField(
+          protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasOptionalNestedMessage()) {
+          return 10;
+        }
+        result.optionalNestedMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestNestedMessageHasBits.NestedMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseOptionalNestedMessageField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestNestedMessageHasBits)
     }
 
@@ -41176,19 +46392,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestNestedMessageHasBits>
-        PARSER = new com.google.protobuf.AbstractParser<TestNestedMessageHasBits>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestNestedMessageHasBits>() {
       @java.lang.Override
       public TestNestedMessageHasBits parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -42314,6 +47534,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestCamelCaseFieldNames_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames.class, protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames.newBuilder()
@@ -43902,6 +49129,307 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result = new protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.primitiveField_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                result.stringField_ = input.readBytes();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+                } else {
+                  result.enumField_ = tmpRaw;
+                  bitField0_ |= 0x00000004;
+                }
+                break;
+              } // case 24
+              case 34: {
+                pendingTag = parseMessageFieldField(result, input, extensionRegistry);
+                break;
+              } // case 34
+              case 42: {
+                result.stringPieceField_ = input.readBytes();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                result.cordField_ = input.readBytes();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 56: {
+                int v = input.readInt32();
+                ensureRepeatedPrimitiveFieldIsMutable(result, /* capacity= */ -1);
+                result.repeatedPrimitiveField_.addInt(v);
+                break;
+              } // case 56
+              case 58: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedPrimitiveFieldIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedPrimitiveField_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 58
+              case 66: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureRepeatedStringFieldIsMutable(result);
+                result.repeatedStringField_.add(bs);
+                break;
+              } // case 66
+              case 72: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 9, tmpRaw);
+                } else {
+                  ensureRepeatedEnumFieldIsMutable(result, /* capacity= */ -1);
+                  result.repeatedEnumField_.addInt(tmpRaw);
+                }
+                break;
+              } // case 72
+              case 74: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedEnumFieldIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                      protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 9, tmpRaw);
+                  } else {
+                    result.repeatedEnumField_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 74
+              case 82: {
+                protobuf_unittest_proto2.Unittest.ForeignMessage m = input.readMessage(protobuf_unittest_proto2.Unittest.ForeignMessage.parser(), extensionRegistry);
+                ensureRepeatedMessageFieldIsMutable(result);
+                result.repeatedMessageField_.add(m);
+                break;
+              } // case 82
+              case 90: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureRepeatedStringPieceFieldIsMutable(result);
+                result.repeatedStringPieceField_.add(bs);
+                break;
+              } // case 90
+              case 98: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureRepeatedCordFieldIsMutable(result);
+                result.repeatedCordField_.add(bs);
+                break;
+              } // case 98
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000037;
+        if (result.repeatedPrimitiveField_.isModifiable()) {
+          result.repeatedPrimitiveField_.makeImmutable();
+        }
+        if (result.repeatedStringField_.isModifiable()) {
+          result.repeatedStringField_.makeImmutable();
+        }
+        if (result.repeatedEnumField_.isModifiable()) {
+          result.repeatedEnumField_.makeImmutable();
+        }
+        if (result.repeatedMessageField_.isModifiable()) {
+          result.repeatedMessageField_.makeImmutable();
+        }
+        if (result.repeatedStringPieceField_.isModifiable()) {
+          result.repeatedStringPieceField_.makeImmutable();
+        }
+        if (result.repeatedCordField_.isModifiable()) {
+          result.repeatedCordField_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000037;
+        if (result.repeatedPrimitiveField_.isModifiable()) {
+          result.repeatedPrimitiveField_.makeImmutable();
+        }
+        if (result.repeatedStringField_.isModifiable()) {
+          result.repeatedStringField_.makeImmutable();
+        }
+        if (result.repeatedEnumField_.isModifiable()) {
+          result.repeatedEnumField_.makeImmutable();
+        }
+        if (result.repeatedMessageField_.isModifiable()) {
+          result.repeatedMessageField_.makeImmutable();
+        }
+        if (result.repeatedStringPieceField_.isModifiable()) {
+          result.repeatedStringPieceField_.makeImmutable();
+        }
+        if (result.repeatedCordField_.isModifiable()) {
+          result.repeatedCordField_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames buildPartial(protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseMessageFieldField(
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasMessageField()) {
+          return 34;
+        }
+        result.messageField_ = input.readMessage(protobuf_unittest_proto2.Unittest.ForeignMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000008;
+        return 0;
+      }
+
+      static void ensureRepeatedPrimitiveFieldIsMutable(
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result, int capacity) {
+        if (!result.repeatedPrimitiveField_.isModifiable()) {
+          result.repeatedPrimitiveField_ = makeMutableCopy(result.repeatedPrimitiveField_, capacity);
+        }
+      }
+
+      static void ensureRepeatedStringFieldIsMutable(
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result) {
+        if (!result.repeatedStringField_.isModifiable()) {
+          result.repeatedStringField_ = new com.google.protobuf.LazyStringArrayList(result.repeatedStringField_);
+        }
+      }
+
+      static void ensureRepeatedEnumFieldIsMutable(
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result, int capacity) {
+        if (!result.repeatedEnumField_.isModifiable()) {
+          result.repeatedEnumField_ = makeMutableCopy(result.repeatedEnumField_, capacity);
+        }
+      }
+
+      static void ensureRepeatedMessageFieldIsMutable(
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result) {
+        if (!result.repeatedMessageField_.isModifiable()) {
+          result.repeatedMessageField_ = makeMutableCopy(result.repeatedMessageField_);
+        }
+      }
+
+      static void ensureRepeatedStringPieceFieldIsMutable(
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result) {
+        if (!result.repeatedStringPieceField_.isModifiable()) {
+          result.repeatedStringPieceField_ = new com.google.protobuf.LazyStringArrayList(result.repeatedStringPieceField_);
+        }
+      }
+
+      static void ensureRepeatedCordFieldIsMutable(
+          protobuf_unittest_proto2.Unittest.TestCamelCaseFieldNames result) {
+        if (!result.repeatedCordField_.isModifiable()) {
+          result.repeatedCordField_ = new com.google.protobuf.LazyStringArrayList(result.repeatedCordField_);
+        }
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 34: {
+              parseMessageFieldField(input, extensionRegistry);
+              break;
+            } // case 34
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestCamelCaseFieldNames)
     }
 
@@ -43916,19 +49444,23 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestCamelCaseFieldNames>
-        PARSER = new com.google.protobuf.AbstractParser<TestCamelCaseFieldNames>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestCamelCaseFieldNames>() {
       @java.lang.Override
       public TestCamelCaseFieldNames parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -44390,6 +49922,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage.class, protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage.newBuilder()
         private Builder() {
 
@@ -44624,6 +50163,65 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage result = new protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  result.bb_ = input.readInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 8
+                case 16: {
+                  result.oo_ = input.readInt64();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 16
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestFieldOrderings.NestedMessage result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000003;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestFieldOrderings.NestedMessage)
       }
 
@@ -44638,19 +50236,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -45044,6 +50637,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestFieldOrderings_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestFieldOrderings.class, protobuf_unittest_proto2.Unittest.TestFieldOrderings.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestFieldOrderings.newBuilder()
@@ -45875,6 +51475,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestExtensionOrderings1.class, protobuf_unittest_proto2.Unittest.TestExtensionOrderings1.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestExtensionOrderings1.newBuilder()
       private Builder() {
 
@@ -46074,6 +51681,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestExtensionOrderings1 parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestExtensionOrderings1 result = new protobuf_unittest_proto2.Unittest.TestExtensionOrderings1(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.myString_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestExtensionOrderings1 finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestExtensionOrderings1 result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestExtensionOrderings1)
     }
 
@@ -46088,19 +51749,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestExtensionOrderings1>
-        PARSER = new com.google.protobuf.AbstractParser<TestExtensionOrderings1>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestExtensionOrderings1>() {
       @java.lang.Override
       public TestExtensionOrderings1 parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -46496,6 +52152,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3.class, protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3.newBuilder()
         private Builder() {
 
@@ -46695,6 +52358,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3 parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3 result = new protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  result.myString_ = input.readBytes();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3 finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.TestExtensionOrderings3 result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestExtensionOrderings2.TestExtensionOrderings3)
       }
 
@@ -46709,19 +52426,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<TestExtensionOrderings3>
-          PARSER = new com.google.protobuf.AbstractParser<TestExtensionOrderings3>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestExtensionOrderings3>() {
         @java.lang.Override
         public TestExtensionOrderings3 parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -46989,6 +52701,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.class, protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestExtensionOrderings2.newBuilder()
       private Builder() {
 
@@ -47188,6 +52907,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestExtensionOrderings2 parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestExtensionOrderings2 result = new protobuf_unittest_proto2.Unittest.TestExtensionOrderings2(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.myString_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestExtensionOrderings2 finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestExtensionOrderings2 result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestExtensionOrderings2)
     }
 
@@ -47202,19 +52975,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestExtensionOrderings2>
-        PARSER = new com.google.protobuf.AbstractParser<TestExtensionOrderings2>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestExtensionOrderings2>() {
       @java.lang.Override
       public TestExtensionOrderings2 parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -47682,6 +53450,8 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     // Use TestExtremeDefaultValues.newBuilder() to construct.
     private TestExtremeDefaultValues(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
       super(builder);
+      escapedBytes_ = DEFAULT_INSTANCE.escapedBytes_;
+      bytesWithZero_ = DEFAULT_INSTANCE.bytesWithZero_;
     }
     private TestExtremeDefaultValues() {
       escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
@@ -47732,7 +53502,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
 
     private int bitField0_;
     public static final int ESCAPED_BYTES_FIELD_NUMBER = 1;
-    private com.google.protobuf.ByteString escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
+    private com.google.protobuf.ByteString escapedBytes_;
     /**
      * <code>optional bytes escaped_bytes = 1 [default = "&#92;000&#92;001&#92;007&#92;010&#92;014&#92;n&#92;r&#92;t&#92;013&#92;&#92;&#92;'&#92;"&#92;376"];</code>
      * @return Whether the escapedBytes field is set.
@@ -48337,7 +54107,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int BYTES_WITH_ZERO_FIELD_NUMBER = 24;
-    private com.google.protobuf.ByteString bytesWithZero_ = com.google.protobuf.Internal.bytesDefaultValue("wor\000ld");
+    private com.google.protobuf.ByteString bytesWithZero_;
     /**
      * <code>optional bytes bytes_with_zero = 24 [default = "wor&#92;000ld"];</code>
      * @return Whether the bytesWithZero field is set.
@@ -49127,21 +54897,32 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues.class, protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues.newBuilder()
       private Builder() {
+        escapedBytes_ = getDefaultInstance().getEscapedBytes();
+        bytesWithZero_ = getDefaultInstance().getBytesWithZero();
 
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
+        escapedBytes_ = getDefaultInstance().getEscapedBytes();
+        bytesWithZero_ = getDefaultInstance().getBytesWithZero();
 
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
+        escapedBytes_ = getDefaultInstance().getEscapedBytes();
         largeUint32_ = -1;
         largeUint64_ = -1L;
         smallInt32_ = -2147483647;
@@ -49164,7 +54945,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         nanFloat_ = Float.NaN;
         cppTrigraph_ = "? ? ?? ?? ??? ??/ ??-";
         stringWithZero_ = "hel\000lo";
-        bytesWithZero_ = com.google.protobuf.Internal.bytesDefaultValue("wor\000ld");
+        bytesWithZero_ = getDefaultInstance().getBytesWithZero();
         stringPieceWithZero_ = "ab\000c";
         cordWithZero_ = "12\0003";
         replacementString_ = "${unknown}";
@@ -49594,7 +55375,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.ByteString escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
+      private com.google.protobuf.ByteString escapedBytes_;
       /**
        * <code>optional bytes escaped_bytes = 1 [default = "&#92;000&#92;001&#92;007&#92;010&#92;014&#92;n&#92;r&#92;t&#92;013&#92;&#92;&#92;'&#92;"&#92;376"];</code>
        * @return Whether the escapedBytes field is set.
@@ -50790,7 +56571,7 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.ByteString bytesWithZero_ = com.google.protobuf.Internal.bytesDefaultValue("wor\000ld");
+      private com.google.protobuf.ByteString bytesWithZero_;
       /**
        * <code>optional bytes bytes_with_zero = 24 [default = "wor&#92;000ld"];</code>
        * @return Whether the bytesWithZero field is set.
@@ -51070,6 +56851,190 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues result = new protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.escapedBytes_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                result.largeUint32_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                result.largeUint64_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                result.smallInt32_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                result.smallInt64_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 50: {
+                result.utf8String_ = input.readBytes();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 50
+              case 61: {
+                result.zeroFloat_ = input.readFloat();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 61
+              case 69: {
+                result.oneFloat_ = input.readFloat();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 69
+              case 77: {
+                result.smallFloat_ = input.readFloat();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 77
+              case 85: {
+                result.negativeOneFloat_ = input.readFloat();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 85
+              case 93: {
+                result.negativeFloat_ = input.readFloat();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 93
+              case 101: {
+                result.largeFloat_ = input.readFloat();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 101
+              case 109: {
+                result.smallNegativeFloat_ = input.readFloat();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 109
+              case 113: {
+                result.infDouble_ = input.readDouble();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 113
+              case 121: {
+                result.negInfDouble_ = input.readDouble();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 121
+              case 129: {
+                result.nanDouble_ = input.readDouble();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 129
+              case 141: {
+                result.infFloat_ = input.readFloat();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 141
+              case 149: {
+                result.negInfFloat_ = input.readFloat();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 149
+              case 157: {
+                result.nanFloat_ = input.readFloat();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 157
+              case 162: {
+                result.cppTrigraph_ = input.readBytes();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 162
+              case 168: {
+                result.reallySmallInt32_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 168
+              case 176: {
+                result.reallySmallInt64_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 176
+              case 186: {
+                result.stringWithZero_ = input.readBytes();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 186
+              case 194: {
+                result.bytesWithZero_ = input.readBytes();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 194
+              case 202: {
+                result.stringPieceWithZero_ = input.readBytes();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 202
+              case 210: {
+                result.cordWithZero_ = input.readBytes();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 210
+              case 218: {
+                result.replacementString_ = input.readBytes();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 218
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestExtremeDefaultValues result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x07ffffff;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestExtremeDefaultValues)
     }
 
@@ -51084,19 +57049,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestExtremeDefaultValues>
-        PARSER = new com.google.protobuf.AbstractParser<TestExtremeDefaultValues>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestExtremeDefaultValues>() {
       @java.lang.Override
       public TestExtremeDefaultValues parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -51378,6 +57338,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.SparseEnumMessage.class, protobuf_unittest_proto2.Unittest.SparseEnumMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.SparseEnumMessage.newBuilder()
       private Builder() {
 
@@ -51542,6 +57509,67 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.SparseEnumMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.SparseEnumMessage result = new protobuf_unittest_proto2.Unittest.SparseEnumMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.TestSparseEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.TestSparseEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                } else {
+                  result.sparseEnum_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.SparseEnumMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.SparseEnumMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.SparseEnumMessage)
     }
 
@@ -51556,19 +57584,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<SparseEnumMessage>
-        PARSER = new com.google.protobuf.AbstractParser<SparseEnumMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<SparseEnumMessage>() {
       @java.lang.Override
       public SparseEnumMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -51895,6 +57918,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.OneString.class, protobuf_unittest_proto2.Unittest.OneString.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.OneString.newBuilder()
       private Builder() {
 
@@ -52094,6 +58124,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.OneString parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.OneString result = new protobuf_unittest_proto2.Unittest.OneString(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.data_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.OneString finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.OneString result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.OneString)
     }
 
@@ -52108,19 +58192,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<OneString>
-        PARSER = new com.google.protobuf.AbstractParser<OneString>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OneString>() {
       @java.lang.Override
       public OneString parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -52438,6 +58517,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.MoreString.class, protobuf_unittest_proto2.Unittest.MoreString.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.MoreString.newBuilder()
       private Builder() {
 
@@ -52674,6 +58760,68 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.MoreString parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.MoreString result = new protobuf_unittest_proto2.Unittest.MoreString(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureDataIsMutable(result);
+                result.data_.add(bs);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.MoreString finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.MoreString result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.data_.isModifiable()) {
+          result.data_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureDataIsMutable(
+          protobuf_unittest_proto2.Unittest.MoreString result) {
+        if (!result.data_.isModifiable()) {
+          result.data_ = new com.google.protobuf.LazyStringArrayList(result.data_);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.MoreString)
     }
 
@@ -52688,19 +58836,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<MoreString>
-        PARSER = new com.google.protobuf.AbstractParser<MoreString>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MoreString>() {
       @java.lang.Override
       public MoreString parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -52984,6 +59127,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.OneBytes.class, protobuf_unittest_proto2.Unittest.OneBytes.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.OneBytes.newBuilder()
       private Builder() {
 
@@ -53141,6 +59291,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.OneBytes parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.OneBytes result = new protobuf_unittest_proto2.Unittest.OneBytes(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.data_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.OneBytes finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.OneBytes result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.OneBytes)
     }
 
@@ -53155,19 +59359,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<OneBytes>
-        PARSER = new com.google.protobuf.AbstractParser<OneBytes>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OneBytes>() {
       @java.lang.Override
       public OneBytes parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -53471,6 +59670,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.MoreBytes.class, protobuf_unittest_proto2.Unittest.MoreBytes.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.MoreBytes.newBuilder()
       private Builder() {
 
@@ -53681,6 +59887,68 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.MoreBytes parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.MoreBytes result = new protobuf_unittest_proto2.Unittest.MoreBytes(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.ByteString v = input.readBytes();
+                ensureDataIsMutable(result, /* capacity= */ -1);
+                result.data_.add(v);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.MoreBytes finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.MoreBytes result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.data_.isModifiable()) {
+          result.data_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureDataIsMutable(
+          protobuf_unittest_proto2.Unittest.MoreBytes result, int capacity) {
+        if (!result.data_.isModifiable()) {
+          result.data_ = makeMutableCopy(result.data_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.MoreBytes)
     }
 
@@ -53695,19 +59963,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<MoreBytes>
-        PARSER = new com.google.protobuf.AbstractParser<MoreBytes>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MoreBytes>() {
       @java.lang.Override
       public MoreBytes parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -53998,6 +60261,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.Int32Message.class, protobuf_unittest_proto2.Unittest.Int32Message.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.Int32Message.newBuilder()
       private Builder() {
 
@@ -54155,6 +60425,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.Int32Message parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.Int32Message result = new protobuf_unittest_proto2.Unittest.Int32Message(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.data_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.Int32Message finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.Int32Message result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.Int32Message)
     }
 
@@ -54169,19 +60493,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<Int32Message>
-        PARSER = new com.google.protobuf.AbstractParser<Int32Message>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Int32Message>() {
       @java.lang.Override
       public Int32Message parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -54464,6 +60783,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.Uint32Message.class, protobuf_unittest_proto2.Unittest.Uint32Message.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.Uint32Message.newBuilder()
       private Builder() {
 
@@ -54621,6 +60947,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.Uint32Message parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.Uint32Message result = new protobuf_unittest_proto2.Unittest.Uint32Message(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.data_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.Uint32Message finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.Uint32Message result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.Uint32Message)
     }
 
@@ -54635,19 +61015,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<Uint32Message>
-        PARSER = new com.google.protobuf.AbstractParser<Uint32Message>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Uint32Message>() {
       @java.lang.Override
       public Uint32Message parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -54931,6 +61306,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.Int64Message.class, protobuf_unittest_proto2.Unittest.Int64Message.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.Int64Message.newBuilder()
       private Builder() {
 
@@ -55088,6 +61470,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.Int64Message parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.Int64Message result = new protobuf_unittest_proto2.Unittest.Int64Message(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.data_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.Int64Message finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.Int64Message result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.Int64Message)
     }
 
@@ -55102,19 +61538,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<Int64Message>
-        PARSER = new com.google.protobuf.AbstractParser<Int64Message>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Int64Message>() {
       @java.lang.Override
       public Int64Message parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -55398,6 +61829,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.Uint64Message.class, protobuf_unittest_proto2.Unittest.Uint64Message.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.Uint64Message.newBuilder()
       private Builder() {
 
@@ -55555,6 +61993,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.Uint64Message parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.Uint64Message result = new protobuf_unittest_proto2.Unittest.Uint64Message(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.data_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.Uint64Message finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.Uint64Message result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.Uint64Message)
     }
 
@@ -55569,19 +62061,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<Uint64Message>
-        PARSER = new com.google.protobuf.AbstractParser<Uint64Message>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Uint64Message>() {
       @java.lang.Override
       public Uint64Message parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -55865,6 +62352,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                 protobuf_unittest_proto2.Unittest.BoolMessage.class, protobuf_unittest_proto2.Unittest.BoolMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.BoolMessage.newBuilder()
       private Builder() {
 
@@ -56022,6 +62516,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.BoolMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.BoolMessage result = new protobuf_unittest_proto2.Unittest.BoolMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.data_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.BoolMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.BoolMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.BoolMessage)
     }
 
@@ -56036,19 +62584,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<BoolMessage>
-        PARSER = new com.google.protobuf.AbstractParser<BoolMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<BoolMessage>() {
       @java.lang.Override
       public BoolMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -56523,6 +63066,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestOneof.FooGroup.class, protobuf_unittest_proto2.Unittest.TestOneof.FooGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestOneof.FooGroup.newBuilder()
         private Builder() {
 
@@ -56775,6 +63325,65 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestOneof.FooGroup parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestOneof.FooGroup result = new protobuf_unittest_proto2.Unittest.TestOneof.FooGroup(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 40: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 40
+                case 50: {
+                  result.b_ = input.readBytes();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 50
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestOneof.FooGroup finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestOneof.FooGroup result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000003;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestOneof.FooGroup)
       }
 
@@ -56789,19 +63398,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<FooGroup>
-          PARSER = new com.google.protobuf.AbstractParser<FooGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FooGroup>() {
         @java.lang.Override
         public FooGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -57256,6 +63860,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestOneof_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestOneof.class, protobuf_unittest_proto2.Unittest.TestOneof.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestOneof.newBuilder()
@@ -57999,6 +64610,272 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         }
       }
 
+      static protobuf_unittest_proto2.Unittest.TestOneofOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestOneof result = new protobuf_unittest_proto2.Unittest.TestOneof(null);
+        int pendingTag = 0;
+        java.lang.Object fooBuilder = null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                pendingTag = parseFooInt(result, input);
+                break;
+              } // case 8
+              case 18: {
+                pendingTag = parseFooString(result, input);
+                break;
+              } // case 18
+              case 26:
+              {
+                if (!hostsFoo(result, tag)) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                fooBuilder = parseFoo(result, input, extensionRegistry, tag);
+                if (fooBuilder != null) {
+                  pendingTag = -1;
+                  done = true;
+                }
+                break;
+              }
+              case 35: {
+                pendingTag = parseFooGroup(result, input, extensionRegistry);
+                break;
+              } // case 35
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, fooBuilder, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestOneofOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestOneof result,
+          java.lang.Object fooBuilder,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, fooBuilder, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestOneofOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestOneof result,
+          java.lang.Object fooBuilder,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        if (fooBuilder != null) {
+          builder.foo_ = fooBuilder;
+        }
+        builder.retainParsedAlternatives();
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestOneof buildPartial(protobuf_unittest_proto2.Unittest.TestOneof result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseFooInt(
+          protobuf_unittest_proto2.Unittest.TestOneof result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 8;
+        }
+        result.foo_ = input.readInt32();
+        result.fooCase_ = 1;
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static int parseFooString(
+          protobuf_unittest_proto2.Unittest.TestOneof result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 18;
+        }
+        result.foo_ = input.readBytes();
+        result.fooCase_ = 2;
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      static int parseFooGroup(
+          protobuf_unittest_proto2.Unittest.TestOneof result,
+          com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 35;
+        }
+        result.fooCase_ = 4;
+        result.foo_ = protobuf_unittest_proto2.Unittest.TestOneof.FooGroup.getDefaultInstance();
+        try {
+          result.foo_ = input.readGroup(4, protobuf_unittest_proto2.Unittest.TestOneof.FooGroup.parser(),
+              extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.foo_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        return 0;
+      }
+
+      private static boolean hostsFoo(protobuf_unittest_proto2.Unittest.TestOneof result, int tag) {
+        if (result.getFooCase().getNumber() != 0) {
+          return false;
+        }
+        switch (tag) {
+          default:
+            return parsesAlternatives(protobuf_unittest_proto2.Unittest.TestAllTypes.parser());
+        }
+      }
+
+      private static java.lang.Object parseFoo(
+          protobuf_unittest_proto2.Unittest.TestOneof result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        com.google.protobuf.Parser<? extends com.google.protobuf.MessageLite> parser;
+        java.lang.Object value;
+        switch (tag) {
+          default:
+            parser = protobuf_unittest_proto2.Unittest.TestAllTypes.parser();
+            value = protobuf_unittest_proto2.Unittest.TestAllTypes.getDefaultInstance();
+        }
+        result.fooCase_ = tag >>> 3;
+        result.foo_ = value;
+        final int oldLimit = input.pushLimitBeforeMessage();
+        try {
+          value = parseAlternative(parser, input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.foo_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        input.popLimitAfterMessage(oldLimit);
+        if (value instanceof com.google.protobuf.Message.Builder) {
+          return value;
+        }
+        result.foo_ = value;
+        return null;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        fooCase_ = parsed.fooCase_;
+        foo_ = parsed.foo_;
+        fooMessageBuilder_ = parsed.fooMessageBuilder_;
+        fooGroupBuilder_ = parsed.fooGroupBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 8: {
+              parseFooInt(input);
+              break;
+            } // case 8
+            case 18: {
+              parseFooString(input);
+              break;
+            } // case 18
+            case 26: {
+              parseFooMessage(input, extensionRegistry);
+              break;
+            } // case 26
+            case 35: {
+              parseFooGroup(input, extensionRegistry);
+              break;
+            } // case 35
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
+      private void retainParsedAlternatives() {
+        switch (fooCase_) {
+          case 3:
+            if (foo_ instanceof com.google.protobuf.Message.Builder) {
+              com.google.protobuf.Message.Builder parsed =
+                  (com.google.protobuf.Message.Builder) foo_;
+              foo_ = protobuf_unittest_proto2.Unittest.TestAllTypes.getDefaultInstance();
+              adopt(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(),
+                  internalGetFooMessageFieldBuilder().getBuilder(), parsed);
+            } else {
+              retainParsedAlternatives(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(),
+                  internalGetFooMessageFieldBuilder().getBuilder());
+            }
+            break;
+          case 4:
+            internalGetFooGroupFieldBuilder();
+            break;
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestOneof)
     }
 
@@ -58013,19 +64890,45 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestOneof>
-        PARSER = new com.google.protobuf.AbstractParser<TestOneof>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestOneof>() {
       @java.lang.Override
       public TestOneof parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestOneof) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
+        ((Builder) builder).retainParsedAlternatives();
       }
     };
 
@@ -58495,6 +65398,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup.class, protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup.newBuilder()
         private Builder() {
 
@@ -58747,6 +65657,65 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup result = new protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 40: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 40
+                case 50: {
+                  result.b_ = input.readBytes();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 50
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000003;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestOneofBackwardsCompatible.FooGroup)
       }
 
@@ -58761,19 +65730,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<FooGroup>
-          PARSER = new com.google.protobuf.AbstractParser<FooGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FooGroup>() {
         @java.lang.Override
         public FooGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -59158,6 +66122,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestOneofBackwardsCompatible_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.class, protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.newBuilder()
@@ -59711,6 +66682,173 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000008;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatibleOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible result = new protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.fooInt_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                result.fooString_ = input.readBytes();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                pendingTag = parseFooMessageField(result, input, extensionRegistry);
+                break;
+              } // case 26
+              case 35: {
+                pendingTag = parseFooGroupField(result, input, extensionRegistry);
+                break;
+              } // case 35
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatibleOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatibleOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible buildPartial(protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseFooMessageField(
+          protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasFooMessage()) {
+          return 26;
+        }
+        result.fooMessage_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000004;
+        return 0;
+      }
+
+      static int parseFooGroupField(
+          protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasFooGroup()) {
+          return 35;
+        }
+        result.fooGroup_ = input.readGroup(4, protobuf_unittest_proto2.Unittest.TestOneofBackwardsCompatible.FooGroup.parser(),
+            extensionRegistry);
+        result.bitField0_ |= 0x00000008;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        fooInt_ = parsed.fooInt_;
+        fooString_ = parsed.fooString_;
+        fooMessage_ = parsed.fooMessage_;
+        fooMessageBuilder_ = parsed.fooMessageBuilder_;
+        fooGroup_ = parsed.fooGroup_;
+        fooGroupBuilder_ = parsed.fooGroupBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 26: {
+              parseFooMessageField(input, extensionRegistry);
+              break;
+            } // case 26
+            case 35: {
+              parseFooGroupField(input, extensionRegistry);
+              break;
+            } // case 35
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestOneofBackwardsCompatible)
     }
 
@@ -59725,19 +66863,44 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestOneofBackwardsCompatible>
-        PARSER = new com.google.protobuf.AbstractParser<TestOneofBackwardsCompatible>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestOneofBackwardsCompatible>() {
       @java.lang.Override
       public TestOneofBackwardsCompatible parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestOneofBackwardsCompatible) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 
@@ -60508,6 +67671,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup.class, protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup.newBuilder()
         private Builder() {
 
@@ -60760,6 +67930,65 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup result = new protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 72: {
+                  result.a_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 72
+                case 82: {
+                  result.b_ = input.readBytes();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 82
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000003;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestOneof2.FooGroup)
       }
 
@@ -60774,19 +68003,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<FooGroup>
-          PARSER = new com.google.protobuf.AbstractParser<FooGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FooGroup>() {
         @java.lang.Override
         public FooGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -61137,6 +68361,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage.class, protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage.newBuilder()
         private Builder() {
 
@@ -61411,6 +68642,87 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage result = new protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  result.quxInt_ = input.readInt64();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  int v = input.readInt32();
+                  ensureCorgeIntIsMutable(result, /* capacity= */ -1);
+                  result.corgeInt_.addInt(v);
+                  break;
+                } // case 16
+                case 18: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  int count = input.countPackedVarints(length);
+                  ensureCorgeIntIsMutable(result, count);
+                  while (input.getBytesUntilLimit() > 0) {
+                    result.corgeInt_.addInt(input.readInt32());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 18
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (result.corgeInt_.isModifiable()) {
+            result.corgeInt_.makeImmutable();
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        static void ensureCorgeIntIsMutable(
+            protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage result, int capacity) {
+          if (!result.corgeInt_.isModifiable()) {
+            result.corgeInt_ = makeMutableCopy(result.corgeInt_, capacity);
+          }
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestOneof2.NestedMessage)
       }
 
@@ -61425,19 +68737,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -62616,6 +69923,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestOneof2_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestOneof2.class, protobuf_unittest_proto2.Unittest.TestOneof2.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestOneof2.newBuilder()
@@ -64823,6 +72137,508 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestOneof2OrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestOneof2 result = new protobuf_unittest_proto2.Unittest.TestOneof2(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                pendingTag = parseFooInt(result, input);
+                break;
+              } // case 8
+              case 18: {
+                pendingTag = parseFooString(result, input);
+                break;
+              } // case 18
+              case 26: {
+                pendingTag = parseFooCord(result, input);
+                break;
+              } // case 26
+              case 34: {
+                pendingTag = parseFooStringPiece(result, input);
+                break;
+              } // case 34
+              case 42: {
+                pendingTag = parseFooBytes(result, input);
+                break;
+              } // case 42
+              case 48: {
+                if (result.getFooCase().getNumber() != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                unknownFields = parseFooEnum(result, input, unknownFields);
+                break;
+              } // case 48
+              case 58: {
+                pendingTag = parseFooMessage(result, input, extensionRegistry);
+                break;
+              } // case 58
+              case 67: {
+                pendingTag = parseFooGroup(result, input, extensionRegistry);
+                break;
+              } // case 67
+              case 90: {
+                pendingTag = parseFooLazyMessage(result, input, extensionRegistry);
+                break;
+              } // case 90
+              case 96: {
+                pendingTag = parseBarInt(result, input);
+                break;
+              } // case 96
+              case 106: {
+                pendingTag = parseBarString(result, input);
+                break;
+              } // case 106
+              case 114: {
+                pendingTag = parseBarCord(result, input);
+                break;
+              } // case 114
+              case 122: {
+                pendingTag = parseBarStringPiece(result, input);
+                break;
+              } // case 122
+              case 130: {
+                pendingTag = parseBarBytes(result, input);
+                break;
+              } // case 130
+              case 136: {
+                if (result.getBarCase().getNumber() != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                unknownFields = parseBarEnum(result, input, unknownFields);
+                break;
+              } // case 136
+              case 144: {
+                result.bazInt_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 144
+              case 154: {
+                result.bazString_ = input.readBytes();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 154
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestOneof2OrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestOneof2OrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        builder.retainParsedAlternatives();
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestOneof2 buildPartial(protobuf_unittest_proto2.Unittest.TestOneof2 result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseFooInt(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 8;
+        }
+        result.foo_ = input.readInt32();
+        result.fooCase_ = 1;
+        result.bitField0_ |= 0x00000004;
+        return 0;
+      }
+
+      static int parseFooString(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 18;
+        }
+        result.foo_ = input.readBytes();
+        result.fooCase_ = 2;
+        result.bitField0_ |= 0x00000008;
+        return 0;
+      }
+
+      static int parseFooCord(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 26;
+        }
+        result.foo_ = input.readBytes();
+        result.fooCase_ = 3;
+        result.bitField0_ |= 0x00000010;
+        return 0;
+      }
+
+      static int parseFooStringPiece(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 34;
+        }
+        result.foo_ = input.readBytes();
+        result.fooCase_ = 4;
+        result.bitField0_ |= 0x00000020;
+        return 0;
+      }
+
+      static int parseFooBytes(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 42;
+        }
+        result.foo_ = input.readBytes();
+        result.fooCase_ = 5;
+        result.bitField0_ |= 0x00000040;
+        return 0;
+      }
+
+      static com.google.protobuf.UnknownFieldSet.Builder parseFooEnum(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws java.io.IOException {
+        int rawValue = input.readEnum();
+        protobuf_unittest_proto2.Unittest.TestOneof2.NestedEnum value =
+            protobuf_unittest_proto2.Unittest.TestOneof2.NestedEnum.forNumber(rawValue);
+        if (value == null) {
+          return mergeUnknownVarintField(unknownFields, 6, rawValue);
+        }
+        result.fooCase_ = 6;
+        result.bitField0_ |= 0x00000080;
+        result.foo_ = rawValue;
+        return unknownFields;
+      }
+
+      static int parseFooMessage(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 58;
+        }
+        result.fooCase_ = 7;
+        result.foo_ = protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage.getDefaultInstance();
+        try {
+          result.foo_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage.parser(), extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.foo_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        return 0;
+      }
+
+      static int parseFooGroup(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 67;
+        }
+        result.fooCase_ = 8;
+        result.foo_ = protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup.getDefaultInstance();
+        try {
+          result.foo_ = input.readGroup(8, protobuf_unittest_proto2.Unittest.TestOneof2.FooGroup.parser(),
+              extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.foo_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        return 0;
+      }
+
+      static int parseFooLazyMessage(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 90;
+        }
+        result.fooCase_ = 11;
+        result.foo_ = protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage.getDefaultInstance();
+        try {
+          result.foo_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestOneof2.NestedMessage.parser(), extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.foo_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        return 0;
+      }
+
+      static int parseBarInt(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getBarCase().getNumber() != 0) {
+          return 96;
+        }
+        result.bar_ = input.readInt32();
+        result.barCase_ = 12;
+        result.bitField0_ |= 0x00000800;
+        return 0;
+      }
+
+      static int parseBarString(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getBarCase().getNumber() != 0) {
+          return 106;
+        }
+        result.bar_ = input.readBytes();
+        result.barCase_ = 13;
+        result.bitField0_ |= 0x00001000;
+        return 0;
+      }
+
+      static int parseBarCord(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getBarCase().getNumber() != 0) {
+          return 114;
+        }
+        result.bar_ = input.readBytes();
+        result.barCase_ = 14;
+        result.bitField0_ |= 0x00002000;
+        return 0;
+      }
+
+      static int parseBarStringPiece(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getBarCase().getNumber() != 0) {
+          return 122;
+        }
+        result.bar_ = input.readBytes();
+        result.barCase_ = 15;
+        result.bitField0_ |= 0x00004000;
+        return 0;
+      }
+
+      static int parseBarBytes(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getBarCase().getNumber() != 0) {
+          return 130;
+        }
+        result.bar_ = input.readBytes();
+        result.barCase_ = 16;
+        result.bitField0_ |= 0x00008000;
+        return 0;
+      }
+
+      static com.google.protobuf.UnknownFieldSet.Builder parseBarEnum(
+          protobuf_unittest_proto2.Unittest.TestOneof2 result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws java.io.IOException {
+        int rawValue = input.readEnum();
+        protobuf_unittest_proto2.Unittest.TestOneof2.NestedEnum value =
+            protobuf_unittest_proto2.Unittest.TestOneof2.NestedEnum.forNumber(rawValue);
+        if (value == null) {
+          return mergeUnknownVarintField(unknownFields, 17, rawValue);
+        }
+        result.barCase_ = 17;
+        result.bitField0_ |= 0x00010000;
+        result.bar_ = rawValue;
+        return unknownFields;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        fooCase_ = parsed.fooCase_;
+        foo_ = parsed.foo_;
+        barCase_ = parsed.barCase_;
+        bar_ = parsed.bar_;
+        fooMessageBuilder_ = parsed.fooMessageBuilder_;
+        fooGroupBuilder_ = parsed.fooGroupBuilder_;
+        fooLazyMessageBuilder_ = parsed.fooLazyMessageBuilder_;
+        bazInt_ = parsed.bazInt_;
+        bazString_ = parsed.bazString_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 8: {
+              parseFooInt(input);
+              break;
+            } // case 8
+            case 18: {
+              parseFooString(input);
+              break;
+            } // case 18
+            case 26: {
+              parseFooCord(input);
+              break;
+            } // case 26
+            case 34: {
+              parseFooStringPiece(input);
+              break;
+            } // case 34
+            case 42: {
+              parseFooBytes(input);
+              break;
+            } // case 42
+            case 48: {
+              parseFooEnum(input);
+              break;
+            } // case 48
+            case 58: {
+              parseFooMessage(input, extensionRegistry);
+              break;
+            } // case 58
+            case 67: {
+              parseFooGroup(input, extensionRegistry);
+              break;
+            } // case 67
+            case 90: {
+              parseFooLazyMessage(input, extensionRegistry);
+              break;
+            } // case 90
+            case 96: {
+              parseBarInt(input);
+              break;
+            } // case 96
+            case 106: {
+              parseBarString(input);
+              break;
+            } // case 106
+            case 114: {
+              parseBarCord(input);
+              break;
+            } // case 114
+            case 122: {
+              parseBarStringPiece(input);
+              break;
+            } // case 122
+            case 130: {
+              parseBarBytes(input);
+              break;
+            } // case 130
+            case 136: {
+              parseBarEnum(input);
+              break;
+            } // case 136
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
+      private void retainParsedAlternatives() {
+        switch (fooCase_) {
+          case 7:
+            internalGetFooMessageFieldBuilder();
+            break;
+          case 8:
+            internalGetFooGroupFieldBuilder();
+            break;
+          case 11:
+            internalGetFooLazyMessageFieldBuilder();
+            break;
+        }
+        switch (barCase_) {
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestOneof2)
     }
 
@@ -64837,19 +72653,45 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestOneof2>
-        PARSER = new com.google.protobuf.AbstractParser<TestOneof2>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestOneof2>() {
       @java.lang.Override
       public TestOneof2 parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestOneof2) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
+        ((Builder) builder).retainParsedAlternatives();
       }
     };
 
@@ -65229,6 +73071,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
                   protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage.class, protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage.newBuilder()
         private Builder() {
 
@@ -65389,6 +73238,60 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage result = new protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 9: {
+                  result.requiredDouble_ = input.readDouble();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 9
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRequiredOneof.NestedMessage)
       }
 
@@ -65403,19 +73306,14 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -65819,6 +73717,13 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestRequiredOneof_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestRequiredOneof.class, protobuf_unittest_proto2.Unittest.TestRequiredOneof.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestRequiredOneof.newBuilder()
@@ -66372,6 +74277,192 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
         }
       }
 
+      static protobuf_unittest_proto2.Unittest.TestRequiredOneofOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestRequiredOneof result = new protobuf_unittest_proto2.Unittest.TestRequiredOneof(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                pendingTag = parseFooInt(result, input);
+                break;
+              } // case 8
+              case 18: {
+                pendingTag = parseFooString(result, input);
+                break;
+              } // case 18
+              case 26: {
+                pendingTag = parseFooMessage(result, input, extensionRegistry);
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequiredOneofOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestRequiredOneof result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequiredOneofOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          protobuf_unittest_proto2.Unittest.TestRequiredOneof result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        builder.retainParsedAlternatives();
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestRequiredOneof buildPartial(protobuf_unittest_proto2.Unittest.TestRequiredOneof result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseFooInt(
+          protobuf_unittest_proto2.Unittest.TestRequiredOneof result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 8;
+        }
+        result.foo_ = input.readInt32();
+        result.fooCase_ = 1;
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static int parseFooString(
+          protobuf_unittest_proto2.Unittest.TestRequiredOneof result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 18;
+        }
+        result.foo_ = input.readBytes();
+        result.fooCase_ = 2;
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      static int parseFooMessage(
+          protobuf_unittest_proto2.Unittest.TestRequiredOneof result,
+          com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.getFooCase().getNumber() != 0) {
+          return 26;
+        }
+        result.fooCase_ = 3;
+        result.foo_ = protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage.getDefaultInstance();
+        try {
+          result.foo_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestRequiredOneof.NestedMessage.parser(), extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.foo_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        fooCase_ = parsed.fooCase_;
+        foo_ = parsed.foo_;
+        fooMessageBuilder_ = parsed.fooMessageBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 8: {
+              parseFooInt(input);
+              break;
+            } // case 8
+            case 18: {
+              parseFooString(input);
+              break;
+            } // case 18
+            case 26: {
+              parseFooMessage(input, extensionRegistry);
+              break;
+            } // case 26
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
+      private void retainParsedAlternatives() {
+        switch (fooCase_) {
+          case 3:
+            internalGetFooMessageFieldBuilder();
+            break;
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRequiredOneof)
     }
 
@@ -66386,19 +74477,45 @@ public final class Unittest extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestRequiredOneof>
-        PARSER = new com.google.protobuf.AbstractParser<TestRequiredOneof>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRequiredOneof>() {
       @java.lang.Override
       public TestRequiredOneof parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestRequiredOneof) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
+        ((Builder) builder).retainParsedAlternatives();
       }
     };
 
@@ -66777,6 +74894,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue);
                   protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage.class, protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage.newBuilder()
         private Builder() {
 
@@ -66937,6 +75061,60 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue);
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage result = new protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  result.requiredInt32_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRequiredMap.NestedMessage)
       }
 
@@ -66951,19 +75129,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue);
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -67288,6 +75461,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.TestRequiredMap.class, protobuf_unittest_proto2.Unittest.TestRequiredMap.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestRequiredMap.newBuilder()
       private Builder() {
 
@@ -67570,6 +75750,78 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return (protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage.Builder) entry;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestRequiredMap parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestRequiredMap result = new protobuf_unittest_proto2.Unittest.TestRequiredMap(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.Integer, protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage>
+                foo__ = input.readMessage(
+                    FooDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableFoo(result, bitField0_).getMutableMap().put(
+                    foo__.getKey(), foo__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRequiredMap finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestRequiredMap result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          result.internalGetFoo().makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static com.google.protobuf.MapField<java.lang.Integer, protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage>
+          internalGetMutableFoo(
+              protobuf_unittest_proto2.Unittest.TestRequiredMap result, int from_bitField0_) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          return result.internalGetFoo();
+        }
+        com.google.protobuf.MapField<java.lang.Integer, protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage> map =
+            com.google.protobuf.MapField.newMapField(FooDefaultEntryHolder.defaultEntry);
+        result.foo_ = map;
+        return map;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRequiredMap)
     }
 
@@ -67584,19 +75836,23 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestRequiredMap>
-        PARSER = new com.google.protobuf.AbstractParser<TestRequiredMap>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRequiredMap>() {
       @java.lang.Override
       public TestRequiredMap parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -68871,6 +77127,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestPackedTypes_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestPackedTypes.class, protobuf_unittest_proto2.Unittest.TestPackedTypes.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestPackedTypes.newBuilder()
@@ -70625,6 +78888,443 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestPackedTypes parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestPackedTypes result = new protobuf_unittest_proto2.Unittest.TestPackedTypes(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 720: {
+                int v = input.readInt32();
+                ensurePackedInt32IsMutable(result, /* capacity= */ -1);
+                result.packedInt32_.addInt(v);
+                break;
+              } // case 720
+              case 722: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedInt32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedInt32_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 722
+              case 728: {
+                long v = input.readInt64();
+                ensurePackedInt64IsMutable(result, /* capacity= */ -1);
+                result.packedInt64_.addLong(v);
+                break;
+              } // case 728
+              case 730: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedInt64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedInt64_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 730
+              case 736: {
+                int v = input.readUInt32();
+                ensurePackedUint32IsMutable(result, /* capacity= */ -1);
+                result.packedUint32_.addInt(v);
+                break;
+              } // case 736
+              case 738: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedUint32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedUint32_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 738
+              case 744: {
+                long v = input.readUInt64();
+                ensurePackedUint64IsMutable(result, /* capacity= */ -1);
+                result.packedUint64_.addLong(v);
+                break;
+              } // case 744
+              case 746: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedUint64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedUint64_.addLong(input.readUInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 746
+              case 752: {
+                int v = input.readSInt32();
+                ensurePackedSint32IsMutable(result, /* capacity= */ -1);
+                result.packedSint32_.addInt(v);
+                break;
+              } // case 752
+              case 754: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedSint32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedSint32_.addInt(input.readSInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 754
+              case 760: {
+                long v = input.readSInt64();
+                ensurePackedSint64IsMutable(result, /* capacity= */ -1);
+                result.packedSint64_.addLong(v);
+                break;
+              } // case 760
+              case 762: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedSint64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedSint64_.addLong(input.readSInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 762
+              case 773: {
+                int v = input.readFixed32();
+                ensurePackedFixed32IsMutable(result, /* capacity= */ -1);
+                result.packedFixed32_.addInt(v);
+                break;
+              } // case 773
+              case 770: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensurePackedFixed32IsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedFixed32_.addInt(input.readFixed32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 770
+              case 777: {
+                long v = input.readFixed64();
+                ensurePackedFixed64IsMutable(result, /* capacity= */ -1);
+                result.packedFixed64_.addLong(v);
+                break;
+              } // case 777
+              case 778: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensurePackedFixed64IsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedFixed64_.addLong(input.readFixed64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 778
+              case 789: {
+                int v = input.readSFixed32();
+                ensurePackedSfixed32IsMutable(result, /* capacity= */ -1);
+                result.packedSfixed32_.addInt(v);
+                break;
+              } // case 789
+              case 786: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensurePackedSfixed32IsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedSfixed32_.addInt(input.readSFixed32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 786
+              case 793: {
+                long v = input.readSFixed64();
+                ensurePackedSfixed64IsMutable(result, /* capacity= */ -1);
+                result.packedSfixed64_.addLong(v);
+                break;
+              } // case 793
+              case 794: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensurePackedSfixed64IsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedSfixed64_.addLong(input.readSFixed64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 794
+              case 805: {
+                float v = input.readFloat();
+                ensurePackedFloatIsMutable(result, /* capacity= */ -1);
+                result.packedFloat_.addFloat(v);
+                break;
+              } // case 805
+              case 802: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensurePackedFloatIsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedFloat_.addFloat(input.readFloat());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 802
+              case 809: {
+                double v = input.readDouble();
+                ensurePackedDoubleIsMutable(result, /* capacity= */ -1);
+                result.packedDouble_.addDouble(v);
+                break;
+              } // case 809
+              case 810: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensurePackedDoubleIsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedDouble_.addDouble(input.readDouble());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 810
+              case 816: {
+                boolean v = input.readBool();
+                ensurePackedBoolIsMutable(result, /* capacity= */ -1);
+                result.packedBool_.addBoolean(v);
+                break;
+              } // case 816
+              case 818: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensurePackedBoolIsMutable(result, alloc / 1);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedBool_.addBoolean(input.readBool());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 818
+              case 824: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 103, tmpRaw);
+                } else {
+                  ensurePackedEnumIsMutable(result, /* capacity= */ -1);
+                  result.packedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 824
+              case 826: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                      protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 103, tmpRaw);
+                  } else {
+                    result.packedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 826
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestPackedTypes finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.packedInt32_.isModifiable()) {
+          result.packedInt32_.makeImmutable();
+        }
+        if (result.packedInt64_.isModifiable()) {
+          result.packedInt64_.makeImmutable();
+        }
+        if (result.packedUint32_.isModifiable()) {
+          result.packedUint32_.makeImmutable();
+        }
+        if (result.packedUint64_.isModifiable()) {
+          result.packedUint64_.makeImmutable();
+        }
+        if (result.packedSint32_.isModifiable()) {
+          result.packedSint32_.makeImmutable();
+        }
+        if (result.packedSint64_.isModifiable()) {
+          result.packedSint64_.makeImmutable();
+        }
+        if (result.packedFixed32_.isModifiable()) {
+          result.packedFixed32_.makeImmutable();
+        }
+        if (result.packedFixed64_.isModifiable()) {
+          result.packedFixed64_.makeImmutable();
+        }
+        if (result.packedSfixed32_.isModifiable()) {
+          result.packedSfixed32_.makeImmutable();
+        }
+        if (result.packedSfixed64_.isModifiable()) {
+          result.packedSfixed64_.makeImmutable();
+        }
+        if (result.packedFloat_.isModifiable()) {
+          result.packedFloat_.makeImmutable();
+        }
+        if (result.packedDouble_.isModifiable()) {
+          result.packedDouble_.makeImmutable();
+        }
+        if (result.packedBool_.isModifiable()) {
+          result.packedBool_.makeImmutable();
+        }
+        if (result.packedEnum_.isModifiable()) {
+          result.packedEnum_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensurePackedInt32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedInt32_.isModifiable()) {
+          result.packedInt32_ = makeMutableCopy(result.packedInt32_, capacity);
+        }
+      }
+
+      static void ensurePackedInt64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedInt64_.isModifiable()) {
+          result.packedInt64_ = makeMutableCopy(result.packedInt64_, capacity);
+        }
+      }
+
+      static void ensurePackedUint32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedUint32_.isModifiable()) {
+          result.packedUint32_ = makeMutableCopy(result.packedUint32_, capacity);
+        }
+      }
+
+      static void ensurePackedUint64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedUint64_.isModifiable()) {
+          result.packedUint64_ = makeMutableCopy(result.packedUint64_, capacity);
+        }
+      }
+
+      static void ensurePackedSint32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedSint32_.isModifiable()) {
+          result.packedSint32_ = makeMutableCopy(result.packedSint32_, capacity);
+        }
+      }
+
+      static void ensurePackedSint64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedSint64_.isModifiable()) {
+          result.packedSint64_ = makeMutableCopy(result.packedSint64_, capacity);
+        }
+      }
+
+      static void ensurePackedFixed32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedFixed32_.isModifiable()) {
+          result.packedFixed32_ = makeMutableCopy(result.packedFixed32_, capacity);
+        }
+      }
+
+      static void ensurePackedFixed64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedFixed64_.isModifiable()) {
+          result.packedFixed64_ = makeMutableCopy(result.packedFixed64_, capacity);
+        }
+      }
+
+      static void ensurePackedSfixed32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedSfixed32_.isModifiable()) {
+          result.packedSfixed32_ = makeMutableCopy(result.packedSfixed32_, capacity);
+        }
+      }
+
+      static void ensurePackedSfixed64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedSfixed64_.isModifiable()) {
+          result.packedSfixed64_ = makeMutableCopy(result.packedSfixed64_, capacity);
+        }
+      }
+
+      static void ensurePackedFloatIsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedFloat_.isModifiable()) {
+          result.packedFloat_ = makeMutableCopy(result.packedFloat_, capacity);
+        }
+      }
+
+      static void ensurePackedDoubleIsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedDouble_.isModifiable()) {
+          result.packedDouble_ = makeMutableCopy(result.packedDouble_, capacity);
+        }
+      }
+
+      static void ensurePackedBoolIsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedBool_.isModifiable()) {
+          result.packedBool_ = makeMutableCopy(result.packedBool_, capacity);
+        }
+      }
+
+      static void ensurePackedEnumIsMutable(
+          protobuf_unittest_proto2.Unittest.TestPackedTypes result, int capacity) {
+        if (!result.packedEnum_.isModifiable()) {
+          result.packedEnum_ = makeMutableCopy(result.packedEnum_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestPackedTypes)
     }
 
@@ -70639,19 +79339,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestPackedTypes>
-        PARSER = new com.google.protobuf.AbstractParser<TestPackedTypes>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestPackedTypes>() {
       @java.lang.Override
       public TestPackedTypes parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -71823,6 +80518,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestUnpackedTypes_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestUnpackedTypes.class, protobuf_unittest_proto2.Unittest.TestUnpackedTypes.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestUnpackedTypes.newBuilder()
@@ -73577,6 +82279,443 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestUnpackedTypes parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestUnpackedTypes result = new protobuf_unittest_proto2.Unittest.TestUnpackedTypes(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 720: {
+                int v = input.readInt32();
+                ensureUnpackedInt32IsMutable(result, /* capacity= */ -1);
+                result.unpackedInt32_.addInt(v);
+                break;
+              } // case 720
+              case 722: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureUnpackedInt32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedInt32_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 722
+              case 728: {
+                long v = input.readInt64();
+                ensureUnpackedInt64IsMutable(result, /* capacity= */ -1);
+                result.unpackedInt64_.addLong(v);
+                break;
+              } // case 728
+              case 730: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureUnpackedInt64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedInt64_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 730
+              case 736: {
+                int v = input.readUInt32();
+                ensureUnpackedUint32IsMutable(result, /* capacity= */ -1);
+                result.unpackedUint32_.addInt(v);
+                break;
+              } // case 736
+              case 738: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureUnpackedUint32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedUint32_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 738
+              case 744: {
+                long v = input.readUInt64();
+                ensureUnpackedUint64IsMutable(result, /* capacity= */ -1);
+                result.unpackedUint64_.addLong(v);
+                break;
+              } // case 744
+              case 746: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureUnpackedUint64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedUint64_.addLong(input.readUInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 746
+              case 752: {
+                int v = input.readSInt32();
+                ensureUnpackedSint32IsMutable(result, /* capacity= */ -1);
+                result.unpackedSint32_.addInt(v);
+                break;
+              } // case 752
+              case 754: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureUnpackedSint32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedSint32_.addInt(input.readSInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 754
+              case 760: {
+                long v = input.readSInt64();
+                ensureUnpackedSint64IsMutable(result, /* capacity= */ -1);
+                result.unpackedSint64_.addLong(v);
+                break;
+              } // case 760
+              case 762: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureUnpackedSint64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedSint64_.addLong(input.readSInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 762
+              case 773: {
+                int v = input.readFixed32();
+                ensureUnpackedFixed32IsMutable(result, /* capacity= */ -1);
+                result.unpackedFixed32_.addInt(v);
+                break;
+              } // case 773
+              case 770: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureUnpackedFixed32IsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedFixed32_.addInt(input.readFixed32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 770
+              case 777: {
+                long v = input.readFixed64();
+                ensureUnpackedFixed64IsMutable(result, /* capacity= */ -1);
+                result.unpackedFixed64_.addLong(v);
+                break;
+              } // case 777
+              case 778: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureUnpackedFixed64IsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedFixed64_.addLong(input.readFixed64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 778
+              case 789: {
+                int v = input.readSFixed32();
+                ensureUnpackedSfixed32IsMutable(result, /* capacity= */ -1);
+                result.unpackedSfixed32_.addInt(v);
+                break;
+              } // case 789
+              case 786: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureUnpackedSfixed32IsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedSfixed32_.addInt(input.readSFixed32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 786
+              case 793: {
+                long v = input.readSFixed64();
+                ensureUnpackedSfixed64IsMutable(result, /* capacity= */ -1);
+                result.unpackedSfixed64_.addLong(v);
+                break;
+              } // case 793
+              case 794: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureUnpackedSfixed64IsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedSfixed64_.addLong(input.readSFixed64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 794
+              case 805: {
+                float v = input.readFloat();
+                ensureUnpackedFloatIsMutable(result, /* capacity= */ -1);
+                result.unpackedFloat_.addFloat(v);
+                break;
+              } // case 805
+              case 802: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureUnpackedFloatIsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedFloat_.addFloat(input.readFloat());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 802
+              case 809: {
+                double v = input.readDouble();
+                ensureUnpackedDoubleIsMutable(result, /* capacity= */ -1);
+                result.unpackedDouble_.addDouble(v);
+                break;
+              } // case 809
+              case 810: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureUnpackedDoubleIsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedDouble_.addDouble(input.readDouble());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 810
+              case 816: {
+                boolean v = input.readBool();
+                ensureUnpackedBoolIsMutable(result, /* capacity= */ -1);
+                result.unpackedBool_.addBoolean(v);
+                break;
+              } // case 816
+              case 818: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureUnpackedBoolIsMutable(result, alloc / 1);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.unpackedBool_.addBoolean(input.readBool());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 818
+              case 824: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 103, tmpRaw);
+                } else {
+                  ensureUnpackedEnumIsMutable(result, /* capacity= */ -1);
+                  result.unpackedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 824
+              case 826: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureUnpackedEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                      protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 103, tmpRaw);
+                  } else {
+                    result.unpackedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 826
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestUnpackedTypes finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.unpackedInt32_.isModifiable()) {
+          result.unpackedInt32_.makeImmutable();
+        }
+        if (result.unpackedInt64_.isModifiable()) {
+          result.unpackedInt64_.makeImmutable();
+        }
+        if (result.unpackedUint32_.isModifiable()) {
+          result.unpackedUint32_.makeImmutable();
+        }
+        if (result.unpackedUint64_.isModifiable()) {
+          result.unpackedUint64_.makeImmutable();
+        }
+        if (result.unpackedSint32_.isModifiable()) {
+          result.unpackedSint32_.makeImmutable();
+        }
+        if (result.unpackedSint64_.isModifiable()) {
+          result.unpackedSint64_.makeImmutable();
+        }
+        if (result.unpackedFixed32_.isModifiable()) {
+          result.unpackedFixed32_.makeImmutable();
+        }
+        if (result.unpackedFixed64_.isModifiable()) {
+          result.unpackedFixed64_.makeImmutable();
+        }
+        if (result.unpackedSfixed32_.isModifiable()) {
+          result.unpackedSfixed32_.makeImmutable();
+        }
+        if (result.unpackedSfixed64_.isModifiable()) {
+          result.unpackedSfixed64_.makeImmutable();
+        }
+        if (result.unpackedFloat_.isModifiable()) {
+          result.unpackedFloat_.makeImmutable();
+        }
+        if (result.unpackedDouble_.isModifiable()) {
+          result.unpackedDouble_.makeImmutable();
+        }
+        if (result.unpackedBool_.isModifiable()) {
+          result.unpackedBool_.makeImmutable();
+        }
+        if (result.unpackedEnum_.isModifiable()) {
+          result.unpackedEnum_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureUnpackedInt32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedInt32_.isModifiable()) {
+          result.unpackedInt32_ = makeMutableCopy(result.unpackedInt32_, capacity);
+        }
+      }
+
+      static void ensureUnpackedInt64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedInt64_.isModifiable()) {
+          result.unpackedInt64_ = makeMutableCopy(result.unpackedInt64_, capacity);
+        }
+      }
+
+      static void ensureUnpackedUint32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedUint32_.isModifiable()) {
+          result.unpackedUint32_ = makeMutableCopy(result.unpackedUint32_, capacity);
+        }
+      }
+
+      static void ensureUnpackedUint64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedUint64_.isModifiable()) {
+          result.unpackedUint64_ = makeMutableCopy(result.unpackedUint64_, capacity);
+        }
+      }
+
+      static void ensureUnpackedSint32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedSint32_.isModifiable()) {
+          result.unpackedSint32_ = makeMutableCopy(result.unpackedSint32_, capacity);
+        }
+      }
+
+      static void ensureUnpackedSint64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedSint64_.isModifiable()) {
+          result.unpackedSint64_ = makeMutableCopy(result.unpackedSint64_, capacity);
+        }
+      }
+
+      static void ensureUnpackedFixed32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedFixed32_.isModifiable()) {
+          result.unpackedFixed32_ = makeMutableCopy(result.unpackedFixed32_, capacity);
+        }
+      }
+
+      static void ensureUnpackedFixed64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedFixed64_.isModifiable()) {
+          result.unpackedFixed64_ = makeMutableCopy(result.unpackedFixed64_, capacity);
+        }
+      }
+
+      static void ensureUnpackedSfixed32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedSfixed32_.isModifiable()) {
+          result.unpackedSfixed32_ = makeMutableCopy(result.unpackedSfixed32_, capacity);
+        }
+      }
+
+      static void ensureUnpackedSfixed64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedSfixed64_.isModifiable()) {
+          result.unpackedSfixed64_ = makeMutableCopy(result.unpackedSfixed64_, capacity);
+        }
+      }
+
+      static void ensureUnpackedFloatIsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedFloat_.isModifiable()) {
+          result.unpackedFloat_ = makeMutableCopy(result.unpackedFloat_, capacity);
+        }
+      }
+
+      static void ensureUnpackedDoubleIsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedDouble_.isModifiable()) {
+          result.unpackedDouble_ = makeMutableCopy(result.unpackedDouble_, capacity);
+        }
+      }
+
+      static void ensureUnpackedBoolIsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedBool_.isModifiable()) {
+          result.unpackedBool_ = makeMutableCopy(result.unpackedBool_, capacity);
+        }
+      }
+
+      static void ensureUnpackedEnumIsMutable(
+          protobuf_unittest_proto2.Unittest.TestUnpackedTypes result, int capacity) {
+        if (!result.unpackedEnum_.isModifiable()) {
+          result.unpackedEnum_ = makeMutableCopy(result.unpackedEnum_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestUnpackedTypes)
     }
 
@@ -73591,19 +82730,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestUnpackedTypes>
-        PARSER = new com.google.protobuf.AbstractParser<TestUnpackedTypes>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestUnpackedTypes>() {
       @java.lang.Override
       public TestUnpackedTypes parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -73846,6 +82980,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestPackedExtensions_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestPackedExtensions.class, protobuf_unittest_proto2.Unittest.TestPackedExtensions.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestPackedExtensions.newBuilder()
@@ -74239,6 +83380,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestUnpackedExtensions_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestUnpackedExtensions.class, protobuf_unittest_proto2.Unittest.TestUnpackedExtensions.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestUnpackedExtensions.newBuilder()
@@ -74948,6 +84096,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                   protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType.class, protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType.newBuilder()
         private Builder() {
 
@@ -75105,6 +84260,60 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType result = new protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 16800: {
+                  result.dynamicField_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 16800
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestDynamicExtensions.DynamicMessageType)
       }
 
@@ -75119,19 +84328,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
       }
 
       private static final com.google.protobuf.Parser<DynamicMessageType>
-          PARSER = new com.google.protobuf.AbstractParser<DynamicMessageType>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<DynamicMessageType>() {
         @java.lang.Override
         public DynamicMessageType parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -75639,6 +84843,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestDynamicExtensions_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestDynamicExtensions.class, protobuf_unittest_proto2.Unittest.TestDynamicExtensions.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestDynamicExtensions.newBuilder()
@@ -76466,6 +85677,225 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestDynamicExtensions parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestDynamicExtensions result = new protobuf_unittest_proto2.Unittest.TestDynamicExtensions(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 16005: {
+                result.scalarExtension_ = input.readFixed32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16005
+              case 16008: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.ForeignEnum tmpValue =
+                    protobuf_unittest_proto2.Unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2001, tmpRaw);
+                } else {
+                  result.enumExtension_ = tmpRaw;
+                  bitField0_ |= 0x00000002;
+                }
+                break;
+              } // case 16008
+              case 16016: {
+                int tmpRaw = input.readEnum();
+                protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicEnumType tmpValue =
+                    protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicEnumType.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2002, tmpRaw);
+                } else {
+                  result.dynamicEnumExtension_ = tmpRaw;
+                  bitField0_ |= 0x00000004;
+                }
+                break;
+              } // case 16016
+              case 16026: {
+                pendingTag = parseMessageExtensionField(result, input, extensionRegistry);
+                break;
+              } // case 16026
+              case 16034: {
+                pendingTag = parseDynamicMessageExtensionField(result, input, extensionRegistry);
+                break;
+              } // case 16034
+              case 16042: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                ensureRepeatedExtensionIsMutable(result);
+                result.repeatedExtension_.add(bs);
+                break;
+              } // case 16042
+              case 16048: {
+                int v = input.readSInt32();
+                ensurePackedExtensionIsMutable(result, /* capacity= */ -1);
+                result.packedExtension_.addInt(v);
+                break;
+              } // case 16048
+              case 16050: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedExtensionIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.packedExtension_.addInt(input.readSInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 16050
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestDynamicExtensions finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestDynamicExtensions result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000007;
+        if (result.repeatedExtension_.isModifiable()) {
+          result.repeatedExtension_.makeImmutable();
+        }
+        if (result.packedExtension_.isModifiable()) {
+          result.packedExtension_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestDynamicExtensions handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          protobuf_unittest_proto2.Unittest.TestDynamicExtensions result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000007;
+        if (result.repeatedExtension_.isModifiable()) {
+          result.repeatedExtension_.makeImmutable();
+        }
+        if (result.packedExtension_.isModifiable()) {
+          result.packedExtension_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private protobuf_unittest_proto2.Unittest.TestDynamicExtensions buildPartial(protobuf_unittest_proto2.Unittest.TestDynamicExtensions result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseMessageExtensionField(
+          protobuf_unittest_proto2.Unittest.TestDynamicExtensions result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasMessageExtension()) {
+          return 16026;
+        }
+        result.messageExtension_ = input.readMessage(protobuf_unittest_proto2.Unittest.ForeignMessage.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000008;
+        return 0;
+      }
+
+      static int parseDynamicMessageExtensionField(
+          protobuf_unittest_proto2.Unittest.TestDynamicExtensions result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasDynamicMessageExtension()) {
+          return 16034;
+        }
+        result.dynamicMessageExtension_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestDynamicExtensions.DynamicMessageType.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000010;
+        return 0;
+      }
+
+      static void ensureRepeatedExtensionIsMutable(
+          protobuf_unittest_proto2.Unittest.TestDynamicExtensions result) {
+        if (!result.repeatedExtension_.isModifiable()) {
+          result.repeatedExtension_ = new com.google.protobuf.LazyStringArrayList(result.repeatedExtension_);
+        }
+      }
+
+      static void ensurePackedExtensionIsMutable(
+          protobuf_unittest_proto2.Unittest.TestDynamicExtensions result, int capacity) {
+        if (!result.packedExtension_.isModifiable()) {
+          result.packedExtension_ = makeMutableCopy(result.packedExtension_, capacity);
+        }
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 16026: {
+              parseMessageExtensionField(input, extensionRegistry);
+              break;
+            } // case 16026
+            case 16034: {
+              parseDynamicMessageExtensionField(input, extensionRegistry);
+              break;
+            } // case 16034
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestDynamicExtensions)
     }
 
@@ -76480,19 +85910,23 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestDynamicExtensions>
-        PARSER = new com.google.protobuf.AbstractParser<TestDynamicExtensions>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestDynamicExtensions>() {
       @java.lang.Override
       public TestDynamicExtensions parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -77228,6 +86662,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestRepeatedScalarDifferentTagSizes_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes.class, protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes.newBuilder()
@@ -78162,6 +87603,214 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result = new protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 101: {
+                int v = input.readFixed32();
+                ensureRepeatedFixed32IsMutable(result, /* capacity= */ -1);
+                result.repeatedFixed32_.addInt(v);
+                break;
+              } // case 101
+              case 98: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedFixed32IsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedFixed32_.addInt(input.readFixed32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 98
+              case 104: {
+                int v = input.readInt32();
+                ensureRepeatedInt32IsMutable(result, /* capacity= */ -1);
+                result.repeatedInt32_.addInt(v);
+                break;
+              } // case 104
+              case 106: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedInt32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedInt32_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 106
+              case 16369: {
+                long v = input.readFixed64();
+                ensureRepeatedFixed64IsMutable(result, /* capacity= */ -1);
+                result.repeatedFixed64_.addLong(v);
+                break;
+              } // case 16369
+              case 16370: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedFixed64IsMutable(result, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedFixed64_.addLong(input.readFixed64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 16370
+              case 16376: {
+                long v = input.readInt64();
+                ensureRepeatedInt64IsMutable(result, /* capacity= */ -1);
+                result.repeatedInt64_.addLong(v);
+                break;
+              } // case 16376
+              case 16378: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedInt64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedInt64_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 16378
+              case 2097141: {
+                float v = input.readFloat();
+                ensureRepeatedFloatIsMutable(result, /* capacity= */ -1);
+                result.repeatedFloat_.addFloat(v);
+                break;
+              } // case 2097141
+              case 2097138: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                ensureRepeatedFloatIsMutable(result, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedFloat_.addFloat(input.readFloat());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 2097138
+              case 2097144: {
+                long v = input.readUInt64();
+                ensureRepeatedUint64IsMutable(result, /* capacity= */ -1);
+                result.repeatedUint64_.addLong(v);
+                break;
+              } // case 2097144
+              case 2097146: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedUint64IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedUint64_.addLong(input.readUInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 2097146
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.repeatedFixed32_.isModifiable()) {
+          result.repeatedFixed32_.makeImmutable();
+        }
+        if (result.repeatedInt32_.isModifiable()) {
+          result.repeatedInt32_.makeImmutable();
+        }
+        if (result.repeatedFixed64_.isModifiable()) {
+          result.repeatedFixed64_.makeImmutable();
+        }
+        if (result.repeatedInt64_.isModifiable()) {
+          result.repeatedInt64_.makeImmutable();
+        }
+        if (result.repeatedFloat_.isModifiable()) {
+          result.repeatedFloat_.makeImmutable();
+        }
+        if (result.repeatedUint64_.isModifiable()) {
+          result.repeatedUint64_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureRepeatedFixed32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+        if (!result.repeatedFixed32_.isModifiable()) {
+          result.repeatedFixed32_ = makeMutableCopy(result.repeatedFixed32_, capacity);
+        }
+      }
+
+      static void ensureRepeatedInt32IsMutable(
+          protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+        if (!result.repeatedInt32_.isModifiable()) {
+          result.repeatedInt32_ = makeMutableCopy(result.repeatedInt32_, capacity);
+        }
+      }
+
+      static void ensureRepeatedFixed64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+        if (!result.repeatedFixed64_.isModifiable()) {
+          result.repeatedFixed64_ = makeMutableCopy(result.repeatedFixed64_, capacity);
+        }
+      }
+
+      static void ensureRepeatedInt64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+        if (!result.repeatedInt64_.isModifiable()) {
+          result.repeatedInt64_ = makeMutableCopy(result.repeatedInt64_, capacity);
+        }
+      }
+
+      static void ensureRepeatedFloatIsMutable(
+          protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+        if (!result.repeatedFloat_.isModifiable()) {
+          result.repeatedFloat_ = makeMutableCopy(result.repeatedFloat_, capacity);
+        }
+      }
+
+      static void ensureRepeatedUint64IsMutable(
+          protobuf_unittest_proto2.Unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+        if (!result.repeatedUint64_.isModifiable()) {
+          result.repeatedUint64_ = makeMutableCopy(result.repeatedUint64_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestRepeatedScalarDifferentTagSizes)
     }
 
@@ -78176,19 +87825,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestRepeatedScalarDifferentTagSizes>
-        PARSER = new com.google.protobuf.AbstractParser<TestRepeatedScalarDifferentTagSizes>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRepeatedScalarDifferentTagSizes>() {
       @java.lang.Override
       public TestRepeatedScalarDifferentTagSizes parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -78867,6 +88511,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                     protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1.class, protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1.newBuilder()
           private Builder() {
             maybeForceBuilderInitialization();
@@ -79123,6 +88774,132 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
             bitField0_ |= 0x00000001;
           }
 
+          static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1OrBuilder parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              boolean hosted)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1 result = new protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1(null);
+            int pendingTag = 0;
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            java.lang.Exception failure = null;
+            try {
+              boolean done = false;
+              while (!done && pendingTag == 0) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  case 90: {
+                    pendingTag = parseField1Field(result, input, extensionRegistry);
+                    break;
+                  } // case 90
+                  default: {
+                    if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                        == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                      done = true;
+                    } else {
+                      unknownFields = mergeUnknownField(unknownFields, input, tag);
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+          }
+
+          private static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1OrBuilder finishParsing(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int pendingTag,
+              boolean hosted,
+              java.lang.Exception failure,
+              protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1 result,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            if (pendingTag != 0) {
+              return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+            }
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
+          private static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1OrBuilder handOver(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int pendingTag,
+              boolean hosted,
+              protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1 result,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            Builder builder = new Builder();
+            builder.mergeFrom(result);
+            try {
+              builder.mergeFrom(input, extensionRegistry, pendingTag);
+            } catch (java.lang.Exception e) {
+              throwParseException(e, builder.buildPartial(result));
+            }
+            return hosted ? builder : builder.buildPartial(result);
+          }
+
+          private protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1 buildPartial(protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1 result) {
+            setUnknownFields(result, getUnknownFields());
+            if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+            onBuilt();
+            return result;
+          }
+
+          static int parseField1Field(
+              protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1 result,
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws java.io.IOException {
+            if (result.hasField1()) {
+              return 90;
+            }
+            result.field1_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+            result.bitField0_ |= 0x00000001;
+            return 0;
+          }
+
+          private void adopt(Builder parsed) {
+            bitField0_ = parsed.bitField0_;
+            field1_ = parsed.field1_;
+            field1Builder_ = parsed.field1Builder_;
+            setUnknownFields(parsed.getUnknownFields());
+            onChanged();
+          }
+
+          private Builder mergeFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int tag)
+              throws java.io.IOException {
+            try {
+              switch (tag) {
+                case 90: {
+                  parseField1Field(input, extensionRegistry);
+                  break;
+                } // case 90
+              }
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+              throw e.unwrapIOException();
+            }
+            return mergeFrom(input, extensionRegistry);
+          }
+
           // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestParsingMerge.RepeatedFieldsGenerator.Group1)
         }
 
@@ -79137,19 +88914,44 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         }
 
         private static final com.google.protobuf.Parser<Group1>
-            PARSER = new com.google.protobuf.AbstractParser<Group1>() {
+            PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Group1>() {
           @java.lang.Override
           public Group1 parsePartialFrom(
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
+            java.util.Objects.requireNonNull(extensionRegistry);
+            if (alwaysUseFieldBuilders()) {
+              Builder builder = newBuilder();
+              try {
+                builder.mergeFrom(input, extensionRegistry);
+              } catch (java.lang.Exception e) {
+                wrapAndThrowParseException(e, builder);
+              }
+              return builder.buildPartial();
             }
-            return builder.buildPartial();
+            return (Group1) Builder.parsePartialFrom(
+                input, extensionRegistry, false);
+          }
+
+          @java.lang.Override
+          protected com.google.protobuf.MessageOrBuilder parseAlternative(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            return Builder.parsePartialFrom(input, extensionRegistry, true);
+          }
+
+          @java.lang.Override
+          protected void adopt(
+              com.google.protobuf.Message.Builder builder,
+              com.google.protobuf.Message.Builder parsed) {
+            ((Builder) builder).adopt((Builder) parsed);
+          }
+
+          @java.lang.Override
+          protected void retainParsedAlternatives(
+              com.google.protobuf.Message.Builder builder) {
           }
         };
 
@@ -79451,6 +89253,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                     protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2.class, protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2.newBuilder()
           private Builder() {
             maybeForceBuilderInitialization();
@@ -79707,6 +89516,132 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
             bitField0_ |= 0x00000001;
           }
 
+          static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2OrBuilder parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              boolean hosted)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2 result = new protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2(null);
+            int pendingTag = 0;
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            java.lang.Exception failure = null;
+            try {
+              boolean done = false;
+              while (!done && pendingTag == 0) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  case 170: {
+                    pendingTag = parseField1Field(result, input, extensionRegistry);
+                    break;
+                  } // case 170
+                  default: {
+                    if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                        == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                      done = true;
+                    } else {
+                      unknownFields = mergeUnknownField(unknownFields, input, tag);
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+          }
+
+          private static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2OrBuilder finishParsing(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int pendingTag,
+              boolean hosted,
+              java.lang.Exception failure,
+              protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2 result,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            if (pendingTag != 0) {
+              return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+            }
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
+          private static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2OrBuilder handOver(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int pendingTag,
+              boolean hosted,
+              protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2 result,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            Builder builder = new Builder();
+            builder.mergeFrom(result);
+            try {
+              builder.mergeFrom(input, extensionRegistry, pendingTag);
+            } catch (java.lang.Exception e) {
+              throwParseException(e, builder.buildPartial(result));
+            }
+            return hosted ? builder : builder.buildPartial(result);
+          }
+
+          private protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2 buildPartial(protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2 result) {
+            setUnknownFields(result, getUnknownFields());
+            if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+            onBuilt();
+            return result;
+          }
+
+          static int parseField1Field(
+              protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2 result,
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws java.io.IOException {
+            if (result.hasField1()) {
+              return 170;
+            }
+            result.field1_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+            result.bitField0_ |= 0x00000001;
+            return 0;
+          }
+
+          private void adopt(Builder parsed) {
+            bitField0_ = parsed.bitField0_;
+            field1_ = parsed.field1_;
+            field1Builder_ = parsed.field1Builder_;
+            setUnknownFields(parsed.getUnknownFields());
+            onChanged();
+          }
+
+          private Builder mergeFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int tag)
+              throws java.io.IOException {
+            try {
+              switch (tag) {
+                case 170: {
+                  parseField1Field(input, extensionRegistry);
+                  break;
+                } // case 170
+              }
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+              throw e.unwrapIOException();
+            }
+            return mergeFrom(input, extensionRegistry);
+          }
+
           // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestParsingMerge.RepeatedFieldsGenerator.Group2)
         }
 
@@ -79721,19 +89656,44 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         }
 
         private static final com.google.protobuf.Parser<Group2>
-            PARSER = new com.google.protobuf.AbstractParser<Group2>() {
+            PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Group2>() {
           @java.lang.Override
           public Group2 parsePartialFrom(
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
+            java.util.Objects.requireNonNull(extensionRegistry);
+            if (alwaysUseFieldBuilders()) {
+              Builder builder = newBuilder();
+              try {
+                builder.mergeFrom(input, extensionRegistry);
+              } catch (java.lang.Exception e) {
+                wrapAndThrowParseException(e, builder);
+              }
+              return builder.buildPartial();
             }
-            return builder.buildPartial();
+            return (Group2) Builder.parsePartialFrom(
+                input, extensionRegistry, false);
+          }
+
+          @java.lang.Override
+          protected com.google.protobuf.MessageOrBuilder parseAlternative(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            return Builder.parsePartialFrom(input, extensionRegistry, true);
+          }
+
+          @java.lang.Override
+          protected void adopt(
+              com.google.protobuf.Message.Builder builder,
+              com.google.protobuf.Message.Builder parsed) {
+            ((Builder) builder).adopt((Builder) parsed);
+          }
+
+          @java.lang.Override
+          protected void retainParsedAlternatives(
+              com.google.protobuf.Message.Builder builder) {
           }
         };
 
@@ -80393,6 +90353,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
           return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestParsingMerge_RepeatedFieldsGenerator_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.class, protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Builder.class);
+        }
+
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
         }
 
         // Construct using protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.newBuilder()
@@ -82538,6 +92505,166 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
           return ext2Builder_;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result = new protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator(null);
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  protobuf_unittest_proto2.Unittest.TestAllTypes m = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+                  ensureField1IsMutable(result);
+                  result.field1_.add(m);
+                  break;
+                } // case 10
+                case 18: {
+                  protobuf_unittest_proto2.Unittest.TestAllTypes m = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+                  ensureField2IsMutable(result);
+                  result.field2_.add(m);
+                  break;
+                } // case 18
+                case 26: {
+                  protobuf_unittest_proto2.Unittest.TestAllTypes m = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+                  ensureField3IsMutable(result);
+                  result.field3_.add(m);
+                  break;
+                } // case 26
+                case 83: {
+                  protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1 m = input.readGroup(10,
+                      protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group1.parser(), extensionRegistry);
+                  ensureGroup1IsMutable(result);
+                  result.group1_.add(m);
+                  break;
+                } // case 83
+                case 163: {
+                  protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2 m = input.readGroup(20,
+                      protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator.Group2.parser(), extensionRegistry);
+                  ensureGroup2IsMutable(result);
+                  result.group2_.add(m);
+                  break;
+                } // case 163
+                case 8002: {
+                  protobuf_unittest_proto2.Unittest.TestAllTypes m = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+                  ensureExt1IsMutable(result);
+                  result.ext1_.add(m);
+                  break;
+                } // case 8002
+                case 8010: {
+                  protobuf_unittest_proto2.Unittest.TestAllTypes m = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+                  ensureExt2IsMutable(result);
+                  result.ext2_.add(m);
+                  break;
+                } // case 8010
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (result.field1_.isModifiable()) {
+            result.field1_.makeImmutable();
+          }
+          if (result.field2_.isModifiable()) {
+            result.field2_.makeImmutable();
+          }
+          if (result.field3_.isModifiable()) {
+            result.field3_.makeImmutable();
+          }
+          if (result.group1_.isModifiable()) {
+            result.group1_.makeImmutable();
+          }
+          if (result.group2_.isModifiable()) {
+            result.group2_.makeImmutable();
+          }
+          if (result.ext1_.isModifiable()) {
+            result.ext1_.makeImmutable();
+          }
+          if (result.ext2_.isModifiable()) {
+            result.ext2_.makeImmutable();
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        static void ensureField1IsMutable(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result) {
+          if (!result.field1_.isModifiable()) {
+            result.field1_ = makeMutableCopy(result.field1_);
+          }
+        }
+
+        static void ensureField2IsMutable(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result) {
+          if (!result.field2_.isModifiable()) {
+            result.field2_ = makeMutableCopy(result.field2_);
+          }
+        }
+
+        static void ensureField3IsMutable(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result) {
+          if (!result.field3_.isModifiable()) {
+            result.field3_ = makeMutableCopy(result.field3_);
+          }
+        }
+
+        static void ensureGroup1IsMutable(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result) {
+          if (!result.group1_.isModifiable()) {
+            result.group1_ = makeMutableCopy(result.group1_);
+          }
+        }
+
+        static void ensureGroup2IsMutable(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result) {
+          if (!result.group2_.isModifiable()) {
+            result.group2_ = makeMutableCopy(result.group2_);
+          }
+        }
+
+        static void ensureExt1IsMutable(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result) {
+          if (!result.ext1_.isModifiable()) {
+            result.ext1_ = makeMutableCopy(result.ext1_);
+          }
+        }
+
+        static void ensureExt2IsMutable(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedFieldsGenerator result) {
+          if (!result.ext2_.isModifiable()) {
+            result.ext2_ = makeMutableCopy(result.ext2_);
+          }
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestParsingMerge.RepeatedFieldsGenerator)
       }
 
@@ -82552,19 +92679,23 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
       }
 
       private static final com.google.protobuf.Parser<RepeatedFieldsGenerator>
-          PARSER = new com.google.protobuf.AbstractParser<RepeatedFieldsGenerator>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<RepeatedFieldsGenerator>() {
         @java.lang.Override
         public RepeatedFieldsGenerator parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -82866,6 +92997,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                   protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup.class, protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup.newBuilder()
         private Builder() {
           maybeForceBuilderInitialization();
@@ -83122,6 +93260,132 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
           bitField0_ |= 0x00000001;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroupOrBuilder parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            boolean hosted)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup result = new protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup(null);
+          int pendingTag = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 90: {
+                  pendingTag = parseOptionalGroupAllTypesField(result, input, extensionRegistry);
+                  break;
+                } // case 90
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroupOrBuilder finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroupOrBuilder handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return hosted ? builder : builder.buildPartial(result);
+        }
+
+        private protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup buildPartial(protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseOptionalGroupAllTypesField(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.OptionalGroup result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasOptionalGroupAllTypes()) {
+            return 90;
+          }
+          result.optionalGroupAllTypes_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00000001;
+          return 0;
+        }
+
+        private void adopt(Builder parsed) {
+          bitField0_ = parsed.bitField0_;
+          optionalGroupAllTypes_ = parsed.optionalGroupAllTypes_;
+          optionalGroupAllTypesBuilder_ = parsed.optionalGroupAllTypesBuilder_;
+          setUnknownFields(parsed.getUnknownFields());
+          onChanged();
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 90: {
+                parseOptionalGroupAllTypesField(input, extensionRegistry);
+                break;
+              } // case 90
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestParsingMerge.OptionalGroup)
       }
 
@@ -83136,19 +93400,44 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
       }
 
       private static final com.google.protobuf.Parser<OptionalGroup>
-          PARSER = new com.google.protobuf.AbstractParser<OptionalGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionalGroup>() {
         @java.lang.Override
         public OptionalGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return (OptionalGroup) Builder.parsePartialFrom(
+              input, extensionRegistry, false);
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.MessageOrBuilder parseAlternative(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          return Builder.parsePartialFrom(input, extensionRegistry, true);
+        }
+
+        @java.lang.Override
+        protected void adopt(
+            com.google.protobuf.Message.Builder builder,
+            com.google.protobuf.Message.Builder parsed) {
+          ((Builder) builder).adopt((Builder) parsed);
+        }
+
+        @java.lang.Override
+        protected void retainParsedAlternatives(
+            com.google.protobuf.Message.Builder builder) {
         }
       };
 
@@ -83450,6 +93739,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                   protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup.class, protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup.newBuilder()
         private Builder() {
           maybeForceBuilderInitialization();
@@ -83706,6 +94002,132 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
           bitField0_ |= 0x00000001;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroupOrBuilder parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            boolean hosted)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup result = new protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup(null);
+          int pendingTag = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 170: {
+                  pendingTag = parseRepeatedGroupAllTypesField(result, input, extensionRegistry);
+                  break;
+                } // case 170
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroupOrBuilder finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroupOrBuilder handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            boolean hosted,
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return hosted ? builder : builder.buildPartial(result);
+        }
+
+        private protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup buildPartial(protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseRepeatedGroupAllTypesField(
+            protobuf_unittest_proto2.Unittest.TestParsingMerge.RepeatedGroup result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasRepeatedGroupAllTypes()) {
+            return 170;
+          }
+          result.repeatedGroupAllTypes_ = input.readMessage(protobuf_unittest_proto2.Unittest.TestAllTypes.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00000001;
+          return 0;
+        }
+
+        private void adopt(Builder parsed) {
+          bitField0_ = parsed.bitField0_;
+          repeatedGroupAllTypes_ = parsed.repeatedGroupAllTypes_;
+          repeatedGroupAllTypesBuilder_ = parsed.repeatedGroupAllTypesBuilder_;
+          setUnknownFields(parsed.getUnknownFields());
+          onChanged();
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 170: {
+                parseRepeatedGroupAllTypesField(input, extensionRegistry);
+                break;
+              } // case 170
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestParsingMerge.RepeatedGroup)
       }
 
@@ -83720,19 +94142,44 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
       }
 
       private static final com.google.protobuf.Parser<RepeatedGroup>
-          PARSER = new com.google.protobuf.AbstractParser<RepeatedGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<RepeatedGroup>() {
         @java.lang.Override
         public RepeatedGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return (RepeatedGroup) Builder.parsePartialFrom(
+              input, extensionRegistry, false);
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.MessageOrBuilder parseAlternative(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          return Builder.parsePartialFrom(input, extensionRegistry, true);
+        }
+
+        @java.lang.Override
+        protected void adopt(
+            com.google.protobuf.Message.Builder builder,
+            com.google.protobuf.Message.Builder parsed) {
+          ((Builder) builder).adopt((Builder) parsed);
+        }
+
+        @java.lang.Override
+        protected void retainParsedAlternatives(
+            com.google.protobuf.Message.Builder builder) {
         }
       };
 
@@ -84220,6 +94667,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestParsingMerge_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestParsingMerge.class, protobuf_unittest_proto2.Unittest.TestParsingMerge.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestParsingMerge.newBuilder()
@@ -85782,6 +96236,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage.class, protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage.newBuilder()
       private Builder() {
 
@@ -86005,6 +96466,60 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage result = new protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.a_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestCommentInjectionMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestCommentInjectionMessage)
     }
 
@@ -86019,19 +96534,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestCommentInjectionMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestCommentInjectionMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestCommentInjectionMessage>() {
       @java.lang.Override
       public TestCommentInjectionMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -86270,6 +96780,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.FooRequest.class, protobuf_unittest_proto2.Unittest.FooRequest.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.FooRequest.newBuilder()
       private Builder() {
 
@@ -86365,6 +96882,52 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.FooRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.FooRequest result = new protobuf_unittest_proto2.Unittest.FooRequest(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.FooRequest finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.FooRequest result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.FooRequest)
     }
 
@@ -86379,19 +96942,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<FooRequest>
-        PARSER = new com.google.protobuf.AbstractParser<FooRequest>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FooRequest>() {
       @java.lang.Override
       public FooRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -86622,6 +97180,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.FooResponse.class, protobuf_unittest_proto2.Unittest.FooResponse.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.FooResponse.newBuilder()
       private Builder() {
 
@@ -86717,6 +97282,52 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.FooResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.FooResponse result = new protobuf_unittest_proto2.Unittest.FooResponse(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.FooResponse finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.FooResponse result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.FooResponse)
     }
 
@@ -86731,19 +97342,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<FooResponse>
-        PARSER = new com.google.protobuf.AbstractParser<FooResponse>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FooResponse>() {
       @java.lang.Override
       public FooResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -86974,6 +97580,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.FooClientMessage.class, protobuf_unittest_proto2.Unittest.FooClientMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.FooClientMessage.newBuilder()
       private Builder() {
 
@@ -87069,6 +97682,52 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.FooClientMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.FooClientMessage result = new protobuf_unittest_proto2.Unittest.FooClientMessage(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.FooClientMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.FooClientMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.FooClientMessage)
     }
 
@@ -87083,19 +97742,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<FooClientMessage>
-        PARSER = new com.google.protobuf.AbstractParser<FooClientMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FooClientMessage>() {
       @java.lang.Override
       public FooClientMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -87326,6 +97980,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.FooServerMessage.class, protobuf_unittest_proto2.Unittest.FooServerMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.FooServerMessage.newBuilder()
       private Builder() {
 
@@ -87421,6 +98082,52 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.FooServerMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.FooServerMessage result = new protobuf_unittest_proto2.Unittest.FooServerMessage(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.FooServerMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.FooServerMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.FooServerMessage)
     }
 
@@ -87435,19 +98142,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<FooServerMessage>
-        PARSER = new com.google.protobuf.AbstractParser<FooServerMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<FooServerMessage>() {
       @java.lang.Override
       public FooServerMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -87678,6 +98380,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.BarRequest.class, protobuf_unittest_proto2.Unittest.BarRequest.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.BarRequest.newBuilder()
       private Builder() {
 
@@ -87773,6 +98482,52 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.BarRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.BarRequest result = new protobuf_unittest_proto2.Unittest.BarRequest(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.BarRequest finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.BarRequest result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.BarRequest)
     }
 
@@ -87787,19 +98542,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<BarRequest>
-        PARSER = new com.google.protobuf.AbstractParser<BarRequest>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<BarRequest>() {
       @java.lang.Override
       public BarRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -88030,6 +98780,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.BarResponse.class, protobuf_unittest_proto2.Unittest.BarResponse.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.BarResponse.newBuilder()
       private Builder() {
 
@@ -88125,6 +98882,52 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.BarResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.BarResponse result = new protobuf_unittest_proto2.Unittest.BarResponse(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.BarResponse finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.BarResponse result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.BarResponse)
     }
 
@@ -88139,19 +98942,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<BarResponse>
-        PARSER = new com.google.protobuf.AbstractParser<BarResponse>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<BarResponse>() {
       @java.lang.Override
       public BarResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -88664,6 +99462,13 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
                 protobuf_unittest_proto2.Unittest.TestJsonName.class, protobuf_unittest_proto2.Unittest.TestJsonName.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_unittest_proto2.Unittest.TestJsonName.newBuilder()
       private Builder() {
 
@@ -89086,6 +99891,85 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
         return this;
       }
 
+      static protobuf_unittest_proto2.Unittest.TestJsonName parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_unittest_proto2.Unittest.TestJsonName result = new protobuf_unittest_proto2.Unittest.TestJsonName(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.fieldName1_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.fieldName2_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                result.fieldName3_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                result.FieldName4_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                result.fIELDNAME5_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                result.fieldName6_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_unittest_proto2.Unittest.TestJsonName finishParsing(
+          java.lang.Exception failure,
+          protobuf_unittest_proto2.Unittest.TestJsonName result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x0000003f;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestJsonName)
     }
 
@@ -89100,19 +99984,14 @@ protobuf_unittest_proto2.Unittest.TestRequiredMap.NestedMessage defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<TestJsonName>
-        PARSER = new com.google.protobuf.AbstractParser<TestJsonName>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestJsonName>() {
       @java.lang.Override
       public TestJsonName parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -89675,6 +100554,13 @@ java.lang.String defaultValue);
                   protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup.class, protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup.newBuilder()
         private Builder() {
 
@@ -89832,6 +100718,60 @@ java.lang.String defaultValue);
           return this;
         }
 
+        static protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup result = new protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup(null);
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case -7224: {
+                  result.groupA_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case -7224
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, bitField0_, unknownFields);
+        }
+
+        private static protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup finishParsing(
+            java.lang.Exception failure,
+            protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.OptionalGroup result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00000001;
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:protobuf_unittest_proto2.TestHugeFieldNumbers.OptionalGroup)
       }
 
@@ -89846,19 +100786,14 @@ java.lang.String defaultValue);
       }
 
       private static final com.google.protobuf.Parser<OptionalGroup>
-          PARSER = new com.google.protobuf.AbstractParser<OptionalGroup>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionalGroup>() {
         @java.lang.Override
         public OptionalGroup parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -90842,6 +101777,13 @@ java.lang.String defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestHugeFieldNumbers_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.class, protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestHugeFieldNumbers.newBuilder()
@@ -93173,6 +104115,13 @@ java.lang.String defaultValue) {
         return protobuf_unittest_proto2.Unittest.internal_static_protobuf_unittest_proto2_TestExtensionInsideTable_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 protobuf_unittest_proto2.Unittest.TestExtensionInsideTable.class, protobuf_unittest_proto2.Unittest.TestExtensionInsideTable.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using protobuf_unittest_proto2.Unittest.TestExtensionInsideTable.newBuilder()

@@ -26,6 +26,8 @@ private static final long serialVersionUID = 0L;
   // Use TestExtremeDefaultValues.newBuilder() to construct.
   private TestExtremeDefaultValues(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
     super(builder);
+    escapedBytes_ = DEFAULT_INSTANCE.escapedBytes_;
+    bytesWithZero_ = DEFAULT_INSTANCE.bytesWithZero_;
   }
   private TestExtremeDefaultValues() {
     escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
@@ -76,7 +78,7 @@ private static final long serialVersionUID = 0L;
 
   private int bitField0_;
   public static final int ESCAPED_BYTES_FIELD_NUMBER = 1;
-  private com.google.protobuf.ByteString escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
+  private com.google.protobuf.ByteString escapedBytes_;
   /**
    * <code>bytes escaped_bytes = 1 [default = "&#92;000&#92;001&#92;007&#92;010&#92;014&#92;n&#92;r&#92;t&#92;013&#92;&#92;&#92;'&#92;"&#92;376"];</code>
    * @return Whether the escapedBytes field is set.
@@ -675,7 +677,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int BYTES_WITH_ZERO_FIELD_NUMBER = 24;
-  private com.google.protobuf.ByteString bytesWithZero_ = com.google.protobuf.Internal.bytesDefaultValue("wor\000ld");
+  private com.google.protobuf.ByteString bytesWithZero_;
   /**
    * <code>bytes bytes_with_zero = 24 [default = "wor&#92;000ld"];</code>
    * @return Whether the bytesWithZero field is set.
@@ -1459,21 +1461,32 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestExtremeDefaultValues.class, edition_unittest.TestExtremeDefaultValues.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestExtremeDefaultValues.newBuilder()
     private Builder() {
+      escapedBytes_ = getDefaultInstance().getEscapedBytes();
+      bytesWithZero_ = getDefaultInstance().getBytesWithZero();
 
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessage.BuilderParent parent) {
       super(parent);
+      escapedBytes_ = getDefaultInstance().getEscapedBytes();
+      bytesWithZero_ = getDefaultInstance().getBytesWithZero();
 
     }
     @java.lang.Override
     public Builder clear() {
       super.clear();
       bitField0_ = 0;
-      escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
+      escapedBytes_ = getDefaultInstance().getEscapedBytes();
       largeUint32_ = -1;
       largeUint64_ = -1L;
       smallInt32_ = -2147483647;
@@ -1496,7 +1509,7 @@ private static final long serialVersionUID = 0L;
       nanFloat_ = Float.NaN;
       cppTrigraph_ = "? ? ?? ?? ??? ??/ ??-";
       stringWithZero_ = "hel\000lo";
-      bytesWithZero_ = com.google.protobuf.Internal.bytesDefaultValue("wor\000ld");
+      bytesWithZero_ = getDefaultInstance().getBytesWithZero();
       stringPieceWithZero_ = "ab\000c";
       cordWithZero_ = "12\0003";
       replacementString_ = "${unknown}";
@@ -1926,7 +1939,7 @@ private static final long serialVersionUID = 0L;
     }
     private int bitField0_;
 
-    private com.google.protobuf.ByteString escapedBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\007\010\014\n\r\t\013\\\'\"\376");
+    private com.google.protobuf.ByteString escapedBytes_;
     /**
      * <code>bytes escaped_bytes = 1 [default = "&#92;000&#92;001&#92;007&#92;010&#92;014&#92;n&#92;r&#92;t&#92;013&#92;&#92;&#92;'&#92;"&#92;376"];</code>
      * @return Whether the escapedBytes field is set.
@@ -3119,7 +3132,7 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private com.google.protobuf.ByteString bytesWithZero_ = com.google.protobuf.Internal.bytesDefaultValue("wor\000ld");
+    private com.google.protobuf.ByteString bytesWithZero_;
     /**
      * <code>bytes bytes_with_zero = 24 [default = "wor&#92;000ld"];</code>
      * @return Whether the bytesWithZero field is set.
@@ -3396,6 +3409,190 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static edition_unittest.TestExtremeDefaultValues parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      edition_unittest.TestExtremeDefaultValues result = new edition_unittest.TestExtremeDefaultValues(null);
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              result.escapedBytes_ = input.readBytes();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 16: {
+              result.largeUint32_ = input.readUInt32();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 16
+            case 24: {
+              result.largeUint64_ = input.readUInt64();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 24
+            case 32: {
+              result.smallInt32_ = input.readInt32();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 32
+            case 40: {
+              result.smallInt64_ = input.readInt64();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 40
+            case 50: {
+              result.utf8String_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000080;
+              break;
+            } // case 50
+            case 61: {
+              result.zeroFloat_ = input.readFloat();
+              bitField0_ |= 0x00000100;
+              break;
+            } // case 61
+            case 69: {
+              result.oneFloat_ = input.readFloat();
+              bitField0_ |= 0x00000200;
+              break;
+            } // case 69
+            case 77: {
+              result.smallFloat_ = input.readFloat();
+              bitField0_ |= 0x00000400;
+              break;
+            } // case 77
+            case 85: {
+              result.negativeOneFloat_ = input.readFloat();
+              bitField0_ |= 0x00000800;
+              break;
+            } // case 85
+            case 93: {
+              result.negativeFloat_ = input.readFloat();
+              bitField0_ |= 0x00001000;
+              break;
+            } // case 93
+            case 101: {
+              result.largeFloat_ = input.readFloat();
+              bitField0_ |= 0x00002000;
+              break;
+            } // case 101
+            case 109: {
+              result.smallNegativeFloat_ = input.readFloat();
+              bitField0_ |= 0x00004000;
+              break;
+            } // case 109
+            case 113: {
+              result.infDouble_ = input.readDouble();
+              bitField0_ |= 0x00008000;
+              break;
+            } // case 113
+            case 121: {
+              result.negInfDouble_ = input.readDouble();
+              bitField0_ |= 0x00010000;
+              break;
+            } // case 121
+            case 129: {
+              result.nanDouble_ = input.readDouble();
+              bitField0_ |= 0x00020000;
+              break;
+            } // case 129
+            case 141: {
+              result.infFloat_ = input.readFloat();
+              bitField0_ |= 0x00040000;
+              break;
+            } // case 141
+            case 149: {
+              result.negInfFloat_ = input.readFloat();
+              bitField0_ |= 0x00080000;
+              break;
+            } // case 149
+            case 157: {
+              result.nanFloat_ = input.readFloat();
+              bitField0_ |= 0x00100000;
+              break;
+            } // case 157
+            case 162: {
+              result.cppTrigraph_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00200000;
+              break;
+            } // case 162
+            case 168: {
+              result.reallySmallInt32_ = input.readInt32();
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 168
+            case 176: {
+              result.reallySmallInt64_ = input.readInt64();
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 176
+            case 186: {
+              result.stringWithZero_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00400000;
+              break;
+            } // case 186
+            case 194: {
+              result.bytesWithZero_ = input.readBytes();
+              bitField0_ |= 0x00800000;
+              break;
+            } // case 194
+            case 202: {
+              result.stringPieceWithZero_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x01000000;
+              break;
+            } // case 202
+            case 210: {
+              result.cordWithZero_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x02000000;
+              break;
+            } // case 210
+            case 218: {
+              result.replacementString_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x04000000;
+              break;
+            } // case 218
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, unknownFields);
+    }
+
+    private static edition_unittest.TestExtremeDefaultValues finishParsing(
+        java.lang.Exception failure,
+        edition_unittest.TestExtremeDefaultValues result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0x07ffffff;
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestExtremeDefaultValues)
   }
 
@@ -3410,19 +3607,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestExtremeDefaultValues>
-      PARSER = new com.google.protobuf.AbstractParser<TestExtremeDefaultValues>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestExtremeDefaultValues>() {
     @java.lang.Override
     public TestExtremeDefaultValues parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

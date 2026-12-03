@@ -269,6 +269,13 @@ private static final long serialVersionUID = 0L;
               upb.test.convert.MessageWithKnownRepeatedInt32.class, upb.test.convert.MessageWithKnownRepeatedInt32.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using upb.test.convert.MessageWithKnownRepeatedInt32.newBuilder()
     private Builder() {
 
@@ -490,6 +497,79 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static upb.test.convert.MessageWithKnownRepeatedInt32 parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      upb.test.convert.MessageWithKnownRepeatedInt32 result = new upb.test.convert.MessageWithKnownRepeatedInt32(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8024: {
+              int v = input.readInt32();
+              ensureKnownRepeatedInt32IsMutable(result, /* capacity= */ -1);
+              result.knownRepeatedInt32_.addInt(v);
+              break;
+            } // case 8024
+            case 8026: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureKnownRepeatedInt32IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.knownRepeatedInt32_.addInt(input.readInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 8026
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static upb.test.convert.MessageWithKnownRepeatedInt32 finishParsing(
+        java.lang.Exception failure,
+        upb.test.convert.MessageWithKnownRepeatedInt32 result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.knownRepeatedInt32_.isModifiable()) {
+        result.knownRepeatedInt32_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureKnownRepeatedInt32IsMutable(
+        upb.test.convert.MessageWithKnownRepeatedInt32 result, int capacity) {
+      if (!result.knownRepeatedInt32_.isModifiable()) {
+        result.knownRepeatedInt32_ = makeMutableCopy(result.knownRepeatedInt32_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:upb.test.convert.MessageWithKnownRepeatedInt32)
   }
 
@@ -504,19 +584,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<MessageWithKnownRepeatedInt32>
-      PARSER = new com.google.protobuf.AbstractParser<MessageWithKnownRepeatedInt32>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageWithKnownRepeatedInt32>() {
     @java.lang.Override
     public MessageWithKnownRepeatedInt32 parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

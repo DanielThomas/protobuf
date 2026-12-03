@@ -500,6 +500,13 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
                 proto2_unittest.UnittestRetention.OptionsMessage.class, proto2_unittest.UnittestRetention.OptionsMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_unittest.UnittestRetention.OptionsMessage.newBuilder()
       private Builder() {
 
@@ -763,6 +770,70 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static proto2_unittest.UnittestRetention.OptionsMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_unittest.UnittestRetention.OptionsMessage result = new proto2_unittest.UnittestRetention.OptionsMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.plainField_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.runtimeRetentionField_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                result.sourceRetentionField_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static proto2_unittest.UnittestRetention.OptionsMessage finishParsing(
+          java.lang.Exception failure,
+          proto2_unittest.UnittestRetention.OptionsMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000007;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_unittest.OptionsMessage)
     }
 
@@ -777,19 +848,14 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<OptionsMessage>
-        PARSER = new com.google.protobuf.AbstractParser<OptionsMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionsMessage>() {
       @java.lang.Override
       public OptionsMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -1032,6 +1098,13 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
         return proto2_unittest.UnittestRetention.internal_static_proto2_unittest_Extendee_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 proto2_unittest.UnittestRetention.Extendee.class, proto2_unittest.UnittestRetention.Extendee.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using proto2_unittest.UnittestRetention.Extendee.newBuilder()
@@ -1581,6 +1654,13 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
                   proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage.class, proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage.newBuilder()
         private Builder() {
 
@@ -1676,6 +1756,52 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
           return this;
         }
 
+        static proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage result = new proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage(null);
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(failure, result, unknownFields);
+        }
+
+        private static proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage finishParsing(
+            java.lang.Exception failure,
+            proto2_unittest.UnittestRetention.TopLevelMessage.NestedMessage result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:proto2_unittest.TopLevelMessage.NestedMessage)
       }
 
@@ -1690,19 +1816,14 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          java.util.Objects.requireNonNull(extensionRegistry);
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -2028,6 +2149,13 @@ public final class UnittestRetention extends com.google.protobuf.GeneratedFile {
         return proto2_unittest.UnittestRetention.internal_static_proto2_unittest_TopLevelMessage_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 proto2_unittest.UnittestRetention.TopLevelMessage.class, proto2_unittest.UnittestRetention.TopLevelMessage.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using proto2_unittest.UnittestRetention.TopLevelMessage.newBuilder()

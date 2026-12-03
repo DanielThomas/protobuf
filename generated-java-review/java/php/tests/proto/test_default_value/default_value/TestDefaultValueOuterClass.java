@@ -297,6 +297,7 @@ public final class TestDefaultValueOuterClass extends com.google.protobuf.Genera
     // Use TestDefaultValue.newBuilder() to construct.
     private TestDefaultValue(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
       super(builder);
+      optionalBytes_ = DEFAULT_INSTANCE.optionalBytes_;
     }
     private TestDefaultValue() {
       optionalInt32_ = 1;
@@ -511,7 +512,7 @@ public final class TestDefaultValueOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int OPTIONAL_BYTES_FIELD_NUMBER = 9;
-    private com.google.protobuf.ByteString optionalBytes_ = com.google.protobuf.Internal.bytesDefaultValue("world");
+    private com.google.protobuf.ByteString optionalBytes_;
     /**
      * <code>bytes optional_bytes = 9 [default = "world"];</code>
      * @return Whether the optionalBytes field is set.
@@ -889,14 +890,23 @@ public final class TestDefaultValueOuterClass extends com.google.protobuf.Genera
                 default_value.TestDefaultValueOuterClass.TestDefaultValue.class, default_value.TestDefaultValueOuterClass.TestDefaultValue.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using default_value.TestDefaultValueOuterClass.TestDefaultValue.newBuilder()
       private Builder() {
+        optionalBytes_ = getDefaultInstance().getOptionalBytes();
 
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
+        optionalBytes_ = getDefaultInstance().getOptionalBytes();
 
       }
       @java.lang.Override
@@ -911,7 +921,7 @@ public final class TestDefaultValueOuterClass extends com.google.protobuf.Genera
         optionalDouble_ = 6.6D;
         optionalBool_ = true;
         optionalString_ = "hello";
-        optionalBytes_ = com.google.protobuf.Internal.bytesDefaultValue("world");
+        optionalBytes_ = getDefaultInstance().getOptionalBytes();
         optionalEnum_ = 1;
         return this;
       }
@@ -1484,7 +1494,7 @@ public final class TestDefaultValueOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.ByteString optionalBytes_ = com.google.protobuf.Internal.bytesDefaultValue("world");
+      private com.google.protobuf.ByteString optionalBytes_;
       /**
        * <code>bytes optional_bytes = 9 [default = "world"];</code>
        * @return Whether the optionalBytes field is set.
@@ -1583,6 +1593,105 @@ public final class TestDefaultValueOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
+      static default_value.TestDefaultValueOuterClass.TestDefaultValue parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        default_value.TestDefaultValueOuterClass.TestDefaultValue result = new default_value.TestDefaultValueOuterClass.TestDefaultValue(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.optionalInt32_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.optionalInt64_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                result.optionalUint32_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                result.optionalUint64_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 45: {
+                result.optionalFloat_ = input.readFloat();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 45
+              case 49: {
+                result.optionalDouble_ = input.readDouble();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 49
+              case 56: {
+                result.optionalBool_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 66: {
+                result.optionalString_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                result.optionalBytes_ = input.readBytes();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 80: {
+                result.optionalEnum_ = input.readEnum();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static default_value.TestDefaultValueOuterClass.TestDefaultValue finishParsing(
+          java.lang.Exception failure,
+          default_value.TestDefaultValueOuterClass.TestDefaultValue result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x000003ff;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:default_value.TestDefaultValue)
     }
 
@@ -1597,19 +1706,14 @@ public final class TestDefaultValueOuterClass extends com.google.protobuf.Genera
     }
 
     private static final com.google.protobuf.Parser<TestDefaultValue>
-        PARSER = new com.google.protobuf.AbstractParser<TestDefaultValue>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestDefaultValue>() {
       @java.lang.Override
       public TestDefaultValue parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

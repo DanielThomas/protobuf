@@ -295,6 +295,13 @@ private static final long serialVersionUID = 0L;
               com.example.tutorial.protos.AddressBook.class, com.example.tutorial.protos.AddressBook.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.example.tutorial.protos.AddressBook.newBuilder()
     private Builder() {
 
@@ -690,6 +697,68 @@ private static final long serialVersionUID = 0L;
       return peopleBuilder_;
     }
 
+    static com.example.tutorial.protos.AddressBook parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.example.tutorial.protos.AddressBook result = new com.example.tutorial.protos.AddressBook(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              com.example.tutorial.protos.Person m = input.readMessage(com.example.tutorial.protos.Person.parser(), extensionRegistry);
+              ensurePeopleIsMutable(result);
+              result.people_.add(m);
+              break;
+            } // case 10
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static com.example.tutorial.protos.AddressBook finishParsing(
+        java.lang.Exception failure,
+        com.example.tutorial.protos.AddressBook result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.people_.isModifiable()) {
+        result.people_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensurePeopleIsMutable(
+        com.example.tutorial.protos.AddressBook result) {
+      if (!result.people_.isModifiable()) {
+        result.people_ = makeMutableCopy(result.people_);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:tutorial.AddressBook)
   }
 
@@ -704,19 +773,23 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<AddressBook>
-      PARSER = new com.google.protobuf.AbstractParser<AddressBook>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<AddressBook>() {
     @java.lang.Override
     public AddressBook parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
+      java.util.Objects.requireNonNull(extensionRegistry);
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          wrapAndThrowParseException(e, builder);
+        }
+        return builder.buildPartial();
       }
-      return builder.buildPartial();
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

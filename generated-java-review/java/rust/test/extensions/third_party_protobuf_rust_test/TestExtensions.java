@@ -226,6 +226,13 @@ private static final long serialVersionUID = 0L;
               third_party_protobuf_rust_test.TestExtensions.class, third_party_protobuf_rust_test.TestExtensions.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using third_party_protobuf_rust_test.TestExtensions.newBuilder()
     private Builder() {
 

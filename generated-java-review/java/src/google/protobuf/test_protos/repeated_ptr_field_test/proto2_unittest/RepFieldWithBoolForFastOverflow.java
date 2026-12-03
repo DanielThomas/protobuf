@@ -266,6 +266,13 @@ private static final long serialVersionUID = 0L;
               proto2_unittest.RepFieldWithBoolForFastOverflow.class, proto2_unittest.RepFieldWithBoolForFastOverflow.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using proto2_unittest.RepFieldWithBoolForFastOverflow.newBuilder()
     private Builder() {
 
@@ -487,6 +494,79 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static proto2_unittest.RepFieldWithBoolForFastOverflow parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      proto2_unittest.RepFieldWithBoolForFastOverflow result = new proto2_unittest.RepFieldWithBoolForFastOverflow(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              boolean v = input.readBool();
+              ensureBIsMutable(result, /* capacity= */ -1);
+              result.b_.addBoolean(v);
+              break;
+            } // case 8
+            case 10: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureBIsMutable(result, alloc / 1);
+              while (input.getBytesUntilLimit() > 0) {
+                result.b_.addBoolean(input.readBool());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 10
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static proto2_unittest.RepFieldWithBoolForFastOverflow finishParsing(
+        java.lang.Exception failure,
+        proto2_unittest.RepFieldWithBoolForFastOverflow result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.b_.isModifiable()) {
+        result.b_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureBIsMutable(
+        proto2_unittest.RepFieldWithBoolForFastOverflow result, int capacity) {
+      if (!result.b_.isModifiable()) {
+        result.b_ = makeMutableCopy(result.b_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:proto2_unittest.RepFieldWithBoolForFastOverflow)
   }
 
@@ -501,19 +581,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<RepFieldWithBoolForFastOverflow>
-      PARSER = new com.google.protobuf.AbstractParser<RepFieldWithBoolForFastOverflow>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<RepFieldWithBoolForFastOverflow>() {
     @java.lang.Override
     public RepFieldWithBoolForFastOverflow parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 
