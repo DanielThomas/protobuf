@@ -74,7 +74,179 @@ std::string MapValueImmutableClassdName(const Descriptor* descriptor,
   ABSL_CHECK_EQ(FieldDescriptor::TYPE_MESSAGE, value_field->type());
   return name_resolver->GetImmutableClassName(value_field->message_type());
 }
+// Whether a Builder for the type can hold state its message doesn't: the field
+// builders it retains for message-valued oneof alternatives, or the Builders of
+// message extensions, directly or through singular message fields.
+bool CanRetainBuilderState(const Descriptor* descriptor,
+                           std::vector<const Descriptor*>& visited) {
+  if (std::find(visited.begin(), visited.end(), descriptor) != visited.end()) {
+    return false;
+  }
+  visited.push_back(descriptor);
+  if (descriptor->extension_range_count() > 0) return true;
+  for (int i = 0; i < descriptor->field_count(); ++i) {
+    const FieldDescriptor* field = descriptor->field(i);
+    if (field->message_type() == nullptr || field->is_repeated()) continue;
+    if (field->real_containing_oneof() != nullptr ||
+        CanRetainBuilderState(field->message_type(), visited)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// Whether a later occurrence of the field hands over to the Builder, as a
+// serializer writes it at most once.
+bool HandsOver(const FieldDescriptor* field) {
+  return field->real_containing_oneof() != nullptr ||
+         (GetJavaType(field) == JAVATYPE_MESSAGE && !field->is_repeated());
+}
+
+// Whether a oneof alternative is parsed into a message, whose Builder holds no
+// more than it.
+bool IsParsedAlternative(const FieldDescriptor* field) {
+  std::vector<const Descriptor*> visited;
+  return field->real_containing_oneof() != nullptr &&
+         GetJavaType(field) == JAVATYPE_MESSAGE &&
+         !CanRetainBuilderState(field->message_type(), visited);
+}
+
+// HotSpot doesn't compile methods larger than this.
+constexpr int kHugeMethodLimit = 8000;
+
+// Whether the static parser is within the JIT's limit, by a conservative
+// estimate from the cost of each field kind measured with javac 8 and 17,
+// either hosting alternatives whose Builders can hold state their messages
+// don't, or handing them to the Builder. Its locals must fit in 256 slots,
+// beyond which their accesses widen.
+bool StaticParserFits(const Descriptor* descriptor, bool hosting) {
+  int size = 400;
+  // Parameters, result, unknown fields, failure, loop state, pending tag,
+  // Builder, the largest case's temporaries, bit fields, and oneof values and
+  // cases.
+  int slots = 17 + (descriptor->field_count() + 31) / 32 +
+              2 * descriptor->real_oneof_decl_count();
+  // The cases a oneof's message alternatives share.
+  for (int i = 0; i < descriptor->real_oneof_decl_count(); ++i) {
+    const OneofDescriptor* oneof = descriptor->real_oneof_decl(i);
+    for (int j = 0; j < oneof->field_count(); ++j) {
+      if (GetJavaType(oneof->field(j)) == JAVATYPE_MESSAGE) {
+        size += 500;
+        break;
+      }
+    }
+  }
+  for (int i = 0; i < descriptor->field_count(); ++i) {
+    const FieldDescriptor* field = descriptor->field(i);
+    JavaType type = GetJavaType(field);
+    bool closed_enum = type == JAVATYPE_ENUM && !SupportUnknownEnumValue(field);
+    if (field->is_map()) {
+      const FieldDescriptor* value = field->message_type()->map_value();
+      size += GetJavaType(value) == JAVATYPE_ENUM &&
+                      !SupportUnknownEnumValue(value)
+                  ? 165
+                  : 115;
+    } else if (field->is_repeated()) {
+      size += type == JAVATYPE_MESSAGE  ? 155
+              : type == JAVATYPE_STRING ? 80
+              : type == JAVATYPE_BYTES  ? 90
+              : closed_enum             ? 285
+                                        : 210;
+    } else if (field->real_containing_oneof() != nullptr) {
+      bool group = GetType(field) == FieldDescriptor::TYPE_GROUP;
+      size += type != JAVATYPE_MESSAGE ? (closed_enum ? 150 : 105)
+              : IsParsedAlternative(field) || (hosting && !group) ? 45
+                                                                  : 25;
+    } else {
+      size += type == JAVATYPE_MESSAGE ? 120 : closed_enum ? 100 : 60;
+    }
+    if (field->real_containing_oneof() == nullptr) {
+      slots += (type == JAVATYPE_MESSAGE && !field->is_map()) ||
+                       (!field->is_repeated() &&
+                        (type == JAVATYPE_LONG || type == JAVATYPE_DOUBLE))
+                   ? 2
+                   : 1;
+    }
+  }
+  return size <= kHugeMethodLimit && slots <= 256;
+}
+
+// Whether a oneof alternative whose Builder can hold state its message doesn't
+// is parsed by its static parser, if its generated code has one, which returns
+// its Builder if it had to use one.
+bool IsHostedAlternative(const FieldDescriptor* field) {
+  return field->real_containing_oneof() != nullptr &&
+         GetJavaType(field) == JAVATYPE_MESSAGE &&
+         GetType(field) != FieldDescriptor::TYPE_GROUP &&
+         !IsParsedAlternative(field) &&
+         StaticParserFits(field->containing_type(), /*hosting=*/true);
+}
+
+// The oneof alternatives of a kind that share a case in the static parser.
+struct SharedCase {
+  const OneofDescriptor* oneof;
+  bool hosted;
+  bool group;
+  bool operator==(const SharedCase& other) const {
+    return oneof == other.oneof && hosted == other.hosted &&
+           group == other.group;
+  }
+};
+
+// Whether the static parser parses the oneof alternative in a case it shares
+// with the oneof's other message alternatives.
+bool IsSharedAlternative(const FieldDescriptor* field) {
+  return IsParsedAlternative(field) || IsHostedAlternative(field);
+}
+
+bool HasMessageFields(const Descriptor* descriptor) {
+  for (int i = 0; i < descriptor->field_count(); ++i) {
+    if (GetJavaType(descriptor->field(i)) == JAVATYPE_MESSAGE) return true;
+  }
+  return false;
+}
+
+// Whether input can repeat a field a serializer writes once, which the Builder
+// then parses.
+bool HasPendingField(const Descriptor* descriptor) {
+  for (int i = 0; i < descriptor->field_count(); ++i) {
+    if (HandsOver(descriptor->field(i))) return true;
+  }
+  return false;
+}
+
 }  // namespace
+
+bool RetainsParsedAlternatives(const Descriptor* descriptor) {
+  for (int i = 0; i < descriptor->field_count(); ++i) {
+    const FieldDescriptor* field = descriptor->field(i);
+    if (IsParsedAlternative(field) || IsHostedAlternative(field)) return true;
+  }
+  return false;
+}
+
+bool HasHostedStaticParser(const Descriptor* descriptor,
+                           const Context* context) {
+  std::vector<const Descriptor*> visited;
+  return HasStaticParser(descriptor, context) &&
+         CanRetainBuilderState(descriptor, visited);
+}
+
+bool HasStaticParser(const Descriptor* descriptor, const Context* context) {
+  if (!context->HasGeneratedMethods(descriptor) ||
+      descriptor->extension_range_count() > 0) {
+    return false;
+  }
+  for (int i = 0; i < descriptor->field_count(); ++i) {
+    const FieldDescriptor* field = descriptor->field(i);
+    // Outside OSS, packed fields may use bulk decoders, which are Builder
+    // methods.
+    if (!google::protobuf::internal::IsOss() && field->is_packable()) {
+      return false;
+    }
+  }
+  return StaticParserFits(descriptor, /*hosting=*/false);
+}
 
 MessageBuilderGenerator::MessageBuilderGenerator(
     const Descriptor* descriptor, Context* context,
@@ -137,8 +309,14 @@ void MessageBuilderGenerator::Generate(io::Printer* printer) {
 
   for (int i = 0; i < descriptor_->field_count(); i++) {
     printer->Print("\n");
+    auto vars = printer->WithVars(ParsingCallVars(descriptor_->field(i), false));
     field_generators_.get(descriptor_->field(i))
         .GenerateBuilderMembers(printer);
+  }
+
+  if (HasStaticParser(descriptor_, context_)) {
+    GenerateStaticParser(printer);
+    GenerateHandOverMethods(printer);
   }
 
   printer->Print(
@@ -276,22 +454,32 @@ void MessageBuilderGenerator::GenerateBuilderConstructors(
                                        : "";
 
   printer->Print(
+      "// Resolve parameter types so constructor access bridges generated for\n"
+      "// targets before Java 11 can inline.\n"
+      "static {\n"
+      "  java.lang.reflect.Constructor<?>[] unused =\n"
+      "      Builder.class.getDeclaredConstructors();\n"
+      "}\n"
+      "\n"
       "// Construct using $classname$.newBuilder()\n"
       "private Builder() {\n"
-      "$force_builder_init$\n"
+      "  this((com.google.protobuf.GeneratedMessage.BuilderParent) null);\n"
       "}\n"
-      "\n",
-      "classname", name_resolver_->GetImmutableClassName(descriptor_),
-      "force_builder_init", force_builder_init);
-
-  printer->Print(
+      "\n"
       "private Builder(\n"
       "    com.google.protobuf.GeneratedMessage.BuilderParent parent) {\n"
-      "  super(parent);\n"
-      "$force_builder_init$\n"
-      "}\n",
-      "classname", name_resolver_->GetImmutableClassName(descriptor_),
-      "force_builder_init", force_builder_init);
+      "  super(parent);\n",
+      "classname", name_resolver_->GetImmutableClassName(descriptor_));
+  printer->Indent();
+  for (int i = 0; i < descriptor_->field_count(); ++i) {
+    const auto* field = descriptor_->field(i);
+    if (!IsRealOneof(field)) {
+      field_generators_.get(field).GenerateBuilderInitializationCode(printer);
+    }
+  }
+  printer->Outdent();
+  printer->Print("$force_builder_init$\n}\n",
+                 "force_builder_init", force_builder_init);
 
   if (need_maybe_force_builder_init) {
     printer->Print(
@@ -585,12 +773,22 @@ void MessageBuilderGenerator::GenerateBuildPartial(io::Printer* printer) {
 void MessageBuilderGenerator::GenerateBuildPartialShard(io::Printer* printer,
                                                         int shard) {
   printer->Print(
-      "private void buildPartial_autosplit_$shard$($classname$ result) {\n"
-      "  int from_$bit_field_name$ = $bit_field_name$;\n"
-      "  int to_$bit_field_name$ = 0;\n",
+      "private void buildPartial_autosplit_$shard$($classname$ result) {\n",
       "classname", name_resolver_->GetImmutableClassName(descriptor_), "shard",
-      absl::StrCat(shard), "bit_field_name", GetBitFieldName(shard));
+      absl::StrCat(shard));
   printer->Indent();
+  GenerateBuildingCode(printer, shard, /*static_parser=*/false);
+  printer->Outdent();
+  printer->Print("}\n\n");
+}
+
+void MessageBuilderGenerator::GenerateBuildingCode(io::Printer* printer,
+                                                   int shard,
+                                                   bool static_parser) {
+  printer->Print(
+      "int from_$bit_field_name$ = $bit_field_name$;\n"
+      "int to_$bit_field_name$ = 0;\n",
+      "bit_field_name", GetBitFieldName(shard));
 
   int i = shard * 32;
   int shard_end = std::min(i + 32, static_cast<int>(field_generators_.size()));
@@ -598,23 +796,24 @@ void MessageBuilderGenerator::GenerateBuildPartialShard(io::Printer* printer,
     const ImmutableFieldGenerator& field =
         field_generators_.getInInsertOrder(i);
 
-    // Copy the field from the builder to the message
+    // Copy the field from the builder to the message. The static parser holds
+    // a oneof's message alternatives as its value, published with the oneof.
+    if (static_parser && field.descriptor()->real_containing_oneof() != nullptr &&
+        GetJavaType(field.descriptor()) == JAVATYPE_MESSAGE) {
+      continue;
+    }
+    auto vars =
+        printer->WithVars(ParsingCallVars(field.descriptor(), static_parser));
     field.GenerateBuildingCode(printer);
   }
 
   for (const auto& kv : oneof_generators_) {
-    if (kv.second->HasScalarFields(shard)) {
-      kv.second->GenerateBuildingCode(printer, shard);
-    }
+    kv.second->GenerateBuildingCode(printer, shard, static_parser);
   }
 
-  printer->Outdent();
-
   // Copy the bit field results to the generated message
-  printer->Print(
-      "  result.$bit_field_name$ |= to_$bit_field_name$;\n"
-      "}\n\n",
-      "bit_field_name", GetBitFieldName(shard));
+  printer->Print("result.$bit_field_name$ |= to_$bit_field_name$;\n",
+                 "bit_field_name", GetBitFieldName(shard));
 }
 
 // ===================================================================
@@ -628,33 +827,13 @@ void MessageBuilderGenerator::GenerateBuilderParsingMethods(
       "    com.google.protobuf.ExtensionRegistryLite extensionRegistry)\n"
       "    throws java.io.IOException {\n"
       "  java.util.Objects.requireNonNull(extensionRegistry);\n"
-      "  try {\n"
-      "    boolean done = false;\n"
-      "    while (!done) {\n"
-      "      int tag = input.readTag();\n"
-      "      switch (tag) {\n"
-      "        case 0:\n"  // zero signals EOF / limit reached
-      "          done = true;\n"
-      "          break;\n");
+      "  try {\n");
   printer->Indent();  // method
   printer->Indent();  // try
-  printer->Indent();  // while
-  printer->Indent();  // switch
-  GenerateBuilderFieldParsingCases(printer);
-  printer->Outdent();  // switch
-  printer->Outdent();  // while
+  GenerateParsingLoop(printer, /*static_parser=*/false);
   printer->Outdent();  // try
   printer->Outdent();  // method
   printer->Print(
-      "        default: {\n"
-      "          if (!super.parseUnknownField(input, extensionRegistry, tag)) "
-      "{\n"
-      "            done = true; // was an endgroup tag\n"
-      "          }\n"
-      "          break;\n"
-      "        } // default:\n"
-      "      } // switch (tag)\n"
-      "    } // while (!done)\n"
       "  } catch (com.google.protobuf.InvalidProtocolBufferException e) {\n"
       "    throw e.unwrapIOException();\n"
       "  } finally {\n"
@@ -664,28 +843,456 @@ void MessageBuilderGenerator::GenerateBuilderParsingMethods(
       "}\n");
 }
 
-void MessageBuilderGenerator::GenerateBuilderFieldParsingCases(
-    io::Printer* printer) {
-  std::vector<const FieldDescriptor*> sorted_fields(
-      SortFieldsByNumber(descriptor_));
-  for (int i = 0; i < descriptor_->field_count(); i++) {
-    const FieldDescriptor* field = sorted_fields[i];
-    GenerateBuilderFieldParsingCase(printer, field);
-    if (field->is_packable()) {
-      GenerateBuilderPackedFieldParsingCase(printer, field);
+// Parses as the Builder does, with its state in locals named for its fields, so
+// its parsing and building code compiles against them. Its calls to Builder
+// methods become the same steps on those locals.
+void MessageBuilderGenerator::GenerateStaticParser(io::Printer* printer) {
+  auto vars = printer->WithVars(
+      {{"classname", name_resolver_->GetImmutableClassName(descriptor_)}});
+  // Parsed as an alternative, it returns its Builder if it hands over, as the
+  // parent's Builder would hold it.
+  bool hosted = HasHostedStaticParser(descriptor_, context_);
+  printer->Print(
+      "\n"
+      "private static $classname$$or_builder$ parsePartialFrom(\n"
+      "    com.google.protobuf.CodedInputStream input,\n"
+      "    com.google.protobuf.ExtensionRegistryLite extensionRegistry$hosted$)\n"
+      "    throws com.google.protobuf.InvalidProtocolBufferException {\n",
+      "or_builder", hosted ? "OrBuilder" : "", "hosted",
+      hosted ? ",\n    boolean hosted" : "");
+  printer->Indent();
+  if (HasMessageFields(descriptor_)) {
+    // Forced field builders change how the Builder parses message fields.
+    printer->Print(
+        "if (alwaysUseFieldBuilders()) {\n"
+        "  Builder builder = new Builder();\n"
+        "  try {\n"
+        "    builder.mergeFrom(input, extensionRegistry);\n"
+        "  } catch (java.lang.Exception e) {\n"
+        "    throwParseException(e, builder.buildPartial());\n"
+        "  }\n"
+        "  return builder.buildPartial();\n"
+        "}\n");
+  }
+  int total_ints = (descriptor_->field_count() + 31) / 32;
+  for (int i = 0; i < total_ints; ++i) {
+    printer->Print("int $bit_field_name$ = 0;\n", "bit_field_name",
+                   GetBitFieldName(i));
+  }
+  for (int i = 0; i < descriptor_->real_oneof_decl_count(); ++i) {
+    printer->Print(
+        "int $name$Case_ = 0;\n"
+        "java.lang.Object $name$_ = null;\n",
+        "name",
+        context_->GetOneofGeneratorInfo(descriptor_->real_oneof_decl(i))->name);
+  }
+  for (int i = 0; i < descriptor_->field_count(); ++i) {
+    const FieldDescriptor* field = descriptor_->field(i);
+    if (field->real_containing_oneof() == nullptr) {
+      field_generators_.get(field).GenerateStaticParsingLocals(printer);
+    }
+  }
+  printer->Print(
+      "com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;\n"
+      "int pendingTag = 0;\n"
+      "java.lang.Exception failure = null;\n"
+      "java.util.Objects.requireNonNull(extensionRegistry);\n"
+      "try {\n");
+  printer->Indent();
+  GenerateParsingLoop(printer, /*static_parser=*/true);
+  printer->Outdent();
+  // As the Builder's parsing, then the parser's handling of its failure.
+  printer->Print(
+      "} catch (com.google.protobuf.InvalidProtocolBufferException e) {\n"
+      "  failure = e.unwrapIOException();\n"
+      "} catch (java.lang.Exception e) {\n"
+      "  failure = e;\n"
+      "}\n");
+  GenerateHandOver(printer);
+  printer->Print("$classname$ result = new $classname$(null);\n");
+  for (int i = 0; i < total_ints; ++i) {
+    printer->Print("if ($bit_field_name$ != 0) {\n", "bit_field_name",
+                   GetBitFieldName(i));
+    printer->Indent();
+    GenerateBuildingCode(printer, i, /*static_parser=*/true);
+    printer->Outdent();
+    printer->Print("}\n");
+  }
+  printer->Print(
+      "if (unknownFields != null) {\n"
+      "  setUnknownFields(result, unknownFields.build());\n"
+      "}\n"
+      "if (failure != null) {\n"
+      "  throwParseException(failure, result);\n"
+      "}\n"
+      "return result;\n");
+  printer->Outdent();
+  printer->Print("}\n");
+}
+
+// Input a serializer wouldn't write is parsed by the Builder from where the
+// static parser stopped. Its state is the static parser's locals, which have the
+// names of its fields.
+void MessageBuilderGenerator::GenerateHandOver(io::Printer* printer) {
+  if (!HasPendingField(descriptor_)) return;
+  printer->Print(
+      "if (pendingTag != 0) {\n"
+      "  Builder builder = new Builder();\n");
+  printer->Indent();
+  GenerateStateCopy(printer, "builder.", "", /*field_builders=*/false);
+  printer->Print(
+      "if (unknownFields != null) {\n"
+      "  builder.setUnknownFieldSetBuilder(unknownFields);\n"
+      "}\n");
+  if (RetainsParsedAlternatives(descriptor_)) {
+    printer->Print("builder.retainParsedAlternatives();\n");
+  }
+  printer->Outdent();
+  printer->Print(
+      "  try {\n"
+      "    builder.mergeFrom(input, extensionRegistry$pending_tag$);\n"
+      "  } catch (java.lang.Exception e) {\n"
+      "    throwParseException(e, builder.buildPartial());\n"
+      "  }\n"
+      "  return $result$;\n"
+      "}\n",
+      "pending_tag", HasPendingField(descriptor_) ? ", pendingTag" : "",
+      "result", HasHostedStaticParser(descriptor_, context_)
+                    ? "hosted ? builder : builder.buildPartial()"
+                    : "builder.buildPartial()");
+}
+
+// The Builder's state, between the static parser's locals and a Builder, or
+// between Builders, which have the same names.
+void MessageBuilderGenerator::GenerateStateCopy(io::Printer* printer,
+                                                absl::string_view to,
+                                                absl::string_view from,
+                                                bool field_builders) {
+  auto vars = printer->WithVars({{"to", to}, {"from", from}});
+  for (int i = 0; i < (descriptor_->field_count() + 31) / 32; ++i) {
+    printer->Print("$to$$name$ = $from$$name$;\n", "name", GetBitFieldName(i));
+  }
+  for (int i = 0; i < descriptor_->real_oneof_decl_count(); ++i) {
+    printer->Print(
+        "$to$$name$Case_ = $from$$name$Case_;\n"
+        "$to$$name$_ = $from$$name$_;\n",
+        "name",
+        context_->GetOneofGeneratorInfo(descriptor_->real_oneof_decl(i))->name);
+  }
+  for (int i = 0; i < descriptor_->field_count(); ++i) {
+    const FieldDescriptor* field = descriptor_->field(i);
+    auto field_vars = printer->WithVars(
+        {{"name", context_->GetFieldGeneratorInfo(field)->name}});
+    if (field->real_containing_oneof() == nullptr) {
+      printer->Print("$to$$name$_ = $from$$name$_;\n");
+    }
+    if (field_builders && GetJavaType(field) == JAVATYPE_MESSAGE &&
+        !field->is_map()) {
+      printer->Print("$to$$name$Builder_ = $from$$name$Builder_;\n");
     }
   }
 }
 
+void MessageBuilderGenerator::GenerateHandOverMethods(io::Printer* printer) {
+  if (HasHostedStaticParser(descriptor_, context_)) {
+    GenerateAdoptMethod(printer);
+  }
+  if (!HasPendingField(descriptor_)) return;
+  std::vector<const FieldDescriptor*> fields;
+  for (const FieldDescriptor* field : SortFieldsByNumber(descriptor_)) {
+    if (HandsOver(field)) fields.push_back(field);
+  }
+  printer->Print(
+      "\n"
+      "private Builder mergeFrom(\n"
+      "    com.google.protobuf.CodedInputStream input,\n"
+      "    com.google.protobuf.ExtensionRegistryLite extensionRegistry,\n"
+      "    int tag)\n"
+      "    throws java.io.IOException {\n"
+      "  try {\n"
+      "    switch (tag) {\n");
+  printer->Indent();
+  printer->Indent();
+  printer->Indent();
+  for (const FieldDescriptor* field : fields) {
+    GenerateBuilderFieldParsingCase(printer, field, /*static_parser=*/false);
+  }
+  printer->Outdent();
+  printer->Outdent();
+  printer->Outdent();
+  printer->Print(
+      "    }\n"
+      "  } catch (com.google.protobuf.InvalidProtocolBufferException e) {\n"
+      "    throw e.unwrapIOException();\n"
+      "  }\n"
+      "  return mergeFrom(input, extensionRegistry);\n"
+      "}\n");
+  if (!RetainsParsedAlternatives(descriptor_)) return;
+  // The Builder reads message alternatives through their field builders, and
+  // their Builders through their own.
+  printer->Print(
+      "\n"
+      "private void retainParsedAlternatives() {\n");
+  for (int i = 0; i < descriptor_->real_oneof_decl_count(); ++i) {
+    const OneofDescriptor* oneof = descriptor_->real_oneof_decl(i);
+    auto vars = printer->WithVars(
+        {{"value", context_->GetOneofGeneratorInfo(oneof)->name}});
+    printer->Print("  switch ($value$Case_) {\n");
+    for (const FieldDescriptor* field : fields) {
+      if (field->real_containing_oneof() != oneof) continue;
+      auto field_vars = printer->WithVars(
+          {{"number", absl::StrCat(field->number())},
+           {"capitalized_name",
+            context_->GetFieldGeneratorInfo(field)->capitalized_name},
+           {"type", field->message_type() == nullptr
+                        ? ""
+                        : name_resolver_->GetImmutableClassName(
+                              field->message_type())}});
+      if (IsParsedAlternative(field)) {
+        printer->Print(
+            "    case $number$:\n"
+            "      internalGet$capitalized_name$FieldBuilder();\n"
+            "      break;\n");
+      } else if (IsHostedAlternative(field)) {
+        printer->Print(
+            "    case $number$:\n"
+            "      if ($value$_ instanceof com.google.protobuf.Message.Builder) {\n"
+            "        com.google.protobuf.Message.Builder parsed =\n"
+            "            (com.google.protobuf.Message.Builder) $value$_;\n"
+            "        $value$_ = $type$.getDefaultInstance();\n"
+            "        adopt($type$.parser(),\n"
+            "            internalGet$capitalized_name$FieldBuilder().getBuilder(), parsed);\n"
+            "      } else {\n"
+            "        retainParsedAlternatives($type$.parser(),\n"
+            "            internalGet$capitalized_name$FieldBuilder().getBuilder());\n"
+            "      }\n"
+            "      break;\n");
+      }
+    }
+    printer->Print("  }\n");
+  }
+  printer->Print("}\n");
+}
+
+// Takes the state of a Builder its static parser returned to a parent, whose
+// field builder holds this one.
+void MessageBuilderGenerator::GenerateAdoptMethod(io::Printer* printer) {
+  printer->Print(
+      "\n"
+      "private void adopt(Builder parsed) {\n");
+  printer->Indent();
+  GenerateStateCopy(printer, "", "parsed.", /*field_builders=*/true);
+  printer->Outdent();
+  printer->Print(
+      "  setUnknownFields(parsed.getUnknownFields());\n"
+      "  onChanged();\n"
+      "}\n");
+}
+
+void MessageBuilderGenerator::GenerateParsingLoop(io::Printer* printer,
+                                                  bool static_parser) {
+  auto vars = printer->WithVars(
+      {{"parse_unknown_field",
+        static_parser
+            ? "(shouldDiscardUnknownFields(input) ? input.skipField(tag) : "
+              "(unknownFields == null ? (unknownFields = "
+              "com.google.protobuf.UnknownFieldSet.newBuilder()) : "
+              "unknownFields).mergeFieldFrom(tag, input))"
+            : "super.parseUnknownField(input, extensionRegistry, tag)"}});
+  printer->Print(
+      "boolean done = false;\n"
+      "while (!done) {\n"
+      "  int tag = input.readTag();\n"
+      "  switch (tag) {\n"
+      "    case 0:\n"  // zero signals EOF / limit reached
+      "      done = true;\n"
+      "      break;\n");
+  printer->Indent();  // while
+  printer->Indent();  // switch
+  GenerateBuilderFieldParsingCases(printer, static_parser);
+  printer->Outdent();  // switch
+  printer->Outdent();  // while
+  printer->Print(
+      "    default: {\n"
+      "      if (!$parse_unknown_field$) {\n"
+      "        done = true; // was an endgroup tag\n"
+      "      }\n"
+      "      break;\n"
+      "    } // default:\n"
+      "  } // switch (tag)\n"
+      "} // while (!done)\n");
+}
+
+void MessageBuilderGenerator::GenerateBuilderFieldParsingCases(
+    io::Printer* printer, bool static_parser) {
+  std::vector<const FieldDescriptor*> sorted_fields(
+      SortFieldsByNumber(descriptor_));
+  std::vector<SharedCase> printed;
+  for (int i = 0; i < descriptor_->field_count(); i++) {
+    const FieldDescriptor* field = sorted_fields[i];
+    if (static_parser && IsSharedAlternative(field)) {
+      // Printed once, at the first of the alternatives it parses.
+      SharedCase shared = {field->real_containing_oneof(),
+                           IsHostedAlternative(field),
+                           GetType(field) == FieldDescriptor::TYPE_GROUP};
+      if (std::find(printed.begin(), printed.end(), shared) == printed.end()) {
+        printed.push_back(shared);
+        GenerateAlternativesCase(printer, field);
+      }
+      continue;
+    }
+    GenerateBuilderFieldParsingCase(printer, field, static_parser);
+    if (field->is_packable()) {
+      GenerateBuilderPackedFieldParsingCase(printer, field, static_parser);
+    }
+  }
+}
+
+// A oneof's message alternatives, which hold the same state and differ only in
+// type and bit, share a case in the static parser.
+void MessageBuilderGenerator::GenerateAlternativesCase(
+    io::Printer* printer, const FieldDescriptor* alternative) {
+  const OneofDescriptor* oneof = alternative->real_containing_oneof();
+  bool hosted = IsHostedAlternative(alternative);
+  bool group = GetType(alternative) == FieldDescriptor::TYPE_GROUP;
+  std::vector<const FieldDescriptor*> fields;
+  absl::btree_map<int, bool> bit_fields;
+  for (const FieldDescriptor* field : SortFieldsByNumber(descriptor_)) {
+    if (IsSharedAlternative(field) && field->real_containing_oneof() == oneof &&
+        IsHostedAlternative(field) == hosted &&
+        (GetType(field) == FieldDescriptor::TYPE_GROUP) == group) {
+      fields.push_back(field);
+      bit_fields[field_generators_.get(field).GetBitIndex() / 32] = true;
+    }
+  }
+  auto vars = printer->WithVars(
+      {{"value", context_->GetOneofGeneratorInfo(oneof)->name}});
+  for (const FieldDescriptor* field : fields) {
+    printer->Print("case $tag$:\n", "tag",
+                   absl::StrCat(static_cast<int32_t>(WireFormat::MakeTag(field))));
+  }
+  printer->Print(
+      "{\n"
+      "  if ($value$Case_ != 0) {\n"
+      "    pendingTag = tag;\n"
+      "    done = true;\n"
+      "    break;\n"
+      "  }\n"
+      "  com.google.protobuf.Parser<? extends com.google.protobuf.MessageLite> parser;\n"
+      "  java.lang.Object value;\n"
+      "  int mask;\n");
+  if (bit_fields.size() > 1) printer->Print("  int bits;\n");
+  printer->Print("  switch (tag) {\n");
+  for (size_t i = 0; i < fields.size(); ++i) {
+    int bit = field_generators_.get(fields[i]).GetBitIndex();
+    printer->Print(
+        i + 1 < fields.size() ? "    case $tag$:\n" : "    default:\n", "tag",
+        absl::StrCat(static_cast<int32_t>(WireFormat::MakeTag(fields[i]))));
+    printer->Print(
+        "      parser = $type$.parser();\n"
+        "      value = $type$.getDefaultInstance();\n"
+        "      mask = 0x$mask$;\n",
+        "type", name_resolver_->GetImmutableClassName(fields[i]->message_type()),
+        "mask", absl::StrCat(absl::Hex(1u << (bit % 32), absl::kZeroPad8)));
+    if (bit_fields.size() > 1) {
+      printer->Print("      bits = $bits$;\n", "bits", absl::StrCat(bit / 32));
+    }
+    if (i + 1 < fields.size()) printer->Print("      break;\n");
+  }
+  printer->Print("  }\n");
+  if (hosted) {
+    // Generated code from before this can't be hosted.
+    printer->Print(
+        "  if (!parsesAlternatives(parser)) {\n"
+        "    pendingTag = tag;\n"
+        "    done = true;\n"
+        "    break;\n"
+        "  }\n");
+  }
+  // As the Builder, the case is set before the payload.
+  printer->Print(
+      "  $value$Case_ = tag >>> 3;\n"
+      "  $value$_ = value;\n");
+  if (bit_fields.size() > 1) {
+    printer->Print("  switch (bits) {\n");
+    for (const auto& kv : bit_fields) {
+      printer->Print(
+          "    case $index$:\n"
+          "      $bit_field$ |= mask;\n"
+          "      break;\n",
+          "index", absl::StrCat(kv.first), "bit_field", GetBitFieldName(kv.first));
+    }
+    printer->Print("  }\n");
+  } else {
+    printer->Print("  $bit_field$ |= mask;\n", "bit_field",
+                   GetBitFieldName(bit_fields.begin()->first));
+  }
+  printer->Print(
+      group    ? "  try {\n"
+                 "    $value$_ = input.readGroup(tag >>> 3, parser, extensionRegistry);\n"
+      : hosted ? "  final int oldLimit = input.pushLimitBeforeMessage();\n"
+                 "  try {\n"
+                 "    $value$_ = parseAlternative(parser, input, extensionRegistry);\n"
+               : "  final int oldLimit = input.pushLimitBeforeMessage();\n"
+                 "  try {\n"
+                 "    $value$_ = parser.parsePartialFrom(input, extensionRegistry);\n");
+  printer->Print(
+      "  } catch (com.google.protobuf.InvalidProtocolBufferException e) {\n"
+      "    if (e.getUnfinishedMessage() != null) {\n"
+      "      $value$_ = e.getUnfinishedMessage();\n"
+      "    }\n"
+      "    throw e;\n"
+      "  }\n");
+  if (!group) printer->Print("  input.popLimitAfterMessage(oldLimit);\n");
+  if (hosted) {
+    // The alternative handed over, so this does after it.
+    printer->Print(
+        "  if ($value$_ instanceof com.google.protobuf.Message.Builder) {\n"
+        "    pendingTag = -1;\n"
+        "    done = true;\n"
+        "  }\n");
+  }
+  printer->Print(
+      "  break;\n"
+      "}\n");
+}
+
 void MessageBuilderGenerator::GenerateBuilderFieldParsingCase(
-    io::Printer* printer, const FieldDescriptor* field) {
+    io::Printer* printer, const FieldDescriptor* field, bool static_parser) {
   uint32_t tag = WireFormatLite::MakeTag(
       field->number(), WireFormat::WireTypeForFieldType(field->type()));
   std::string tagString = absl::StrCat(static_cast<int32_t>(tag));
   printer->Print("case $tag$: {\n", "tag", tagString);
   printer->Indent();
 
-  field_generators_.get(field).GenerateBuilderParsingCode(printer);
+  auto vars = printer->WithVars(ParsingCallVars(field, static_parser));
+  if (!static_parser) {
+    field_generators_.get(field).GenerateBuilderParsingCode(printer);
+  } else if (field->real_containing_oneof() != nullptr &&
+             GetJavaType(field) == JAVATYPE_MESSAGE) {
+    // Its Builder can hold state its message doesn't, so the Builder parses it.
+    printer->Print(
+        "pendingTag = tag;\n"
+        "done = true;\n");
+  } else {
+    if (HandsOver(field)) {
+      const OneofDescriptor* oneof = field->real_containing_oneof();
+      std::string occurred =
+          oneof != nullptr
+              ? absl::StrCat(context_->GetOneofGeneratorInfo(oneof)->name,
+                             "Case_ != 0")
+              : absl::StrCat(context_->GetFieldGeneratorInfo(field)->name,
+                             "_ != null");
+      printer->Print(
+          "if ($occurred$) {\n"
+          "  pendingTag = tag;\n"
+          "  done = true;\n"
+          "  break;\n"
+          "}\n",
+          "occurred", occurred);
+    }
+    field_generators_.get(field).GenerateInlineParsingCode(printer);
+  }
 
   printer->Outdent();
   printer->Print(
@@ -695,7 +1302,7 @@ void MessageBuilderGenerator::GenerateBuilderFieldParsingCase(
 }
 
 void MessageBuilderGenerator::GenerateBuilderPackedFieldParsingCase(
-    io::Printer* printer, const FieldDescriptor* field) {
+    io::Printer* printer, const FieldDescriptor* field, bool static_parser) {
   // To make packed = true wire compatible, we generate parsing code from a
   // packed version of this field regardless of field->options().packed().
   uint32_t tag = WireFormatLite::MakeTag(
@@ -704,6 +1311,7 @@ void MessageBuilderGenerator::GenerateBuilderPackedFieldParsingCase(
   printer->Print("case $tag$: {\n", "tag", tagString);
   printer->Indent();
 
+  auto vars = printer->WithVars(ParsingCallVars(field, static_parser));
   field_generators_.get(field).GenerateBuilderParsingCodeFromPacked(printer);
 
   printer->Outdent();
@@ -711,6 +1319,62 @@ void MessageBuilderGenerator::GenerateBuilderPackedFieldParsingCase(
       "  break;\n"
       "} // case $tag$\n",
       "tag", tagString);
+}
+
+// The Builder methods its parsing and building code calls. A static parser
+// instead performs their steps on its locals.
+absl::flat_hash_map<std::string, std::string>
+MessageBuilderGenerator::ParsingCallVars(const FieldDescriptor* field,
+                                         bool static_parser) const {
+  const std::string& name = context_->GetFieldGeneratorInfo(field)->name;
+  const std::string& cap = context_->GetFieldGeneratorInfo(field)->capitalized_name;
+  const OneofDescriptor* oneof = field->real_containing_oneof();
+  if (!static_parser) {
+    return {
+        {"ensure_mutable", absl::StrCat("ensure", cap, "IsMutable(")},
+        {"mutable_map", absl::StrCat("internalGetMutable", cap, "()")},
+        {"map_field", absl::StrCat("internalGet", cap, "()")},
+        {"builder_on_changed", "onChanged();"},
+        {"merge_unknown_varint", "mergeUnknownVarintField("},
+        {"merge_unknown_length_delimited", "mergeUnknownLengthDelimitedField("},
+        {"clear_oneof_has_bits",
+         oneof == nullptr
+             ? ""
+             : absl::StrCat("clear",
+                            context_->GetOneofGeneratorInfo(oneof)->capitalized_name,
+                            "HasBits()")}};
+  }
+  std::string clear_oneof_has_bits;
+  if (oneof != nullptr) {
+    clear_oneof_has_bits = oneof_generators_.at(oneof->index())->ClearHasBits();
+  }
+  std::string unknown_fields =
+      "(unknownFields == null ? (unknownFields = "
+      "com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields)";
+  std::string mutable_copy =
+      GetJavaType(field) == JAVATYPE_STRING && GetType(field) != FieldDescriptor::TYPE_BYTES
+          ? absl::StrCat("new com.google.protobuf.LazyStringArrayList(", name, "_")
+      : GetJavaType(field) == JAVATYPE_MESSAGE
+          ? absl::StrCat("makeMutableCopy(", name, "_")
+          : absl::StrCat("makeMutableCopy(", name, "_, ");
+  std::string new_map =
+      field->is_map() && GetJavaType(field->message_type()->map_value()) == JAVATYPE_MESSAGE
+          ? absl::StrCat("new com.google.protobuf.MapFieldBuilder<>(", name, "Converter)")
+          : absl::StrCat("com.google.protobuf.MapField.newMapField(", cap,
+                         "DefaultEntryHolder.defaultEntry)");
+  return {
+      {"ensure_mutable",
+       absl::StrCat(GenerateSetBit(field_generators_.get(field).GetBitIndex()),
+                    "; if (!", name, "_.isModifiable()) ", name, "_ = ",
+                    mutable_copy)},
+      {"mutable_map", absl::StrCat("(", name, "_ != null ? ", name, "_ : (",
+                                   name, "_ = ", new_map, "))")},
+      {"map_field", absl::StrCat(name, "_")},
+      {"builder_on_changed", ""},
+      {"merge_unknown_varint", absl::StrCat(unknown_fields, ".mergeVarintField(")},
+      {"merge_unknown_length_delimited",
+       absl::StrCat(unknown_fields, ".mergeLengthDelimitedField(")},
+      {"clear_oneof_has_bits", clear_oneof_has_bits}};
 }
 
 // ===================================================================

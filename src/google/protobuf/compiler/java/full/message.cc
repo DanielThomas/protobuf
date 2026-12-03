@@ -381,9 +381,17 @@ void ImmutableMessageGenerator::Generate(io::Printer* printer) {
   printer->Print(
       "// Use $classname$.newBuilder() to construct.\n"
       "private $classname$($buildertype$ builder) {\n"
-      "  super(builder);\n"
-      "}\n",
+      "  super(builder);\n",
       "classname", descriptor_->name(), "buildertype", builder_type);
+  printer->Indent();
+  for (int i = 0; i < descriptor_->field_count(); ++i) {
+    const auto* field = descriptor_->field(i);
+    if (!IsRealOneof(field)) {
+      field_generators_.get(field).GenerateConstructorInitializationCode(printer);
+    }
+  }
+  printer->Outdent();
+  printer->Print("}\n");
   printer->Print("private $classname$() {\n", "classname", descriptor_->name());
   printer->Indent();
   GenerateInitializers(printer);
@@ -1086,22 +1094,63 @@ void ImmutableMessageGenerator::GenerateExtensionRegistrationCode(
 
 // ===================================================================
 void ImmutableMessageGenerator::GenerateParser(io::Printer* printer) {
+  auto vars = printer->WithVars({{"classname", descriptor_->name()}});
+  bool hosted = HasHostedStaticParser(descriptor_, context_);
   printer->Print(
       "private static final com.google.protobuf.Parser<$classname$>\n"
-      "    PARSER = new com.google.protobuf.AbstractParser<$classname$>() {\n"
+      "    PARSER = new $parser$<$classname$>() {\n"
       "  @java.lang.Override\n"
       "  public $classname$ parsePartialFrom(\n"
       "      com.google.protobuf.CodedInputStream input,\n"
       "      com.google.protobuf.ExtensionRegistryLite extensionRegistry)\n"
       "      throws com.google.protobuf.InvalidProtocolBufferException {\n"
-      "    Builder builder = newBuilder();\n"
-      "    try {\n"
-      "      builder.mergeFrom(input, extensionRegistry);\n"
-      "    } catch (java.lang.Exception e) {\n"
-      "      wrapAndThrowParseException(e, builder);\n"
-      "    }\n"
-      "    return builder.buildPartial();\n"
-      "  }\n"
+      "$parse$"
+      "  }\n",
+      "parser",
+      hosted ? "com.google.protobuf.GeneratedMessage.StaticParser"
+             : "com.google.protobuf.AbstractParser",
+      "parse",
+      hosted ? absl::StrCat("    return (", descriptor_->name(),
+                            ") Builder.parsePartialFrom(\n"
+                            "        input, extensionRegistry, false);\n")
+      : HasStaticParser(descriptor_, context_)
+          ? "    return Builder.parsePartialFrom(input, extensionRegistry);\n"
+          : "    Builder builder = newBuilder();\n"
+            "    try {\n"
+            "      builder.mergeFrom(input, extensionRegistry);\n"
+            "    } catch (java.lang.Exception e) {\n"
+            "      wrapAndThrowParseException(e, builder);\n"
+            "    }\n"
+            "    return builder.buildPartial();\n");
+  if (hosted) {
+    printer->Print(
+        "\n"
+        "  @java.lang.Override\n"
+        "  protected com.google.protobuf.MessageOrBuilder parseAlternative(\n"
+        "      com.google.protobuf.CodedInputStream input,\n"
+        "      com.google.protobuf.ExtensionRegistryLite extensionRegistry)\n"
+        "      throws com.google.protobuf.InvalidProtocolBufferException {\n"
+        "    return Builder.parsePartialFrom(input, extensionRegistry, true);\n"
+        "  }\n"
+        "\n"
+        "  @java.lang.Override\n"
+        "  protected void adopt(\n"
+        "      com.google.protobuf.Message.Builder builder,\n"
+        "      com.google.protobuf.Message.Builder parsed) {\n"
+        "    ((Builder) builder).adopt((Builder) parsed);\n"
+        "  }\n"
+        "\n"
+        "  @java.lang.Override\n"
+        "  protected void retainParsedAlternatives(\n"
+        "      com.google.protobuf.Message.Builder builder) {\n"
+        "$retain$"
+        "  }\n",
+        "retain",
+        RetainsParsedAlternatives(descriptor_)
+            ? "    ((Builder) builder).retainParsedAlternatives();\n"
+            : "");
+  }
+  printer->Print(
       "};\n"
       "\n"
       "public static com.google.protobuf.Parser<$classname$> parser() {\n"
@@ -1112,8 +1161,7 @@ void ImmutableMessageGenerator::GenerateParser(io::Printer* printer) {
       "public com.google.protobuf.Parser<$classname$> getParserForType() {\n"
       "  return PARSER;\n"
       "}\n"
-      "\n",
-      "classname", descriptor_->name());
+      "\n");
 }
 
 // ===================================================================

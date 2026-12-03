@@ -33,16 +33,26 @@ class ImmutableFieldGenerator : public FieldGenerator {
   bool HasHasbit() const;
   bool IsRealOneof() const;
 
+  const FieldDescriptor* descriptor() const { return descriptor_; }
   int GetBitIndex() const { return bit_index_; }
   constexpr int GetNumBits() const { return 1; }
   virtual void GenerateInterfaceMembers(io::Printer* printer) const = 0;
   virtual void GenerateMembers(io::Printer* printer) const = 0;
   virtual void GenerateBuilderMembers(io::Printer* printer) const = 0;
   virtual void GenerateInitializationCode(io::Printer* printer) const = 0;
+  virtual void GenerateConstructorInitializationCode(io::Printer* printer) const {}
+  virtual void GenerateBuilderInitializationCode(io::Printer* printer) const {}
   virtual void GenerateBuilderClearCode(io::Printer* printer) const = 0;
   virtual void GenerateMergingCode(io::Printer* printer) const = 0;
   virtual void GenerateBuildingCode(io::Printer* printer) const = 0;
   virtual void GenerateBuilderParsingCode(io::Printer* printer) const = 0;
+  // Declares the field's Builder state as locals of the static parser.
+  virtual void GenerateStaticParsingLocals(io::Printer* printer) const = 0;
+  // The parsing code with the body of any Builder parse method it calls, for
+  // the static parser, which can't call it.
+  virtual void GenerateInlineParsingCode(io::Printer* printer) const {
+    GenerateBuilderParsingCode(printer);
+  }
   virtual void GenerateSerializedSizeCode(io::Printer* printer) const = 0;
   virtual void GenerateFieldBuilderInitializationCode(
       io::Printer* printer) const = 0;
