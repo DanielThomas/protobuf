@@ -498,6 +498,32 @@ void ImmutableMessageFieldGenerator::GenerateBuildingCode(
                  "}\n");
 }
 
+void ImmutableMessageFieldGenerator::GenerateStaticParsingLocals(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "$type$ $name$_ = null;\n"
+                 "com.google.protobuf.SingleFieldBuilder<\n"
+                 "    $type$, $type$.Builder, $type$OrBuilder> $name$Builder_ =\n"
+                 "    null;\n");
+}
+
+// A first occurrence, as the Builder parses it. The static parser hands a later
+// one to the Builder.
+void ImmutableMessageFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(
+      variables_,
+      GetType(descriptor_) == FieldDescriptor::TYPE_GROUP
+          ? "$name$_ = input.readGroup($number$, $type$.parser(),\n"
+            "    extensionRegistry);\n"
+            "$set_has_field_bit$\n"
+          : "final int oldLimit = input.pushLimitBeforeMessage();\n"
+            "$name$_ = $type$.parser().parsePartialFrom(input, "
+            "extensionRegistry);\n"
+            "input.popLimitAfterMessage(oldLimit);\n"
+            "$set_has_field_bit$\n");
+}
+
 void ImmutableMessageFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_,
@@ -1559,6 +1585,16 @@ void RepeatedImmutableMessageFieldGenerator::GenerateBuildingCode(
   printer->Print("}\n");
 }
 
+void RepeatedImmutableMessageFieldGenerator::GenerateStaticParsingLocals(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "com.google.protobuf.Internal.ProtobufList<$type$> $name$_ =\n"
+                 "    emptyList($type$.class);\n"
+                 "com.google.protobuf.RepeatedFieldBuilder<\n"
+                 "    $type$, $type$.Builder, $type$OrBuilder> $name$Builder_ =\n"
+                 "    null;\n");
+}
+
 void RepeatedImmutableMessageFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   if (GetType(descriptor_) == FieldDescriptor::TYPE_GROUP) {
@@ -1575,11 +1611,11 @@ void RepeatedImmutableMessageFieldGenerator::GenerateBuilderParsingCode(
                    "input.popLimitAfterMessage(oldLimit);\n");
   }
   PrintNestedBuilderCondition(printer,
-                              "ensure$capitalized_name$IsMutable();\n"
+                              "$ensure_mutable$);\n"
                               "$name$_.add(m);\n",
                               "$name$Builder_.addMessage(m);\n"
                               "$set_has_field_bit$\n"
-                              "$on_changed$\n");
+                              "$builder_on_changed$\n");
 }
 
 void RepeatedImmutableMessageFieldGenerator::GenerateSerializationCode(

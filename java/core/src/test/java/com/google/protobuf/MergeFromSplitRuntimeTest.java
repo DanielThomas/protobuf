@@ -580,6 +580,14 @@ public final class MergeFromSplitRuntimeTest {
     return messageField(field, ByteString.copyFrom(bytes.toByteArray()));
   }
 
+  @Test
+  public void testStaticParserOnlyWithinHugeMethodLimit() {
+    // TestAllTypes's would be over the 8000 bytes of bytecode the JIT compiles.
+    assertThat(proto2_unittest.UnittestProto.TestAllTypes.parser())
+        .isNotInstanceOf(GeneratedMessage.StaticParser.class);
+    assertThat(NestedAlternatives.parser()).isInstanceOf(GeneratedMessage.StaticParser.class);
+  }
+
   private static ByteString messageField(int field, ByteString value) throws Exception {
     ByteArrayOutputStream bytes = new ByteArrayOutputStream();
     CodedOutputStream output = CodedOutputStream.newInstance(bytes);
