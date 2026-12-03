@@ -496,9 +496,16 @@ public final class Proto3GencodeTestProto extends com.google.protobuf.GeneratedF
                 legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMessage.class, legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMessage.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -839,6 +846,125 @@ public final class Proto3GencodeTestProto extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000001;
       }
 
+      private static legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = new Builder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        int bitField0_ = 0;
+        java.lang.Object x_ = null;
+        legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage y_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage, legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage.Builder, legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessageOrBuilder> yBuilder_ =
+            null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 18: {
+                x_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                if (y_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                y_ = legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 26
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        if (pendingTag != 0) {
+          Builder builder = new Builder();
+          builder.bitField0_ = bitField0_;
+          builder.x_ = x_;
+          builder.y_ = y_;
+          if (unknownFields != null) {
+            builder.setUnknownFieldSetBuilder(unknownFields);
+          }
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMessage result = new legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMessage(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.y_ = yBuilder_ == null
+                ? y_
+                : yBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.x_ = x_;
+            ;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 26: {
+              parseYField(input, extensionRegistry);
+              break;
+            } // case 26
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:legacy_gencode_test.proto3.TestMessage)
     }
 
@@ -859,14 +985,8 @@ public final class Proto3GencodeTestProto extends com.google.protobuf.GeneratedF
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<TestMessage> parser() {
@@ -1178,9 +1298,16 @@ public final class Proto3GencodeTestProto extends com.google.protobuf.GeneratedF
                 legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage.class, legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage.newBuilder()
       private Builder() {
-
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -1399,6 +1526,73 @@ public final class Proto3GencodeTestProto extends com.google.protobuf.GeneratedF
         return this;
       }
 
+      private static legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        int bitField0_ = 0;
+        com.google.protobuf.Internal.IntList z_ = emptyIntListForParser();
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int v = input.readInt32();
+                bitField0_ |= 0x00000001; if (!z_.isModifiable()) z_ = makeMutableCopy(z_, /* capacity= */ -1);
+                z_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                bitField0_ |= 0x00000001; if (!z_.isModifiable()) z_ = makeMutableCopy(z_, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  z_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage result = new legacy_gencode_test.proto3.Proto3GencodeTestProto.NestedTestMessage(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            z_.makeImmutable();
+            result.z_ = z_;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:legacy_gencode_test.proto3.NestedTestMessage)
     }
 
@@ -1419,14 +1613,8 @@ public final class Proto3GencodeTestProto extends com.google.protobuf.GeneratedF
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<NestedTestMessage> parser() {
@@ -4083,9 +4271,16 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum         defaultVal
                   legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.NestedMessage.class, legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.NestedMessage.newBuilder()
         private Builder() {
-          maybeForceBuilderInitialization();
+          this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
         }
 
         private Builder(
@@ -4384,6 +4579,135 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum         defaultVal
           bitField0_ |= 0x00000001;
         }
 
+        private static legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.NestedMessageOrBuilder parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+    boolean hosted)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = new Builder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              throwParseException(e, builder.buildPartial());
+            }
+            return builder.buildPartial();
+          }
+          int bitField0_ = 0;
+          int a_ = 0;
+          legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3 corecursive_ = null;
+          com.google.protobuf.SingleFieldBuilder<
+              legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3, legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.Builder, legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3OrBuilder> corecursiveBuilder_ =
+              null;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          int pendingTag = 0;
+          java.lang.Exception failure = null;
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  a_ = input.readInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 8
+                case 18: {
+                  if (corecursive_ != null) {
+                    pendingTag = tag;
+                    done = true;
+                    break;
+                  }
+                  final int oldLimit = input.pushLimitBeforeMessage();
+                  corecursive_ = legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.parser().parsePartialFrom(input, extensionRegistry);
+                  input.popLimitAfterMessage(oldLimit);
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 18
+                default: {
+                  if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            failure = e.unwrapIOException();
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          if (pendingTag != 0) {
+            Builder builder = new Builder();
+            builder.bitField0_ = bitField0_;
+            builder.a_ = a_;
+            builder.corecursive_ = corecursive_;
+            if (unknownFields != null) {
+              builder.setUnknownFieldSetBuilder(unknownFields);
+            }
+            try {
+              builder.mergeFrom(input, extensionRegistry, pendingTag);
+            } catch (java.lang.Exception e) {
+              throwParseException(e, builder.buildPartial());
+            }
+            return hosted ? builder : builder.buildPartial();
+          }
+          legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.NestedMessage result = new legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.NestedMessage(null);
+          if (bitField0_ != 0) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+              result.corecursive_ = corecursiveBuilder_ == null
+                  ? corecursive_
+                  : corecursiveBuilder_.build();
+              to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+              result.a_ = a_;
+              
+            }
+            result.bitField0_ |= to_bitField0_;
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private void adopt(Builder parsed) {
+          bitField0_ = parsed.bitField0_;
+          a_ = parsed.a_;
+          corecursive_ = parsed.corecursive_;
+          corecursiveBuilder_ = parsed.corecursiveBuilder_;
+          setUnknownFields(parsed.getUnknownFields());
+          onChanged();
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 18: {
+                parseCorecursiveField(input, extensionRegistry);
+                break;
+              } // case 18
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:legacy_gencode_test.proto3.TestMostTypesProto3.NestedMessage)
       }
 
@@ -4398,19 +4722,34 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum         defaultVal
       }
 
       private static final com.google.protobuf.Parser<NestedMessage>
-          PARSER = new com.google.protobuf.AbstractParser<NestedMessage>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NestedMessage>() {
         @java.lang.Override
         public NestedMessage parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
+          return (NestedMessage) Builder.parsePartialFrom(
+        input, extensionRegistry, false);
+  }
+
+        @java.lang.Override
+        protected com.google.protobuf.MessageOrBuilder parseAlternative(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          return Builder.parsePartialFrom(input, extensionRegistry, true);
+        }
+
+        @java.lang.Override
+        protected void adopt(
+            com.google.protobuf.Message.Builder builder,
+            com.google.protobuf.Message.Builder parsed) {
+          ((Builder) builder).adopt((Builder) parsed);
+        }
+
+        @java.lang.Override
+        protected void retainParsedAlternatives(
+            com.google.protobuf.Message.Builder builder) {
         }
       };
 
@@ -10560,9 +10899,16 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum defaultValue) {
                 legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.class, legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using legacy_gencode_test.proto3.Proto3GencodeTestProto.TestMostTypesProto3.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -22149,13 +22495,13 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum defaultValue) {
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+    try {
+      builder.mergeFrom(input, extensionRegistry);
+    } catch (java.lang.Exception e) {
+      wrapAndThrowParseException(e, builder);
+    }
+    return builder.buildPartial();
+  }
     };
 
     public static com.google.protobuf.Parser<TestMostTypesProto3> parser() {
@@ -22419,9 +22765,16 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum defaultValue) {
                 legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignMessage.class, legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignMessage.newBuilder()
       private Builder() {
-
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -22568,6 +22921,61 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum defaultValue) {
         return this;
       }
 
+      private static legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        int bitField0_ = 0;
+        int c_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                c_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignMessage result = new legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignMessage(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.c_ = c_;
+            
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:legacy_gencode_test.proto3.ForeignMessage)
     }
 
@@ -22588,14 +22996,8 @@ legacy_gencode_test.proto3.Proto3GencodeTestProto.ForeignEnum defaultValue) {
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<ForeignMessage> parser() {

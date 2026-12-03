@@ -1,7 +1,7 @@
 {
-  "generator_revision": "c0acd3a8f5aedaa6705530b9704c2af527f51575",
+  "generator_revision": "3d63e2da2220b44ddd2238e045c362843c94b971",
   "protoc_version": "libprotoc 38.0-dev",
-  "protoc_sha256": "fa4051e7a50ad7d59e1c3cc292960edd8f24add4f38d724638da845eb600fe1f",
+  "protoc_sha256": "279acc3d2d838088e6c04f055e4024cc01277601983cf59e778e8175b3466951",
   "java_options": [],
   "experimental_editions": true,
   "tracked_proto_inputs": 482,

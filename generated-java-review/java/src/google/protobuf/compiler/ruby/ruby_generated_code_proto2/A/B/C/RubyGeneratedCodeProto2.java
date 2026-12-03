@@ -800,6 +800,7 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
     // Use TestMessage.newBuilder() to construct.
     private TestMessage(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
       super(builder);
+      optionalBytes_ = DEFAULT_INSTANCE.optionalBytes_;
     }
     private TestMessage() {
       optionalInt32_ = 1;
@@ -1110,9 +1111,16 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
                   A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage.class, A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage.Builder.class);
         }
 
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
+        }
+
         // Construct using A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage.newBuilder()
         private Builder() {
-
+          this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
         }
 
         private Builder(
@@ -1267,6 +1275,61 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
           return this;
         }
 
+        private static A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          int bitField0_ = 0;
+          int foo_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          int pendingTag = 0;
+          java.lang.Exception failure = null;
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  foo_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                default: {
+                  if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            failure = e.unwrapIOException();
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage result = new A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage(null);
+          if (bitField0_ != 0) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+              result.foo_ = foo_;
+              to_bitField0_ |= 0x00000001;
+            }
+            result.bitField0_ |= to_bitField0_;
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
         // @@protoc_insertion_point(builder_scope:A.B.C.TestMessage.NestedMessage)
       }
 
@@ -1287,14 +1350,8 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
-          }
-          return builder.buildPartial();
-        }
+          return Builder.parsePartialFrom(input, extensionRegistry);
+  }
       };
 
       public static com.google.protobuf.Parser<NestedMessage> parser() {
@@ -1558,7 +1615,7 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
     }
 
     public static final int OPTIONAL_BYTES_FIELD_NUMBER = 9;
-    private com.google.protobuf.ByteString optionalBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\002@fubar");
+    private com.google.protobuf.ByteString optionalBytes_;
     /**
      * <code>optional bytes optional_bytes = 9 [default = "&#92;000&#92;001&#92;002&#64;fubar"];</code>
      * @return Whether the optionalBytes field is set.
@@ -3621,14 +3678,22 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
                 A.B.C.RubyGeneratedCodeProto2.TestMessage.class, A.B.C.RubyGeneratedCodeProto2.TestMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using A.B.C.RubyGeneratedCodeProto2.TestMessage.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
+        optionalBytes_ = getDefaultInstance().getOptionalBytes();
         maybeForceBuilderInitialization();
       }
       private void maybeForceBuilderInitialization() {
@@ -3654,7 +3719,7 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
         optionalDouble_ = 6D;
         optionalFloat_ = 7F;
         optionalString_ = "default str";
-        optionalBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\002@fubar");
+        optionalBytes_ = getDefaultInstance().getOptionalBytes();
         optionalEnum_ = 1;
         optionalMsg_ = null;
         if (optionalMsgBuilder_ != null) {
@@ -5033,7 +5098,7 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.ByteString optionalBytes_ = com.google.protobuf.Internal.bytesDefaultValue("\000\001\002@fubar");
+      private com.google.protobuf.ByteString optionalBytes_;
       /**
        * <code>optional bytes optional_bytes = 9 [default = "&#92;000&#92;001&#92;002&#64;fubar"];</code>
        * @return Whether the optionalBytes field is set.
@@ -8057,6 +8122,1036 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
         bitField0_ |= 0x00800000;
       }
 
+      private static A.B.C.RubyGeneratedCodeProto2.TestMessageOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+    boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = new Builder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        int bitField0_ = 0;
+        int bitField1_ = 0;
+        int myOneofCase_ = 0;
+        java.lang.Object myOneof_ = null;
+        int optionalInt32_ = 1;
+        long optionalInt64_ = 2L;
+        int optionalUint32_ = 3;
+        long optionalUint64_ = 4L;
+        boolean optionalBool_ = true;
+        double optionalDouble_ = 6D;
+        float optionalFloat_ = 7F;
+        java.lang.Object optionalString_ = null;
+        com.google.protobuf.ByteString optionalBytes_ = getDefaultInstance().getOptionalBytes();
+        int optionalEnum_ = 1;
+        A.B.C.RubyGeneratedCodeProto2.TestMessage optionalMsg_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            A.B.C.RubyGeneratedCodeProto2.TestMessage, A.B.C.RubyGeneratedCodeProto2.TestMessage.Builder, A.B.C.RubyGeneratedCodeProto2.TestMessageOrBuilder> optionalMsgBuilder_ =
+            null;
+        A.B.C.RubyGeneratedCodeProto2Import.TestImportedMessage optionalProto2Submessage_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            A.B.C.RubyGeneratedCodeProto2Import.TestImportedMessage, A.B.C.RubyGeneratedCodeProto2Import.TestImportedMessage.Builder, A.B.C.RubyGeneratedCodeProto2Import.TestImportedMessageOrBuilder> optionalProto2SubmessageBuilder_ =
+            null;
+        com.google.protobuf.Internal.IntList repeatedInt32_ = emptyIntListForParser();
+        com.google.protobuf.Internal.LongList repeatedInt64_ = emptyLongListForParser();
+        com.google.protobuf.Internal.IntList repeatedUint32_ = emptyIntListForParser();
+        com.google.protobuf.Internal.LongList repeatedUint64_ = emptyLongListForParser();
+        com.google.protobuf.Internal.BooleanList repeatedBool_ = emptyBooleanListForParser();
+        com.google.protobuf.Internal.DoubleList repeatedDouble_ = emptyDoubleListForParser();
+        com.google.protobuf.Internal.FloatList repeatedFloat_ = emptyFloatListForParser();
+        com.google.protobuf.LazyStringArrayList repeatedString_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.Internal.ProtobufList<com.google.protobuf.ByteString> repeatedBytes_ = emptyList(com.google.protobuf.ByteString.class);
+        com.google.protobuf.Internal.IntList repeatedEnum_ = emptyIntListForParser();
+        com.google.protobuf.Internal.ProtobufList<A.B.C.RubyGeneratedCodeProto2.TestMessage> repeatedMsg_ =
+            emptyList(A.B.C.RubyGeneratedCodeProto2.TestMessage.class);
+        com.google.protobuf.RepeatedFieldBuilder<
+            A.B.C.RubyGeneratedCodeProto2.TestMessage, A.B.C.RubyGeneratedCodeProto2.TestMessage.Builder, A.B.C.RubyGeneratedCodeProto2.TestMessageOrBuilder> repeatedMsgBuilder_ =
+            null;
+        int requiredInt32_ = 0;
+        long requiredInt64_ = 0L;
+        int requiredUint32_ = 0;
+        long requiredUint64_ = 0L;
+        boolean requiredBool_ = false;
+        double requiredDouble_ = 0D;
+        float requiredFloat_ = 0F;
+        java.lang.Object requiredString_ = null;
+        com.google.protobuf.ByteString requiredBytes_ = com.google.protobuf.ByteString.EMPTY;
+        int requiredEnum_ = 0;
+        A.B.C.RubyGeneratedCodeProto2.TestMessage requiredMsg_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            A.B.C.RubyGeneratedCodeProto2.TestMessage, A.B.C.RubyGeneratedCodeProto2.TestMessage.Builder, A.B.C.RubyGeneratedCodeProto2.TestMessageOrBuilder> requiredMsgBuilder_ =
+            null;
+        A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage nestedMessage_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage, A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage.Builder, A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessageOrBuilder> nestedMessageBuilder_ =
+            null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                optionalInt32_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                optionalInt64_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                optionalUint32_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                optionalUint64_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                optionalBool_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 49: {
+                optionalDouble_ = input.readDouble();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 49
+              case 61: {
+                optionalFloat_ = input.readFloat();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 61
+              case 66: {
+                optionalString_ = input.readBytes();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                optionalBytes_ = input.readBytes();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 80: {
+                int tmpRaw = input.readEnum();
+                A.B.C.RubyGeneratedCodeProto2.TestEnum tmpValue =
+                    A.B.C.RubyGeneratedCodeProto2.TestEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(10, tmpRaw);
+                } else {
+                  optionalEnum_ = tmpRaw;
+                  bitField0_ |= 0x00000200;
+                }
+                break;
+              } // case 80
+              case 90: {
+                if (optionalMsg_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                optionalMsg_ = A.B.C.RubyGeneratedCodeProto2.TestMessage.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 98: {
+                if (optionalProto2Submessage_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                optionalProto2Submessage_ = A.B.C.RubyGeneratedCodeProto2Import.TestImportedMessage.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 168: {
+                int v = input.readInt32();
+                bitField0_ |= 0x01000000; if (!repeatedInt32_.isModifiable()) repeatedInt32_ = makeMutableCopy(repeatedInt32_, /* capacity= */ -1);
+                repeatedInt32_.addInt(v);
+                break;
+              } // case 168
+              case 170: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                bitField0_ |= 0x01000000; if (!repeatedInt32_.isModifiable()) repeatedInt32_ = makeMutableCopy(repeatedInt32_, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  repeatedInt32_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 170
+              case 176: {
+                long v = input.readInt64();
+                bitField0_ |= 0x02000000; if (!repeatedInt64_.isModifiable()) repeatedInt64_ = makeMutableCopy(repeatedInt64_, /* capacity= */ -1);
+                repeatedInt64_.addLong(v);
+                break;
+              } // case 176
+              case 178: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                bitField0_ |= 0x02000000; if (!repeatedInt64_.isModifiable()) repeatedInt64_ = makeMutableCopy(repeatedInt64_, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  repeatedInt64_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 178
+              case 184: {
+                int v = input.readUInt32();
+                bitField0_ |= 0x04000000; if (!repeatedUint32_.isModifiable()) repeatedUint32_ = makeMutableCopy(repeatedUint32_, /* capacity= */ -1);
+                repeatedUint32_.addInt(v);
+                break;
+              } // case 184
+              case 186: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                bitField0_ |= 0x04000000; if (!repeatedUint32_.isModifiable()) repeatedUint32_ = makeMutableCopy(repeatedUint32_, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  repeatedUint32_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 186
+              case 192: {
+                long v = input.readUInt64();
+                bitField0_ |= 0x08000000; if (!repeatedUint64_.isModifiable()) repeatedUint64_ = makeMutableCopy(repeatedUint64_, /* capacity= */ -1);
+                repeatedUint64_.addLong(v);
+                break;
+              } // case 192
+              case 194: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                bitField0_ |= 0x08000000; if (!repeatedUint64_.isModifiable()) repeatedUint64_ = makeMutableCopy(repeatedUint64_, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  repeatedUint64_.addLong(input.readUInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 194
+              case 200: {
+                boolean v = input.readBool();
+                bitField0_ |= 0x10000000; if (!repeatedBool_.isModifiable()) repeatedBool_ = makeMutableCopy(repeatedBool_, /* capacity= */ -1);
+                repeatedBool_.addBoolean(v);
+                break;
+              } // case 200
+              case 202: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                bitField0_ |= 0x10000000; if (!repeatedBool_.isModifiable()) repeatedBool_ = makeMutableCopy(repeatedBool_, alloc / 1);
+                while (input.getBytesUntilLimit() > 0) {
+                  repeatedBool_.addBoolean(input.readBool());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 202
+              case 209: {
+                double v = input.readDouble();
+                bitField0_ |= 0x20000000; if (!repeatedDouble_.isModifiable()) repeatedDouble_ = makeMutableCopy(repeatedDouble_, /* capacity= */ -1);
+                repeatedDouble_.addDouble(v);
+                break;
+              } // case 209
+              case 210: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                bitField0_ |= 0x20000000; if (!repeatedDouble_.isModifiable()) repeatedDouble_ = makeMutableCopy(repeatedDouble_, alloc / 8);
+                while (input.getBytesUntilLimit() > 0) {
+                  repeatedDouble_.addDouble(input.readDouble());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 210
+              case 221: {
+                float v = input.readFloat();
+                bitField0_ |= 0x40000000; if (!repeatedFloat_.isModifiable()) repeatedFloat_ = makeMutableCopy(repeatedFloat_, /* capacity= */ -1);
+                repeatedFloat_.addFloat(v);
+                break;
+              } // case 221
+              case 218: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int alloc = length > 4096 ? 4096 : length;
+                bitField0_ |= 0x40000000; if (!repeatedFloat_.isModifiable()) repeatedFloat_ = makeMutableCopy(repeatedFloat_, alloc / 4);
+                while (input.getBytesUntilLimit() > 0) {
+                  repeatedFloat_.addFloat(input.readFloat());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 218
+              case 226: {
+                com.google.protobuf.ByteString bs = input.readBytes();
+                bitField0_ |= 0x80000000; if (!repeatedString_.isModifiable()) repeatedString_ = new com.google.protobuf.LazyStringArrayList(repeatedString_);
+                repeatedString_.add(bs);
+                break;
+              } // case 226
+              case 234: {
+                com.google.protobuf.ByteString v = input.readBytes();
+                bitField1_ |= 0x00000001; if (!repeatedBytes_.isModifiable()) repeatedBytes_ = makeMutableCopy(repeatedBytes_, /* capacity= */ -1);
+                repeatedBytes_.add(v);
+                break;
+              } // case 234
+              case 240: {
+                int tmpRaw = input.readEnum();
+                A.B.C.RubyGeneratedCodeProto2.TestEnum tmpValue =
+                    A.B.C.RubyGeneratedCodeProto2.TestEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(30, tmpRaw);
+                } else {
+                  bitField1_ |= 0x00000002; if (!repeatedEnum_.isModifiable()) repeatedEnum_ = makeMutableCopy(repeatedEnum_, /* capacity= */ -1);
+                  repeatedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 240
+              case 242: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                bitField1_ |= 0x00000002; if (!repeatedEnum_.isModifiable()) repeatedEnum_ = makeMutableCopy(repeatedEnum_, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  A.B.C.RubyGeneratedCodeProto2.TestEnum tmpValue =
+                      A.B.C.RubyGeneratedCodeProto2.TestEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(30, tmpRaw);
+                  } else {
+                    repeatedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 242
+              case 250: {
+                final int oldLimit = input.pushLimitBeforeMessage();
+                A.B.C.RubyGeneratedCodeProto2.TestMessage m = A.B.C.RubyGeneratedCodeProto2.TestMessage.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                if (repeatedMsgBuilder_ == null) {
+                  bitField1_ |= 0x00000004; if (!repeatedMsg_.isModifiable()) repeatedMsg_ = makeMutableCopy(repeatedMsg_);
+                  repeatedMsg_.add(m);
+                } else {
+                  repeatedMsgBuilder_.addMessage(m);
+                  bitField1_ |= 0x00000004;
+
+                }
+                break;
+              } // case 250
+              case 328: {
+                requiredInt32_ = input.readInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 328
+              case 336: {
+                requiredInt64_ = input.readInt64();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 336
+              case 344: {
+                requiredUint32_ = input.readUInt32();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 344
+              case 352: {
+                requiredUint64_ = input.readUInt64();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 352
+              case 360: {
+                requiredBool_ = input.readBool();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 360
+              case 369: {
+                requiredDouble_ = input.readDouble();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 369
+              case 381: {
+                requiredFloat_ = input.readFloat();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 381
+              case 386: {
+                requiredString_ = input.readBytes();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 386
+              case 394: {
+                requiredBytes_ = input.readBytes();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 394
+              case 400: {
+                int tmpRaw = input.readEnum();
+                A.B.C.RubyGeneratedCodeProto2.TestEnum tmpValue =
+                    A.B.C.RubyGeneratedCodeProto2.TestEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(50, tmpRaw);
+                } else {
+                  requiredEnum_ = tmpRaw;
+                  bitField0_ |= 0x00200000;
+                }
+                break;
+              } // case 400
+              case 410: {
+                if (requiredMsg_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                requiredMsg_ = A.B.C.RubyGeneratedCodeProto2.TestMessage.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 410
+              case 488: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readInt32();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 61;
+                  bitField1_ |= 0x00000008; // fallthrough
+                case 61:
+                  break;
+                }
+                break;
+              } // case 488
+              case 496: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readInt64();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 62;
+                  bitField1_ |= 0x00000010; // fallthrough
+                case 62:
+                  break;
+                }
+                break;
+              } // case 496
+              case 504: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readUInt32();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 63;
+                  bitField1_ |= 0x00000020; // fallthrough
+                case 63:
+                  break;
+                }
+                break;
+              } // case 504
+              case 512: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readUInt64();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 64;
+                  bitField1_ |= 0x00000040; // fallthrough
+                case 64:
+                  break;
+                }
+                break;
+              } // case 512
+              case 520: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readBool();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 65;
+                  bitField1_ |= 0x00000080; // fallthrough
+                case 65:
+                  break;
+                }
+                break;
+              } // case 520
+              case 529: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readDouble();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 66;
+                  bitField1_ |= 0x00000100; // fallthrough
+                case 66:
+                  break;
+                }
+                break;
+              } // case 529
+              case 541: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readFloat();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 67;
+                  bitField1_ |= 0x00000200; // fallthrough
+                case 67:
+                  break;
+                }
+                break;
+              } // case 541
+              case 546: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                com.google.protobuf.ByteString bs = input.readBytes();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 68;
+                  bitField1_ |= 0x00000400; // fallthrough
+                case 68:
+                  break;
+                }
+                myOneof_ = bs;
+                break;
+              } // case 546
+              case 554: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneof_ = input.readBytes();
+                switch (myOneofCase_) {
+                default:
+                  bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                case 0:
+                  myOneofCase_ = 69;
+                  bitField1_ |= 0x00000800; // fallthrough
+                case 69:
+                  break;
+                }
+                break;
+              } // case 554
+              case 560: {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                int rawValue = input.readEnum();
+                A.B.C.RubyGeneratedCodeProto2.TestEnum value =
+                    A.B.C.RubyGeneratedCodeProto2.TestEnum.forNumber(rawValue);
+                if (value == null) {
+                  (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeVarintField(70, rawValue);
+                } else {
+                  switch (myOneofCase_) {
+                  default:
+                    bitField1_ = (bitField1_ & ~0x00003ff8); // fallthrough
+                  case 0:
+                    myOneofCase_ = 70;
+                    bitField1_ |= 0x00001000; // fallthrough
+                  case 70:
+                    break;
+                  }
+                  myOneof_ = rawValue;
+                }
+                break;
+              } // case 560
+              case 570:
+              {
+                if (myOneofCase_ != 0) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                com.google.protobuf.Parser<? extends com.google.protobuf.MessageLite> parser;
+                java.lang.Object value;
+                int mask;
+                switch (tag) {
+                  default:
+                    parser = A.B.C.RubyGeneratedCodeProto2.TestMessage.parser();
+                    value = A.B.C.RubyGeneratedCodeProto2.TestMessage.getDefaultInstance();
+                    mask = 0x00002000;
+                }
+                if (!parsesAlternatives(parser)) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                myOneofCase_ = tag >>> 3;
+                myOneof_ = value;
+                bitField1_ |= mask;
+                final int oldLimit = input.pushLimitBeforeMessage();
+                try {
+                  myOneof_ = parseAlternative(parser, input, extensionRegistry);
+                } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                  if (e.getUnfinishedMessage() != null) {
+                    myOneof_ = e.getUnfinishedMessage();
+                  }
+                  throw e;
+                }
+                input.popLimitAfterMessage(oldLimit);
+                if (myOneof_ instanceof com.google.protobuf.Message.Builder) {
+                  pendingTag = -1;
+                  done = true;
+                }
+                break;
+              }
+              case 642: {
+                if (nestedMessage_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                nestedMessage_ = A.B.C.RubyGeneratedCodeProto2.TestMessage.NestedMessage.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 642
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        if (pendingTag != 0) {
+          Builder builder = new Builder();
+          builder.bitField0_ = bitField0_;
+          builder.bitField1_ = bitField1_;
+          builder.myOneofCase_ = myOneofCase_;
+          builder.myOneof_ = myOneof_;
+          builder.optionalInt32_ = optionalInt32_;
+          builder.optionalInt64_ = optionalInt64_;
+          builder.optionalUint32_ = optionalUint32_;
+          builder.optionalUint64_ = optionalUint64_;
+          builder.optionalBool_ = optionalBool_;
+          builder.optionalDouble_ = optionalDouble_;
+          builder.optionalFloat_ = optionalFloat_;
+          builder.optionalString_ = optionalString_;
+          builder.optionalBytes_ = optionalBytes_;
+          builder.optionalEnum_ = optionalEnum_;
+          builder.optionalMsg_ = optionalMsg_;
+          builder.optionalProto2Submessage_ = optionalProto2Submessage_;
+          builder.repeatedInt32_ = repeatedInt32_;
+          builder.repeatedInt64_ = repeatedInt64_;
+          builder.repeatedUint32_ = repeatedUint32_;
+          builder.repeatedUint64_ = repeatedUint64_;
+          builder.repeatedBool_ = repeatedBool_;
+          builder.repeatedDouble_ = repeatedDouble_;
+          builder.repeatedFloat_ = repeatedFloat_;
+          builder.repeatedString_ = repeatedString_;
+          builder.repeatedBytes_ = repeatedBytes_;
+          builder.repeatedEnum_ = repeatedEnum_;
+          builder.repeatedMsg_ = repeatedMsg_;
+          builder.requiredInt32_ = requiredInt32_;
+          builder.requiredInt64_ = requiredInt64_;
+          builder.requiredUint32_ = requiredUint32_;
+          builder.requiredUint64_ = requiredUint64_;
+          builder.requiredBool_ = requiredBool_;
+          builder.requiredDouble_ = requiredDouble_;
+          builder.requiredFloat_ = requiredFloat_;
+          builder.requiredString_ = requiredString_;
+          builder.requiredBytes_ = requiredBytes_;
+          builder.requiredEnum_ = requiredEnum_;
+          builder.requiredMsg_ = requiredMsg_;
+          builder.nestedMessage_ = nestedMessage_;
+          if (unknownFields != null) {
+            builder.setUnknownFieldSetBuilder(unknownFields);
+          }
+          builder.retainParsedAlternatives();
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return hosted ? builder : builder.buildPartial();
+        }
+        A.B.C.RubyGeneratedCodeProto2.TestMessage result = new A.B.C.RubyGeneratedCodeProto2.TestMessage(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.optionalInt32_ = optionalInt32_;
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.optionalInt64_ = optionalInt64_;
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.optionalUint32_ = optionalUint32_;
+            to_bitField0_ |= 0x00000004;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.optionalUint64_ = optionalUint64_;
+            to_bitField0_ |= 0x00000008;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.optionalBool_ = optionalBool_;
+            to_bitField0_ |= 0x00000010;
+          }
+          if (((from_bitField0_ & 0x00000020) != 0)) {
+            result.optionalDouble_ = optionalDouble_;
+            to_bitField0_ |= 0x00000020;
+          }
+          if (((from_bitField0_ & 0x00000040) != 0)) {
+            result.optionalFloat_ = optionalFloat_;
+            to_bitField0_ |= 0x00000040;
+          }
+          if (((from_bitField0_ & 0x00000080) != 0)) {
+            result.optionalString_ = optionalString_;
+            to_bitField0_ |= 0x00000080;
+          }
+          if (((from_bitField0_ & 0x00000100) != 0)) {
+            result.optionalBytes_ = optionalBytes_;
+            to_bitField0_ |= 0x00000100;
+          }
+          if (((from_bitField0_ & 0x00000200) != 0)) {
+            result.optionalEnum_ = optionalEnum_;
+            to_bitField0_ |= 0x00000200;
+          }
+          if (((from_bitField0_ & 0x00000400) != 0)) {
+            result.optionalMsg_ = optionalMsgBuilder_ == null
+                ? optionalMsg_
+                : optionalMsgBuilder_.build();
+            to_bitField0_ |= 0x00000400;
+          }
+          if (((from_bitField0_ & 0x00000800) != 0)) {
+            result.optionalProto2Submessage_ = optionalProto2SubmessageBuilder_ == null
+                ? optionalProto2Submessage_
+                : optionalProto2SubmessageBuilder_.build();
+            to_bitField0_ |= 0x00000800;
+          }
+          if (((from_bitField0_ & 0x00001000) != 0)) {
+            result.requiredInt32_ = requiredInt32_;
+            to_bitField0_ |= 0x00001000;
+          }
+          if (((from_bitField0_ & 0x00002000) != 0)) {
+            result.requiredInt64_ = requiredInt64_;
+            to_bitField0_ |= 0x00002000;
+          }
+          if (((from_bitField0_ & 0x00004000) != 0)) {
+            result.requiredUint32_ = requiredUint32_;
+            to_bitField0_ |= 0x00004000;
+          }
+          if (((from_bitField0_ & 0x00008000) != 0)) {
+            result.requiredUint64_ = requiredUint64_;
+            to_bitField0_ |= 0x00008000;
+          }
+          if (((from_bitField0_ & 0x00010000) != 0)) {
+            result.requiredBool_ = requiredBool_;
+            to_bitField0_ |= 0x00010000;
+          }
+          if (((from_bitField0_ & 0x00020000) != 0)) {
+            result.requiredDouble_ = requiredDouble_;
+            to_bitField0_ |= 0x00020000;
+          }
+          if (((from_bitField0_ & 0x00040000) != 0)) {
+            result.requiredFloat_ = requiredFloat_;
+            to_bitField0_ |= 0x00040000;
+          }
+          if (((from_bitField0_ & 0x00080000) != 0)) {
+            result.requiredString_ = requiredString_;
+            to_bitField0_ |= 0x00080000;
+          }
+          if (((from_bitField0_ & 0x00100000) != 0)) {
+            result.requiredBytes_ = requiredBytes_;
+            to_bitField0_ |= 0x00100000;
+          }
+          if (((from_bitField0_ & 0x00200000) != 0)) {
+            result.requiredEnum_ = requiredEnum_;
+            to_bitField0_ |= 0x00200000;
+          }
+          if (((from_bitField0_ & 0x00400000) != 0)) {
+            result.requiredMsg_ = requiredMsgBuilder_ == null
+                ? requiredMsg_
+                : requiredMsgBuilder_.build();
+            to_bitField0_ |= 0x00400000;
+          }
+          if (((from_bitField0_ & 0x00800000) != 0)) {
+            result.nestedMessage_ = nestedMessageBuilder_ == null
+                ? nestedMessage_
+                : nestedMessageBuilder_.build();
+            to_bitField0_ |= 0x00800000;
+          }
+          if (((from_bitField0_ & 0x01000000) != 0)) {
+            repeatedInt32_.makeImmutable();
+            result.repeatedInt32_ = repeatedInt32_;
+          }
+          if (((from_bitField0_ & 0x02000000) != 0)) {
+            repeatedInt64_.makeImmutable();
+            result.repeatedInt64_ = repeatedInt64_;
+          }
+          if (((from_bitField0_ & 0x04000000) != 0)) {
+            repeatedUint32_.makeImmutable();
+            result.repeatedUint32_ = repeatedUint32_;
+          }
+          if (((from_bitField0_ & 0x08000000) != 0)) {
+            repeatedUint64_.makeImmutable();
+            result.repeatedUint64_ = repeatedUint64_;
+          }
+          if (((from_bitField0_ & 0x10000000) != 0)) {
+            repeatedBool_.makeImmutable();
+            result.repeatedBool_ = repeatedBool_;
+          }
+          if (((from_bitField0_ & 0x20000000) != 0)) {
+            repeatedDouble_.makeImmutable();
+            result.repeatedDouble_ = repeatedDouble_;
+          }
+          if (((from_bitField0_ & 0x40000000) != 0)) {
+            repeatedFloat_.makeImmutable();
+            result.repeatedFloat_ = repeatedFloat_;
+          }
+          if (((from_bitField0_ & 0x80000000) != 0)) {
+            repeatedString_.makeImmutable();
+            result.repeatedString_ = repeatedString_;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (bitField1_ != 0) {
+          int from_bitField1_ = bitField1_;
+          int to_bitField1_ = 0;
+          if (((from_bitField1_ & 0x00000001) != 0)) {
+            repeatedBytes_.makeImmutable();
+            result.repeatedBytes_ = repeatedBytes_;
+          }
+          if (((from_bitField1_ & 0x00000002) != 0)) {
+            repeatedEnum_.makeImmutable();
+            result.repeatedEnum_ = repeatedEnum_;
+          }
+          if (((from_bitField1_ & 0x00000004) != 0)) {
+          if (repeatedMsgBuilder_ == null) {
+            repeatedMsg_.makeImmutable();
+            result.repeatedMsg_ = repeatedMsg_;
+          } else {
+            result.repeatedMsg_ = repeatedMsgBuilder_.buildProtobufList();
+          }
+          }
+          to_bitField1_ |= (from_bitField1_ & 0x00003ff8);
+          if ((from_bitField1_ & 0x00003ff8) != 0) {
+            result.myOneofCase_ = myOneofCase_;
+            result.myOneof_ = myOneof_;
+          }
+          result.bitField1_ |= to_bitField1_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        bitField1_ = parsed.bitField1_;
+        myOneofCase_ = parsed.myOneofCase_;
+        myOneof_ = parsed.myOneof_;
+        optionalInt32_ = parsed.optionalInt32_;
+        optionalInt64_ = parsed.optionalInt64_;
+        optionalUint32_ = parsed.optionalUint32_;
+        optionalUint64_ = parsed.optionalUint64_;
+        optionalBool_ = parsed.optionalBool_;
+        optionalDouble_ = parsed.optionalDouble_;
+        optionalFloat_ = parsed.optionalFloat_;
+        optionalString_ = parsed.optionalString_;
+        optionalBytes_ = parsed.optionalBytes_;
+        optionalEnum_ = parsed.optionalEnum_;
+        optionalMsg_ = parsed.optionalMsg_;
+        optionalMsgBuilder_ = parsed.optionalMsgBuilder_;
+        optionalProto2Submessage_ = parsed.optionalProto2Submessage_;
+        optionalProto2SubmessageBuilder_ = parsed.optionalProto2SubmessageBuilder_;
+        repeatedInt32_ = parsed.repeatedInt32_;
+        repeatedInt64_ = parsed.repeatedInt64_;
+        repeatedUint32_ = parsed.repeatedUint32_;
+        repeatedUint64_ = parsed.repeatedUint64_;
+        repeatedBool_ = parsed.repeatedBool_;
+        repeatedDouble_ = parsed.repeatedDouble_;
+        repeatedFloat_ = parsed.repeatedFloat_;
+        repeatedString_ = parsed.repeatedString_;
+        repeatedBytes_ = parsed.repeatedBytes_;
+        repeatedEnum_ = parsed.repeatedEnum_;
+        repeatedMsg_ = parsed.repeatedMsg_;
+        repeatedMsgBuilder_ = parsed.repeatedMsgBuilder_;
+        requiredInt32_ = parsed.requiredInt32_;
+        requiredInt64_ = parsed.requiredInt64_;
+        requiredUint32_ = parsed.requiredUint32_;
+        requiredUint64_ = parsed.requiredUint64_;
+        requiredBool_ = parsed.requiredBool_;
+        requiredDouble_ = parsed.requiredDouble_;
+        requiredFloat_ = parsed.requiredFloat_;
+        requiredString_ = parsed.requiredString_;
+        requiredBytes_ = parsed.requiredBytes_;
+        requiredEnum_ = parsed.requiredEnum_;
+        requiredMsg_ = parsed.requiredMsg_;
+        requiredMsgBuilder_ = parsed.requiredMsgBuilder_;
+        oneofMsgBuilder_ = parsed.oneofMsgBuilder_;
+        nestedMessage_ = parsed.nestedMessage_;
+        nestedMessageBuilder_ = parsed.nestedMessageBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 90: {
+              parseOptionalMsgField(input, extensionRegistry);
+              break;
+            } // case 90
+            case 98: {
+              parseOptionalProto2SubmessageField(input, extensionRegistry);
+              break;
+            } // case 98
+            case 410: {
+              parseRequiredMsgField(input, extensionRegistry);
+              break;
+            } // case 410
+            case 488: {
+              parseOneofInt32(input);
+              break;
+            } // case 488
+            case 496: {
+              parseOneofInt64(input);
+              break;
+            } // case 496
+            case 504: {
+              parseOneofUint32(input);
+              break;
+            } // case 504
+            case 512: {
+              parseOneofUint64(input);
+              break;
+            } // case 512
+            case 520: {
+              parseOneofBool(input);
+              break;
+            } // case 520
+            case 529: {
+              parseOneofDouble(input);
+              break;
+            } // case 529
+            case 541: {
+              parseOneofFloat(input);
+              break;
+            } // case 541
+            case 546: {
+              parseOneofString(input);
+              break;
+            } // case 546
+            case 554: {
+              parseOneofBytes(input);
+              break;
+            } // case 554
+            case 560: {
+              parseOneofEnum(input);
+              break;
+            } // case 560
+            case 570: {
+              parseOneofMsg(input, extensionRegistry);
+              break;
+            } // case 570
+            case 642: {
+              parseNestedMessageField(input, extensionRegistry);
+              break;
+            } // case 642
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
+      private void retainParsedAlternatives() {
+        switch (myOneofCase_) {
+          case 71:
+            if (myOneof_ instanceof com.google.protobuf.Message.Builder) {
+              com.google.protobuf.Message.Builder parsed =
+                  (com.google.protobuf.Message.Builder) myOneof_;
+              myOneof_ = A.B.C.RubyGeneratedCodeProto2.TestMessage.getDefaultInstance();
+              adopt(A.B.C.RubyGeneratedCodeProto2.TestMessage.parser(),
+                  internalGetOneofMsgFieldBuilder().getBuilder(), parsed);
+            } else {
+              retainParsedAlternatives(A.B.C.RubyGeneratedCodeProto2.TestMessage.parser(),
+                  internalGetOneofMsgFieldBuilder().getBuilder());
+            }
+            break;
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:A.B.C.TestMessage)
     }
 
@@ -8071,20 +9166,36 @@ public final class RubyGeneratedCodeProto2 extends com.google.protobuf.Generated
     }
 
     private static final com.google.protobuf.Parser<TestMessage>
-        PARSER = new com.google.protobuf.AbstractParser<TestMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMessage>() {
       @java.lang.Override
       public TestMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        return (TestMessage) Builder.parsePartialFrom(
+        input, extensionRegistry, false);
+  }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
       }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
+        ((Builder) builder).retainParsedAlternatives();
+  }
     };
 
     public static com.google.protobuf.Parser<TestMessage> parser() {

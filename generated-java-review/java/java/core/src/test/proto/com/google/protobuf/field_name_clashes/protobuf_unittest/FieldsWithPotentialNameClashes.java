@@ -387,9 +387,16 @@ private static final long serialVersionUID = 0L;
               protobuf_unittest.FieldsWithPotentialNameClashes.class, protobuf_unittest.FieldsWithPotentialNameClashes.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using protobuf_unittest.FieldsWithPotentialNameClashes.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -937,6 +944,168 @@ private static final long serialVersionUID = 0L;
       bitField0_ |= 0x00000004;
     }
 
+    private static protobuf_unittest.FieldsWithPotentialNameClashes parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      protobuf_unittest.BlankMessage foo_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          protobuf_unittest.BlankMessage, protobuf_unittest.BlankMessage.Builder, protobuf_unittest.BlankMessageOrBuilder> fooBuilder_ =
+          null;
+      protobuf_unittest.BlankMessage fooField_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          protobuf_unittest.BlankMessage, protobuf_unittest.BlankMessage.Builder, protobuf_unittest.BlankMessageOrBuilder> fooFieldBuilder_ =
+          null;
+      protobuf_unittest.BlankMessage fooFieldAccessorTable_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          protobuf_unittest.BlankMessage, protobuf_unittest.BlankMessage.Builder, protobuf_unittest.BlankMessageOrBuilder> fooFieldAccessorTableBuilder_ =
+          null;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      int pendingTag = 0;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              if (foo_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              foo_ = protobuf_unittest.BlankMessage.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              if (fooField_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              fooField_ = protobuf_unittest.BlankMessage.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              if (fooFieldAccessorTable_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              fooFieldAccessorTable_ = protobuf_unittest.BlankMessage.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 26
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      if (pendingTag != 0) {
+        Builder builder = new Builder();
+        builder.bitField0_ = bitField0_;
+        builder.foo_ = foo_;
+        builder.fooField_ = fooField_;
+        builder.fooFieldAccessorTable_ = fooFieldAccessorTable_;
+        if (unknownFields != null) {
+          builder.setUnknownFieldSetBuilder(unknownFields);
+        }
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      protobuf_unittest.FieldsWithPotentialNameClashes result = new protobuf_unittest.FieldsWithPotentialNameClashes(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.foo_ = fooBuilder_ == null
+              ? foo_
+              : fooBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.fooField_ = fooFieldBuilder_ == null
+              ? fooField_
+              : fooFieldBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.fooFieldAccessorTable_ = fooFieldAccessorTableBuilder_ == null
+              ? fooFieldAccessorTable_
+              : fooFieldAccessorTableBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 10: {
+            parseFooField(input, extensionRegistry);
+            break;
+          } // case 10
+          case 18: {
+            parseFooFieldField(input, extensionRegistry);
+            break;
+          } // case 18
+          case 26: {
+            parseFooFieldAccessorTableField(input, extensionRegistry);
+            break;
+          } // case 26
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:protobuf_unittest.FieldsWithPotentialNameClashes)
   }
 
@@ -957,14 +1126,8 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<FieldsWithPotentialNameClashes> parser() {

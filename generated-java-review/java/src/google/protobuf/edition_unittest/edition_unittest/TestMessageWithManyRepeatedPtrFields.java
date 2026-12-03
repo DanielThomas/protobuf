@@ -2011,9 +2011,16 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestMessageWithManyRepeatedPtrFields.class, edition_unittest.TestMessageWithManyRepeatedPtrFields.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestMessageWithManyRepeatedPtrFields.newBuilder()
     private Builder() {
-
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -6339,6 +6346,403 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    private static edition_unittest.TestMessageWithManyRepeatedPtrFields parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      int bitField0_ = 0;
+      com.google.protobuf.LazyStringArrayList repeatedString1_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString2_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString3_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString4_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString5_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString6_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString7_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString8_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString9_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString10_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString11_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString12_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString13_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString14_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString15_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString16_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString17_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString18_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString19_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString20_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString21_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString22_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString23_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString24_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString25_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString26_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString27_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString28_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString29_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString30_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString31_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.LazyStringArrayList repeatedString32_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      int pendingTag = 0;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              bitField0_ |= 0x00000001; if (!repeatedString1_.isModifiable()) repeatedString1_ = new com.google.protobuf.LazyStringArrayList(repeatedString1_);
+              repeatedString1_.add(input.readStringRequireUtf8());
+              break;
+            } // case 10
+            case 18: {
+              bitField0_ |= 0x00000002; if (!repeatedString2_.isModifiable()) repeatedString2_ = new com.google.protobuf.LazyStringArrayList(repeatedString2_);
+              repeatedString2_.add(input.readStringRequireUtf8());
+              break;
+            } // case 18
+            case 26: {
+              bitField0_ |= 0x00000004; if (!repeatedString3_.isModifiable()) repeatedString3_ = new com.google.protobuf.LazyStringArrayList(repeatedString3_);
+              repeatedString3_.add(input.readStringRequireUtf8());
+              break;
+            } // case 26
+            case 34: {
+              bitField0_ |= 0x00000008; if (!repeatedString4_.isModifiable()) repeatedString4_ = new com.google.protobuf.LazyStringArrayList(repeatedString4_);
+              repeatedString4_.add(input.readStringRequireUtf8());
+              break;
+            } // case 34
+            case 42: {
+              bitField0_ |= 0x00000010; if (!repeatedString5_.isModifiable()) repeatedString5_ = new com.google.protobuf.LazyStringArrayList(repeatedString5_);
+              repeatedString5_.add(input.readStringRequireUtf8());
+              break;
+            } // case 42
+            case 50: {
+              bitField0_ |= 0x00000020; if (!repeatedString6_.isModifiable()) repeatedString6_ = new com.google.protobuf.LazyStringArrayList(repeatedString6_);
+              repeatedString6_.add(input.readStringRequireUtf8());
+              break;
+            } // case 50
+            case 58: {
+              bitField0_ |= 0x00000040; if (!repeatedString7_.isModifiable()) repeatedString7_ = new com.google.protobuf.LazyStringArrayList(repeatedString7_);
+              repeatedString7_.add(input.readStringRequireUtf8());
+              break;
+            } // case 58
+            case 66: {
+              bitField0_ |= 0x00000080; if (!repeatedString8_.isModifiable()) repeatedString8_ = new com.google.protobuf.LazyStringArrayList(repeatedString8_);
+              repeatedString8_.add(input.readStringRequireUtf8());
+              break;
+            } // case 66
+            case 74: {
+              bitField0_ |= 0x00000100; if (!repeatedString9_.isModifiable()) repeatedString9_ = new com.google.protobuf.LazyStringArrayList(repeatedString9_);
+              repeatedString9_.add(input.readStringRequireUtf8());
+              break;
+            } // case 74
+            case 82: {
+              bitField0_ |= 0x00000200; if (!repeatedString10_.isModifiable()) repeatedString10_ = new com.google.protobuf.LazyStringArrayList(repeatedString10_);
+              repeatedString10_.add(input.readStringRequireUtf8());
+              break;
+            } // case 82
+            case 90: {
+              bitField0_ |= 0x00000400; if (!repeatedString11_.isModifiable()) repeatedString11_ = new com.google.protobuf.LazyStringArrayList(repeatedString11_);
+              repeatedString11_.add(input.readStringRequireUtf8());
+              break;
+            } // case 90
+            case 98: {
+              bitField0_ |= 0x00000800; if (!repeatedString12_.isModifiable()) repeatedString12_ = new com.google.protobuf.LazyStringArrayList(repeatedString12_);
+              repeatedString12_.add(input.readStringRequireUtf8());
+              break;
+            } // case 98
+            case 106: {
+              bitField0_ |= 0x00001000; if (!repeatedString13_.isModifiable()) repeatedString13_ = new com.google.protobuf.LazyStringArrayList(repeatedString13_);
+              repeatedString13_.add(input.readStringRequireUtf8());
+              break;
+            } // case 106
+            case 114: {
+              bitField0_ |= 0x00002000; if (!repeatedString14_.isModifiable()) repeatedString14_ = new com.google.protobuf.LazyStringArrayList(repeatedString14_);
+              repeatedString14_.add(input.readStringRequireUtf8());
+              break;
+            } // case 114
+            case 122: {
+              bitField0_ |= 0x00004000; if (!repeatedString15_.isModifiable()) repeatedString15_ = new com.google.protobuf.LazyStringArrayList(repeatedString15_);
+              repeatedString15_.add(input.readStringRequireUtf8());
+              break;
+            } // case 122
+            case 130: {
+              bitField0_ |= 0x00008000; if (!repeatedString16_.isModifiable()) repeatedString16_ = new com.google.protobuf.LazyStringArrayList(repeatedString16_);
+              repeatedString16_.add(input.readStringRequireUtf8());
+              break;
+            } // case 130
+            case 138: {
+              bitField0_ |= 0x00010000; if (!repeatedString17_.isModifiable()) repeatedString17_ = new com.google.protobuf.LazyStringArrayList(repeatedString17_);
+              repeatedString17_.add(input.readStringRequireUtf8());
+              break;
+            } // case 138
+            case 146: {
+              bitField0_ |= 0x00020000; if (!repeatedString18_.isModifiable()) repeatedString18_ = new com.google.protobuf.LazyStringArrayList(repeatedString18_);
+              repeatedString18_.add(input.readStringRequireUtf8());
+              break;
+            } // case 146
+            case 154: {
+              bitField0_ |= 0x00040000; if (!repeatedString19_.isModifiable()) repeatedString19_ = new com.google.protobuf.LazyStringArrayList(repeatedString19_);
+              repeatedString19_.add(input.readStringRequireUtf8());
+              break;
+            } // case 154
+            case 162: {
+              bitField0_ |= 0x00080000; if (!repeatedString20_.isModifiable()) repeatedString20_ = new com.google.protobuf.LazyStringArrayList(repeatedString20_);
+              repeatedString20_.add(input.readStringRequireUtf8());
+              break;
+            } // case 162
+            case 170: {
+              bitField0_ |= 0x00100000; if (!repeatedString21_.isModifiable()) repeatedString21_ = new com.google.protobuf.LazyStringArrayList(repeatedString21_);
+              repeatedString21_.add(input.readStringRequireUtf8());
+              break;
+            } // case 170
+            case 178: {
+              bitField0_ |= 0x00200000; if (!repeatedString22_.isModifiable()) repeatedString22_ = new com.google.protobuf.LazyStringArrayList(repeatedString22_);
+              repeatedString22_.add(input.readStringRequireUtf8());
+              break;
+            } // case 178
+            case 186: {
+              bitField0_ |= 0x00400000; if (!repeatedString23_.isModifiable()) repeatedString23_ = new com.google.protobuf.LazyStringArrayList(repeatedString23_);
+              repeatedString23_.add(input.readStringRequireUtf8());
+              break;
+            } // case 186
+            case 194: {
+              bitField0_ |= 0x00800000; if (!repeatedString24_.isModifiable()) repeatedString24_ = new com.google.protobuf.LazyStringArrayList(repeatedString24_);
+              repeatedString24_.add(input.readStringRequireUtf8());
+              break;
+            } // case 194
+            case 202: {
+              bitField0_ |= 0x01000000; if (!repeatedString25_.isModifiable()) repeatedString25_ = new com.google.protobuf.LazyStringArrayList(repeatedString25_);
+              repeatedString25_.add(input.readStringRequireUtf8());
+              break;
+            } // case 202
+            case 210: {
+              bitField0_ |= 0x02000000; if (!repeatedString26_.isModifiable()) repeatedString26_ = new com.google.protobuf.LazyStringArrayList(repeatedString26_);
+              repeatedString26_.add(input.readStringRequireUtf8());
+              break;
+            } // case 210
+            case 218: {
+              bitField0_ |= 0x04000000; if (!repeatedString27_.isModifiable()) repeatedString27_ = new com.google.protobuf.LazyStringArrayList(repeatedString27_);
+              repeatedString27_.add(input.readStringRequireUtf8());
+              break;
+            } // case 218
+            case 226: {
+              bitField0_ |= 0x08000000; if (!repeatedString28_.isModifiable()) repeatedString28_ = new com.google.protobuf.LazyStringArrayList(repeatedString28_);
+              repeatedString28_.add(input.readStringRequireUtf8());
+              break;
+            } // case 226
+            case 234: {
+              bitField0_ |= 0x10000000; if (!repeatedString29_.isModifiable()) repeatedString29_ = new com.google.protobuf.LazyStringArrayList(repeatedString29_);
+              repeatedString29_.add(input.readStringRequireUtf8());
+              break;
+            } // case 234
+            case 242: {
+              bitField0_ |= 0x20000000; if (!repeatedString30_.isModifiable()) repeatedString30_ = new com.google.protobuf.LazyStringArrayList(repeatedString30_);
+              repeatedString30_.add(input.readStringRequireUtf8());
+              break;
+            } // case 242
+            case 250: {
+              bitField0_ |= 0x40000000; if (!repeatedString31_.isModifiable()) repeatedString31_ = new com.google.protobuf.LazyStringArrayList(repeatedString31_);
+              repeatedString31_.add(input.readStringRequireUtf8());
+              break;
+            } // case 250
+            case 258: {
+              bitField0_ |= 0x80000000; if (!repeatedString32_.isModifiable()) repeatedString32_ = new com.google.protobuf.LazyStringArrayList(repeatedString32_);
+              repeatedString32_.add(input.readStringRequireUtf8());
+              break;
+            } // case 258
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      edition_unittest.TestMessageWithManyRepeatedPtrFields result = new edition_unittest.TestMessageWithManyRepeatedPtrFields(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          repeatedString1_.makeImmutable();
+          result.repeatedString1_ = repeatedString1_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          repeatedString2_.makeImmutable();
+          result.repeatedString2_ = repeatedString2_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          repeatedString3_.makeImmutable();
+          result.repeatedString3_ = repeatedString3_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          repeatedString4_.makeImmutable();
+          result.repeatedString4_ = repeatedString4_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          repeatedString5_.makeImmutable();
+          result.repeatedString5_ = repeatedString5_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          repeatedString6_.makeImmutable();
+          result.repeatedString6_ = repeatedString6_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          repeatedString7_.makeImmutable();
+          result.repeatedString7_ = repeatedString7_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          repeatedString8_.makeImmutable();
+          result.repeatedString8_ = repeatedString8_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          repeatedString9_.makeImmutable();
+          result.repeatedString9_ = repeatedString9_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          repeatedString10_.makeImmutable();
+          result.repeatedString10_ = repeatedString10_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          repeatedString11_.makeImmutable();
+          result.repeatedString11_ = repeatedString11_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          repeatedString12_.makeImmutable();
+          result.repeatedString12_ = repeatedString12_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          repeatedString13_.makeImmutable();
+          result.repeatedString13_ = repeatedString13_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          repeatedString14_.makeImmutable();
+          result.repeatedString14_ = repeatedString14_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          repeatedString15_.makeImmutable();
+          result.repeatedString15_ = repeatedString15_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          repeatedString16_.makeImmutable();
+          result.repeatedString16_ = repeatedString16_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          repeatedString17_.makeImmutable();
+          result.repeatedString17_ = repeatedString17_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          repeatedString18_.makeImmutable();
+          result.repeatedString18_ = repeatedString18_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          repeatedString19_.makeImmutable();
+          result.repeatedString19_ = repeatedString19_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          repeatedString20_.makeImmutable();
+          result.repeatedString20_ = repeatedString20_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          repeatedString21_.makeImmutable();
+          result.repeatedString21_ = repeatedString21_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          repeatedString22_.makeImmutable();
+          result.repeatedString22_ = repeatedString22_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          repeatedString23_.makeImmutable();
+          result.repeatedString23_ = repeatedString23_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          repeatedString24_.makeImmutable();
+          result.repeatedString24_ = repeatedString24_;
+        }
+        if (((from_bitField0_ & 0x01000000) != 0)) {
+          repeatedString25_.makeImmutable();
+          result.repeatedString25_ = repeatedString25_;
+        }
+        if (((from_bitField0_ & 0x02000000) != 0)) {
+          repeatedString26_.makeImmutable();
+          result.repeatedString26_ = repeatedString26_;
+        }
+        if (((from_bitField0_ & 0x04000000) != 0)) {
+          repeatedString27_.makeImmutable();
+          result.repeatedString27_ = repeatedString27_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          repeatedString28_.makeImmutable();
+          result.repeatedString28_ = repeatedString28_;
+        }
+        if (((from_bitField0_ & 0x10000000) != 0)) {
+          repeatedString29_.makeImmutable();
+          result.repeatedString29_ = repeatedString29_;
+        }
+        if (((from_bitField0_ & 0x20000000) != 0)) {
+          repeatedString30_.makeImmutable();
+          result.repeatedString30_ = repeatedString30_;
+        }
+        if (((from_bitField0_ & 0x40000000) != 0)) {
+          repeatedString31_.makeImmutable();
+          result.repeatedString31_ = repeatedString31_;
+        }
+        if (((from_bitField0_ & 0x80000000) != 0)) {
+          repeatedString32_.makeImmutable();
+          result.repeatedString32_ = repeatedString32_;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestMessageWithManyRepeatedPtrFields)
   }
 
@@ -6359,14 +6763,8 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<TestMessageWithManyRepeatedPtrFields> parser() {

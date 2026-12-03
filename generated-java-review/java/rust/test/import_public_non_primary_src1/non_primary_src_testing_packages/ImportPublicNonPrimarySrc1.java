@@ -333,9 +333,16 @@ public final class ImportPublicNonPrimarySrc1 extends com.google.protobuf.Genera
                 non_primary_src_testing_packages.ImportPublicNonPrimarySrc1.NonPrimarySrcPubliclyImportedMsg1.class, non_primary_src_testing_packages.ImportPublicNonPrimarySrc1.NonPrimarySrcPubliclyImportedMsg1.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using non_primary_src_testing_packages.ImportPublicNonPrimarySrc1.NonPrimarySrcPubliclyImportedMsg1.newBuilder()
       private Builder() {
-
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -428,6 +435,45 @@ public final class ImportPublicNonPrimarySrc1 extends com.google.protobuf.Genera
         return this;
       }
 
+      private static non_primary_src_testing_packages.ImportPublicNonPrimarySrc1.NonPrimarySrcPubliclyImportedMsg1 parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        non_primary_src_testing_packages.ImportPublicNonPrimarySrc1.NonPrimarySrcPubliclyImportedMsg1 result = new non_primary_src_testing_packages.ImportPublicNonPrimarySrc1.NonPrimarySrcPubliclyImportedMsg1(null);
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:non_primary_src_testing_packages.NonPrimarySrcPubliclyImportedMsg1)
     }
 
@@ -448,14 +494,8 @@ public final class ImportPublicNonPrimarySrc1 extends com.google.protobuf.Genera
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<NonPrimarySrcPubliclyImportedMsg1> parser() {
