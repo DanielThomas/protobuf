@@ -610,9 +610,16 @@ com.google.protobuf.test.ColdRight defaultValue) {
               com.google.protobuf.test.ColdLeft.class, com.google.protobuf.test.ColdLeft.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protobuf.test.ColdLeft.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -1410,6 +1417,237 @@ com.google.protobuf.test.ColdRight defaultValue) {
       return this;
     }
 
+    private static com.google.protobuf.test.ColdLeftOrBuilder parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+    boolean hosted)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      int choiceCase_ = 0;
+      java.lang.Object choice_ = null;
+      int value_ = 0;
+      com.google.protobuf.test.ColdRight child_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          com.google.protobuf.test.ColdRight, com.google.protobuf.test.ColdRight.Builder, com.google.protobuf.test.ColdRightOrBuilder> childBuilder_ =
+          null;
+      com.google.protobuf.MapFieldBuilder<
+          java.lang.String, com.google.protobuf.test.ColdRightOrBuilder, com.google.protobuf.test.ColdRight, com.google.protobuf.test.ColdRight.Builder> children_ = null;
+      java.lang.Object text_ = null;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      int pendingTag = 0;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              value_ = input.readInt32();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 18: {
+              if (child_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              child_ = com.google.protobuf.test.ColdRight.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26:
+            {
+              if (choiceCase_ != 0) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              com.google.protobuf.Parser<? extends com.google.protobuf.MessageLite> parser;
+              java.lang.Object value;
+              int mask;
+              switch (tag) {
+                default:
+                  parser = com.google.protobuf.test.ColdRight.parser();
+                  value = com.google.protobuf.test.ColdRight.getDefaultInstance();
+                  mask = 0x00000010;
+              }
+              if (!parsesAlternatives(parser)) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              choiceCase_ = tag >>> 3;
+              choice_ = value;
+              bitField0_ |= mask;
+              final int oldLimit = input.pushLimitBeforeMessage();
+              try {
+                choice_ = parseAlternative(parser, input, extensionRegistry);
+              } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                if (e.getUnfinishedMessage() != null) {
+                  choice_ = e.getUnfinishedMessage();
+                }
+                throw e;
+              }
+              input.popLimitAfterMessage(oldLimit);
+              if (choice_ instanceof com.google.protobuf.Message.Builder) {
+                pendingTag = -1;
+                done = true;
+              }
+              break;
+            }
+            case 34: {
+              com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.test.ColdRight>
+              children__ = input.readMessage(
+                  ChildrenDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+              (children_ != null ? children_ : (children_ = new com.google.protobuf.MapFieldBuilder<>(childrenConverter))).ensureBuilderMap().put(
+                  children__.getKey(), children__.getValue());
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 34
+            case 42: {
+              text_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 42
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      if (pendingTag != 0) {
+        Builder builder = new Builder();
+        builder.bitField0_ = bitField0_;
+        builder.choiceCase_ = choiceCase_;
+        builder.choice_ = choice_;
+        builder.value_ = value_;
+        builder.child_ = child_;
+        builder.children_ = children_;
+        builder.text_ = text_;
+        if (unknownFields != null) {
+          builder.setUnknownFieldSetBuilder(unknownFields);
+        }
+        builder.retainParsedAlternatives();
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return hosted ? builder : builder.buildPartial();
+      }
+      com.google.protobuf.test.ColdLeft result = new com.google.protobuf.test.ColdLeft(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.value_ = value_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.child_ = childBuilder_ == null
+              ? child_
+              : childBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.text_ = text_;
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.children_ = children_.build(ChildrenDefaultEntryHolder.defaultEntry);
+        }
+        to_bitField0_ |= (from_bitField0_ & 0x00000010);
+        if ((from_bitField0_ & 0x00000010) != 0) {
+          result.choiceCase_ = choiceCase_;
+          result.choice_ = choice_;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private void adopt(Builder parsed) {
+      bitField0_ = parsed.bitField0_;
+      choiceCase_ = parsed.choiceCase_;
+      choice_ = parsed.choice_;
+      value_ = parsed.value_;
+      child_ = parsed.child_;
+      childBuilder_ = parsed.childBuilder_;
+      selectedBuilder_ = parsed.selectedBuilder_;
+      children_ = parsed.children_;
+      text_ = parsed.text_;
+      setUnknownFields(parsed.getUnknownFields());
+      onChanged();
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 18: {
+            parseChildField(input, extensionRegistry);
+            break;
+          } // case 18
+          case 26: {
+            parseSelected(input, extensionRegistry);
+            break;
+          } // case 26
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
+    private void retainParsedAlternatives() {
+      switch (choiceCase_) {
+        case 3:
+          if (choice_ instanceof com.google.protobuf.Message.Builder) {
+            com.google.protobuf.Message.Builder parsed =
+                (com.google.protobuf.Message.Builder) choice_;
+            choice_ = com.google.protobuf.test.ColdRight.getDefaultInstance();
+            adopt(com.google.protobuf.test.ColdRight.parser(),
+                internalGetSelectedFieldBuilder().getBuilder(), parsed);
+          } else {
+            retainParsedAlternatives(com.google.protobuf.test.ColdRight.parser(),
+                internalGetSelectedFieldBuilder().getBuilder());
+          }
+          break;
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:com.google.protobuf.test.ColdLeft)
   }
 
@@ -1424,20 +1662,36 @@ com.google.protobuf.test.ColdRight defaultValue) {
   }
 
   private static final com.google.protobuf.Parser<ColdLeft>
-      PARSER = new com.google.protobuf.AbstractParser<ColdLeft>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<ColdLeft>() {
     @java.lang.Override
     public ColdLeft parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      return (ColdLeft) Builder.parsePartialFrom(
+        input, extensionRegistry, false);
+  }
+
+    @java.lang.Override
+    protected com.google.protobuf.MessageOrBuilder parseAlternative(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return Builder.parsePartialFrom(input, extensionRegistry, true);
     }
+
+    @java.lang.Override
+    protected void adopt(
+        com.google.protobuf.Message.Builder builder,
+        com.google.protobuf.Message.Builder parsed) {
+      ((Builder) builder).adopt((Builder) parsed);
+    }
+
+    @java.lang.Override
+    protected void retainParsedAlternatives(
+        com.google.protobuf.Message.Builder builder) {
+      ((Builder) builder).retainParsedAlternatives();
+  }
   };
 
   public static com.google.protobuf.Parser<ColdLeft> parser() {

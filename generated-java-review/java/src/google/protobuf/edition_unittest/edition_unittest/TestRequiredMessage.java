@@ -407,9 +407,16 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestRequiredMessage.class, edition_unittest.TestRequiredMessage.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestRequiredMessage.newBuilder()
     private Builder() {
-      maybeForceBuilderInitialization();
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -1118,6 +1125,169 @@ private static final long serialVersionUID = 0L;
       bitField0_ |= 0x00000002;
     }
 
+    private static edition_unittest.TestRequiredMessage parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      edition_unittest.TestRequired optionalMessage_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          edition_unittest.TestRequired, edition_unittest.TestRequired.Builder, edition_unittest.TestRequiredOrBuilder> optionalMessageBuilder_ =
+          null;
+      com.google.protobuf.Internal.ProtobufList<edition_unittest.TestRequired> repeatedMessage_ =
+          emptyList(edition_unittest.TestRequired.class);
+      com.google.protobuf.RepeatedFieldBuilder<
+          edition_unittest.TestRequired, edition_unittest.TestRequired.Builder, edition_unittest.TestRequiredOrBuilder> repeatedMessageBuilder_ =
+          null;
+      edition_unittest.TestRequired requiredMessage_ = null;
+      com.google.protobuf.SingleFieldBuilder<
+          edition_unittest.TestRequired, edition_unittest.TestRequired.Builder, edition_unittest.TestRequiredOrBuilder> requiredMessageBuilder_ =
+          null;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      int pendingTag = 0;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              if (optionalMessage_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              optionalMessage_ = edition_unittest.TestRequired.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              final int oldLimit = input.pushLimitBeforeMessage();
+              edition_unittest.TestRequired m = edition_unittest.TestRequired.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              if (repeatedMessageBuilder_ == null) {
+                bitField0_ |= 0x00000004; if (!repeatedMessage_.isModifiable()) repeatedMessage_ = makeMutableCopy(repeatedMessage_);
+                repeatedMessage_.add(m);
+              } else {
+                repeatedMessageBuilder_.addMessage(m);
+                bitField0_ |= 0x00000004;
+
+              }
+              break;
+            } // case 18
+            case 26: {
+              if (requiredMessage_ != null) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              requiredMessage_ = edition_unittest.TestRequired.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 26
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      if (pendingTag != 0) {
+        Builder builder = new Builder();
+        builder.bitField0_ = bitField0_;
+        builder.optionalMessage_ = optionalMessage_;
+        builder.repeatedMessage_ = repeatedMessage_;
+        builder.requiredMessage_ = requiredMessage_;
+        if (unknownFields != null) {
+          builder.setUnknownFieldSetBuilder(unknownFields);
+        }
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      edition_unittest.TestRequiredMessage result = new edition_unittest.TestRequiredMessage(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.optionalMessage_ = optionalMessageBuilder_ == null
+              ? optionalMessage_
+              : optionalMessageBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.requiredMessage_ = requiredMessageBuilder_ == null
+              ? requiredMessage_
+              : requiredMessageBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (repeatedMessageBuilder_ == null) {
+          repeatedMessage_.makeImmutable();
+          result.repeatedMessage_ = repeatedMessage_;
+        } else {
+          result.repeatedMessage_ = repeatedMessageBuilder_.buildProtobufList();
+        }
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 10: {
+            parseOptionalMessageField(input, extensionRegistry);
+            break;
+          } // case 10
+          case 26: {
+            parseRequiredMessageField(input, extensionRegistry);
+            break;
+          } // case 26
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestRequiredMessage)
   }
 
@@ -1138,14 +1308,8 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<TestRequiredMessage> parser() {

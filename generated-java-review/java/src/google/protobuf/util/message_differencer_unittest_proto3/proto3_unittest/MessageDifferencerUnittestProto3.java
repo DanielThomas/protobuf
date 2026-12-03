@@ -549,9 +549,16 @@ public final class MessageDifferencerUnittestProto3 extends com.google.protobuf.
                 proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.class, proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.newBuilder()
       private Builder() {
-        maybeForceBuilderInitialization();
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -1319,6 +1326,186 @@ public final class MessageDifferencerUnittestProto3 extends com.google.protobuf.
         return this;
       }
 
+      private static proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = new Builder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        int bitField0_ = 0;
+        boolean noPresenceBool_ = false;
+        proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField noPresenceNested_ = null;
+        com.google.protobuf.SingleFieldBuilder<
+            proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField, proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.Builder, proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceFieldOrBuilder> noPresenceNestedBuilder_ =
+            null;
+        com.google.protobuf.Internal.ProtobufList<proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField> noPresenceRepeatedNested_ =
+            emptyList(proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.class);
+        com.google.protobuf.RepeatedFieldBuilder<
+            proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField, proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.Builder, proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceFieldOrBuilder> noPresenceRepeatedNestedBuilder_ =
+            null;
+        java.lang.Object noPresenceString_ = null;
+        boolean noPresenceBool2_ = false;
+        boolean noPresenceBool3_ = false;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        int pendingTag = 0;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                noPresenceBool_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 8
+              case 18: {
+                if (noPresenceNested_ != null) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                final int oldLimit = input.pushLimitBeforeMessage();
+                noPresenceNested_ = proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              case 26: {
+                final int oldLimit = input.pushLimitBeforeMessage();
+                proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField m = proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField.parser().parsePartialFrom(input, extensionRegistry);
+                input.popLimitAfterMessage(oldLimit);
+                if (noPresenceRepeatedNestedBuilder_ == null) {
+                  bitField0_ |= 0x00000004; if (!noPresenceRepeatedNested_.isModifiable()) noPresenceRepeatedNested_ = makeMutableCopy(noPresenceRepeatedNested_);
+                  noPresenceRepeatedNested_.add(m);
+                } else {
+                  noPresenceRepeatedNestedBuilder_.addMessage(m);
+                  bitField0_ |= 0x00000004;
+
+                }
+                break;
+              } // case 26
+              case 34: {
+                noPresenceString_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                noPresenceBool2_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                noPresenceBool3_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        if (pendingTag != 0) {
+          Builder builder = new Builder();
+          builder.bitField0_ = bitField0_;
+          builder.noPresenceBool_ = noPresenceBool_;
+          builder.noPresenceNested_ = noPresenceNested_;
+          builder.noPresenceRepeatedNested_ = noPresenceRepeatedNested_;
+          builder.noPresenceString_ = noPresenceString_;
+          builder.noPresenceBool2_ = noPresenceBool2_;
+          builder.noPresenceBool3_ = noPresenceBool3_;
+          if (unknownFields != null) {
+            builder.setUnknownFieldSetBuilder(unknownFields);
+          }
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+        proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField result = new proto3_unittest.MessageDifferencerUnittestProto3.TestNoPresenceField(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.noPresenceNested_ = noPresenceNestedBuilder_ == null
+                ? noPresenceNested_
+                : noPresenceNestedBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.noPresenceBool_ = noPresenceBool_;
+            
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+          if (noPresenceRepeatedNestedBuilder_ == null) {
+            noPresenceRepeatedNested_.makeImmutable();
+            result.noPresenceRepeatedNested_ = noPresenceRepeatedNested_;
+          } else {
+            result.noPresenceRepeatedNested_ = noPresenceRepeatedNestedBuilder_.buildProtobufList();
+          }
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.noPresenceString_ = noPresenceString_;
+            ;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.noPresenceBool2_ = noPresenceBool2_;
+            
+          }
+          if (((from_bitField0_ & 0x00000020) != 0)) {
+            result.noPresenceBool3_ = noPresenceBool3_;
+            
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 18: {
+              parseNoPresenceNestedField(input, extensionRegistry);
+              break;
+            } // case 18
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:proto3_unittest.TestNoPresenceField)
     }
 
@@ -1339,14 +1526,8 @@ public final class MessageDifferencerUnittestProto3 extends com.google.protobuf.
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<TestNoPresenceField> parser() {

@@ -26,6 +26,7 @@ private static final long serialVersionUID = 0L;
   // Use TestCord.newBuilder() to construct.
   private TestCord(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
     super(builder);
+    optionalBytesCordDefault_ = DEFAULT_INSTANCE.optionalBytesCordDefault_;
   }
   private TestCord() {
     optionalBytesCord_ = com.google.protobuf.ByteString.EMPTY;
@@ -71,7 +72,7 @@ private static final long serialVersionUID = 0L;
   }
 
   public static final int OPTIONAL_BYTES_CORD_DEFAULT_FIELD_NUMBER = 2;
-  private com.google.protobuf.ByteString optionalBytesCordDefault_ = com.google.protobuf.Internal.bytesDefaultValue("hello");
+  private com.google.protobuf.ByteString optionalBytesCordDefault_;
   /**
    * <code>bytes optional_bytes_cord_default = 2 [default = "hello", features = { ... }</code>
    * @return Whether the optionalBytesCordDefault field is set.
@@ -291,14 +292,22 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestCord.class, edition_unittest.TestCord.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestCord.newBuilder()
     private Builder() {
-
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessage.BuilderParent parent) {
       super(parent);
+      optionalBytesCordDefault_ = getDefaultInstance().getOptionalBytesCordDefault();
 
     }
     @java.lang.Override
@@ -306,7 +315,7 @@ private static final long serialVersionUID = 0L;
       super.clear();
       bitField0_ = 0;
       optionalBytesCord_ = com.google.protobuf.ByteString.EMPTY;
-      optionalBytesCordDefault_ = com.google.protobuf.Internal.bytesDefaultValue("hello");
+      optionalBytesCordDefault_ = getDefaultInstance().getOptionalBytesCordDefault();
       return this;
     }
 
@@ -461,7 +470,7 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
-    private com.google.protobuf.ByteString optionalBytesCordDefault_ = com.google.protobuf.Internal.bytesDefaultValue("hello");
+    private com.google.protobuf.ByteString optionalBytesCordDefault_;
     /**
      * <code>bytes optional_bytes_cord_default = 2 [default = "hello", features = { ... }</code>
      * @return Whether the optionalBytesCordDefault field is set.
@@ -501,6 +510,70 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    private static edition_unittest.TestCord parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      int bitField0_ = 0;
+      com.google.protobuf.ByteString optionalBytesCord_ = com.google.protobuf.ByteString.EMPTY;
+      com.google.protobuf.ByteString optionalBytesCordDefault_ = getDefaultInstance().getOptionalBytesCordDefault();
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              optionalBytesCord_ = input.readBytes();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            case 18: {
+              optionalBytesCordDefault_ = input.readBytes();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      edition_unittest.TestCord result = new edition_unittest.TestCord(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.optionalBytesCord_ = optionalBytesCord_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.optionalBytesCordDefault_ = optionalBytesCordDefault_;
+          to_bitField0_ |= 0x00000002;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestCord)
   }
 
@@ -521,14 +594,8 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<TestCord> parser() {
