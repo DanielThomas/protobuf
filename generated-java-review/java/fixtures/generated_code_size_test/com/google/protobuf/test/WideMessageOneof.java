@@ -414,9 +414,16 @@ private static final long serialVersionUID = 0L;
                 com.google.protobuf.test.WideMessageOneof.Child.class, com.google.protobuf.test.WideMessageOneof.Child.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using com.google.protobuf.test.WideMessageOneof.Child.newBuilder()
       private Builder() {
-
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -730,6 +737,82 @@ private static final long serialVersionUID = 0L;
         return this;
       }
 
+      private static com.google.protobuf.test.WideMessageOneof.Child parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        int bitField0_ = 0;
+        com.google.protobuf.Internal.IntList values_ = emptyIntListForParser();
+        java.lang.Object text_ = null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int v = input.readInt32();
+                bitField0_ |= 0x00000002; if (!values_.isModifiable()) values_ = makeMutableCopy(values_, /* capacity= */ -1);
+                values_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                bitField0_ |= 0x00000002; if (!values_.isModifiable()) values_ = makeMutableCopy(values_, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  values_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 18: {
+                text_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        com.google.protobuf.test.WideMessageOneof.Child result = new com.google.protobuf.test.WideMessageOneof.Child(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.text_ = text_;
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            values_.makeImmutable();
+            result.values_ = values_;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:generated_code_size_test.WideMessageOneof.Child)
     }
 
@@ -750,14 +833,8 @@ private static final long serialVersionUID = 0L;
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<Child> parser() {
@@ -8180,9 +8257,16 @@ private static final long serialVersionUID = 0L;
               com.google.protobuf.test.WideMessageOneof.class, com.google.protobuf.test.WideMessageOneof.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protobuf.test.WideMessageOneof.newBuilder()
     private Builder() {
-
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -33309,6 +33393,2109 @@ private static final long serialVersionUID = 0L;
       }
     }
 
+    private static com.google.protobuf.test.WideMessageOneofOrBuilder parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+    boolean hosted)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      int bitField1_ = 0;
+      int bitField2_ = 0;
+      int bitField3_ = 0;
+      int choiceCase_ = 0;
+      java.lang.Object choice_ = null;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      int pendingTag = 0;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10:
+            case 18:
+            case 26:
+            case 34:
+            case 42:
+            case 50:
+            case 58:
+            case 66:
+            case 74:
+            case 82:
+            case 90:
+            case 98:
+            case 106:
+            case 114:
+            case 122:
+            case 130:
+            case 138:
+            case 146:
+            case 154:
+            case 162:
+            case 170:
+            case 178:
+            case 186:
+            case 194:
+            case 202:
+            case 210:
+            case 218:
+            case 226:
+            case 234:
+            case 242:
+            case 250:
+            case 258:
+            case 266:
+            case 274:
+            case 282:
+            case 290:
+            case 298:
+            case 306:
+            case 314:
+            case 322:
+            case 330:
+            case 338:
+            case 346:
+            case 354:
+            case 362:
+            case 370:
+            case 378:
+            case 386:
+            case 394:
+            case 402:
+            case 410:
+            case 418:
+            case 426:
+            case 434:
+            case 442:
+            case 450:
+            case 458:
+            case 466:
+            case 474:
+            case 482:
+            case 490:
+            case 498:
+            case 506:
+            case 514:
+            case 522:
+            case 530:
+            case 538:
+            case 546:
+            case 554:
+            case 562:
+            case 570:
+            case 578:
+            case 586:
+            case 594:
+            case 602:
+            case 610:
+            case 618:
+            case 626:
+            case 634:
+            case 642:
+            case 650:
+            case 658:
+            case 666:
+            case 674:
+            case 682:
+            case 690:
+            case 698:
+            case 706:
+            case 714:
+            case 722:
+            case 730:
+            case 738:
+            case 746:
+            case 754:
+            case 762:
+            case 770:
+            case 778:
+            case 786:
+            case 794:
+            case 802:
+            case 810:
+            case 818:
+            case 826:
+            case 834:
+            case 842:
+            case 850:
+            case 858:
+            case 866:
+            case 874:
+            case 882:
+            case 890:
+            case 898:
+            case 906:
+            case 914:
+            case 922:
+            case 930:
+            case 938:
+            case 946:
+            case 954:
+            case 962:
+            case 970:
+            case 978:
+            case 986:
+            case 994:
+            case 1002:
+            case 1010:
+            case 1018:
+            case 1026:
+            {
+              if (choiceCase_ != 0) {
+                pendingTag = tag;
+                done = true;
+                break;
+              }
+              com.google.protobuf.Parser<? extends com.google.protobuf.MessageLite> parser;
+              java.lang.Object value;
+              int mask;
+              int bits;
+              switch (tag) {
+                case 10:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000001;
+                  bits = 0;
+                  break;
+                case 18:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000002;
+                  bits = 0;
+                  break;
+                case 26:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000004;
+                  bits = 0;
+                  break;
+                case 34:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000008;
+                  bits = 0;
+                  break;
+                case 42:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000010;
+                  bits = 0;
+                  break;
+                case 50:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000020;
+                  bits = 0;
+                  break;
+                case 58:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000040;
+                  bits = 0;
+                  break;
+                case 66:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000080;
+                  bits = 0;
+                  break;
+                case 74:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000100;
+                  bits = 0;
+                  break;
+                case 82:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000200;
+                  bits = 0;
+                  break;
+                case 90:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000400;
+                  bits = 0;
+                  break;
+                case 98:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000800;
+                  bits = 0;
+                  break;
+                case 106:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00001000;
+                  bits = 0;
+                  break;
+                case 114:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00002000;
+                  bits = 0;
+                  break;
+                case 122:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00004000;
+                  bits = 0;
+                  break;
+                case 130:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00008000;
+                  bits = 0;
+                  break;
+                case 138:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00010000;
+                  bits = 0;
+                  break;
+                case 146:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00020000;
+                  bits = 0;
+                  break;
+                case 154:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00040000;
+                  bits = 0;
+                  break;
+                case 162:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00080000;
+                  bits = 0;
+                  break;
+                case 170:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00100000;
+                  bits = 0;
+                  break;
+                case 178:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00200000;
+                  bits = 0;
+                  break;
+                case 186:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00400000;
+                  bits = 0;
+                  break;
+                case 194:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00800000;
+                  bits = 0;
+                  break;
+                case 202:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x01000000;
+                  bits = 0;
+                  break;
+                case 210:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x02000000;
+                  bits = 0;
+                  break;
+                case 218:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x04000000;
+                  bits = 0;
+                  break;
+                case 226:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x08000000;
+                  bits = 0;
+                  break;
+                case 234:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x10000000;
+                  bits = 0;
+                  break;
+                case 242:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x20000000;
+                  bits = 0;
+                  break;
+                case 250:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x40000000;
+                  bits = 0;
+                  break;
+                case 258:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x80000000;
+                  bits = 0;
+                  break;
+                case 266:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000001;
+                  bits = 1;
+                  break;
+                case 274:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000002;
+                  bits = 1;
+                  break;
+                case 282:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000004;
+                  bits = 1;
+                  break;
+                case 290:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000008;
+                  bits = 1;
+                  break;
+                case 298:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000010;
+                  bits = 1;
+                  break;
+                case 306:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000020;
+                  bits = 1;
+                  break;
+                case 314:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000040;
+                  bits = 1;
+                  break;
+                case 322:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000080;
+                  bits = 1;
+                  break;
+                case 330:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000100;
+                  bits = 1;
+                  break;
+                case 338:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000200;
+                  bits = 1;
+                  break;
+                case 346:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000400;
+                  bits = 1;
+                  break;
+                case 354:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000800;
+                  bits = 1;
+                  break;
+                case 362:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00001000;
+                  bits = 1;
+                  break;
+                case 370:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00002000;
+                  bits = 1;
+                  break;
+                case 378:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00004000;
+                  bits = 1;
+                  break;
+                case 386:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00008000;
+                  bits = 1;
+                  break;
+                case 394:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00010000;
+                  bits = 1;
+                  break;
+                case 402:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00020000;
+                  bits = 1;
+                  break;
+                case 410:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00040000;
+                  bits = 1;
+                  break;
+                case 418:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00080000;
+                  bits = 1;
+                  break;
+                case 426:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00100000;
+                  bits = 1;
+                  break;
+                case 434:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00200000;
+                  bits = 1;
+                  break;
+                case 442:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00400000;
+                  bits = 1;
+                  break;
+                case 450:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00800000;
+                  bits = 1;
+                  break;
+                case 458:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x01000000;
+                  bits = 1;
+                  break;
+                case 466:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x02000000;
+                  bits = 1;
+                  break;
+                case 474:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x04000000;
+                  bits = 1;
+                  break;
+                case 482:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x08000000;
+                  bits = 1;
+                  break;
+                case 490:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x10000000;
+                  bits = 1;
+                  break;
+                case 498:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x20000000;
+                  bits = 1;
+                  break;
+                case 506:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x40000000;
+                  bits = 1;
+                  break;
+                case 514:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x80000000;
+                  bits = 1;
+                  break;
+                case 522:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000001;
+                  bits = 2;
+                  break;
+                case 530:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000002;
+                  bits = 2;
+                  break;
+                case 538:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000004;
+                  bits = 2;
+                  break;
+                case 546:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000008;
+                  bits = 2;
+                  break;
+                case 554:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000010;
+                  bits = 2;
+                  break;
+                case 562:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000020;
+                  bits = 2;
+                  break;
+                case 570:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000040;
+                  bits = 2;
+                  break;
+                case 578:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000080;
+                  bits = 2;
+                  break;
+                case 586:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000100;
+                  bits = 2;
+                  break;
+                case 594:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000200;
+                  bits = 2;
+                  break;
+                case 602:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000400;
+                  bits = 2;
+                  break;
+                case 610:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000800;
+                  bits = 2;
+                  break;
+                case 618:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00001000;
+                  bits = 2;
+                  break;
+                case 626:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00002000;
+                  bits = 2;
+                  break;
+                case 634:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00004000;
+                  bits = 2;
+                  break;
+                case 642:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00008000;
+                  bits = 2;
+                  break;
+                case 650:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00010000;
+                  bits = 2;
+                  break;
+                case 658:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00020000;
+                  bits = 2;
+                  break;
+                case 666:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00040000;
+                  bits = 2;
+                  break;
+                case 674:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00080000;
+                  bits = 2;
+                  break;
+                case 682:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00100000;
+                  bits = 2;
+                  break;
+                case 690:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00200000;
+                  bits = 2;
+                  break;
+                case 698:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00400000;
+                  bits = 2;
+                  break;
+                case 706:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00800000;
+                  bits = 2;
+                  break;
+                case 714:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x01000000;
+                  bits = 2;
+                  break;
+                case 722:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x02000000;
+                  bits = 2;
+                  break;
+                case 730:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x04000000;
+                  bits = 2;
+                  break;
+                case 738:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x08000000;
+                  bits = 2;
+                  break;
+                case 746:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x10000000;
+                  bits = 2;
+                  break;
+                case 754:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x20000000;
+                  bits = 2;
+                  break;
+                case 762:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x40000000;
+                  bits = 2;
+                  break;
+                case 770:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x80000000;
+                  bits = 2;
+                  break;
+                case 778:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000001;
+                  bits = 3;
+                  break;
+                case 786:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000002;
+                  bits = 3;
+                  break;
+                case 794:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000004;
+                  bits = 3;
+                  break;
+                case 802:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000008;
+                  bits = 3;
+                  break;
+                case 810:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000010;
+                  bits = 3;
+                  break;
+                case 818:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000020;
+                  bits = 3;
+                  break;
+                case 826:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000040;
+                  bits = 3;
+                  break;
+                case 834:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000080;
+                  bits = 3;
+                  break;
+                case 842:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000100;
+                  bits = 3;
+                  break;
+                case 850:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000200;
+                  bits = 3;
+                  break;
+                case 858:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000400;
+                  bits = 3;
+                  break;
+                case 866:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00000800;
+                  bits = 3;
+                  break;
+                case 874:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00001000;
+                  bits = 3;
+                  break;
+                case 882:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00002000;
+                  bits = 3;
+                  break;
+                case 890:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00004000;
+                  bits = 3;
+                  break;
+                case 898:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00008000;
+                  bits = 3;
+                  break;
+                case 906:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00010000;
+                  bits = 3;
+                  break;
+                case 914:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00020000;
+                  bits = 3;
+                  break;
+                case 922:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00040000;
+                  bits = 3;
+                  break;
+                case 930:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00080000;
+                  bits = 3;
+                  break;
+                case 938:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00100000;
+                  bits = 3;
+                  break;
+                case 946:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00200000;
+                  bits = 3;
+                  break;
+                case 954:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00400000;
+                  bits = 3;
+                  break;
+                case 962:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x00800000;
+                  bits = 3;
+                  break;
+                case 970:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x01000000;
+                  bits = 3;
+                  break;
+                case 978:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x02000000;
+                  bits = 3;
+                  break;
+                case 986:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x04000000;
+                  bits = 3;
+                  break;
+                case 994:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x08000000;
+                  bits = 3;
+                  break;
+                case 1002:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x10000000;
+                  bits = 3;
+                  break;
+                case 1010:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x20000000;
+                  bits = 3;
+                  break;
+                case 1018:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x40000000;
+                  bits = 3;
+                  break;
+                default:
+                  parser = com.google.protobuf.test.WideMessageOneof.Child.parser();
+                  value = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+                  mask = 0x80000000;
+                  bits = 3;
+              }
+              choiceCase_ = tag >>> 3;
+              choice_ = value;
+              switch (bits) {
+                case 0:
+                  bitField0_ |= mask;
+                  break;
+                case 1:
+                  bitField1_ |= mask;
+                  break;
+                case 2:
+                  bitField2_ |= mask;
+                  break;
+                case 3:
+                  bitField3_ |= mask;
+                  break;
+              }
+              final int oldLimit = input.pushLimitBeforeMessage();
+              try {
+                choice_ = parser.parsePartialFrom(input, extensionRegistry);
+              } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                if (e.getUnfinishedMessage() != null) {
+                  choice_ = e.getUnfinishedMessage();
+                }
+                throw e;
+              }
+              input.popLimitAfterMessage(oldLimit);
+              break;
+            }
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      if (pendingTag != 0) {
+        Builder builder = new Builder();
+        builder.bitField0_ = bitField0_;
+        builder.bitField1_ = bitField1_;
+        builder.bitField2_ = bitField2_;
+        builder.bitField3_ = bitField3_;
+        builder.choiceCase_ = choiceCase_;
+        builder.choice_ = choice_;
+        if (unknownFields != null) {
+          builder.setUnknownFieldSetBuilder(unknownFields);
+        }
+        builder.retainParsedAlternatives();
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return hosted ? builder : builder.buildPartial();
+      }
+      com.google.protobuf.test.WideMessageOneof result = new com.google.protobuf.test.WideMessageOneof(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        to_bitField0_ |= (from_bitField0_ & 0xffffffff);
+        if ((from_bitField0_ & 0xffffffff) != 0) {
+          result.choiceCase_ = choiceCase_;
+          result.choice_ = choice_;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (bitField1_ != 0) {
+        int from_bitField1_ = bitField1_;
+        int to_bitField1_ = 0;
+        to_bitField1_ |= (from_bitField1_ & 0xffffffff);
+        if ((from_bitField1_ & 0xffffffff) != 0) {
+          result.choiceCase_ = choiceCase_;
+          result.choice_ = choice_;
+        }
+        result.bitField1_ |= to_bitField1_;
+      }
+      if (bitField2_ != 0) {
+        int from_bitField2_ = bitField2_;
+        int to_bitField2_ = 0;
+        to_bitField2_ |= (from_bitField2_ & 0xffffffff);
+        if ((from_bitField2_ & 0xffffffff) != 0) {
+          result.choiceCase_ = choiceCase_;
+          result.choice_ = choice_;
+        }
+        result.bitField2_ |= to_bitField2_;
+      }
+      if (bitField3_ != 0) {
+        int from_bitField3_ = bitField3_;
+        int to_bitField3_ = 0;
+        to_bitField3_ |= (from_bitField3_ & 0xffffffff);
+        if ((from_bitField3_ & 0xffffffff) != 0) {
+          result.choiceCase_ = choiceCase_;
+          result.choice_ = choice_;
+        }
+        result.bitField3_ |= to_bitField3_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private void adopt(Builder parsed) {
+      bitField0_ = parsed.bitField0_;
+      bitField1_ = parsed.bitField1_;
+      bitField2_ = parsed.bitField2_;
+      bitField3_ = parsed.bitField3_;
+      choiceCase_ = parsed.choiceCase_;
+      choice_ = parsed.choice_;
+      value1Builder_ = parsed.value1Builder_;
+      value2Builder_ = parsed.value2Builder_;
+      value3Builder_ = parsed.value3Builder_;
+      value4Builder_ = parsed.value4Builder_;
+      value5Builder_ = parsed.value5Builder_;
+      value6Builder_ = parsed.value6Builder_;
+      value7Builder_ = parsed.value7Builder_;
+      value8Builder_ = parsed.value8Builder_;
+      value9Builder_ = parsed.value9Builder_;
+      value10Builder_ = parsed.value10Builder_;
+      value11Builder_ = parsed.value11Builder_;
+      value12Builder_ = parsed.value12Builder_;
+      value13Builder_ = parsed.value13Builder_;
+      value14Builder_ = parsed.value14Builder_;
+      value15Builder_ = parsed.value15Builder_;
+      value16Builder_ = parsed.value16Builder_;
+      value17Builder_ = parsed.value17Builder_;
+      value18Builder_ = parsed.value18Builder_;
+      value19Builder_ = parsed.value19Builder_;
+      value20Builder_ = parsed.value20Builder_;
+      value21Builder_ = parsed.value21Builder_;
+      value22Builder_ = parsed.value22Builder_;
+      value23Builder_ = parsed.value23Builder_;
+      value24Builder_ = parsed.value24Builder_;
+      value25Builder_ = parsed.value25Builder_;
+      value26Builder_ = parsed.value26Builder_;
+      value27Builder_ = parsed.value27Builder_;
+      value28Builder_ = parsed.value28Builder_;
+      value29Builder_ = parsed.value29Builder_;
+      value30Builder_ = parsed.value30Builder_;
+      value31Builder_ = parsed.value31Builder_;
+      value32Builder_ = parsed.value32Builder_;
+      value33Builder_ = parsed.value33Builder_;
+      value34Builder_ = parsed.value34Builder_;
+      value35Builder_ = parsed.value35Builder_;
+      value36Builder_ = parsed.value36Builder_;
+      value37Builder_ = parsed.value37Builder_;
+      value38Builder_ = parsed.value38Builder_;
+      value39Builder_ = parsed.value39Builder_;
+      value40Builder_ = parsed.value40Builder_;
+      value41Builder_ = parsed.value41Builder_;
+      value42Builder_ = parsed.value42Builder_;
+      value43Builder_ = parsed.value43Builder_;
+      value44Builder_ = parsed.value44Builder_;
+      value45Builder_ = parsed.value45Builder_;
+      value46Builder_ = parsed.value46Builder_;
+      value47Builder_ = parsed.value47Builder_;
+      value48Builder_ = parsed.value48Builder_;
+      value49Builder_ = parsed.value49Builder_;
+      value50Builder_ = parsed.value50Builder_;
+      value51Builder_ = parsed.value51Builder_;
+      value52Builder_ = parsed.value52Builder_;
+      value53Builder_ = parsed.value53Builder_;
+      value54Builder_ = parsed.value54Builder_;
+      value55Builder_ = parsed.value55Builder_;
+      value56Builder_ = parsed.value56Builder_;
+      value57Builder_ = parsed.value57Builder_;
+      value58Builder_ = parsed.value58Builder_;
+      value59Builder_ = parsed.value59Builder_;
+      value60Builder_ = parsed.value60Builder_;
+      value61Builder_ = parsed.value61Builder_;
+      value62Builder_ = parsed.value62Builder_;
+      value63Builder_ = parsed.value63Builder_;
+      value64Builder_ = parsed.value64Builder_;
+      value65Builder_ = parsed.value65Builder_;
+      value66Builder_ = parsed.value66Builder_;
+      value67Builder_ = parsed.value67Builder_;
+      value68Builder_ = parsed.value68Builder_;
+      value69Builder_ = parsed.value69Builder_;
+      value70Builder_ = parsed.value70Builder_;
+      value71Builder_ = parsed.value71Builder_;
+      value72Builder_ = parsed.value72Builder_;
+      value73Builder_ = parsed.value73Builder_;
+      value74Builder_ = parsed.value74Builder_;
+      value75Builder_ = parsed.value75Builder_;
+      value76Builder_ = parsed.value76Builder_;
+      value77Builder_ = parsed.value77Builder_;
+      value78Builder_ = parsed.value78Builder_;
+      value79Builder_ = parsed.value79Builder_;
+      value80Builder_ = parsed.value80Builder_;
+      value81Builder_ = parsed.value81Builder_;
+      value82Builder_ = parsed.value82Builder_;
+      value83Builder_ = parsed.value83Builder_;
+      value84Builder_ = parsed.value84Builder_;
+      value85Builder_ = parsed.value85Builder_;
+      value86Builder_ = parsed.value86Builder_;
+      value87Builder_ = parsed.value87Builder_;
+      value88Builder_ = parsed.value88Builder_;
+      value89Builder_ = parsed.value89Builder_;
+      value90Builder_ = parsed.value90Builder_;
+      value91Builder_ = parsed.value91Builder_;
+      value92Builder_ = parsed.value92Builder_;
+      value93Builder_ = parsed.value93Builder_;
+      value94Builder_ = parsed.value94Builder_;
+      value95Builder_ = parsed.value95Builder_;
+      value96Builder_ = parsed.value96Builder_;
+      value97Builder_ = parsed.value97Builder_;
+      value98Builder_ = parsed.value98Builder_;
+      value99Builder_ = parsed.value99Builder_;
+      value100Builder_ = parsed.value100Builder_;
+      value101Builder_ = parsed.value101Builder_;
+      value102Builder_ = parsed.value102Builder_;
+      value103Builder_ = parsed.value103Builder_;
+      value104Builder_ = parsed.value104Builder_;
+      value105Builder_ = parsed.value105Builder_;
+      value106Builder_ = parsed.value106Builder_;
+      value107Builder_ = parsed.value107Builder_;
+      value108Builder_ = parsed.value108Builder_;
+      value109Builder_ = parsed.value109Builder_;
+      value110Builder_ = parsed.value110Builder_;
+      value111Builder_ = parsed.value111Builder_;
+      value112Builder_ = parsed.value112Builder_;
+      value113Builder_ = parsed.value113Builder_;
+      value114Builder_ = parsed.value114Builder_;
+      value115Builder_ = parsed.value115Builder_;
+      value116Builder_ = parsed.value116Builder_;
+      value117Builder_ = parsed.value117Builder_;
+      value118Builder_ = parsed.value118Builder_;
+      value119Builder_ = parsed.value119Builder_;
+      value120Builder_ = parsed.value120Builder_;
+      value121Builder_ = parsed.value121Builder_;
+      value122Builder_ = parsed.value122Builder_;
+      value123Builder_ = parsed.value123Builder_;
+      value124Builder_ = parsed.value124Builder_;
+      value125Builder_ = parsed.value125Builder_;
+      value126Builder_ = parsed.value126Builder_;
+      value127Builder_ = parsed.value127Builder_;
+      value128Builder_ = parsed.value128Builder_;
+      setUnknownFields(parsed.getUnknownFields());
+      onChanged();
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 10: {
+            parseValue1(input, extensionRegistry);
+            break;
+          } // case 10
+          case 18: {
+            parseValue2(input, extensionRegistry);
+            break;
+          } // case 18
+          case 26: {
+            parseValue3(input, extensionRegistry);
+            break;
+          } // case 26
+          case 34: {
+            parseValue4(input, extensionRegistry);
+            break;
+          } // case 34
+          case 42: {
+            parseValue5(input, extensionRegistry);
+            break;
+          } // case 42
+          case 50: {
+            parseValue6(input, extensionRegistry);
+            break;
+          } // case 50
+          case 58: {
+            parseValue7(input, extensionRegistry);
+            break;
+          } // case 58
+          case 66: {
+            parseValue8(input, extensionRegistry);
+            break;
+          } // case 66
+          case 74: {
+            parseValue9(input, extensionRegistry);
+            break;
+          } // case 74
+          case 82: {
+            parseValue10(input, extensionRegistry);
+            break;
+          } // case 82
+          case 90: {
+            parseValue11(input, extensionRegistry);
+            break;
+          } // case 90
+          case 98: {
+            parseValue12(input, extensionRegistry);
+            break;
+          } // case 98
+          case 106: {
+            parseValue13(input, extensionRegistry);
+            break;
+          } // case 106
+          case 114: {
+            parseValue14(input, extensionRegistry);
+            break;
+          } // case 114
+          case 122: {
+            parseValue15(input, extensionRegistry);
+            break;
+          } // case 122
+          case 130: {
+            parseValue16(input, extensionRegistry);
+            break;
+          } // case 130
+          case 138: {
+            parseValue17(input, extensionRegistry);
+            break;
+          } // case 138
+          case 146: {
+            parseValue18(input, extensionRegistry);
+            break;
+          } // case 146
+          case 154: {
+            parseValue19(input, extensionRegistry);
+            break;
+          } // case 154
+          case 162: {
+            parseValue20(input, extensionRegistry);
+            break;
+          } // case 162
+          case 170: {
+            parseValue21(input, extensionRegistry);
+            break;
+          } // case 170
+          case 178: {
+            parseValue22(input, extensionRegistry);
+            break;
+          } // case 178
+          case 186: {
+            parseValue23(input, extensionRegistry);
+            break;
+          } // case 186
+          case 194: {
+            parseValue24(input, extensionRegistry);
+            break;
+          } // case 194
+          case 202: {
+            parseValue25(input, extensionRegistry);
+            break;
+          } // case 202
+          case 210: {
+            parseValue26(input, extensionRegistry);
+            break;
+          } // case 210
+          case 218: {
+            parseValue27(input, extensionRegistry);
+            break;
+          } // case 218
+          case 226: {
+            parseValue28(input, extensionRegistry);
+            break;
+          } // case 226
+          case 234: {
+            parseValue29(input, extensionRegistry);
+            break;
+          } // case 234
+          case 242: {
+            parseValue30(input, extensionRegistry);
+            break;
+          } // case 242
+          case 250: {
+            parseValue31(input, extensionRegistry);
+            break;
+          } // case 250
+          case 258: {
+            parseValue32(input, extensionRegistry);
+            break;
+          } // case 258
+          case 266: {
+            parseValue33(input, extensionRegistry);
+            break;
+          } // case 266
+          case 274: {
+            parseValue34(input, extensionRegistry);
+            break;
+          } // case 274
+          case 282: {
+            parseValue35(input, extensionRegistry);
+            break;
+          } // case 282
+          case 290: {
+            parseValue36(input, extensionRegistry);
+            break;
+          } // case 290
+          case 298: {
+            parseValue37(input, extensionRegistry);
+            break;
+          } // case 298
+          case 306: {
+            parseValue38(input, extensionRegistry);
+            break;
+          } // case 306
+          case 314: {
+            parseValue39(input, extensionRegistry);
+            break;
+          } // case 314
+          case 322: {
+            parseValue40(input, extensionRegistry);
+            break;
+          } // case 322
+          case 330: {
+            parseValue41(input, extensionRegistry);
+            break;
+          } // case 330
+          case 338: {
+            parseValue42(input, extensionRegistry);
+            break;
+          } // case 338
+          case 346: {
+            parseValue43(input, extensionRegistry);
+            break;
+          } // case 346
+          case 354: {
+            parseValue44(input, extensionRegistry);
+            break;
+          } // case 354
+          case 362: {
+            parseValue45(input, extensionRegistry);
+            break;
+          } // case 362
+          case 370: {
+            parseValue46(input, extensionRegistry);
+            break;
+          } // case 370
+          case 378: {
+            parseValue47(input, extensionRegistry);
+            break;
+          } // case 378
+          case 386: {
+            parseValue48(input, extensionRegistry);
+            break;
+          } // case 386
+          case 394: {
+            parseValue49(input, extensionRegistry);
+            break;
+          } // case 394
+          case 402: {
+            parseValue50(input, extensionRegistry);
+            break;
+          } // case 402
+          case 410: {
+            parseValue51(input, extensionRegistry);
+            break;
+          } // case 410
+          case 418: {
+            parseValue52(input, extensionRegistry);
+            break;
+          } // case 418
+          case 426: {
+            parseValue53(input, extensionRegistry);
+            break;
+          } // case 426
+          case 434: {
+            parseValue54(input, extensionRegistry);
+            break;
+          } // case 434
+          case 442: {
+            parseValue55(input, extensionRegistry);
+            break;
+          } // case 442
+          case 450: {
+            parseValue56(input, extensionRegistry);
+            break;
+          } // case 450
+          case 458: {
+            parseValue57(input, extensionRegistry);
+            break;
+          } // case 458
+          case 466: {
+            parseValue58(input, extensionRegistry);
+            break;
+          } // case 466
+          case 474: {
+            parseValue59(input, extensionRegistry);
+            break;
+          } // case 474
+          case 482: {
+            parseValue60(input, extensionRegistry);
+            break;
+          } // case 482
+          case 490: {
+            parseValue61(input, extensionRegistry);
+            break;
+          } // case 490
+          case 498: {
+            parseValue62(input, extensionRegistry);
+            break;
+          } // case 498
+          case 506: {
+            parseValue63(input, extensionRegistry);
+            break;
+          } // case 506
+          case 514: {
+            parseValue64(input, extensionRegistry);
+            break;
+          } // case 514
+          case 522: {
+            parseValue65(input, extensionRegistry);
+            break;
+          } // case 522
+          case 530: {
+            parseValue66(input, extensionRegistry);
+            break;
+          } // case 530
+          case 538: {
+            parseValue67(input, extensionRegistry);
+            break;
+          } // case 538
+          case 546: {
+            parseValue68(input, extensionRegistry);
+            break;
+          } // case 546
+          case 554: {
+            parseValue69(input, extensionRegistry);
+            break;
+          } // case 554
+          case 562: {
+            parseValue70(input, extensionRegistry);
+            break;
+          } // case 562
+          case 570: {
+            parseValue71(input, extensionRegistry);
+            break;
+          } // case 570
+          case 578: {
+            parseValue72(input, extensionRegistry);
+            break;
+          } // case 578
+          case 586: {
+            parseValue73(input, extensionRegistry);
+            break;
+          } // case 586
+          case 594: {
+            parseValue74(input, extensionRegistry);
+            break;
+          } // case 594
+          case 602: {
+            parseValue75(input, extensionRegistry);
+            break;
+          } // case 602
+          case 610: {
+            parseValue76(input, extensionRegistry);
+            break;
+          } // case 610
+          case 618: {
+            parseValue77(input, extensionRegistry);
+            break;
+          } // case 618
+          case 626: {
+            parseValue78(input, extensionRegistry);
+            break;
+          } // case 626
+          case 634: {
+            parseValue79(input, extensionRegistry);
+            break;
+          } // case 634
+          case 642: {
+            parseValue80(input, extensionRegistry);
+            break;
+          } // case 642
+          case 650: {
+            parseValue81(input, extensionRegistry);
+            break;
+          } // case 650
+          case 658: {
+            parseValue82(input, extensionRegistry);
+            break;
+          } // case 658
+          case 666: {
+            parseValue83(input, extensionRegistry);
+            break;
+          } // case 666
+          case 674: {
+            parseValue84(input, extensionRegistry);
+            break;
+          } // case 674
+          case 682: {
+            parseValue85(input, extensionRegistry);
+            break;
+          } // case 682
+          case 690: {
+            parseValue86(input, extensionRegistry);
+            break;
+          } // case 690
+          case 698: {
+            parseValue87(input, extensionRegistry);
+            break;
+          } // case 698
+          case 706: {
+            parseValue88(input, extensionRegistry);
+            break;
+          } // case 706
+          case 714: {
+            parseValue89(input, extensionRegistry);
+            break;
+          } // case 714
+          case 722: {
+            parseValue90(input, extensionRegistry);
+            break;
+          } // case 722
+          case 730: {
+            parseValue91(input, extensionRegistry);
+            break;
+          } // case 730
+          case 738: {
+            parseValue92(input, extensionRegistry);
+            break;
+          } // case 738
+          case 746: {
+            parseValue93(input, extensionRegistry);
+            break;
+          } // case 746
+          case 754: {
+            parseValue94(input, extensionRegistry);
+            break;
+          } // case 754
+          case 762: {
+            parseValue95(input, extensionRegistry);
+            break;
+          } // case 762
+          case 770: {
+            parseValue96(input, extensionRegistry);
+            break;
+          } // case 770
+          case 778: {
+            parseValue97(input, extensionRegistry);
+            break;
+          } // case 778
+          case 786: {
+            parseValue98(input, extensionRegistry);
+            break;
+          } // case 786
+          case 794: {
+            parseValue99(input, extensionRegistry);
+            break;
+          } // case 794
+          case 802: {
+            parseValue100(input, extensionRegistry);
+            break;
+          } // case 802
+          case 810: {
+            parseValue101(input, extensionRegistry);
+            break;
+          } // case 810
+          case 818: {
+            parseValue102(input, extensionRegistry);
+            break;
+          } // case 818
+          case 826: {
+            parseValue103(input, extensionRegistry);
+            break;
+          } // case 826
+          case 834: {
+            parseValue104(input, extensionRegistry);
+            break;
+          } // case 834
+          case 842: {
+            parseValue105(input, extensionRegistry);
+            break;
+          } // case 842
+          case 850: {
+            parseValue106(input, extensionRegistry);
+            break;
+          } // case 850
+          case 858: {
+            parseValue107(input, extensionRegistry);
+            break;
+          } // case 858
+          case 866: {
+            parseValue108(input, extensionRegistry);
+            break;
+          } // case 866
+          case 874: {
+            parseValue109(input, extensionRegistry);
+            break;
+          } // case 874
+          case 882: {
+            parseValue110(input, extensionRegistry);
+            break;
+          } // case 882
+          case 890: {
+            parseValue111(input, extensionRegistry);
+            break;
+          } // case 890
+          case 898: {
+            parseValue112(input, extensionRegistry);
+            break;
+          } // case 898
+          case 906: {
+            parseValue113(input, extensionRegistry);
+            break;
+          } // case 906
+          case 914: {
+            parseValue114(input, extensionRegistry);
+            break;
+          } // case 914
+          case 922: {
+            parseValue115(input, extensionRegistry);
+            break;
+          } // case 922
+          case 930: {
+            parseValue116(input, extensionRegistry);
+            break;
+          } // case 930
+          case 938: {
+            parseValue117(input, extensionRegistry);
+            break;
+          } // case 938
+          case 946: {
+            parseValue118(input, extensionRegistry);
+            break;
+          } // case 946
+          case 954: {
+            parseValue119(input, extensionRegistry);
+            break;
+          } // case 954
+          case 962: {
+            parseValue120(input, extensionRegistry);
+            break;
+          } // case 962
+          case 970: {
+            parseValue121(input, extensionRegistry);
+            break;
+          } // case 970
+          case 978: {
+            parseValue122(input, extensionRegistry);
+            break;
+          } // case 978
+          case 986: {
+            parseValue123(input, extensionRegistry);
+            break;
+          } // case 986
+          case 994: {
+            parseValue124(input, extensionRegistry);
+            break;
+          } // case 994
+          case 1002: {
+            parseValue125(input, extensionRegistry);
+            break;
+          } // case 1002
+          case 1010: {
+            parseValue126(input, extensionRegistry);
+            break;
+          } // case 1010
+          case 1018: {
+            parseValue127(input, extensionRegistry);
+            break;
+          } // case 1018
+          case 1026: {
+            parseValue128(input, extensionRegistry);
+            break;
+          } // case 1026
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
+    private void retainParsedAlternatives() {
+      switch (choiceCase_) {
+        case 1:
+          internalGetValue1FieldBuilder();
+          break;
+        case 2:
+          internalGetValue2FieldBuilder();
+          break;
+        case 3:
+          internalGetValue3FieldBuilder();
+          break;
+        case 4:
+          internalGetValue4FieldBuilder();
+          break;
+        case 5:
+          internalGetValue5FieldBuilder();
+          break;
+        case 6:
+          internalGetValue6FieldBuilder();
+          break;
+        case 7:
+          internalGetValue7FieldBuilder();
+          break;
+        case 8:
+          internalGetValue8FieldBuilder();
+          break;
+        case 9:
+          internalGetValue9FieldBuilder();
+          break;
+        case 10:
+          internalGetValue10FieldBuilder();
+          break;
+        case 11:
+          internalGetValue11FieldBuilder();
+          break;
+        case 12:
+          internalGetValue12FieldBuilder();
+          break;
+        case 13:
+          internalGetValue13FieldBuilder();
+          break;
+        case 14:
+          internalGetValue14FieldBuilder();
+          break;
+        case 15:
+          internalGetValue15FieldBuilder();
+          break;
+        case 16:
+          internalGetValue16FieldBuilder();
+          break;
+        case 17:
+          internalGetValue17FieldBuilder();
+          break;
+        case 18:
+          internalGetValue18FieldBuilder();
+          break;
+        case 19:
+          internalGetValue19FieldBuilder();
+          break;
+        case 20:
+          internalGetValue20FieldBuilder();
+          break;
+        case 21:
+          internalGetValue21FieldBuilder();
+          break;
+        case 22:
+          internalGetValue22FieldBuilder();
+          break;
+        case 23:
+          internalGetValue23FieldBuilder();
+          break;
+        case 24:
+          internalGetValue24FieldBuilder();
+          break;
+        case 25:
+          internalGetValue25FieldBuilder();
+          break;
+        case 26:
+          internalGetValue26FieldBuilder();
+          break;
+        case 27:
+          internalGetValue27FieldBuilder();
+          break;
+        case 28:
+          internalGetValue28FieldBuilder();
+          break;
+        case 29:
+          internalGetValue29FieldBuilder();
+          break;
+        case 30:
+          internalGetValue30FieldBuilder();
+          break;
+        case 31:
+          internalGetValue31FieldBuilder();
+          break;
+        case 32:
+          internalGetValue32FieldBuilder();
+          break;
+        case 33:
+          internalGetValue33FieldBuilder();
+          break;
+        case 34:
+          internalGetValue34FieldBuilder();
+          break;
+        case 35:
+          internalGetValue35FieldBuilder();
+          break;
+        case 36:
+          internalGetValue36FieldBuilder();
+          break;
+        case 37:
+          internalGetValue37FieldBuilder();
+          break;
+        case 38:
+          internalGetValue38FieldBuilder();
+          break;
+        case 39:
+          internalGetValue39FieldBuilder();
+          break;
+        case 40:
+          internalGetValue40FieldBuilder();
+          break;
+        case 41:
+          internalGetValue41FieldBuilder();
+          break;
+        case 42:
+          internalGetValue42FieldBuilder();
+          break;
+        case 43:
+          internalGetValue43FieldBuilder();
+          break;
+        case 44:
+          internalGetValue44FieldBuilder();
+          break;
+        case 45:
+          internalGetValue45FieldBuilder();
+          break;
+        case 46:
+          internalGetValue46FieldBuilder();
+          break;
+        case 47:
+          internalGetValue47FieldBuilder();
+          break;
+        case 48:
+          internalGetValue48FieldBuilder();
+          break;
+        case 49:
+          internalGetValue49FieldBuilder();
+          break;
+        case 50:
+          internalGetValue50FieldBuilder();
+          break;
+        case 51:
+          internalGetValue51FieldBuilder();
+          break;
+        case 52:
+          internalGetValue52FieldBuilder();
+          break;
+        case 53:
+          internalGetValue53FieldBuilder();
+          break;
+        case 54:
+          internalGetValue54FieldBuilder();
+          break;
+        case 55:
+          internalGetValue55FieldBuilder();
+          break;
+        case 56:
+          internalGetValue56FieldBuilder();
+          break;
+        case 57:
+          internalGetValue57FieldBuilder();
+          break;
+        case 58:
+          internalGetValue58FieldBuilder();
+          break;
+        case 59:
+          internalGetValue59FieldBuilder();
+          break;
+        case 60:
+          internalGetValue60FieldBuilder();
+          break;
+        case 61:
+          internalGetValue61FieldBuilder();
+          break;
+        case 62:
+          internalGetValue62FieldBuilder();
+          break;
+        case 63:
+          internalGetValue63FieldBuilder();
+          break;
+        case 64:
+          internalGetValue64FieldBuilder();
+          break;
+        case 65:
+          internalGetValue65FieldBuilder();
+          break;
+        case 66:
+          internalGetValue66FieldBuilder();
+          break;
+        case 67:
+          internalGetValue67FieldBuilder();
+          break;
+        case 68:
+          internalGetValue68FieldBuilder();
+          break;
+        case 69:
+          internalGetValue69FieldBuilder();
+          break;
+        case 70:
+          internalGetValue70FieldBuilder();
+          break;
+        case 71:
+          internalGetValue71FieldBuilder();
+          break;
+        case 72:
+          internalGetValue72FieldBuilder();
+          break;
+        case 73:
+          internalGetValue73FieldBuilder();
+          break;
+        case 74:
+          internalGetValue74FieldBuilder();
+          break;
+        case 75:
+          internalGetValue75FieldBuilder();
+          break;
+        case 76:
+          internalGetValue76FieldBuilder();
+          break;
+        case 77:
+          internalGetValue77FieldBuilder();
+          break;
+        case 78:
+          internalGetValue78FieldBuilder();
+          break;
+        case 79:
+          internalGetValue79FieldBuilder();
+          break;
+        case 80:
+          internalGetValue80FieldBuilder();
+          break;
+        case 81:
+          internalGetValue81FieldBuilder();
+          break;
+        case 82:
+          internalGetValue82FieldBuilder();
+          break;
+        case 83:
+          internalGetValue83FieldBuilder();
+          break;
+        case 84:
+          internalGetValue84FieldBuilder();
+          break;
+        case 85:
+          internalGetValue85FieldBuilder();
+          break;
+        case 86:
+          internalGetValue86FieldBuilder();
+          break;
+        case 87:
+          internalGetValue87FieldBuilder();
+          break;
+        case 88:
+          internalGetValue88FieldBuilder();
+          break;
+        case 89:
+          internalGetValue89FieldBuilder();
+          break;
+        case 90:
+          internalGetValue90FieldBuilder();
+          break;
+        case 91:
+          internalGetValue91FieldBuilder();
+          break;
+        case 92:
+          internalGetValue92FieldBuilder();
+          break;
+        case 93:
+          internalGetValue93FieldBuilder();
+          break;
+        case 94:
+          internalGetValue94FieldBuilder();
+          break;
+        case 95:
+          internalGetValue95FieldBuilder();
+          break;
+        case 96:
+          internalGetValue96FieldBuilder();
+          break;
+        case 97:
+          internalGetValue97FieldBuilder();
+          break;
+        case 98:
+          internalGetValue98FieldBuilder();
+          break;
+        case 99:
+          internalGetValue99FieldBuilder();
+          break;
+        case 100:
+          internalGetValue100FieldBuilder();
+          break;
+        case 101:
+          internalGetValue101FieldBuilder();
+          break;
+        case 102:
+          internalGetValue102FieldBuilder();
+          break;
+        case 103:
+          internalGetValue103FieldBuilder();
+          break;
+        case 104:
+          internalGetValue104FieldBuilder();
+          break;
+        case 105:
+          internalGetValue105FieldBuilder();
+          break;
+        case 106:
+          internalGetValue106FieldBuilder();
+          break;
+        case 107:
+          internalGetValue107FieldBuilder();
+          break;
+        case 108:
+          internalGetValue108FieldBuilder();
+          break;
+        case 109:
+          internalGetValue109FieldBuilder();
+          break;
+        case 110:
+          internalGetValue110FieldBuilder();
+          break;
+        case 111:
+          internalGetValue111FieldBuilder();
+          break;
+        case 112:
+          internalGetValue112FieldBuilder();
+          break;
+        case 113:
+          internalGetValue113FieldBuilder();
+          break;
+        case 114:
+          internalGetValue114FieldBuilder();
+          break;
+        case 115:
+          internalGetValue115FieldBuilder();
+          break;
+        case 116:
+          internalGetValue116FieldBuilder();
+          break;
+        case 117:
+          internalGetValue117FieldBuilder();
+          break;
+        case 118:
+          internalGetValue118FieldBuilder();
+          break;
+        case 119:
+          internalGetValue119FieldBuilder();
+          break;
+        case 120:
+          internalGetValue120FieldBuilder();
+          break;
+        case 121:
+          internalGetValue121FieldBuilder();
+          break;
+        case 122:
+          internalGetValue122FieldBuilder();
+          break;
+        case 123:
+          internalGetValue123FieldBuilder();
+          break;
+        case 124:
+          internalGetValue124FieldBuilder();
+          break;
+        case 125:
+          internalGetValue125FieldBuilder();
+          break;
+        case 126:
+          internalGetValue126FieldBuilder();
+          break;
+        case 127:
+          internalGetValue127FieldBuilder();
+          break;
+        case 128:
+          internalGetValue128FieldBuilder();
+          break;
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:generated_code_size_test.WideMessageOneof)
   }
 
@@ -33323,20 +35510,36 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<WideMessageOneof>
-      PARSER = new com.google.protobuf.AbstractParser<WideMessageOneof>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<WideMessageOneof>() {
     @java.lang.Override
     public WideMessageOneof parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      return (WideMessageOneof) Builder.parsePartialFrom(
+        input, extensionRegistry, false);
+  }
+
+    @java.lang.Override
+    protected com.google.protobuf.MessageOrBuilder parseAlternative(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return Builder.parsePartialFrom(input, extensionRegistry, true);
     }
+
+    @java.lang.Override
+    protected void adopt(
+        com.google.protobuf.Message.Builder builder,
+        com.google.protobuf.Message.Builder parsed) {
+      ((Builder) builder).adopt((Builder) parsed);
+    }
+
+    @java.lang.Override
+    protected void retainParsedAlternatives(
+        com.google.protobuf.Message.Builder builder) {
+      ((Builder) builder).retainParsedAlternatives();
+  }
   };
 
   public static com.google.protobuf.Parser<WideMessageOneof> parser() {

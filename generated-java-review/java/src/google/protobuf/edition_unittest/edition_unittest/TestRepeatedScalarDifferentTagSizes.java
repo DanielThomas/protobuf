@@ -613,9 +613,16 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestRepeatedScalarDifferentTagSizes.class, edition_unittest.TestRepeatedScalarDifferentTagSizes.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestRepeatedScalarDifferentTagSizes.newBuilder()
     private Builder() {
-
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -1545,6 +1552,182 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    private static edition_unittest.TestRepeatedScalarDifferentTagSizes parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      int bitField0_ = 0;
+      com.google.protobuf.Internal.IntList repeatedFixed32_ = emptyIntListForParser();
+      com.google.protobuf.Internal.IntList repeatedInt32_ = emptyIntListForParser();
+      com.google.protobuf.Internal.LongList repeatedFixed64_ = emptyLongListForParser();
+      com.google.protobuf.Internal.LongList repeatedInt64_ = emptyLongListForParser();
+      com.google.protobuf.Internal.FloatList repeatedFloat_ = emptyFloatListForParser();
+      com.google.protobuf.Internal.LongList repeatedUint64_ = emptyLongListForParser();
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 101: {
+              int v = input.readFixed32();
+              bitField0_ |= 0x00000001; if (!repeatedFixed32_.isModifiable()) repeatedFixed32_ = makeMutableCopy(repeatedFixed32_, /* capacity= */ -1);
+              repeatedFixed32_.addInt(v);
+              break;
+            } // case 101
+            case 98: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000001; if (!repeatedFixed32_.isModifiable()) repeatedFixed32_ = makeMutableCopy(repeatedFixed32_, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                repeatedFixed32_.addInt(input.readFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 98
+            case 104: {
+              int v = input.readInt32();
+              bitField0_ |= 0x00000002; if (!repeatedInt32_.isModifiable()) repeatedInt32_ = makeMutableCopy(repeatedInt32_, /* capacity= */ -1);
+              repeatedInt32_.addInt(v);
+              break;
+            } // case 104
+            case 106: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000002; if (!repeatedInt32_.isModifiable()) repeatedInt32_ = makeMutableCopy(repeatedInt32_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                repeatedInt32_.addInt(input.readInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 106
+            case 16369: {
+              long v = input.readFixed64();
+              bitField0_ |= 0x00000004; if (!repeatedFixed64_.isModifiable()) repeatedFixed64_ = makeMutableCopy(repeatedFixed64_, /* capacity= */ -1);
+              repeatedFixed64_.addLong(v);
+              break;
+            } // case 16369
+            case 16370: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000004; if (!repeatedFixed64_.isModifiable()) repeatedFixed64_ = makeMutableCopy(repeatedFixed64_, alloc / 8);
+              while (input.getBytesUntilLimit() > 0) {
+                repeatedFixed64_.addLong(input.readFixed64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 16370
+            case 16376: {
+              long v = input.readInt64();
+              bitField0_ |= 0x00000008; if (!repeatedInt64_.isModifiable()) repeatedInt64_ = makeMutableCopy(repeatedInt64_, /* capacity= */ -1);
+              repeatedInt64_.addLong(v);
+              break;
+            } // case 16376
+            case 16378: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000008; if (!repeatedInt64_.isModifiable()) repeatedInt64_ = makeMutableCopy(repeatedInt64_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                repeatedInt64_.addLong(input.readInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 16378
+            case 2097141: {
+              float v = input.readFloat();
+              bitField0_ |= 0x00000010; if (!repeatedFloat_.isModifiable()) repeatedFloat_ = makeMutableCopy(repeatedFloat_, /* capacity= */ -1);
+              repeatedFloat_.addFloat(v);
+              break;
+            } // case 2097141
+            case 2097138: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              bitField0_ |= 0x00000010; if (!repeatedFloat_.isModifiable()) repeatedFloat_ = makeMutableCopy(repeatedFloat_, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                repeatedFloat_.addFloat(input.readFloat());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 2097138
+            case 2097144: {
+              long v = input.readUInt64();
+              bitField0_ |= 0x00000020; if (!repeatedUint64_.isModifiable()) repeatedUint64_ = makeMutableCopy(repeatedUint64_, /* capacity= */ -1);
+              repeatedUint64_.addLong(v);
+              break;
+            } // case 2097144
+            case 2097146: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000020; if (!repeatedUint64_.isModifiable()) repeatedUint64_ = makeMutableCopy(repeatedUint64_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                repeatedUint64_.addLong(input.readUInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 2097146
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      edition_unittest.TestRepeatedScalarDifferentTagSizes result = new edition_unittest.TestRepeatedScalarDifferentTagSizes(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          repeatedFixed32_.makeImmutable();
+          result.repeatedFixed32_ = repeatedFixed32_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          repeatedInt32_.makeImmutable();
+          result.repeatedInt32_ = repeatedInt32_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          repeatedFixed64_.makeImmutable();
+          result.repeatedFixed64_ = repeatedFixed64_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          repeatedInt64_.makeImmutable();
+          result.repeatedInt64_ = repeatedInt64_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          repeatedFloat_.makeImmutable();
+          result.repeatedFloat_ = repeatedFloat_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          repeatedUint64_.makeImmutable();
+          result.repeatedUint64_ = repeatedUint64_;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestRepeatedScalarDifferentTagSizes)
   }
 
@@ -1565,14 +1748,8 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<TestRepeatedScalarDifferentTagSizes> parser() {

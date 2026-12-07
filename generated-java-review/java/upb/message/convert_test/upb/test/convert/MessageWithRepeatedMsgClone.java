@@ -287,9 +287,16 @@ private static final long serialVersionUID = 0L;
               upb.test.convert.MessageWithRepeatedMsgClone.class, upb.test.convert.MessageWithRepeatedMsgClone.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using upb.test.convert.MessageWithRepeatedMsgClone.newBuilder()
     private Builder() {
-
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -682,6 +689,86 @@ private static final long serialVersionUID = 0L;
       return msgsBuilder_;
     }
 
+    private static upb.test.convert.MessageWithRepeatedMsgClone parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      com.google.protobuf.Internal.ProtobufList<upb.test.convert.MessageWithInt32Clone> msgs_ =
+          emptyList(upb.test.convert.MessageWithInt32Clone.class);
+      com.google.protobuf.RepeatedFieldBuilder<
+          upb.test.convert.MessageWithInt32Clone, upb.test.convert.MessageWithInt32Clone.Builder, upb.test.convert.MessageWithInt32CloneOrBuilder> msgsBuilder_ =
+          null;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              final int oldLimit = input.pushLimitBeforeMessage();
+              upb.test.convert.MessageWithInt32Clone m = upb.test.convert.MessageWithInt32Clone.parser().parsePartialFrom(input, extensionRegistry);
+              input.popLimitAfterMessage(oldLimit);
+              if (msgsBuilder_ == null) {
+                bitField0_ |= 0x00000001; if (!msgs_.isModifiable()) msgs_ = makeMutableCopy(msgs_);
+                msgs_.add(m);
+              } else {
+                msgsBuilder_.addMessage(m);
+                bitField0_ |= 0x00000001;
+
+              }
+              break;
+            } // case 10
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      upb.test.convert.MessageWithRepeatedMsgClone result = new upb.test.convert.MessageWithRepeatedMsgClone(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (msgsBuilder_ == null) {
+          msgs_.makeImmutable();
+          result.msgs_ = msgs_;
+        } else {
+          result.msgs_ = msgsBuilder_.buildProtobufList();
+        }
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:upb.test.convert.MessageWithRepeatedMsgClone)
   }
 
@@ -702,14 +789,8 @@ private static final long serialVersionUID = 0L;
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<MessageWithRepeatedMsgClone> parser() {

@@ -559,9 +559,16 @@ public final class Edition2023 extends com.google.protobuf.GeneratedFile {
                 test.Edition2023.EditionsMessage.class, test.Edition2023.EditionsMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using test.Edition2023.EditionsMessage.newBuilder()
       private Builder() {
-
+        this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
       }
 
       private Builder(
@@ -1119,6 +1126,102 @@ public final class Edition2023 extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      private static test.Edition2023.EditionsMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        int bitField0_ = 0;
+        int plainField_ = 0;
+        int implicitPresenceField_ = 0;
+        java.lang.Object strView_ = null;
+        com.google.protobuf.LazyStringArrayList repeatedStrView_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList repeatedStr_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                plainField_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                implicitPresenceField_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 16
+              case 26: {
+                strView_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              case 34: {
+                bitField0_ |= 0x00000008; if (!repeatedStrView_.isModifiable()) repeatedStrView_ = new com.google.protobuf.LazyStringArrayList(repeatedStrView_);
+                repeatedStrView_.add(input.readStringRequireUtf8());
+                break;
+              } // case 34
+              case 42: {
+                bitField0_ |= 0x00000010; if (!repeatedStr_.isModifiable()) repeatedStr_ = new com.google.protobuf.LazyStringArrayList(repeatedStr_);
+                repeatedStr_.add(input.readStringRequireUtf8());
+                break;
+              } // case 42
+              default: {
+                if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          failure = e.unwrapIOException();
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        test.Edition2023.EditionsMessage result = new test.Edition2023.EditionsMessage(null);
+        if (bitField0_ != 0) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.plainField_ = plainField_;
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.strView_ = strView_;
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.implicitPresenceField_ = implicitPresenceField_;
+            
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            repeatedStrView_.makeImmutable();
+            result.repeatedStrView_ = repeatedStrView_;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            repeatedStr_.makeImmutable();
+            result.repeatedStr_ = repeatedStr_;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:test.EditionsMessage)
     }
 
@@ -1139,14 +1242,8 @@ public final class Edition2023 extends com.google.protobuf.GeneratedFile {
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
-      }
+        return Builder.parsePartialFrom(input, extensionRegistry);
+  }
     };
 
     public static com.google.protobuf.Parser<EditionsMessage> parser() {

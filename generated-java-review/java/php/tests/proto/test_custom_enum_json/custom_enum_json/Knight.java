@@ -705,9 +705,16 @@ custom_enum_json.Armor defaultValue) {
               custom_enum_json.Knight.class, custom_enum_json.Knight.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using custom_enum_json.Knight.newBuilder()
     private Builder() {
-
+      this((com.google.protobuf.GeneratedMessage.BuilderParent) null);
     }
 
     private Builder(
@@ -1352,6 +1359,116 @@ custom_enum_json.Armor defaultValue) {
       return this;
     }
 
+    private static custom_enum_json.Knight parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = new Builder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+      int bitField0_ = 0;
+      int armor_ = 0;
+      com.google.protobuf.Internal.IntList armors_ = emptyIntListForParser();
+      com.google.protobuf.MapField<
+          java.lang.String, java.lang.Integer> armorMap_ = null;
+      int shield_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      java.util.Objects.requireNonNull(extensionRegistry);
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              armor_ = input.readEnum();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 16: {
+              int tmpRaw = input.readEnum();
+              bitField0_ |= 0x00000004; if (!armors_.isModifiable()) armors_ = makeMutableCopy(armors_, /* capacity= */ -1);
+              armors_.addInt(tmpRaw);
+              break;
+            } // case 16
+            case 18: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              bitField0_ |= 0x00000004; if (!armors_.isModifiable()) armors_ = makeMutableCopy(armors_, count);
+              while (input.getBytesUntilLimit() > 0) {
+                armors_.addInt(input.readEnum());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 18
+            case 26: {
+              com.google.protobuf.MapEntry<java.lang.String, java.lang.Integer>
+              armorMap__ = input.readMessage(
+                  ArmorMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+              (armorMap_ != null ? armorMap_ : (armorMap_ = com.google.protobuf.MapField.newMapField(ArmorMapDefaultEntryHolder.defaultEntry))).getMutableMap().put(
+                  armorMap__.getKey(), armorMap__.getValue());
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 26
+            case 32: {
+              shield_ = input.readEnum();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 32
+            default: {
+              if (!(shouldDiscardUnknownFields(input) ? input.skipField(tag) : (unknownFields == null ? (unknownFields = com.google.protobuf.UnknownFieldSet.newBuilder()) : unknownFields).mergeFieldFrom(tag, input))) {
+                done = true; // was an endgroup tag
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        failure = e.unwrapIOException();
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      custom_enum_json.Knight result = new custom_enum_json.Knight(null);
+      if (bitField0_ != 0) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.armor_ = armor_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.shield_ = shield_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          armors_.makeImmutable();
+          result.armors_ = armors_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.armorMap_ = armorMap_;
+          result.armorMap_.makeImmutable();
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:custom_enum_json.Knight)
   }
 
@@ -1372,14 +1489,8 @@ custom_enum_json.Armor defaultValue) {
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
-    }
+      return Builder.parsePartialFrom(input, extensionRegistry);
+  }
   };
 
   public static com.google.protobuf.Parser<Knight> parser() {
