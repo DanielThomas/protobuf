@@ -16,6 +16,7 @@
 #include <string>
 
 #include "absl/container/btree_map.h"
+#include "absl/container/flat_hash_map.h"
 #include "absl/strings/string_view.h"
 #include "absl/types/span.h"
 #include "google/protobuf/compiler/java/generator_common.h"
@@ -41,6 +42,19 @@ namespace google {
 namespace protobuf {
 namespace compiler {
 namespace java {
+
+// Whether the Builder has a static parser, which parses with the Builder's
+// state held in locals, so no Builder is allocated.
+bool HasStaticParser(const Descriptor* descriptor, const Context* context);
+
+// Whether that parser, parsing a oneof alternative, returns its Builder to the
+// parent if it hands over.
+bool HasHostedStaticParser(const Descriptor* descriptor,
+                           const Context* context);
+
+// Whether the Builder holds message alternatives that a handover gives field
+// builders, as its own parsing would have.
+bool RetainsParsedAlternatives(const Descriptor* descriptor);
 
 class MessageBuilderGenerator {
  public:
@@ -68,14 +82,30 @@ class MessageBuilderGenerator {
       absl::string_view method_suffix);
   void GenerateBuildPartial(io::Printer* printer);
   void GenerateBuildPartialShard(io::Printer* printer, int shard);
+  void GenerateBuildingCode(io::Printer* printer, int shard,
+                            bool static_parser);
   void GenerateDescriptorMethods(io::Printer* printer);
   void GenerateBuilderParsingMethods(io::Printer* printer);
-  void GenerateBuilderFieldParsingCases(io::Printer* printer);
+  void GenerateStaticParser(io::Printer* printer);
+  void GenerateHandOver(io::Printer* printer);
+  void GenerateHandOverMethods(io::Printer* printer);
+  void GenerateAdoptMethod(io::Printer* printer);
+  void GenerateStateCopy(io::Printer* printer, absl::string_view to,
+                         absl::string_view from, bool field_builders);
+  void GenerateParsingLoop(io::Printer* printer, bool static_parser);
+  void GenerateBuilderFieldParsingCases(io::Printer* printer,
+                                        bool static_parser);
+  void GenerateAlternativesCase(io::Printer* printer,
+                                 const FieldDescriptor* alternative);
   void GenerateBuilderFieldParsingCase(io::Printer* printer,
-                                       const FieldDescriptor* field);
+                                       const FieldDescriptor* field,
+                                       bool static_parser);
   void GenerateBuilderPackedFieldParsingCase(io::Printer* printer,
-                                             const FieldDescriptor* field);
+                                             const FieldDescriptor* field,
+                                             bool static_parser);
   void GenerateIsInitialized(io::Printer* printer);
+  absl::flat_hash_map<std::string, std::string> ParsingCallVars(
+      const FieldDescriptor* field, bool static_parser) const;
 
   const Descriptor* descriptor_;
   Context* context_;

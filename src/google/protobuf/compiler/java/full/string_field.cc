@@ -434,6 +434,11 @@ void ImmutableStringFieldGenerator::GenerateBuildingCode(
   printer->Print("}\n");
 }
 
+void ImmutableStringFieldGenerator::GenerateStaticParsingLocals(
+    io::Printer* printer) const {
+  printer->Print(variables_, "java.lang.Object $name$_ = null;\n");
+}
+
 void ImmutableStringFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   if (CheckUtf8(descriptor_)) {
@@ -765,11 +770,18 @@ void ImmutableStringOneofFieldGenerator::GenerateBuilderParseMethod(
                  "    com.google.protobuf.CodedInputStream input)\n"
                  "    throws java.io.IOException {\n");
   printer->Indent();
+  GenerateInlineParsingCode(printer);
+  printer->Outdent();
+  printer->Print("}\n");
+}
+
+void ImmutableStringOneofFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
   if (CheckUtf8(descriptor_)) {
     printer->Print(variables_,
                    "switch ($oneof_name$Case_) {\n"
                    "default:\n"
-                   "  clear$oneof_capitalized_name$HasBits(); // fallthrough\n"
+                   "  $clear_oneof_has_bits$; // fallthrough\n"
                    "case 0:\n"
                    "  $set_oneof_case_message$;\n"
                    "  $set_has_field_bit$ // fallthrough\n"
@@ -784,7 +796,7 @@ void ImmutableStringOneofFieldGenerator::GenerateBuilderParseMethod(
                    "com.google.protobuf.ByteString bs = input.readBytes();\n"
                    "switch ($oneof_name$Case_) {\n"
                    "default:\n"
-                   "  clear$oneof_capitalized_name$HasBits(); // fallthrough\n"
+                   "  $clear_oneof_has_bits$; // fallthrough\n"
                    "case 0:\n"
                    "  $set_oneof_case_message$;\n"
                    "  $set_has_field_bit$ // fallthrough\n"
@@ -793,8 +805,6 @@ void ImmutableStringOneofFieldGenerator::GenerateBuilderParseMethod(
                    "}\n"
                    "$oneof_name$_ = bs;\n");
   }
-  printer->Outdent();
-  printer->Print("}\n");
 }
 
 void ImmutableStringOneofFieldGenerator::GenerateBuilderParsingCode(
@@ -942,6 +952,17 @@ void RepeatedImmutableStringFieldGenerator::GenerateEnsureIsMutableMethod(
       "  }\n"
       "  $set_has_field_bit$\n"
       "}\n");
+}
+
+// The steps of ensure$capitalized_name$IsMutable, with the bit set first so the
+// call's arguments complete the copy.
+absl::flat_hash_map<std::string, std::string>
+RepeatedImmutableStringFieldGenerator::StaticParsingCallVars() const {
+  const std::string& name = variables_.at("name");
+  return {{"ensure_mutable",
+           absl::StrCat(variables_.at("set_has_field_bit"), " if (!", name,
+                        "_.isModifiable()) ", name, "_ = ", "new com.google.protobuf.LazyStringArrayList(",
+                        name, "_")}};
 }
 
 void RepeatedImmutableStringFieldGenerator::GenerateBuilderGetListMethod(
@@ -1154,17 +1175,24 @@ void RepeatedImmutableStringFieldGenerator::GenerateBuildingCode(
                  "}\n");
 }
 
+void RepeatedImmutableStringFieldGenerator::GenerateStaticParsingLocals(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "com.google.protobuf.LazyStringArrayList $name$_ =\n"
+                 "    $empty_list$;\n");
+}
+
 void RepeatedImmutableStringFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   if (CheckUtf8(descriptor_)) {
     printer->Print(variables_,
-                   "ensure$capitalized_name$IsMutable();\n"
+                   "$ensure_mutable$);\n"
                    "$name$_.add(input.readStringRequireUtf8());\n"
     );
   } else {
     printer->Print(variables_,
                    "com.google.protobuf.ByteString bs = input.readBytes();\n"
-                   "ensure$capitalized_name$IsMutable();\n"
+                   "$ensure_mutable$);\n"
                    "$name$_.add(bs);\n");
   }
 }

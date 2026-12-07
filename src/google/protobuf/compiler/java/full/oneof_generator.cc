@@ -163,14 +163,23 @@ void OneofGenerator::GenerateBuilderClearOneofHasBits(
   printer->Print(variables_, "}\n\n");
 }
 
-bool OneofGenerator::HasScalarFields(int shard) const {
-  return scalar_masks_.find(shard) != scalar_masks_.end();
+std::string OneofGenerator::ClearHasBits() const {
+  std::string code;
+  for (const auto& kv : clear_masks_) {
+    std::string bit_field = GetBitFieldName(kv.first);
+    absl::StrAppend(&code, code.empty() ? "" : "; ", bit_field, " = (",
+                    bit_field, " & ~0x", absl::Hex(kv.second, absl::kZeroPad8),
+                    ")");
+  }
+  return code;
 }
 
-void OneofGenerator::GenerateBuildingCode(io::Printer* printer,
-                                          int shard) const {
-  auto it = scalar_masks_.find(shard);
-  if (it == scalar_masks_.end()) return;
+void OneofGenerator::GenerateBuildingCode(io::Printer* printer, int shard,
+                                          bool messages) const {
+  const absl::btree_map<int, uint32_t>& masks =
+      messages ? clear_masks_ : scalar_masks_;
+  auto it = masks.find(shard);
+  if (it == masks.end()) return;
   auto vars = variables_;
   vars["bit_field_name"] = GetBitFieldName(shard);
   vars["mask"] = absl::StrCat("0x", absl::Hex(it->second, absl::kZeroPad8));

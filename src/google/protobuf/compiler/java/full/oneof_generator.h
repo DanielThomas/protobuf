@@ -63,8 +63,11 @@ class OneofGenerator {
   void GenerateMergingCode(
       io::Printer* printer,
       const FieldGeneratorMap<ImmutableFieldGenerator>& field_generators) const;
-  bool HasScalarFields(int shard) const;
-  void GenerateBuildingCode(io::Printer* printer, int shard) const;
+  // The body of clear<Oneof>HasBits(), on the static parser's bit field locals.
+  std::string ClearHasBits() const;
+  // Copies the alternatives' values, including message alternatives' when the
+  // static parser has held them as values.
+  void GenerateBuildingCode(io::Printer* printer, int shard, bool messages) const;
 
  private:
   void GenerateBuilderGetOneofCase(io::Printer* printer) const;

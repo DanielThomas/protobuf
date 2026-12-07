@@ -78,7 +78,8 @@ public abstract class GeneratedMessage extends AbstractMessage implements Serial
   }
 
   protected GeneratedMessage(Builder<?> builder) {
-    unknownFields = builder.getUnknownFields();
+    unknownFields =
+        builder == null ? UnknownFieldSet.getDefaultInstance() : builder.getUnknownFields();
   }
 
   /** TODO: Remove this unnecessary intermediate implementation of this method. */
@@ -507,6 +508,24 @@ public abstract class GeneratedMessage extends AbstractMessage implements Serial
     throw new UnsupportedOperationException("This method must be overridden by the subclass.");
   }
 
+  /**
+   * A generated parser whose message can be parsed as another's oneof alternative, when its Builder
+   * can hold state its message doesn't.
+   */
+  protected abstract static class StaticParser<MessageT extends GeneratedMessage>
+      extends AbstractParser<MessageT> {
+    /** Parses the message, or returns its Builder if it had to use one. */
+    protected abstract MessageOrBuilder parseAlternative(
+        CodedInputStream input, ExtensionRegistryLite extensionRegistry)
+        throws InvalidProtocolBufferException;
+
+    /** Takes the state of a Builder that {@link #parseAlternative} returned. */
+    protected abstract void adopt(Message.Builder builder, Message.Builder parsed);
+
+    /** Gives message alternatives field builders, as the Builder's own parsing would have. */
+    protected abstract void retainParsedAlternatives(Message.Builder builder);
+  }
+
   /** Builder class for {@link GeneratedMessage}. */
   @SuppressWarnings("unchecked")
   public abstract static class Builder<BuilderT extends Builder<BuilderT>>
@@ -522,6 +541,81 @@ public abstract class GeneratedMessage extends AbstractMessage implements Serial
 
     protected static <T> ProtobufList<T> emptyList(Class<T> elementType) {
       return GeneratedMessage.emptyList(elementType);
+    }
+
+    protected static boolean alwaysUseFieldBuilders() {
+      return alwaysUseFieldBuilders;
+    }
+
+    // For static parsers, whose calls to GeneratedMessage's would add accessors to message classes
+    // targeting Java 8.
+    protected static IntList emptyIntListForParser() {
+      return IntArrayList.emptyList();
+    }
+
+    protected static LongList emptyLongListForParser() {
+      return LongArrayList.emptyList();
+    }
+
+    protected static FloatList emptyFloatListForParser() {
+      return FloatArrayList.emptyList();
+    }
+
+    protected static DoubleList emptyDoubleListForParser() {
+      return DoubleArrayList.emptyList();
+    }
+
+    protected static BooleanList emptyBooleanListForParser() {
+      return BooleanArrayList.emptyList();
+    }
+
+    protected static boolean parsesAlternatives(Parser<?> parser) {
+      return parser instanceof StaticParser;
+    }
+
+    protected static MessageOrBuilder parseAlternative(
+        Parser<?> parser, CodedInputStream input, ExtensionRegistryLite extensionRegistry)
+        throws InvalidProtocolBufferException {
+      return ((StaticParser<?>) parser).parseAlternative(input, extensionRegistry);
+    }
+
+    protected static void adopt(Parser<?> parser, Message.Builder builder, Message.Builder parsed) {
+      ((StaticParser<?>) parser).adopt(builder, parsed);
+    }
+
+    protected static void retainParsedAlternatives(Parser<?> parser, Message.Builder builder) {
+      ((StaticParser<?>) parser).retainParsedAlternatives(builder);
+    }
+
+    protected static boolean shouldDiscardUnknownFields(CodedInputStream input) {
+      return input.shouldDiscardUnknownFields();
+    }
+
+    protected static void setUnknownFields(GeneratedMessage message, UnknownFieldSet unknownFields) {
+      message.setUnknownFields(unknownFields);
+    }
+
+    /**
+     * As {@link AbstractParser#wrapAndThrowParseException}, for a message parsed without a Builder.
+     */
+    @SuppressWarnings("PatternMatchingInstanceof")
+    protected static void throwParseException(Exception e, MessageLite unfinished)
+        throws InvalidProtocolBufferException {
+      if (e instanceof InvalidProtocolBufferException) {
+        throw ((InvalidProtocolBufferException) e).setUnfinishedMessage(unfinished);
+      }
+      if (e instanceof UninitializedMessageException) {
+        throw ((UninitializedMessageException) e)
+            .asInvalidProtocolBufferException()
+            .setUnfinishedMessage(unfinished);
+      }
+      if (e instanceof IOException) {
+        throw new InvalidProtocolBufferException((IOException) e).setUnfinishedMessage(unfinished);
+      }
+      if (e instanceof RuntimeException) {
+        throw (RuntimeException) e;
+      }
+      throw new InvalidProtocolBufferException(e).setUnfinishedMessage(unfinished);
     }
 
     private BuilderParent builderParent;
