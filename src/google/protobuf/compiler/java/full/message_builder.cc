@@ -114,58 +114,98 @@ bool IsParsedAlternative(const FieldDescriptor* field) {
 // HotSpot doesn't compile methods larger than this.
 constexpr int kHugeMethodLimit = 8000;
 
+// The bytes of javac's switch on the tag: a tableswitch when javac's cost model
+// prefers it to a lookupswitch, with up to 3 bytes of alignment.
+int SwitchSize(const Descriptor* descriptor) {
+  std::vector<int64_t> tags = {0};
+  for (int i = 0; i < descriptor->field_count(); ++i) {
+    const FieldDescriptor* field = descriptor->field(i);
+    tags.push_back(static_cast<int32_t>(WireFormatLite::MakeTag(
+        field->number(), WireFormat::WireTypeForFieldType(field->type()))));
+    if (field->is_packable()) {
+      tags.push_back(static_cast<int32_t>(WireFormatLite::MakeTag(
+          field->number(), WireFormatLite::WIRETYPE_LENGTH_DELIMITED)));
+    }
+  }
+  int64_t range = *std::max_element(tags.begin(), tags.end()) -
+                  *std::min_element(tags.begin(), tags.end()) + 1;
+  int64_t labels = tags.size();
+  return 4 + range + 3 * 3 <= 3 + 2 * labels + 3 * labels ? 16 + 4 * range
+                                                          : 12 + 8 * labels;
+}
+
+// The most bytes a field's local, case and publishing take, measured with javac
+// 8, 17 and 25 at each bit and local position within 256 slots.
+int FieldSize(const FieldDescriptor* field) {
+  JavaType type = GetJavaType(field);
+  bool closed_enum = type == JAVATYPE_ENUM && !SupportUnknownEnumValue(field);
+  bool group = GetType(field) == FieldDescriptor::TYPE_GROUP;
+  if (field->is_map()) {
+    const FieldDescriptor* value = field->message_type()->map_value();
+    return GetJavaType(value) == JAVATYPE_ENUM && !SupportUnknownEnumValue(value)
+               ? 149
+               : 101;
+  }
+  if (field->is_repeated()) {
+    return type == JAVATYPE_MESSAGE  ? (group ? 133 : 144)
+           : type == JAVATYPE_STRING ? 67
+           : type == JAVATYPE_BYTES  ? 76
+           : closed_enum             ? 236
+                                     : 168;
+  }
+  if (field->real_containing_oneof() != nullptr) {
+    return type == JAVATYPE_MESSAGE ? 34 : closed_enum ? 135 : 103;
+  }
+  if (type == JAVATYPE_MESSAGE) return group ? 90 : 102;
+  if (closed_enum) return 89;
+  return (field->has_presence() ? 45 : 37) + (type == JAVATYPE_BYTES ? 2 : 0) +
+         (field->has_default_value() ? 3 : 0);
+}
+
 // Whether the static parser is within the JIT's limit, by a conservative
-// estimate from the cost of each field kind measured with javac 8 and 17,
-// either hosting alternatives whose Builders can hold state their messages
-// don't, or handing them to the Builder. Its locals must fit in 256 slots,
-// beyond which their accesses widen.
-bool StaticParserFits(const Descriptor* descriptor, bool hosting) {
-  int size = 400;
+// estimate. Its locals must fit in 256 slots, beyond which their accesses
+// widen.
+bool StaticParserFits(const Descriptor* descriptor) {
+  // The method's own code, and each bit field's local, publishing and copy.
+  int size = 146 + 40 * ((descriptor->field_count() + 31) / 32) +
+             SwitchSize(descriptor);
   // Parameters, result, unknown fields, failure, loop state, pending tag,
   // Builder, the largest case's temporaries, bit fields, and oneof values and
   // cases.
   int slots = 17 + (descriptor->field_count() + 31) / 32 +
               2 * descriptor->real_oneof_decl_count();
-  // The cases a oneof's message alternatives share.
-  for (int i = 0; i < descriptor->real_oneof_decl_count(); ++i) {
-    const OneofDescriptor* oneof = descriptor->real_oneof_decl(i);
-    for (int j = 0; j < oneof->field_count(); ++j) {
-      if (GetJavaType(oneof->field(j)) == JAVATYPE_MESSAGE) {
-        size += 500;
-        break;
-      }
-    }
-  }
+  bool hands_over = false, maps = false, messages = false;
+  int copied = 0;
   for (int i = 0; i < descriptor->field_count(); ++i) {
     const FieldDescriptor* field = descriptor->field(i);
     JavaType type = GetJavaType(field);
-    bool closed_enum = type == JAVATYPE_ENUM && !SupportUnknownEnumValue(field);
-    if (field->is_map()) {
-      const FieldDescriptor* value = field->message_type()->map_value();
-      size += GetJavaType(value) == JAVATYPE_ENUM &&
-                      !SupportUnknownEnumValue(value)
-                  ? 165
-                  : 115;
-    } else if (field->is_repeated()) {
-      size += type == JAVATYPE_MESSAGE  ? 155
-              : type == JAVATYPE_STRING ? 80
-              : type == JAVATYPE_BYTES  ? 90
-              : closed_enum             ? 285
-                                        : 210;
-    } else if (field->real_containing_oneof() != nullptr) {
-      bool group = GetType(field) == FieldDescriptor::TYPE_GROUP;
-      size += type != JAVATYPE_MESSAGE ? (closed_enum ? 150 : 105)
-              : IsParsedAlternative(field) || (hosting && !group) ? 45
-                                                                  : 25;
-    } else {
-      size += type == JAVATYPE_MESSAGE ? 120 : closed_enum ? 100 : 60;
-    }
+    size += FieldSize(field);
+    hands_over |= HandsOver(field);
+    maps |= field->is_map();
+    messages |= type == JAVATYPE_MESSAGE;
     if (field->real_containing_oneof() == nullptr) {
+      ++copied;
       slots += (type == JAVATYPE_MESSAGE && !field->is_map()) ||
                        (!field->is_repeated() &&
                         (type == JAVATYPE_LONG || type == JAVATYPE_DOUBLE))
                    ? 2
                    : 1;
+    }
+  }
+  // The handover, which copies each field outside a oneof to the Builder.
+  if (hands_over) size += 100 + 7 * copied;
+  if (maps) size += 40;
+  // Forced field builders hand message fields to the Builder.
+  if (messages) size += 25;
+  for (int i = 0; i < descriptor->real_oneof_decl_count(); ++i) {
+    const OneofDescriptor* oneof = descriptor->real_oneof_decl(i);
+    size += 120;
+    for (int j = 0; j < oneof->field_count(); ++j) {
+      // The case its message alternatives share.
+      if (GetJavaType(oneof->field(j)) == JAVATYPE_MESSAGE) {
+        size += 100;
+        break;
+      }
     }
   }
   return size <= kHugeMethodLimit && slots <= 256;
@@ -179,7 +219,7 @@ bool IsHostedAlternative(const FieldDescriptor* field) {
          GetJavaType(field) == JAVATYPE_MESSAGE &&
          GetType(field) != FieldDescriptor::TYPE_GROUP &&
          !IsParsedAlternative(field) &&
-         StaticParserFits(field->containing_type(), /*hosting=*/true);
+         StaticParserFits(field->containing_type());
 }
 
 // The oneof alternatives of a kind that share a case in the static parser.
@@ -245,7 +285,7 @@ bool HasStaticParser(const Descriptor* descriptor, const Context* context) {
       return false;
     }
   }
-  return StaticParserFits(descriptor, /*hosting=*/false);
+  return StaticParserFits(descriptor);
 }
 
 MessageBuilderGenerator::MessageBuilderGenerator(
