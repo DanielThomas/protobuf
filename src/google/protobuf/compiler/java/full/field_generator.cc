@@ -10,6 +10,8 @@
 #include "google/protobuf/compiler/java/context.h"
 #include "google/protobuf/compiler/java/helpers.h"
 #include "google/protobuf/compiler/java/name_resolver.h"
+#include "google/protobuf/wire_format.h"
+#include "absl/strings/str_cat.h"
 
 namespace google {
 namespace protobuf {
@@ -25,6 +27,32 @@ ImmutableFieldGenerator::ImmutableFieldGenerator(
 
 bool ImmutableFieldGenerator::HasHasbit() const {
   return ::google::protobuf::compiler::java::HasHasbit(descriptor_);
+}
+
+void ImmutableFieldGenerator::GenerateStaticOneofParseMethod(
+    io::Printer* printer, absl::string_view body, bool registry) const {
+  auto vars = printer->WithVars(
+      {{"tag", absl::StrCat(static_cast<int32_t>(
+                   internal::WireFormat::MakeTag(descriptor_)))},
+       {"set_message_bit", absl::StrCat("result.", GenerateSetBit(bit_index_))},
+       {"registry",
+        registry ? ",\n    com.google.protobuf.ExtensionRegistryLite extensionRegistry"
+                 : ""}});
+  printer->Print(variables_,
+                 "\n"
+                 "static int parse$capitalized_name$(\n"
+                 "    $result_type$ result,\n"
+                 "    com.google.protobuf.CodedInputStream input$registry$)\n"
+                 "    throws java.io.IOException {\n"
+                 "  if (result.get$oneof_capitalized_name$Case().getNumber() != 0) {\n"
+                 "    return $tag$;\n"
+                 "  }\n");
+  printer->Indent();
+  printer->Print(variables_, body);
+  printer->Outdent();
+  printer->Print(
+      "  return 0;\n"
+      "}\n");
 }
 
 bool ImmutableFieldGenerator::IsRealOneof() const {

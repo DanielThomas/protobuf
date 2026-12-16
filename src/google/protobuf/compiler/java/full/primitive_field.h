@@ -13,6 +13,7 @@
 #define GOOGLE_PROTOBUF_COMPILER_JAVA_IMMUTABLE_PRIMITIVE_FIELD_H__
 
 #include <string>
+#include <vector>
 
 #include "google/protobuf/compiler/java/full/field_generator.h"
 #include "google/protobuf/descriptor.h"
@@ -96,6 +97,8 @@ class ImmutablePrimitiveOneofFieldGenerator
   void GenerateBuildingCode(io::Printer* printer) const override;
   void GenerateMergingCode(io::Printer* printer) const override;
   void GenerateBuilderParsingCode(io::Printer* printer) const override;
+  void GenerateInlineParsingCode(io::Printer* printer) const override;
+  void GenerateStaticParseMethod(io::Printer* printer) const override;
   void GenerateSerializationCode(io::Printer* printer) const override;
   void GenerateSerializedSizeCode(io::Printer* printer) const override;
 
@@ -130,6 +133,9 @@ class RepeatedImmutablePrimitiveFieldGenerator
   void GenerateMergingCode(io::Printer* printer) const override;
   void GenerateBuildingCode(io::Printer* printer) const override;
   void GenerateBuilderParsingCode(io::Printer* printer) const override;
+  absl::flat_hash_map<std::string, std::string> StaticParsingCallVars()
+      const override;
+  void GenerateStaticParseMethod(io::Printer* printer) const override;
   void GenerateBuilderParsingCodeFromPacked(
       io::Printer* printer) const override;
   void GenerateSerializationCode(io::Printer* printer) const override;

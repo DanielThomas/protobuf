@@ -13,6 +13,7 @@
 #define GOOGLE_PROTOBUF_COMPILER_JAVA_IMMUTABLE_ENUM_FIELD_H__
 
 #include <string>
+#include <vector>
 
 #include "absl/container/flat_hash_map.h"
 #include "google/protobuf/compiler/java/full/field_generator.h"
@@ -97,6 +98,8 @@ class ImmutableEnumOneofFieldGenerator : public ImmutableEnumFieldGenerator {
   void GenerateMergingCode(io::Printer* printer) const override;
   void GenerateBuildingCode(io::Printer* printer) const override;
   void GenerateBuilderParsingCode(io::Printer* printer) const override;
+  void GenerateInlineParsingCode(io::Printer* printer) const override;
+  void GenerateStaticParseMethod(io::Printer* printer) const override;
   void GenerateSerializationCode(io::Printer* printer) const override;
   void GenerateSerializedSizeCode(io::Printer* printer) const override;
   void GenerateEqualsCode(io::Printer* printer) const override;
@@ -135,6 +138,9 @@ class RepeatedImmutableEnumFieldGenerator : public ImmutableEnumFieldGenerator {
   void GenerateMergingCode(io::Printer* printer) const override;
   void GenerateBuildingCode(io::Printer* printer) const override;
   void GenerateBuilderParsingCode(io::Printer* printer) const override;
+  absl::flat_hash_map<std::string, std::string> StaticParsingCallVars()
+      const override;
+  void GenerateStaticParseMethod(io::Printer* printer) const override;
   void GenerateBuilderParsingCodeFromPacked(
       io::Printer* printer) const override;
   void GenerateSerializationCode(io::Printer* printer) const override;

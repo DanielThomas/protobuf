@@ -1093,23 +1093,75 @@ void ImmutableMessageGenerator::GenerateExtensionRegistrationCode(
 }
 
 // ===================================================================
+// How the parser parses with a Builder.
+constexpr absl::string_view kBuilderParse =
+    "    Builder builder = newBuilder();\n"
+    "    try {\n"
+    "      builder.mergeFrom(input, extensionRegistry);\n"
+    "    } catch (java.lang.Exception e) {\n"
+    "      wrapAndThrowParseException(e, builder);\n"
+    "    }\n"
+    "    return builder.buildPartial();\n";
+
 void ImmutableMessageGenerator::GenerateParser(io::Printer* printer) {
+  auto vars = printer->WithVars({{"classname", descriptor_->name()}});
+  bool hosted = HasHostedStaticParser(descriptor_, context_);
   printer->Print(
       "private static final com.google.protobuf.Parser<$classname$>\n"
-      "    PARSER = new com.google.protobuf.AbstractParser<$classname$>() {\n"
+      "    PARSER = new $parser$<$classname$>() {\n"
       "  @java.lang.Override\n"
       "  public $classname$ parsePartialFrom(\n"
       "      com.google.protobuf.CodedInputStream input,\n"
       "      com.google.protobuf.ExtensionRegistryLite extensionRegistry)\n"
-      "      throws com.google.protobuf.InvalidProtocolBufferException {\n"
-      "    Builder builder = newBuilder();\n"
-      "    try {\n"
-      "      builder.mergeFrom(input, extensionRegistry);\n"
-      "    } catch (java.lang.Exception e) {\n"
-      "      wrapAndThrowParseException(e, builder);\n"
-      "    }\n"
-      "    return builder.buildPartial();\n"
-      "  }\n"
+      "      throws com.google.protobuf.InvalidProtocolBufferException {\n",
+      "parser",
+      HasStaticParser(descriptor_, context_)
+          ? "com.google.protobuf.GeneratedMessage.StaticParser"
+          : "com.google.protobuf.AbstractParser");
+  if (!HasStaticParser(descriptor_, context_)) {
+    printer->Print(kBuilderParse);
+  } else {
+    printer->Print("    java.util.Objects.requireNonNull(extensionRegistry);\n");
+    // Forced field builders change how the Builder parses message fields.
+    if (HasMessageFields(descriptor_)) {
+      printer->Print("    if (alwaysUseFieldBuilders()) {\n");
+      printer->Indent();
+      printer->Print(kBuilderParse);
+      printer->Outdent();
+      printer->Print("    }\n");
+    }
+    printer->Print(hosted ? "    return ($classname$) Builder.parsePartialFrom(\n"
+                            "        input, extensionRegistry, false);\n"
+                          : "    return Builder.parsePartialFrom(input, extensionRegistry);\n");
+  }
+  printer->Print("  }\n");
+  if (hosted) {
+    printer->Print(
+        "\n"
+        "  @java.lang.Override\n"
+        "  protected com.google.protobuf.MessageOrBuilder parseAlternative(\n"
+        "      com.google.protobuf.CodedInputStream input,\n"
+        "      com.google.protobuf.ExtensionRegistryLite extensionRegistry)\n"
+        "      throws com.google.protobuf.InvalidProtocolBufferException {\n"
+        "    return Builder.parsePartialFrom(input, extensionRegistry, true);\n"
+        "  }\n"
+        "\n"
+        "  @java.lang.Override\n"
+        "  protected void adopt(\n"
+        "      com.google.protobuf.Message.Builder builder,\n"
+        "      com.google.protobuf.Message.Builder parsed) {\n"
+        "    ((Builder) builder).adopt((Builder) parsed);\n"
+        "  }\n"
+        "\n"
+        "  @java.lang.Override\n"
+        "  protected void retainParsedAlternatives(\n"
+        "      com.google.protobuf.Message.Builder builder) {\n");
+    if (RetainsParsedAlternatives(descriptor_)) {
+      printer->Print("    ((Builder) builder).retainParsedAlternatives();\n");
+    }
+    printer->Print("  }\n");
+  }
+  printer->Print(
       "};\n"
       "\n"
       "public static com.google.protobuf.Parser<$classname$> parser() {\n"
@@ -1120,8 +1172,7 @@ void ImmutableMessageGenerator::GenerateParser(io::Printer* printer) {
       "public com.google.protobuf.Parser<$classname$> getParserForType() {\n"
       "  return PARSER;\n"
       "}\n"
-      "\n",
-      "classname", descriptor_->name());
+      "\n");
 }
 
 // ===================================================================

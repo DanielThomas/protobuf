@@ -438,13 +438,13 @@ void ImmutableStringFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   if (CheckUtf8(descriptor_)) {
     printer->Print(variables_,
-                   "$name$_ = "
+                   "$result$$name$_ = "
                    "input.readStringRequireUtf8();\n"
-                   "$set_has_field_bit$\n");
+                   "$set_parsed_bit$\n");
   } else {
     printer->Print(variables_,
-                   "$name$_ = input.readBytes();\n"
-                   "$set_has_field_bit$\n");
+                   "$result$$name$_ = input.readBytes();\n"
+                   "$set_parsed_bit$\n");
   }
 }
 
@@ -797,6 +797,25 @@ void ImmutableStringOneofFieldGenerator::GenerateBuilderParseMethod(
   printer->Print("}\n");
 }
 
+// A first value. A second hands over to the Builder.
+void ImmutableStringOneofFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(variables_, "pendingTag = parse$capitalized_name$(result, input);\n");
+}
+
+void ImmutableStringOneofFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  // As the Builder, which sets the case before checking the UTF-8.
+  GenerateStaticOneofParseMethod(
+      printer, CheckUtf8(descriptor_)
+                   ? "result.$set_oneof_case_message$;\n"
+                     "$set_message_bit$;\n"
+                     "result.$oneof_name$_ = input.readStringRequireUtf8();\n"
+                   : "result.$oneof_name$_ = input.readBytes();\n"
+                     "result.$set_oneof_case_message$;\n"
+                     "$set_message_bit$;\n");
+}
+
 void ImmutableStringOneofFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_, "parse$capitalized_name$(input);\n");
@@ -942,6 +961,26 @@ void RepeatedImmutableStringFieldGenerator::GenerateEnsureIsMutableMethod(
       "  }\n"
       "  $set_has_field_bit$\n"
       "}\n");
+}
+
+// The static parser's ensure$capitalized_name$IsMutable, on the message.
+absl::flat_hash_map<std::string, std::string>
+RepeatedImmutableStringFieldGenerator::StaticParsingCallVars() const {
+  return {{"ensure_mutable",
+           absl::StrCat("ensure", variables_.at("capitalized_name"),
+                        "IsMutable(result")}};
+}
+
+void RepeatedImmutableStringFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "\n"
+                 "static void ensure$capitalized_name$IsMutable(\n"
+                 "    $result_type$ result) {\n"
+                 "  if (!result.$name$_.isModifiable()) {\n"
+                 "    result.$name$_ = new com.google.protobuf.LazyStringArrayList(result.$name$_);\n"
+                 "  }\n"
+                 "}\n");
 }
 
 void RepeatedImmutableStringFieldGenerator::GenerateBuilderGetListMethod(
@@ -1158,14 +1197,14 @@ void RepeatedImmutableStringFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   if (CheckUtf8(descriptor_)) {
     printer->Print(variables_,
-                   "ensure$capitalized_name$IsMutable();\n"
-                   "$name$_.add(input.readStringRequireUtf8());\n"
+                   "$ensure_mutable$);\n"
+                   "$result$$name$_.add(input.readStringRequireUtf8());\n"
     );
   } else {
     printer->Print(variables_,
                    "com.google.protobuf.ByteString bs = input.readBytes();\n"
-                   "ensure$capitalized_name$IsMutable();\n"
-                   "$name$_.add(bs);\n");
+                   "$ensure_mutable$);\n"
+                   "$result$$name$_.add(bs);\n");
   }
 }
 
