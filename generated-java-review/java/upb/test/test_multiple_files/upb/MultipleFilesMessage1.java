@@ -267,6 +267,13 @@ private static final long serialVersionUID = 0L;
               upb.MultipleFilesMessage1.class, upb.MultipleFilesMessage1.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using upb.MultipleFilesMessage1.newBuilder()
     private Builder() {
 

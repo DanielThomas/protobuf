@@ -213,6 +213,13 @@ private static final long serialVersionUID = 0L;
               map_test.RedactAllTypes.class, map_test.RedactAllTypes.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using map_test.RedactAllTypes.newBuilder()
     private Builder() {
 
@@ -308,6 +315,52 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static map_test.RedactAllTypes parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      map_test.RedactAllTypes result = new map_test.RedactAllTypes(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static map_test.RedactAllTypes finishParsing(
+        java.lang.Exception failure,
+        map_test.RedactAllTypes result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:map_test.RedactAllTypes)
   }
 
@@ -322,19 +375,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<RedactAllTypes>
-      PARSER = new com.google.protobuf.AbstractParser<RedactAllTypes>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<RedactAllTypes>() {
     @java.lang.Override
     public RedactAllTypes parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

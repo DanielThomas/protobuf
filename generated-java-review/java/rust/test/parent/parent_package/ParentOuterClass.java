@@ -237,6 +237,13 @@ public final class ParentOuterClass extends com.google.protobuf.GeneratedFile {
                 parent_package.ParentOuterClass.Parent.class, parent_package.ParentOuterClass.Parent.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using parent_package.ParentOuterClass.Parent.newBuilder()
       private Builder() {
 
@@ -332,6 +339,52 @@ public final class ParentOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static parent_package.ParentOuterClass.Parent parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        parent_package.ParentOuterClass.Parent result = new parent_package.ParentOuterClass.Parent(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static parent_package.ParentOuterClass.Parent finishParsing(
+          java.lang.Exception failure,
+          parent_package.ParentOuterClass.Parent result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:parent_package.Parent)
     }
 
@@ -346,19 +399,14 @@ public final class ParentOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<Parent>
-        PARSER = new com.google.protobuf.AbstractParser<Parent>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Parent>() {
       @java.lang.Override
       public Parent parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

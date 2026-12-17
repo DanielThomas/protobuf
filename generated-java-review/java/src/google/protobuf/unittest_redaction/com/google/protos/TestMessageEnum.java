@@ -297,6 +297,13 @@ private static final long serialVersionUID = 0L;
               com.google.protos.TestMessageEnum.class, com.google.protos.TestMessageEnum.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protos.TestMessageEnum.newBuilder()
     private Builder() {
 
@@ -572,6 +579,79 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static com.google.protos.TestMessageEnum parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.google.protos.TestMessageEnum result = new com.google.protos.TestMessageEnum(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              int tmpRaw = input.readEnum();
+              ensureRedactableEnumIsMutable(result, /* capacity= */ -1);
+              result.redactableEnum_.addInt(tmpRaw);
+              break;
+            } // case 8
+            case 10: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureRedactableEnumIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.redactableEnum_.addInt(input.readEnum());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 10
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static com.google.protos.TestMessageEnum finishParsing(
+        java.lang.Exception failure,
+        com.google.protos.TestMessageEnum result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.redactableEnum_.isModifiable()) {
+        result.redactableEnum_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureRedactableEnumIsMutable(
+        com.google.protos.TestMessageEnum result, int capacity) {
+      if (!result.redactableEnum_.isModifiable()) {
+        result.redactableEnum_ = makeMutableCopy(result.redactableEnum_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:proto2_unittest.TestMessageEnum)
   }
 
@@ -586,19 +666,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestMessageEnum>
-      PARSER = new com.google.protobuf.AbstractParser<TestMessageEnum>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMessageEnum>() {
     @java.lang.Override
     public TestMessageEnum parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

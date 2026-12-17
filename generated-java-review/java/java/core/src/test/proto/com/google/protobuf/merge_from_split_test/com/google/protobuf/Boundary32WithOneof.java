@@ -1472,6 +1472,13 @@ private static final long serialVersionUID = 0L;
               com.google.protobuf.Boundary32WithOneof.class, com.google.protobuf.Boundary32WithOneof.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protobuf.Boundary32WithOneof.newBuilder()
     private Builder() {
 
@@ -3469,6 +3476,308 @@ private static final long serialVersionUID = 0L;
       }
     }
 
+    static com.google.protobuf.Boundary32WithOneof parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.google.protobuf.Boundary32WithOneof result = new com.google.protobuf.Boundary32WithOneof(null);
+      int pendingTag = 0;
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done && pendingTag == 0) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              result.field1_ = input.readInt32();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 16: {
+              result.field2_ = input.readInt32();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 16
+            case 24: {
+              result.field3_ = input.readInt32();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 24
+            case 32: {
+              result.field4_ = input.readInt32();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 32
+            case 40: {
+              result.field5_ = input.readInt32();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 40
+            case 48: {
+              result.field6_ = input.readInt32();
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 48
+            case 56: {
+              result.field7_ = input.readInt32();
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 56
+            case 64: {
+              result.field8_ = input.readInt32();
+              bitField0_ |= 0x00000080;
+              break;
+            } // case 64
+            case 72: {
+              result.field9_ = input.readInt32();
+              bitField0_ |= 0x00000100;
+              break;
+            } // case 72
+            case 80: {
+              result.field10_ = input.readInt32();
+              bitField0_ |= 0x00000200;
+              break;
+            } // case 80
+            case 88: {
+              result.field11_ = input.readInt32();
+              bitField0_ |= 0x00000400;
+              break;
+            } // case 88
+            case 96: {
+              result.field12_ = input.readInt32();
+              bitField0_ |= 0x00000800;
+              break;
+            } // case 96
+            case 104: {
+              result.field13_ = input.readInt32();
+              bitField0_ |= 0x00001000;
+              break;
+            } // case 104
+            case 112: {
+              result.field14_ = input.readInt32();
+              bitField0_ |= 0x00002000;
+              break;
+            } // case 112
+            case 120: {
+              result.field15_ = input.readInt32();
+              bitField0_ |= 0x00004000;
+              break;
+            } // case 120
+            case 128: {
+              result.field16_ = input.readInt32();
+              bitField0_ |= 0x00008000;
+              break;
+            } // case 128
+            case 136: {
+              result.field17_ = input.readInt32();
+              bitField0_ |= 0x00010000;
+              break;
+            } // case 136
+            case 144: {
+              result.field18_ = input.readInt32();
+              bitField0_ |= 0x00020000;
+              break;
+            } // case 144
+            case 152: {
+              result.field19_ = input.readInt32();
+              bitField0_ |= 0x00040000;
+              break;
+            } // case 152
+            case 160: {
+              result.field20_ = input.readInt32();
+              bitField0_ |= 0x00080000;
+              break;
+            } // case 160
+            case 168: {
+              result.field21_ = input.readInt32();
+              bitField0_ |= 0x00100000;
+              break;
+            } // case 168
+            case 176: {
+              result.field22_ = input.readInt32();
+              bitField0_ |= 0x00200000;
+              break;
+            } // case 176
+            case 184: {
+              result.field23_ = input.readInt32();
+              bitField0_ |= 0x00400000;
+              break;
+            } // case 184
+            case 192: {
+              result.field24_ = input.readInt32();
+              bitField0_ |= 0x00800000;
+              break;
+            } // case 192
+            case 200: {
+              result.field25_ = input.readInt32();
+              bitField0_ |= 0x01000000;
+              break;
+            } // case 200
+            case 208: {
+              result.field26_ = input.readInt32();
+              bitField0_ |= 0x02000000;
+              break;
+            } // case 208
+            case 216: {
+              result.field27_ = input.readInt32();
+              bitField0_ |= 0x04000000;
+              break;
+            } // case 216
+            case 224: {
+              result.field28_ = input.readInt32();
+              bitField0_ |= 0x08000000;
+              break;
+            } // case 224
+            case 232: {
+              result.field29_ = input.readInt32();
+              bitField0_ |= 0x10000000;
+              break;
+            } // case 232
+            case 240: {
+              result.field30_ = input.readInt32();
+              bitField0_ |= 0x20000000;
+              break;
+            } // case 240
+            case 248: {
+              result.field31_ = input.readInt32();
+              bitField0_ |= 0x40000000;
+              break;
+            } // case 248
+            case 256: {
+              result.field32_ = input.readInt32();
+              bitField0_ |= 0x80000000;
+              break;
+            } // case 256
+            case 264: {
+              pendingTag = parseOneofField1(result, input);
+              break;
+            } // case 264
+            case 272: {
+              pendingTag = parseOneofField2(result, input);
+              break;
+            } // case 272
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+    }
+
+    private static com.google.protobuf.Boundary32WithOneof finishParsing(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        java.lang.Exception failure,
+        com.google.protobuf.Boundary32WithOneof result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (pendingTag != 0) {
+        return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+      }
+      result.bitField0_ |= bitField0_ & 0xffffffff;
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private static com.google.protobuf.Boundary32WithOneof handOver(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        com.google.protobuf.Boundary32WithOneof result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0xffffffff;
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      Builder builder = new Builder();
+      builder.mergeFrom(result);
+      try {
+        builder.mergeFrom(input, extensionRegistry, pendingTag);
+      } catch (java.lang.Exception e) {
+        throwParseException(e, builder.buildPartial(result));
+      }
+      return builder.buildPartial(result);
+    }
+
+    private com.google.protobuf.Boundary32WithOneof buildPartial(com.google.protobuf.Boundary32WithOneof result) {
+      setUnknownFields(result, getUnknownFields());
+      if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+      if (bitField1_ != 0) { buildPartial_autosplit_1(result); }
+      onBuilt();
+      return result;
+    }
+
+    static int parseOneofField1(
+        com.google.protobuf.Boundary32WithOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getTestOneofCase().getNumber() != 0) {
+        return 264;
+      }
+      result.testOneof_ = input.readInt32();
+      result.testOneofCase_ = 33;
+      result.bitField1_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseOneofField2(
+        com.google.protobuf.Boundary32WithOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getTestOneofCase().getNumber() != 0) {
+        return 272;
+      }
+      result.testOneof_ = input.readInt32();
+      result.testOneofCase_ = 34;
+      result.bitField1_ |= 0x00000002;
+      return 0;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 264: {
+            parseOneofField1(input);
+            break;
+          } // case 264
+          case 272: {
+            parseOneofField2(input);
+            break;
+          } // case 272
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:merge_from_split_test.Boundary32WithOneof)
   }
 
@@ -3483,19 +3792,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<Boundary32WithOneof>
-      PARSER = new com.google.protobuf.AbstractParser<Boundary32WithOneof>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Boundary32WithOneof>() {
     @java.lang.Override
     public Boundary32WithOneof parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

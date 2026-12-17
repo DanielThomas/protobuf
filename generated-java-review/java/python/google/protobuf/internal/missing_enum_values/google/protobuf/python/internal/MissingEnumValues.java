@@ -556,6 +556,13 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.MissingEnumValues.TestEnumValues.class, google.protobuf.python.internal.MissingEnumValues.TestEnumValues.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.MissingEnumValues.TestEnumValues.newBuilder()
       private Builder() {
 
@@ -974,6 +981,147 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static google.protobuf.python.internal.MissingEnumValues.TestEnumValues parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.MissingEnumValues.TestEnumValues result = new google.protobuf.python.internal.MissingEnumValues.TestEnumValues(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum tmpValue =
+                    google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                } else {
+                  result.optionalNestedEnum_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              case 16: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum tmpValue =
+                    google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+                } else {
+                  ensureRepeatedNestedEnumIsMutable(result, /* capacity= */ -1);
+                  result.repeatedNestedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedNestedEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum tmpValue =
+                      google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+                  } else {
+                    result.repeatedNestedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
+              case 24: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum tmpValue =
+                    google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+                } else {
+                  ensurePackedNestedEnumIsMutable(result, /* capacity= */ -1);
+                  result.packedNestedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedNestedEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum tmpValue =
+                      google.protobuf.python.internal.MissingEnumValues.TestEnumValues.NestedEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+                  } else {
+                    result.packedNestedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.MissingEnumValues.TestEnumValues finishParsing(
+          java.lang.Exception failure,
+          google.protobuf.python.internal.MissingEnumValues.TestEnumValues result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (result.repeatedNestedEnum_.isModifiable()) {
+          result.repeatedNestedEnum_.makeImmutable();
+        }
+        if (result.packedNestedEnum_.isModifiable()) {
+          result.packedNestedEnum_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureRepeatedNestedEnumIsMutable(
+          google.protobuf.python.internal.MissingEnumValues.TestEnumValues result, int capacity) {
+        if (!result.repeatedNestedEnum_.isModifiable()) {
+          result.repeatedNestedEnum_ = makeMutableCopy(result.repeatedNestedEnum_, capacity);
+        }
+      }
+
+      static void ensurePackedNestedEnumIsMutable(
+          google.protobuf.python.internal.MissingEnumValues.TestEnumValues result, int capacity) {
+        if (!result.packedNestedEnum_.isModifiable()) {
+          result.packedNestedEnum_ = makeMutableCopy(result.packedNestedEnum_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.TestEnumValues)
     }
 
@@ -988,19 +1136,14 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestEnumValues>
-        PARSER = new com.google.protobuf.AbstractParser<TestEnumValues>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestEnumValues>() {
       @java.lang.Override
       public TestEnumValues parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -1541,6 +1684,13 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.class, google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.newBuilder()
       private Builder() {
 
@@ -1959,6 +2109,147 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues result = new google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum tmpValue =
+                    google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                } else {
+                  result.optionalNestedEnum_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              case 16: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum tmpValue =
+                    google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+                } else {
+                  ensureRepeatedNestedEnumIsMutable(result, /* capacity= */ -1);
+                  result.repeatedNestedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedNestedEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum tmpValue =
+                      google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+                  } else {
+                    result.repeatedNestedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
+              case 24: {
+                int tmpRaw = input.readEnum();
+                google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum tmpValue =
+                    google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+                } else {
+                  ensurePackedNestedEnumIsMutable(result, /* capacity= */ -1);
+                  result.packedNestedEnum_.addInt(tmpRaw);
+                }
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensurePackedNestedEnumIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  int tmpRaw = input.readEnum();
+                  google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum tmpValue =
+                      google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues.NestedEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+                  } else {
+                    result.packedNestedEnum_.addInt(tmpRaw);
+                  }
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues finishParsing(
+          java.lang.Exception failure,
+          google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (result.repeatedNestedEnum_.isModifiable()) {
+          result.repeatedNestedEnum_.makeImmutable();
+        }
+        if (result.packedNestedEnum_.isModifiable()) {
+          result.packedNestedEnum_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureRepeatedNestedEnumIsMutable(
+          google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues result, int capacity) {
+        if (!result.repeatedNestedEnum_.isModifiable()) {
+          result.repeatedNestedEnum_ = makeMutableCopy(result.repeatedNestedEnum_, capacity);
+        }
+      }
+
+      static void ensurePackedNestedEnumIsMutable(
+          google.protobuf.python.internal.MissingEnumValues.TestMissingEnumValues result, int capacity) {
+        if (!result.packedNestedEnum_.isModifiable()) {
+          result.packedNestedEnum_ = makeMutableCopy(result.packedNestedEnum_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.TestMissingEnumValues)
     }
 
@@ -1973,19 +2264,14 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<TestMissingEnumValues>
-        PARSER = new com.google.protobuf.AbstractParser<TestMissingEnumValues>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMissingEnumValues>() {
       @java.lang.Override
       public TestMissingEnumValues parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -2304,6 +2590,13 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
                 google.protobuf.python.internal.MissingEnumValues.JustString.class, google.protobuf.python.internal.MissingEnumValues.JustString.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.MissingEnumValues.JustString.newBuilder()
       private Builder() {
 
@@ -2503,6 +2796,60 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static google.protobuf.python.internal.MissingEnumValues.JustString parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.MissingEnumValues.JustString result = new google.protobuf.python.internal.MissingEnumValues.JustString(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.dummy_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.MissingEnumValues.JustString finishParsing(
+          java.lang.Exception failure,
+          google.protobuf.python.internal.MissingEnumValues.JustString result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.JustString)
     }
 
@@ -2517,19 +2864,14 @@ public final class MissingEnumValues extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<JustString>
-        PARSER = new com.google.protobuf.AbstractParser<JustString>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<JustString>() {
       @java.lang.Override
       public JustString parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

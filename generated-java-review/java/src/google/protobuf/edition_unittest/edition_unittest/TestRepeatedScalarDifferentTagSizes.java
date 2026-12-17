@@ -613,6 +613,13 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestRepeatedScalarDifferentTagSizes.class, edition_unittest.TestRepeatedScalarDifferentTagSizes.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestRepeatedScalarDifferentTagSizes.newBuilder()
     private Builder() {
 
@@ -1545,6 +1552,214 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static edition_unittest.TestRepeatedScalarDifferentTagSizes parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      edition_unittest.TestRepeatedScalarDifferentTagSizes result = new edition_unittest.TestRepeatedScalarDifferentTagSizes(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 101: {
+              int v = input.readFixed32();
+              ensureRepeatedFixed32IsMutable(result, /* capacity= */ -1);
+              result.repeatedFixed32_.addInt(v);
+              break;
+            } // case 101
+            case 98: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureRepeatedFixed32IsMutable(result, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedFixed32_.addInt(input.readFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 98
+            case 104: {
+              int v = input.readInt32();
+              ensureRepeatedInt32IsMutable(result, /* capacity= */ -1);
+              result.repeatedInt32_.addInt(v);
+              break;
+            } // case 104
+            case 106: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureRepeatedInt32IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedInt32_.addInt(input.readInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 106
+            case 16369: {
+              long v = input.readFixed64();
+              ensureRepeatedFixed64IsMutable(result, /* capacity= */ -1);
+              result.repeatedFixed64_.addLong(v);
+              break;
+            } // case 16369
+            case 16370: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureRepeatedFixed64IsMutable(result, alloc / 8);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedFixed64_.addLong(input.readFixed64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 16370
+            case 16376: {
+              long v = input.readInt64();
+              ensureRepeatedInt64IsMutable(result, /* capacity= */ -1);
+              result.repeatedInt64_.addLong(v);
+              break;
+            } // case 16376
+            case 16378: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureRepeatedInt64IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedInt64_.addLong(input.readInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 16378
+            case 2097141: {
+              float v = input.readFloat();
+              ensureRepeatedFloatIsMutable(result, /* capacity= */ -1);
+              result.repeatedFloat_.addFloat(v);
+              break;
+            } // case 2097141
+            case 2097138: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureRepeatedFloatIsMutable(result, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedFloat_.addFloat(input.readFloat());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 2097138
+            case 2097144: {
+              long v = input.readUInt64();
+              ensureRepeatedUint64IsMutable(result, /* capacity= */ -1);
+              result.repeatedUint64_.addLong(v);
+              break;
+            } // case 2097144
+            case 2097146: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureRepeatedUint64IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedUint64_.addLong(input.readUInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 2097146
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static edition_unittest.TestRepeatedScalarDifferentTagSizes finishParsing(
+        java.lang.Exception failure,
+        edition_unittest.TestRepeatedScalarDifferentTagSizes result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.repeatedFixed32_.isModifiable()) {
+        result.repeatedFixed32_.makeImmutable();
+      }
+      if (result.repeatedInt32_.isModifiable()) {
+        result.repeatedInt32_.makeImmutable();
+      }
+      if (result.repeatedFixed64_.isModifiable()) {
+        result.repeatedFixed64_.makeImmutable();
+      }
+      if (result.repeatedInt64_.isModifiable()) {
+        result.repeatedInt64_.makeImmutable();
+      }
+      if (result.repeatedFloat_.isModifiable()) {
+        result.repeatedFloat_.makeImmutable();
+      }
+      if (result.repeatedUint64_.isModifiable()) {
+        result.repeatedUint64_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureRepeatedFixed32IsMutable(
+        edition_unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+      if (!result.repeatedFixed32_.isModifiable()) {
+        result.repeatedFixed32_ = makeMutableCopy(result.repeatedFixed32_, capacity);
+      }
+    }
+
+    static void ensureRepeatedInt32IsMutable(
+        edition_unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+      if (!result.repeatedInt32_.isModifiable()) {
+        result.repeatedInt32_ = makeMutableCopy(result.repeatedInt32_, capacity);
+      }
+    }
+
+    static void ensureRepeatedFixed64IsMutable(
+        edition_unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+      if (!result.repeatedFixed64_.isModifiable()) {
+        result.repeatedFixed64_ = makeMutableCopy(result.repeatedFixed64_, capacity);
+      }
+    }
+
+    static void ensureRepeatedInt64IsMutable(
+        edition_unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+      if (!result.repeatedInt64_.isModifiable()) {
+        result.repeatedInt64_ = makeMutableCopy(result.repeatedInt64_, capacity);
+      }
+    }
+
+    static void ensureRepeatedFloatIsMutable(
+        edition_unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+      if (!result.repeatedFloat_.isModifiable()) {
+        result.repeatedFloat_ = makeMutableCopy(result.repeatedFloat_, capacity);
+      }
+    }
+
+    static void ensureRepeatedUint64IsMutable(
+        edition_unittest.TestRepeatedScalarDifferentTagSizes result, int capacity) {
+      if (!result.repeatedUint64_.isModifiable()) {
+        result.repeatedUint64_ = makeMutableCopy(result.repeatedUint64_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestRepeatedScalarDifferentTagSizes)
   }
 
@@ -1559,19 +1774,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestRepeatedScalarDifferentTagSizes>
-      PARSER = new com.google.protobuf.AbstractParser<TestRepeatedScalarDifferentTagSizes>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRepeatedScalarDifferentTagSizes>() {
     @java.lang.Override
     public TestRepeatedScalarDifferentTagSizes parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

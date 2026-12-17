@@ -650,6 +650,13 @@ private static final long serialVersionUID = 0L;
               proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra.class, proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra.newBuilder()
     private Builder() {
 
@@ -1584,6 +1591,237 @@ private static final long serialVersionUID = 0L;
       o_ = rawValue;
     }
 
+    static proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result = new proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra(null);
+      int pendingTag = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done && pendingTag == 0) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              result.e_ = input.readEnum();
+
+              break;
+            } // case 8
+            case 16: {
+              int tmpRaw = input.readEnum();
+              ensureRepeatedEIsMutable(result, /* capacity= */ -1);
+              result.repeatedE_.addInt(tmpRaw);
+              break;
+            } // case 16
+            case 18: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureRepeatedEIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedE_.addInt(input.readEnum());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 18
+            case 24: {
+              int tmpRaw = input.readEnum();
+              ensureRepeatedPackedEIsMutable(result, /* capacity= */ -1);
+              result.repeatedPackedE_.addInt(tmpRaw);
+              break;
+            } // case 24
+            case 26: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureRepeatedPackedEIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedPackedE_.addInt(input.readEnum());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 26
+            case 32: {
+              int tmpRaw = input.readEnum();
+              ensureRepeatedPackedUnexpectedEIsMutable(result, /* capacity= */ -1);
+              result.repeatedPackedUnexpectedE_.addInt(tmpRaw);
+              break;
+            } // case 32
+            case 34: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureRepeatedPackedUnexpectedEIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.repeatedPackedUnexpectedE_.addInt(input.readEnum());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 34
+            case 40: {
+              pendingTag = parseOneofE1(result, input);
+              break;
+            } // case 40
+            case 48: {
+              pendingTag = parseOneofE2(result, input);
+              break;
+            } // case 48
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+    }
+
+    private static proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra finishParsing(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        java.lang.Exception failure,
+        proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (pendingTag != 0) {
+        return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+      }
+      if (result.repeatedE_.isModifiable()) {
+        result.repeatedE_.makeImmutable();
+      }
+      if (result.repeatedPackedE_.isModifiable()) {
+        result.repeatedPackedE_.makeImmutable();
+      }
+      if (result.repeatedPackedUnexpectedE_.isModifiable()) {
+        result.repeatedPackedUnexpectedE_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private static proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra handOver(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.repeatedE_.isModifiable()) {
+        result.repeatedE_.makeImmutable();
+      }
+      if (result.repeatedPackedE_.isModifiable()) {
+        result.repeatedPackedE_.makeImmutable();
+      }
+      if (result.repeatedPackedUnexpectedE_.isModifiable()) {
+        result.repeatedPackedUnexpectedE_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      Builder builder = new Builder();
+      builder.mergeFrom(result);
+      try {
+        builder.mergeFrom(input, extensionRegistry, pendingTag);
+      } catch (java.lang.Exception e) {
+        throwParseException(e, builder.buildPartial(result));
+      }
+      return builder.buildPartial(result);
+    }
+
+    private proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra buildPartial(proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result) {
+      setUnknownFields(result, getUnknownFields());
+      if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+      onBuilt();
+      return result;
+    }
+
+    static void ensureRepeatedEIsMutable(
+        proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result, int capacity) {
+      if (!result.repeatedE_.isModifiable()) {
+        result.repeatedE_ = makeMutableCopy(result.repeatedE_, capacity);
+      }
+    }
+
+    static void ensureRepeatedPackedEIsMutable(
+        proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result, int capacity) {
+      if (!result.repeatedPackedE_.isModifiable()) {
+        result.repeatedPackedE_ = makeMutableCopy(result.repeatedPackedE_, capacity);
+      }
+    }
+
+    static void ensureRepeatedPackedUnexpectedEIsMutable(
+        proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result, int capacity) {
+      if (!result.repeatedPackedUnexpectedE_.isModifiable()) {
+        result.repeatedPackedUnexpectedE_ = makeMutableCopy(result.repeatedPackedUnexpectedE_, capacity);
+      }
+    }
+
+    static int parseOneofE1(
+        proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getOCase().getNumber() != 0) {
+        return 40;
+      }
+      result.o_ = input.readEnum();
+      result.oCase_ = 5;
+      result.bitField0_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseOneofE2(
+        proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getOCase().getNumber() != 0) {
+        return 48;
+      }
+      result.o_ = input.readEnum();
+      result.oCase_ = 6;
+      result.bitField0_ |= 0x00000020;
+      return 0;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 40: {
+            parseOneofE1(input);
+            break;
+          } // case 40
+          case 48: {
+            parseOneofE2(input);
+            break;
+          } // case 48
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:proto3_preserve_unknown_enum_unittest.MyMessagePlusExtra)
   }
 
@@ -1598,19 +1836,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<MyMessagePlusExtra>
-      PARSER = new com.google.protobuf.AbstractParser<MyMessagePlusExtra>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MyMessagePlusExtra>() {
     @java.lang.Override
     public MyMessagePlusExtra parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

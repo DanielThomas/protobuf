@@ -414,6 +414,13 @@ private static final long serialVersionUID = 0L;
                 com.google.protobuf.test.WideMessageOneof.Child.class, com.google.protobuf.test.WideMessageOneof.Child.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using com.google.protobuf.test.WideMessageOneof.Child.newBuilder()
       private Builder() {
 
@@ -730,6 +737,87 @@ private static final long serialVersionUID = 0L;
         return this;
       }
 
+      static com.google.protobuf.test.WideMessageOneof.Child parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        com.google.protobuf.test.WideMessageOneof.Child result = new com.google.protobuf.test.WideMessageOneof.Child(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int v = input.readInt32();
+                ensureValuesIsMutable(result, /* capacity= */ -1);
+                result.values_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureValuesIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.values_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 18: {
+                result.text_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static com.google.protobuf.test.WideMessageOneof.Child finishParsing(
+          java.lang.Exception failure,
+          com.google.protobuf.test.WideMessageOneof.Child result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (result.values_.isModifiable()) {
+          result.values_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureValuesIsMutable(
+          com.google.protobuf.test.WideMessageOneof.Child result, int capacity) {
+        if (!result.values_.isModifiable()) {
+          result.values_ = makeMutableCopy(result.values_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:generated_code_size_test.WideMessageOneof.Child)
     }
 
@@ -744,19 +832,14 @@ private static final long serialVersionUID = 0L;
     }
 
     private static final com.google.protobuf.Parser<Child>
-        PARSER = new com.google.protobuf.AbstractParser<Child>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Child>() {
       @java.lang.Override
       public Child parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -8178,6 +8261,13 @@ private static final long serialVersionUID = 0L;
       return com.google.protobuf.test.GeneratedCodeSizeTestProto.internal_static_generated_code_size_test_WideMessageOneof_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               com.google.protobuf.test.WideMessageOneof.class, com.google.protobuf.test.WideMessageOneof.Builder.class);
+    }
+
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
     }
 
     // Construct using com.google.protobuf.test.WideMessageOneof.newBuilder()
@@ -33309,6 +33399,4347 @@ private static final long serialVersionUID = 0L;
       }
     }
 
+    static com.google.protobuf.test.WideMessageOneofOrBuilder parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        boolean hosted)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.google.protobuf.test.WideMessageOneof result = new com.google.protobuf.test.WideMessageOneof(null);
+      int pendingTag = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done && pendingTag == 0) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              pendingTag = parseValue1(result, input, extensionRegistry);
+              break;
+            } // case 10
+            case 18: {
+              pendingTag = parseValue2(result, input, extensionRegistry);
+              break;
+            } // case 18
+            case 26: {
+              pendingTag = parseValue3(result, input, extensionRegistry);
+              break;
+            } // case 26
+            case 34: {
+              pendingTag = parseValue4(result, input, extensionRegistry);
+              break;
+            } // case 34
+            case 42: {
+              pendingTag = parseValue5(result, input, extensionRegistry);
+              break;
+            } // case 42
+            case 50: {
+              pendingTag = parseValue6(result, input, extensionRegistry);
+              break;
+            } // case 50
+            case 58: {
+              pendingTag = parseValue7(result, input, extensionRegistry);
+              break;
+            } // case 58
+            case 66: {
+              pendingTag = parseValue8(result, input, extensionRegistry);
+              break;
+            } // case 66
+            case 74: {
+              pendingTag = parseValue9(result, input, extensionRegistry);
+              break;
+            } // case 74
+            case 82: {
+              pendingTag = parseValue10(result, input, extensionRegistry);
+              break;
+            } // case 82
+            case 90: {
+              pendingTag = parseValue11(result, input, extensionRegistry);
+              break;
+            } // case 90
+            case 98: {
+              pendingTag = parseValue12(result, input, extensionRegistry);
+              break;
+            } // case 98
+            case 106: {
+              pendingTag = parseValue13(result, input, extensionRegistry);
+              break;
+            } // case 106
+            case 114: {
+              pendingTag = parseValue14(result, input, extensionRegistry);
+              break;
+            } // case 114
+            case 122: {
+              pendingTag = parseValue15(result, input, extensionRegistry);
+              break;
+            } // case 122
+            case 130: {
+              pendingTag = parseValue16(result, input, extensionRegistry);
+              break;
+            } // case 130
+            case 138: {
+              pendingTag = parseValue17(result, input, extensionRegistry);
+              break;
+            } // case 138
+            case 146: {
+              pendingTag = parseValue18(result, input, extensionRegistry);
+              break;
+            } // case 146
+            case 154: {
+              pendingTag = parseValue19(result, input, extensionRegistry);
+              break;
+            } // case 154
+            case 162: {
+              pendingTag = parseValue20(result, input, extensionRegistry);
+              break;
+            } // case 162
+            case 170: {
+              pendingTag = parseValue21(result, input, extensionRegistry);
+              break;
+            } // case 170
+            case 178: {
+              pendingTag = parseValue22(result, input, extensionRegistry);
+              break;
+            } // case 178
+            case 186: {
+              pendingTag = parseValue23(result, input, extensionRegistry);
+              break;
+            } // case 186
+            case 194: {
+              pendingTag = parseValue24(result, input, extensionRegistry);
+              break;
+            } // case 194
+            case 202: {
+              pendingTag = parseValue25(result, input, extensionRegistry);
+              break;
+            } // case 202
+            case 210: {
+              pendingTag = parseValue26(result, input, extensionRegistry);
+              break;
+            } // case 210
+            case 218: {
+              pendingTag = parseValue27(result, input, extensionRegistry);
+              break;
+            } // case 218
+            case 226: {
+              pendingTag = parseValue28(result, input, extensionRegistry);
+              break;
+            } // case 226
+            case 234: {
+              pendingTag = parseValue29(result, input, extensionRegistry);
+              break;
+            } // case 234
+            case 242: {
+              pendingTag = parseValue30(result, input, extensionRegistry);
+              break;
+            } // case 242
+            case 250: {
+              pendingTag = parseValue31(result, input, extensionRegistry);
+              break;
+            } // case 250
+            case 258: {
+              pendingTag = parseValue32(result, input, extensionRegistry);
+              break;
+            } // case 258
+            case 266: {
+              pendingTag = parseValue33(result, input, extensionRegistry);
+              break;
+            } // case 266
+            case 274: {
+              pendingTag = parseValue34(result, input, extensionRegistry);
+              break;
+            } // case 274
+            case 282: {
+              pendingTag = parseValue35(result, input, extensionRegistry);
+              break;
+            } // case 282
+            case 290: {
+              pendingTag = parseValue36(result, input, extensionRegistry);
+              break;
+            } // case 290
+            case 298: {
+              pendingTag = parseValue37(result, input, extensionRegistry);
+              break;
+            } // case 298
+            case 306: {
+              pendingTag = parseValue38(result, input, extensionRegistry);
+              break;
+            } // case 306
+            case 314: {
+              pendingTag = parseValue39(result, input, extensionRegistry);
+              break;
+            } // case 314
+            case 322: {
+              pendingTag = parseValue40(result, input, extensionRegistry);
+              break;
+            } // case 322
+            case 330: {
+              pendingTag = parseValue41(result, input, extensionRegistry);
+              break;
+            } // case 330
+            case 338: {
+              pendingTag = parseValue42(result, input, extensionRegistry);
+              break;
+            } // case 338
+            case 346: {
+              pendingTag = parseValue43(result, input, extensionRegistry);
+              break;
+            } // case 346
+            case 354: {
+              pendingTag = parseValue44(result, input, extensionRegistry);
+              break;
+            } // case 354
+            case 362: {
+              pendingTag = parseValue45(result, input, extensionRegistry);
+              break;
+            } // case 362
+            case 370: {
+              pendingTag = parseValue46(result, input, extensionRegistry);
+              break;
+            } // case 370
+            case 378: {
+              pendingTag = parseValue47(result, input, extensionRegistry);
+              break;
+            } // case 378
+            case 386: {
+              pendingTag = parseValue48(result, input, extensionRegistry);
+              break;
+            } // case 386
+            case 394: {
+              pendingTag = parseValue49(result, input, extensionRegistry);
+              break;
+            } // case 394
+            case 402: {
+              pendingTag = parseValue50(result, input, extensionRegistry);
+              break;
+            } // case 402
+            case 410: {
+              pendingTag = parseValue51(result, input, extensionRegistry);
+              break;
+            } // case 410
+            case 418: {
+              pendingTag = parseValue52(result, input, extensionRegistry);
+              break;
+            } // case 418
+            case 426: {
+              pendingTag = parseValue53(result, input, extensionRegistry);
+              break;
+            } // case 426
+            case 434: {
+              pendingTag = parseValue54(result, input, extensionRegistry);
+              break;
+            } // case 434
+            case 442: {
+              pendingTag = parseValue55(result, input, extensionRegistry);
+              break;
+            } // case 442
+            case 450: {
+              pendingTag = parseValue56(result, input, extensionRegistry);
+              break;
+            } // case 450
+            case 458: {
+              pendingTag = parseValue57(result, input, extensionRegistry);
+              break;
+            } // case 458
+            case 466: {
+              pendingTag = parseValue58(result, input, extensionRegistry);
+              break;
+            } // case 466
+            case 474: {
+              pendingTag = parseValue59(result, input, extensionRegistry);
+              break;
+            } // case 474
+            case 482: {
+              pendingTag = parseValue60(result, input, extensionRegistry);
+              break;
+            } // case 482
+            case 490: {
+              pendingTag = parseValue61(result, input, extensionRegistry);
+              break;
+            } // case 490
+            case 498: {
+              pendingTag = parseValue62(result, input, extensionRegistry);
+              break;
+            } // case 498
+            case 506: {
+              pendingTag = parseValue63(result, input, extensionRegistry);
+              break;
+            } // case 506
+            case 514: {
+              pendingTag = parseValue64(result, input, extensionRegistry);
+              break;
+            } // case 514
+            case 522: {
+              pendingTag = parseValue65(result, input, extensionRegistry);
+              break;
+            } // case 522
+            case 530: {
+              pendingTag = parseValue66(result, input, extensionRegistry);
+              break;
+            } // case 530
+            case 538: {
+              pendingTag = parseValue67(result, input, extensionRegistry);
+              break;
+            } // case 538
+            case 546: {
+              pendingTag = parseValue68(result, input, extensionRegistry);
+              break;
+            } // case 546
+            case 554: {
+              pendingTag = parseValue69(result, input, extensionRegistry);
+              break;
+            } // case 554
+            case 562: {
+              pendingTag = parseValue70(result, input, extensionRegistry);
+              break;
+            } // case 562
+            case 570: {
+              pendingTag = parseValue71(result, input, extensionRegistry);
+              break;
+            } // case 570
+            case 578: {
+              pendingTag = parseValue72(result, input, extensionRegistry);
+              break;
+            } // case 578
+            case 586: {
+              pendingTag = parseValue73(result, input, extensionRegistry);
+              break;
+            } // case 586
+            case 594: {
+              pendingTag = parseValue74(result, input, extensionRegistry);
+              break;
+            } // case 594
+            case 602: {
+              pendingTag = parseValue75(result, input, extensionRegistry);
+              break;
+            } // case 602
+            case 610: {
+              pendingTag = parseValue76(result, input, extensionRegistry);
+              break;
+            } // case 610
+            case 618: {
+              pendingTag = parseValue77(result, input, extensionRegistry);
+              break;
+            } // case 618
+            case 626: {
+              pendingTag = parseValue78(result, input, extensionRegistry);
+              break;
+            } // case 626
+            case 634: {
+              pendingTag = parseValue79(result, input, extensionRegistry);
+              break;
+            } // case 634
+            case 642: {
+              pendingTag = parseValue80(result, input, extensionRegistry);
+              break;
+            } // case 642
+            case 650: {
+              pendingTag = parseValue81(result, input, extensionRegistry);
+              break;
+            } // case 650
+            case 658: {
+              pendingTag = parseValue82(result, input, extensionRegistry);
+              break;
+            } // case 658
+            case 666: {
+              pendingTag = parseValue83(result, input, extensionRegistry);
+              break;
+            } // case 666
+            case 674: {
+              pendingTag = parseValue84(result, input, extensionRegistry);
+              break;
+            } // case 674
+            case 682: {
+              pendingTag = parseValue85(result, input, extensionRegistry);
+              break;
+            } // case 682
+            case 690: {
+              pendingTag = parseValue86(result, input, extensionRegistry);
+              break;
+            } // case 690
+            case 698: {
+              pendingTag = parseValue87(result, input, extensionRegistry);
+              break;
+            } // case 698
+            case 706: {
+              pendingTag = parseValue88(result, input, extensionRegistry);
+              break;
+            } // case 706
+            case 714: {
+              pendingTag = parseValue89(result, input, extensionRegistry);
+              break;
+            } // case 714
+            case 722: {
+              pendingTag = parseValue90(result, input, extensionRegistry);
+              break;
+            } // case 722
+            case 730: {
+              pendingTag = parseValue91(result, input, extensionRegistry);
+              break;
+            } // case 730
+            case 738: {
+              pendingTag = parseValue92(result, input, extensionRegistry);
+              break;
+            } // case 738
+            case 746: {
+              pendingTag = parseValue93(result, input, extensionRegistry);
+              break;
+            } // case 746
+            case 754: {
+              pendingTag = parseValue94(result, input, extensionRegistry);
+              break;
+            } // case 754
+            case 762: {
+              pendingTag = parseValue95(result, input, extensionRegistry);
+              break;
+            } // case 762
+            case 770: {
+              pendingTag = parseValue96(result, input, extensionRegistry);
+              break;
+            } // case 770
+            case 778: {
+              pendingTag = parseValue97(result, input, extensionRegistry);
+              break;
+            } // case 778
+            case 786: {
+              pendingTag = parseValue98(result, input, extensionRegistry);
+              break;
+            } // case 786
+            case 794: {
+              pendingTag = parseValue99(result, input, extensionRegistry);
+              break;
+            } // case 794
+            case 802: {
+              pendingTag = parseValue100(result, input, extensionRegistry);
+              break;
+            } // case 802
+            case 810: {
+              pendingTag = parseValue101(result, input, extensionRegistry);
+              break;
+            } // case 810
+            case 818: {
+              pendingTag = parseValue102(result, input, extensionRegistry);
+              break;
+            } // case 818
+            case 826: {
+              pendingTag = parseValue103(result, input, extensionRegistry);
+              break;
+            } // case 826
+            case 834: {
+              pendingTag = parseValue104(result, input, extensionRegistry);
+              break;
+            } // case 834
+            case 842: {
+              pendingTag = parseValue105(result, input, extensionRegistry);
+              break;
+            } // case 842
+            case 850: {
+              pendingTag = parseValue106(result, input, extensionRegistry);
+              break;
+            } // case 850
+            case 858: {
+              pendingTag = parseValue107(result, input, extensionRegistry);
+              break;
+            } // case 858
+            case 866: {
+              pendingTag = parseValue108(result, input, extensionRegistry);
+              break;
+            } // case 866
+            case 874: {
+              pendingTag = parseValue109(result, input, extensionRegistry);
+              break;
+            } // case 874
+            case 882: {
+              pendingTag = parseValue110(result, input, extensionRegistry);
+              break;
+            } // case 882
+            case 890: {
+              pendingTag = parseValue111(result, input, extensionRegistry);
+              break;
+            } // case 890
+            case 898: {
+              pendingTag = parseValue112(result, input, extensionRegistry);
+              break;
+            } // case 898
+            case 906: {
+              pendingTag = parseValue113(result, input, extensionRegistry);
+              break;
+            } // case 906
+            case 914: {
+              pendingTag = parseValue114(result, input, extensionRegistry);
+              break;
+            } // case 914
+            case 922: {
+              pendingTag = parseValue115(result, input, extensionRegistry);
+              break;
+            } // case 922
+            case 930: {
+              pendingTag = parseValue116(result, input, extensionRegistry);
+              break;
+            } // case 930
+            case 938: {
+              pendingTag = parseValue117(result, input, extensionRegistry);
+              break;
+            } // case 938
+            case 946: {
+              pendingTag = parseValue118(result, input, extensionRegistry);
+              break;
+            } // case 946
+            case 954: {
+              pendingTag = parseValue119(result, input, extensionRegistry);
+              break;
+            } // case 954
+            case 962: {
+              pendingTag = parseValue120(result, input, extensionRegistry);
+              break;
+            } // case 962
+            case 970: {
+              pendingTag = parseValue121(result, input, extensionRegistry);
+              break;
+            } // case 970
+            case 978: {
+              pendingTag = parseValue122(result, input, extensionRegistry);
+              break;
+            } // case 978
+            case 986: {
+              pendingTag = parseValue123(result, input, extensionRegistry);
+              break;
+            } // case 986
+            case 994: {
+              pendingTag = parseValue124(result, input, extensionRegistry);
+              break;
+            } // case 994
+            case 1002: {
+              pendingTag = parseValue125(result, input, extensionRegistry);
+              break;
+            } // case 1002
+            case 1010: {
+              pendingTag = parseValue126(result, input, extensionRegistry);
+              break;
+            } // case 1010
+            case 1018: {
+              pendingTag = parseValue127(result, input, extensionRegistry);
+              break;
+            } // case 1018
+            case 1026: {
+              pendingTag = parseValue128(result, input, extensionRegistry);
+              break;
+            } // case 1026
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+    }
+
+    private static com.google.protobuf.test.WideMessageOneofOrBuilder finishParsing(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        boolean hosted,
+        java.lang.Exception failure,
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (pendingTag != 0) {
+        return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private static com.google.protobuf.test.WideMessageOneofOrBuilder handOver(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        boolean hosted,
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      Builder builder = new Builder();
+      builder.mergeFrom(result);
+      builder.retainParsedAlternatives();
+      try {
+        builder.mergeFrom(input, extensionRegistry, pendingTag);
+      } catch (java.lang.Exception e) {
+        throwParseException(e, builder.buildPartial(result));
+      }
+      return hosted ? builder : builder.buildPartial(result);
+    }
+
+    private com.google.protobuf.test.WideMessageOneof buildPartial(com.google.protobuf.test.WideMessageOneof result) {
+      setUnknownFields(result, getUnknownFields());
+      if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+      if (bitField1_ != 0) { buildPartial_autosplit_1(result); }
+      if (bitField2_ != 0) { buildPartial_autosplit_2(result); }
+      if (bitField3_ != 0) { buildPartial_autosplit_3(result); }
+      onBuilt();
+      return result;
+    }
+
+    static int parseValue1(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 10;
+      }
+      result.choiceCase_ = 1;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue2(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 18;
+      }
+      result.choiceCase_ = 2;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue3(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 26;
+      }
+      result.choiceCase_ = 3;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue4(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 34;
+      }
+      result.choiceCase_ = 4;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue5(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 42;
+      }
+      result.choiceCase_ = 5;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue6(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 50;
+      }
+      result.choiceCase_ = 6;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue7(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 58;
+      }
+      result.choiceCase_ = 7;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue8(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 66;
+      }
+      result.choiceCase_ = 8;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue9(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 74;
+      }
+      result.choiceCase_ = 9;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue10(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 82;
+      }
+      result.choiceCase_ = 10;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue11(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 90;
+      }
+      result.choiceCase_ = 11;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue12(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 98;
+      }
+      result.choiceCase_ = 12;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue13(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 106;
+      }
+      result.choiceCase_ = 13;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue14(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 114;
+      }
+      result.choiceCase_ = 14;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue15(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 122;
+      }
+      result.choiceCase_ = 15;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue16(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 130;
+      }
+      result.choiceCase_ = 16;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue17(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 138;
+      }
+      result.choiceCase_ = 17;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue18(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 146;
+      }
+      result.choiceCase_ = 18;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue19(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 154;
+      }
+      result.choiceCase_ = 19;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue20(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 162;
+      }
+      result.choiceCase_ = 20;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue21(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 170;
+      }
+      result.choiceCase_ = 21;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue22(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 178;
+      }
+      result.choiceCase_ = 22;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue23(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 186;
+      }
+      result.choiceCase_ = 23;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue24(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 194;
+      }
+      result.choiceCase_ = 24;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue25(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 202;
+      }
+      result.choiceCase_ = 25;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue26(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 210;
+      }
+      result.choiceCase_ = 26;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue27(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 218;
+      }
+      result.choiceCase_ = 27;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue28(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 226;
+      }
+      result.choiceCase_ = 28;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue29(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 234;
+      }
+      result.choiceCase_ = 29;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue30(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 242;
+      }
+      result.choiceCase_ = 30;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue31(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 250;
+      }
+      result.choiceCase_ = 31;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue32(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 258;
+      }
+      result.choiceCase_ = 32;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue33(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 266;
+      }
+      result.choiceCase_ = 33;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue34(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 274;
+      }
+      result.choiceCase_ = 34;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue35(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 282;
+      }
+      result.choiceCase_ = 35;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue36(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 290;
+      }
+      result.choiceCase_ = 36;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue37(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 298;
+      }
+      result.choiceCase_ = 37;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue38(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 306;
+      }
+      result.choiceCase_ = 38;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue39(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 314;
+      }
+      result.choiceCase_ = 39;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue40(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 322;
+      }
+      result.choiceCase_ = 40;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue41(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 330;
+      }
+      result.choiceCase_ = 41;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue42(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 338;
+      }
+      result.choiceCase_ = 42;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue43(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 346;
+      }
+      result.choiceCase_ = 43;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue44(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 354;
+      }
+      result.choiceCase_ = 44;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue45(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 362;
+      }
+      result.choiceCase_ = 45;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue46(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 370;
+      }
+      result.choiceCase_ = 46;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue47(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 378;
+      }
+      result.choiceCase_ = 47;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue48(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 386;
+      }
+      result.choiceCase_ = 48;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue49(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 394;
+      }
+      result.choiceCase_ = 49;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue50(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 402;
+      }
+      result.choiceCase_ = 50;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue51(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 410;
+      }
+      result.choiceCase_ = 51;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue52(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 418;
+      }
+      result.choiceCase_ = 52;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue53(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 426;
+      }
+      result.choiceCase_ = 53;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue54(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 434;
+      }
+      result.choiceCase_ = 54;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue55(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 442;
+      }
+      result.choiceCase_ = 55;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue56(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 450;
+      }
+      result.choiceCase_ = 56;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue57(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 458;
+      }
+      result.choiceCase_ = 57;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue58(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 466;
+      }
+      result.choiceCase_ = 58;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue59(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 474;
+      }
+      result.choiceCase_ = 59;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue60(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 482;
+      }
+      result.choiceCase_ = 60;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue61(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 490;
+      }
+      result.choiceCase_ = 61;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue62(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 498;
+      }
+      result.choiceCase_ = 62;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue63(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 506;
+      }
+      result.choiceCase_ = 63;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue64(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 514;
+      }
+      result.choiceCase_ = 64;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue65(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 522;
+      }
+      result.choiceCase_ = 65;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue66(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 530;
+      }
+      result.choiceCase_ = 66;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue67(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 538;
+      }
+      result.choiceCase_ = 67;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue68(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 546;
+      }
+      result.choiceCase_ = 68;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue69(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 554;
+      }
+      result.choiceCase_ = 69;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue70(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 562;
+      }
+      result.choiceCase_ = 70;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue71(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 570;
+      }
+      result.choiceCase_ = 71;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue72(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 578;
+      }
+      result.choiceCase_ = 72;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue73(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 586;
+      }
+      result.choiceCase_ = 73;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue74(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 594;
+      }
+      result.choiceCase_ = 74;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue75(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 602;
+      }
+      result.choiceCase_ = 75;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue76(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 610;
+      }
+      result.choiceCase_ = 76;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue77(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 618;
+      }
+      result.choiceCase_ = 77;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue78(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 626;
+      }
+      result.choiceCase_ = 78;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue79(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 634;
+      }
+      result.choiceCase_ = 79;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue80(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 642;
+      }
+      result.choiceCase_ = 80;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue81(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 650;
+      }
+      result.choiceCase_ = 81;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue82(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 658;
+      }
+      result.choiceCase_ = 82;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue83(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 666;
+      }
+      result.choiceCase_ = 83;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue84(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 674;
+      }
+      result.choiceCase_ = 84;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue85(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 682;
+      }
+      result.choiceCase_ = 85;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue86(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 690;
+      }
+      result.choiceCase_ = 86;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue87(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 698;
+      }
+      result.choiceCase_ = 87;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue88(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 706;
+      }
+      result.choiceCase_ = 88;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue89(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 714;
+      }
+      result.choiceCase_ = 89;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue90(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 722;
+      }
+      result.choiceCase_ = 90;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue91(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 730;
+      }
+      result.choiceCase_ = 91;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue92(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 738;
+      }
+      result.choiceCase_ = 92;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue93(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 746;
+      }
+      result.choiceCase_ = 93;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue94(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 754;
+      }
+      result.choiceCase_ = 94;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue95(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 762;
+      }
+      result.choiceCase_ = 95;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue96(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 770;
+      }
+      result.choiceCase_ = 96;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue97(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 778;
+      }
+      result.choiceCase_ = 97;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue98(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 786;
+      }
+      result.choiceCase_ = 98;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue99(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 794;
+      }
+      result.choiceCase_ = 99;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue100(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 802;
+      }
+      result.choiceCase_ = 100;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue101(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 810;
+      }
+      result.choiceCase_ = 101;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue102(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 818;
+      }
+      result.choiceCase_ = 102;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue103(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 826;
+      }
+      result.choiceCase_ = 103;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue104(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 834;
+      }
+      result.choiceCase_ = 104;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue105(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 842;
+      }
+      result.choiceCase_ = 105;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue106(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 850;
+      }
+      result.choiceCase_ = 106;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue107(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 858;
+      }
+      result.choiceCase_ = 107;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue108(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 866;
+      }
+      result.choiceCase_ = 108;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue109(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 874;
+      }
+      result.choiceCase_ = 109;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue110(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 882;
+      }
+      result.choiceCase_ = 110;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue111(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 890;
+      }
+      result.choiceCase_ = 111;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue112(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 898;
+      }
+      result.choiceCase_ = 112;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue113(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 906;
+      }
+      result.choiceCase_ = 113;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue114(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 914;
+      }
+      result.choiceCase_ = 114;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue115(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 922;
+      }
+      result.choiceCase_ = 115;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue116(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 930;
+      }
+      result.choiceCase_ = 116;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue117(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 938;
+      }
+      result.choiceCase_ = 117;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue118(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 946;
+      }
+      result.choiceCase_ = 118;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue119(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 954;
+      }
+      result.choiceCase_ = 119;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue120(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 962;
+      }
+      result.choiceCase_ = 120;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue121(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 970;
+      }
+      result.choiceCase_ = 121;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue122(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 978;
+      }
+      result.choiceCase_ = 122;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue123(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 986;
+      }
+      result.choiceCase_ = 123;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue124(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 994;
+      }
+      result.choiceCase_ = 124;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue125(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 1002;
+      }
+      result.choiceCase_ = 125;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue126(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 1010;
+      }
+      result.choiceCase_ = 126;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue127(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 1018;
+      }
+      result.choiceCase_ = 127;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    static int parseValue128(
+        com.google.protobuf.test.WideMessageOneof result,
+        com.google.protobuf.CodedInputStream input,
+    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.getChoiceCase().getNumber() != 0) {
+        return 1026;
+      }
+      result.choiceCase_ = 128;
+      result.choice_ = com.google.protobuf.test.WideMessageOneof.Child.getDefaultInstance();
+      try {
+        result.choice_ = input.readMessage(com.google.protobuf.test.WideMessageOneof.Child.parser(), extensionRegistry);
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        if (e.getUnfinishedMessage() != null) {
+          result.choice_ = e.getUnfinishedMessage();
+        }
+        throw e;
+      }
+      return 0;
+    }
+
+    private void adopt(Builder parsed) {
+      bitField0_ = parsed.bitField0_;
+      bitField1_ = parsed.bitField1_;
+      bitField2_ = parsed.bitField2_;
+      bitField3_ = parsed.bitField3_;
+      choiceCase_ = parsed.choiceCase_;
+      choice_ = parsed.choice_;
+      value1Builder_ = parsed.value1Builder_;
+      value2Builder_ = parsed.value2Builder_;
+      value3Builder_ = parsed.value3Builder_;
+      value4Builder_ = parsed.value4Builder_;
+      value5Builder_ = parsed.value5Builder_;
+      value6Builder_ = parsed.value6Builder_;
+      value7Builder_ = parsed.value7Builder_;
+      value8Builder_ = parsed.value8Builder_;
+      value9Builder_ = parsed.value9Builder_;
+      value10Builder_ = parsed.value10Builder_;
+      value11Builder_ = parsed.value11Builder_;
+      value12Builder_ = parsed.value12Builder_;
+      value13Builder_ = parsed.value13Builder_;
+      value14Builder_ = parsed.value14Builder_;
+      value15Builder_ = parsed.value15Builder_;
+      value16Builder_ = parsed.value16Builder_;
+      value17Builder_ = parsed.value17Builder_;
+      value18Builder_ = parsed.value18Builder_;
+      value19Builder_ = parsed.value19Builder_;
+      value20Builder_ = parsed.value20Builder_;
+      value21Builder_ = parsed.value21Builder_;
+      value22Builder_ = parsed.value22Builder_;
+      value23Builder_ = parsed.value23Builder_;
+      value24Builder_ = parsed.value24Builder_;
+      value25Builder_ = parsed.value25Builder_;
+      value26Builder_ = parsed.value26Builder_;
+      value27Builder_ = parsed.value27Builder_;
+      value28Builder_ = parsed.value28Builder_;
+      value29Builder_ = parsed.value29Builder_;
+      value30Builder_ = parsed.value30Builder_;
+      value31Builder_ = parsed.value31Builder_;
+      value32Builder_ = parsed.value32Builder_;
+      value33Builder_ = parsed.value33Builder_;
+      value34Builder_ = parsed.value34Builder_;
+      value35Builder_ = parsed.value35Builder_;
+      value36Builder_ = parsed.value36Builder_;
+      value37Builder_ = parsed.value37Builder_;
+      value38Builder_ = parsed.value38Builder_;
+      value39Builder_ = parsed.value39Builder_;
+      value40Builder_ = parsed.value40Builder_;
+      value41Builder_ = parsed.value41Builder_;
+      value42Builder_ = parsed.value42Builder_;
+      value43Builder_ = parsed.value43Builder_;
+      value44Builder_ = parsed.value44Builder_;
+      value45Builder_ = parsed.value45Builder_;
+      value46Builder_ = parsed.value46Builder_;
+      value47Builder_ = parsed.value47Builder_;
+      value48Builder_ = parsed.value48Builder_;
+      value49Builder_ = parsed.value49Builder_;
+      value50Builder_ = parsed.value50Builder_;
+      value51Builder_ = parsed.value51Builder_;
+      value52Builder_ = parsed.value52Builder_;
+      value53Builder_ = parsed.value53Builder_;
+      value54Builder_ = parsed.value54Builder_;
+      value55Builder_ = parsed.value55Builder_;
+      value56Builder_ = parsed.value56Builder_;
+      value57Builder_ = parsed.value57Builder_;
+      value58Builder_ = parsed.value58Builder_;
+      value59Builder_ = parsed.value59Builder_;
+      value60Builder_ = parsed.value60Builder_;
+      value61Builder_ = parsed.value61Builder_;
+      value62Builder_ = parsed.value62Builder_;
+      value63Builder_ = parsed.value63Builder_;
+      value64Builder_ = parsed.value64Builder_;
+      value65Builder_ = parsed.value65Builder_;
+      value66Builder_ = parsed.value66Builder_;
+      value67Builder_ = parsed.value67Builder_;
+      value68Builder_ = parsed.value68Builder_;
+      value69Builder_ = parsed.value69Builder_;
+      value70Builder_ = parsed.value70Builder_;
+      value71Builder_ = parsed.value71Builder_;
+      value72Builder_ = parsed.value72Builder_;
+      value73Builder_ = parsed.value73Builder_;
+      value74Builder_ = parsed.value74Builder_;
+      value75Builder_ = parsed.value75Builder_;
+      value76Builder_ = parsed.value76Builder_;
+      value77Builder_ = parsed.value77Builder_;
+      value78Builder_ = parsed.value78Builder_;
+      value79Builder_ = parsed.value79Builder_;
+      value80Builder_ = parsed.value80Builder_;
+      value81Builder_ = parsed.value81Builder_;
+      value82Builder_ = parsed.value82Builder_;
+      value83Builder_ = parsed.value83Builder_;
+      value84Builder_ = parsed.value84Builder_;
+      value85Builder_ = parsed.value85Builder_;
+      value86Builder_ = parsed.value86Builder_;
+      value87Builder_ = parsed.value87Builder_;
+      value88Builder_ = parsed.value88Builder_;
+      value89Builder_ = parsed.value89Builder_;
+      value90Builder_ = parsed.value90Builder_;
+      value91Builder_ = parsed.value91Builder_;
+      value92Builder_ = parsed.value92Builder_;
+      value93Builder_ = parsed.value93Builder_;
+      value94Builder_ = parsed.value94Builder_;
+      value95Builder_ = parsed.value95Builder_;
+      value96Builder_ = parsed.value96Builder_;
+      value97Builder_ = parsed.value97Builder_;
+      value98Builder_ = parsed.value98Builder_;
+      value99Builder_ = parsed.value99Builder_;
+      value100Builder_ = parsed.value100Builder_;
+      value101Builder_ = parsed.value101Builder_;
+      value102Builder_ = parsed.value102Builder_;
+      value103Builder_ = parsed.value103Builder_;
+      value104Builder_ = parsed.value104Builder_;
+      value105Builder_ = parsed.value105Builder_;
+      value106Builder_ = parsed.value106Builder_;
+      value107Builder_ = parsed.value107Builder_;
+      value108Builder_ = parsed.value108Builder_;
+      value109Builder_ = parsed.value109Builder_;
+      value110Builder_ = parsed.value110Builder_;
+      value111Builder_ = parsed.value111Builder_;
+      value112Builder_ = parsed.value112Builder_;
+      value113Builder_ = parsed.value113Builder_;
+      value114Builder_ = parsed.value114Builder_;
+      value115Builder_ = parsed.value115Builder_;
+      value116Builder_ = parsed.value116Builder_;
+      value117Builder_ = parsed.value117Builder_;
+      value118Builder_ = parsed.value118Builder_;
+      value119Builder_ = parsed.value119Builder_;
+      value120Builder_ = parsed.value120Builder_;
+      value121Builder_ = parsed.value121Builder_;
+      value122Builder_ = parsed.value122Builder_;
+      value123Builder_ = parsed.value123Builder_;
+      value124Builder_ = parsed.value124Builder_;
+      value125Builder_ = parsed.value125Builder_;
+      value126Builder_ = parsed.value126Builder_;
+      value127Builder_ = parsed.value127Builder_;
+      value128Builder_ = parsed.value128Builder_;
+      setUnknownFields(parsed.getUnknownFields());
+      onChanged();
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 10: {
+            parseValue1(input, extensionRegistry);
+            break;
+          } // case 10
+          case 18: {
+            parseValue2(input, extensionRegistry);
+            break;
+          } // case 18
+          case 26: {
+            parseValue3(input, extensionRegistry);
+            break;
+          } // case 26
+          case 34: {
+            parseValue4(input, extensionRegistry);
+            break;
+          } // case 34
+          case 42: {
+            parseValue5(input, extensionRegistry);
+            break;
+          } // case 42
+          case 50: {
+            parseValue6(input, extensionRegistry);
+            break;
+          } // case 50
+          case 58: {
+            parseValue7(input, extensionRegistry);
+            break;
+          } // case 58
+          case 66: {
+            parseValue8(input, extensionRegistry);
+            break;
+          } // case 66
+          case 74: {
+            parseValue9(input, extensionRegistry);
+            break;
+          } // case 74
+          case 82: {
+            parseValue10(input, extensionRegistry);
+            break;
+          } // case 82
+          case 90: {
+            parseValue11(input, extensionRegistry);
+            break;
+          } // case 90
+          case 98: {
+            parseValue12(input, extensionRegistry);
+            break;
+          } // case 98
+          case 106: {
+            parseValue13(input, extensionRegistry);
+            break;
+          } // case 106
+          case 114: {
+            parseValue14(input, extensionRegistry);
+            break;
+          } // case 114
+          case 122: {
+            parseValue15(input, extensionRegistry);
+            break;
+          } // case 122
+          case 130: {
+            parseValue16(input, extensionRegistry);
+            break;
+          } // case 130
+          case 138: {
+            parseValue17(input, extensionRegistry);
+            break;
+          } // case 138
+          case 146: {
+            parseValue18(input, extensionRegistry);
+            break;
+          } // case 146
+          case 154: {
+            parseValue19(input, extensionRegistry);
+            break;
+          } // case 154
+          case 162: {
+            parseValue20(input, extensionRegistry);
+            break;
+          } // case 162
+          case 170: {
+            parseValue21(input, extensionRegistry);
+            break;
+          } // case 170
+          case 178: {
+            parseValue22(input, extensionRegistry);
+            break;
+          } // case 178
+          case 186: {
+            parseValue23(input, extensionRegistry);
+            break;
+          } // case 186
+          case 194: {
+            parseValue24(input, extensionRegistry);
+            break;
+          } // case 194
+          case 202: {
+            parseValue25(input, extensionRegistry);
+            break;
+          } // case 202
+          case 210: {
+            parseValue26(input, extensionRegistry);
+            break;
+          } // case 210
+          case 218: {
+            parseValue27(input, extensionRegistry);
+            break;
+          } // case 218
+          case 226: {
+            parseValue28(input, extensionRegistry);
+            break;
+          } // case 226
+          case 234: {
+            parseValue29(input, extensionRegistry);
+            break;
+          } // case 234
+          case 242: {
+            parseValue30(input, extensionRegistry);
+            break;
+          } // case 242
+          case 250: {
+            parseValue31(input, extensionRegistry);
+            break;
+          } // case 250
+          case 258: {
+            parseValue32(input, extensionRegistry);
+            break;
+          } // case 258
+          case 266: {
+            parseValue33(input, extensionRegistry);
+            break;
+          } // case 266
+          case 274: {
+            parseValue34(input, extensionRegistry);
+            break;
+          } // case 274
+          case 282: {
+            parseValue35(input, extensionRegistry);
+            break;
+          } // case 282
+          case 290: {
+            parseValue36(input, extensionRegistry);
+            break;
+          } // case 290
+          case 298: {
+            parseValue37(input, extensionRegistry);
+            break;
+          } // case 298
+          case 306: {
+            parseValue38(input, extensionRegistry);
+            break;
+          } // case 306
+          case 314: {
+            parseValue39(input, extensionRegistry);
+            break;
+          } // case 314
+          case 322: {
+            parseValue40(input, extensionRegistry);
+            break;
+          } // case 322
+          case 330: {
+            parseValue41(input, extensionRegistry);
+            break;
+          } // case 330
+          case 338: {
+            parseValue42(input, extensionRegistry);
+            break;
+          } // case 338
+          case 346: {
+            parseValue43(input, extensionRegistry);
+            break;
+          } // case 346
+          case 354: {
+            parseValue44(input, extensionRegistry);
+            break;
+          } // case 354
+          case 362: {
+            parseValue45(input, extensionRegistry);
+            break;
+          } // case 362
+          case 370: {
+            parseValue46(input, extensionRegistry);
+            break;
+          } // case 370
+          case 378: {
+            parseValue47(input, extensionRegistry);
+            break;
+          } // case 378
+          case 386: {
+            parseValue48(input, extensionRegistry);
+            break;
+          } // case 386
+          case 394: {
+            parseValue49(input, extensionRegistry);
+            break;
+          } // case 394
+          case 402: {
+            parseValue50(input, extensionRegistry);
+            break;
+          } // case 402
+          case 410: {
+            parseValue51(input, extensionRegistry);
+            break;
+          } // case 410
+          case 418: {
+            parseValue52(input, extensionRegistry);
+            break;
+          } // case 418
+          case 426: {
+            parseValue53(input, extensionRegistry);
+            break;
+          } // case 426
+          case 434: {
+            parseValue54(input, extensionRegistry);
+            break;
+          } // case 434
+          case 442: {
+            parseValue55(input, extensionRegistry);
+            break;
+          } // case 442
+          case 450: {
+            parseValue56(input, extensionRegistry);
+            break;
+          } // case 450
+          case 458: {
+            parseValue57(input, extensionRegistry);
+            break;
+          } // case 458
+          case 466: {
+            parseValue58(input, extensionRegistry);
+            break;
+          } // case 466
+          case 474: {
+            parseValue59(input, extensionRegistry);
+            break;
+          } // case 474
+          case 482: {
+            parseValue60(input, extensionRegistry);
+            break;
+          } // case 482
+          case 490: {
+            parseValue61(input, extensionRegistry);
+            break;
+          } // case 490
+          case 498: {
+            parseValue62(input, extensionRegistry);
+            break;
+          } // case 498
+          case 506: {
+            parseValue63(input, extensionRegistry);
+            break;
+          } // case 506
+          case 514: {
+            parseValue64(input, extensionRegistry);
+            break;
+          } // case 514
+          case 522: {
+            parseValue65(input, extensionRegistry);
+            break;
+          } // case 522
+          case 530: {
+            parseValue66(input, extensionRegistry);
+            break;
+          } // case 530
+          case 538: {
+            parseValue67(input, extensionRegistry);
+            break;
+          } // case 538
+          case 546: {
+            parseValue68(input, extensionRegistry);
+            break;
+          } // case 546
+          case 554: {
+            parseValue69(input, extensionRegistry);
+            break;
+          } // case 554
+          case 562: {
+            parseValue70(input, extensionRegistry);
+            break;
+          } // case 562
+          case 570: {
+            parseValue71(input, extensionRegistry);
+            break;
+          } // case 570
+          case 578: {
+            parseValue72(input, extensionRegistry);
+            break;
+          } // case 578
+          case 586: {
+            parseValue73(input, extensionRegistry);
+            break;
+          } // case 586
+          case 594: {
+            parseValue74(input, extensionRegistry);
+            break;
+          } // case 594
+          case 602: {
+            parseValue75(input, extensionRegistry);
+            break;
+          } // case 602
+          case 610: {
+            parseValue76(input, extensionRegistry);
+            break;
+          } // case 610
+          case 618: {
+            parseValue77(input, extensionRegistry);
+            break;
+          } // case 618
+          case 626: {
+            parseValue78(input, extensionRegistry);
+            break;
+          } // case 626
+          case 634: {
+            parseValue79(input, extensionRegistry);
+            break;
+          } // case 634
+          case 642: {
+            parseValue80(input, extensionRegistry);
+            break;
+          } // case 642
+          case 650: {
+            parseValue81(input, extensionRegistry);
+            break;
+          } // case 650
+          case 658: {
+            parseValue82(input, extensionRegistry);
+            break;
+          } // case 658
+          case 666: {
+            parseValue83(input, extensionRegistry);
+            break;
+          } // case 666
+          case 674: {
+            parseValue84(input, extensionRegistry);
+            break;
+          } // case 674
+          case 682: {
+            parseValue85(input, extensionRegistry);
+            break;
+          } // case 682
+          case 690: {
+            parseValue86(input, extensionRegistry);
+            break;
+          } // case 690
+          case 698: {
+            parseValue87(input, extensionRegistry);
+            break;
+          } // case 698
+          case 706: {
+            parseValue88(input, extensionRegistry);
+            break;
+          } // case 706
+          case 714: {
+            parseValue89(input, extensionRegistry);
+            break;
+          } // case 714
+          case 722: {
+            parseValue90(input, extensionRegistry);
+            break;
+          } // case 722
+          case 730: {
+            parseValue91(input, extensionRegistry);
+            break;
+          } // case 730
+          case 738: {
+            parseValue92(input, extensionRegistry);
+            break;
+          } // case 738
+          case 746: {
+            parseValue93(input, extensionRegistry);
+            break;
+          } // case 746
+          case 754: {
+            parseValue94(input, extensionRegistry);
+            break;
+          } // case 754
+          case 762: {
+            parseValue95(input, extensionRegistry);
+            break;
+          } // case 762
+          case 770: {
+            parseValue96(input, extensionRegistry);
+            break;
+          } // case 770
+          case 778: {
+            parseValue97(input, extensionRegistry);
+            break;
+          } // case 778
+          case 786: {
+            parseValue98(input, extensionRegistry);
+            break;
+          } // case 786
+          case 794: {
+            parseValue99(input, extensionRegistry);
+            break;
+          } // case 794
+          case 802: {
+            parseValue100(input, extensionRegistry);
+            break;
+          } // case 802
+          case 810: {
+            parseValue101(input, extensionRegistry);
+            break;
+          } // case 810
+          case 818: {
+            parseValue102(input, extensionRegistry);
+            break;
+          } // case 818
+          case 826: {
+            parseValue103(input, extensionRegistry);
+            break;
+          } // case 826
+          case 834: {
+            parseValue104(input, extensionRegistry);
+            break;
+          } // case 834
+          case 842: {
+            parseValue105(input, extensionRegistry);
+            break;
+          } // case 842
+          case 850: {
+            parseValue106(input, extensionRegistry);
+            break;
+          } // case 850
+          case 858: {
+            parseValue107(input, extensionRegistry);
+            break;
+          } // case 858
+          case 866: {
+            parseValue108(input, extensionRegistry);
+            break;
+          } // case 866
+          case 874: {
+            parseValue109(input, extensionRegistry);
+            break;
+          } // case 874
+          case 882: {
+            parseValue110(input, extensionRegistry);
+            break;
+          } // case 882
+          case 890: {
+            parseValue111(input, extensionRegistry);
+            break;
+          } // case 890
+          case 898: {
+            parseValue112(input, extensionRegistry);
+            break;
+          } // case 898
+          case 906: {
+            parseValue113(input, extensionRegistry);
+            break;
+          } // case 906
+          case 914: {
+            parseValue114(input, extensionRegistry);
+            break;
+          } // case 914
+          case 922: {
+            parseValue115(input, extensionRegistry);
+            break;
+          } // case 922
+          case 930: {
+            parseValue116(input, extensionRegistry);
+            break;
+          } // case 930
+          case 938: {
+            parseValue117(input, extensionRegistry);
+            break;
+          } // case 938
+          case 946: {
+            parseValue118(input, extensionRegistry);
+            break;
+          } // case 946
+          case 954: {
+            parseValue119(input, extensionRegistry);
+            break;
+          } // case 954
+          case 962: {
+            parseValue120(input, extensionRegistry);
+            break;
+          } // case 962
+          case 970: {
+            parseValue121(input, extensionRegistry);
+            break;
+          } // case 970
+          case 978: {
+            parseValue122(input, extensionRegistry);
+            break;
+          } // case 978
+          case 986: {
+            parseValue123(input, extensionRegistry);
+            break;
+          } // case 986
+          case 994: {
+            parseValue124(input, extensionRegistry);
+            break;
+          } // case 994
+          case 1002: {
+            parseValue125(input, extensionRegistry);
+            break;
+          } // case 1002
+          case 1010: {
+            parseValue126(input, extensionRegistry);
+            break;
+          } // case 1010
+          case 1018: {
+            parseValue127(input, extensionRegistry);
+            break;
+          } // case 1018
+          case 1026: {
+            parseValue128(input, extensionRegistry);
+            break;
+          } // case 1026
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
+    private void retainParsedAlternatives() {
+      switch (choiceCase_) {
+        case 1:
+          internalGetValue1FieldBuilder();
+          break;
+        case 2:
+          internalGetValue2FieldBuilder();
+          break;
+        case 3:
+          internalGetValue3FieldBuilder();
+          break;
+        case 4:
+          internalGetValue4FieldBuilder();
+          break;
+        case 5:
+          internalGetValue5FieldBuilder();
+          break;
+        case 6:
+          internalGetValue6FieldBuilder();
+          break;
+        case 7:
+          internalGetValue7FieldBuilder();
+          break;
+        case 8:
+          internalGetValue8FieldBuilder();
+          break;
+        case 9:
+          internalGetValue9FieldBuilder();
+          break;
+        case 10:
+          internalGetValue10FieldBuilder();
+          break;
+        case 11:
+          internalGetValue11FieldBuilder();
+          break;
+        case 12:
+          internalGetValue12FieldBuilder();
+          break;
+        case 13:
+          internalGetValue13FieldBuilder();
+          break;
+        case 14:
+          internalGetValue14FieldBuilder();
+          break;
+        case 15:
+          internalGetValue15FieldBuilder();
+          break;
+        case 16:
+          internalGetValue16FieldBuilder();
+          break;
+        case 17:
+          internalGetValue17FieldBuilder();
+          break;
+        case 18:
+          internalGetValue18FieldBuilder();
+          break;
+        case 19:
+          internalGetValue19FieldBuilder();
+          break;
+        case 20:
+          internalGetValue20FieldBuilder();
+          break;
+        case 21:
+          internalGetValue21FieldBuilder();
+          break;
+        case 22:
+          internalGetValue22FieldBuilder();
+          break;
+        case 23:
+          internalGetValue23FieldBuilder();
+          break;
+        case 24:
+          internalGetValue24FieldBuilder();
+          break;
+        case 25:
+          internalGetValue25FieldBuilder();
+          break;
+        case 26:
+          internalGetValue26FieldBuilder();
+          break;
+        case 27:
+          internalGetValue27FieldBuilder();
+          break;
+        case 28:
+          internalGetValue28FieldBuilder();
+          break;
+        case 29:
+          internalGetValue29FieldBuilder();
+          break;
+        case 30:
+          internalGetValue30FieldBuilder();
+          break;
+        case 31:
+          internalGetValue31FieldBuilder();
+          break;
+        case 32:
+          internalGetValue32FieldBuilder();
+          break;
+        case 33:
+          internalGetValue33FieldBuilder();
+          break;
+        case 34:
+          internalGetValue34FieldBuilder();
+          break;
+        case 35:
+          internalGetValue35FieldBuilder();
+          break;
+        case 36:
+          internalGetValue36FieldBuilder();
+          break;
+        case 37:
+          internalGetValue37FieldBuilder();
+          break;
+        case 38:
+          internalGetValue38FieldBuilder();
+          break;
+        case 39:
+          internalGetValue39FieldBuilder();
+          break;
+        case 40:
+          internalGetValue40FieldBuilder();
+          break;
+        case 41:
+          internalGetValue41FieldBuilder();
+          break;
+        case 42:
+          internalGetValue42FieldBuilder();
+          break;
+        case 43:
+          internalGetValue43FieldBuilder();
+          break;
+        case 44:
+          internalGetValue44FieldBuilder();
+          break;
+        case 45:
+          internalGetValue45FieldBuilder();
+          break;
+        case 46:
+          internalGetValue46FieldBuilder();
+          break;
+        case 47:
+          internalGetValue47FieldBuilder();
+          break;
+        case 48:
+          internalGetValue48FieldBuilder();
+          break;
+        case 49:
+          internalGetValue49FieldBuilder();
+          break;
+        case 50:
+          internalGetValue50FieldBuilder();
+          break;
+        case 51:
+          internalGetValue51FieldBuilder();
+          break;
+        case 52:
+          internalGetValue52FieldBuilder();
+          break;
+        case 53:
+          internalGetValue53FieldBuilder();
+          break;
+        case 54:
+          internalGetValue54FieldBuilder();
+          break;
+        case 55:
+          internalGetValue55FieldBuilder();
+          break;
+        case 56:
+          internalGetValue56FieldBuilder();
+          break;
+        case 57:
+          internalGetValue57FieldBuilder();
+          break;
+        case 58:
+          internalGetValue58FieldBuilder();
+          break;
+        case 59:
+          internalGetValue59FieldBuilder();
+          break;
+        case 60:
+          internalGetValue60FieldBuilder();
+          break;
+        case 61:
+          internalGetValue61FieldBuilder();
+          break;
+        case 62:
+          internalGetValue62FieldBuilder();
+          break;
+        case 63:
+          internalGetValue63FieldBuilder();
+          break;
+        case 64:
+          internalGetValue64FieldBuilder();
+          break;
+        case 65:
+          internalGetValue65FieldBuilder();
+          break;
+        case 66:
+          internalGetValue66FieldBuilder();
+          break;
+        case 67:
+          internalGetValue67FieldBuilder();
+          break;
+        case 68:
+          internalGetValue68FieldBuilder();
+          break;
+        case 69:
+          internalGetValue69FieldBuilder();
+          break;
+        case 70:
+          internalGetValue70FieldBuilder();
+          break;
+        case 71:
+          internalGetValue71FieldBuilder();
+          break;
+        case 72:
+          internalGetValue72FieldBuilder();
+          break;
+        case 73:
+          internalGetValue73FieldBuilder();
+          break;
+        case 74:
+          internalGetValue74FieldBuilder();
+          break;
+        case 75:
+          internalGetValue75FieldBuilder();
+          break;
+        case 76:
+          internalGetValue76FieldBuilder();
+          break;
+        case 77:
+          internalGetValue77FieldBuilder();
+          break;
+        case 78:
+          internalGetValue78FieldBuilder();
+          break;
+        case 79:
+          internalGetValue79FieldBuilder();
+          break;
+        case 80:
+          internalGetValue80FieldBuilder();
+          break;
+        case 81:
+          internalGetValue81FieldBuilder();
+          break;
+        case 82:
+          internalGetValue82FieldBuilder();
+          break;
+        case 83:
+          internalGetValue83FieldBuilder();
+          break;
+        case 84:
+          internalGetValue84FieldBuilder();
+          break;
+        case 85:
+          internalGetValue85FieldBuilder();
+          break;
+        case 86:
+          internalGetValue86FieldBuilder();
+          break;
+        case 87:
+          internalGetValue87FieldBuilder();
+          break;
+        case 88:
+          internalGetValue88FieldBuilder();
+          break;
+        case 89:
+          internalGetValue89FieldBuilder();
+          break;
+        case 90:
+          internalGetValue90FieldBuilder();
+          break;
+        case 91:
+          internalGetValue91FieldBuilder();
+          break;
+        case 92:
+          internalGetValue92FieldBuilder();
+          break;
+        case 93:
+          internalGetValue93FieldBuilder();
+          break;
+        case 94:
+          internalGetValue94FieldBuilder();
+          break;
+        case 95:
+          internalGetValue95FieldBuilder();
+          break;
+        case 96:
+          internalGetValue96FieldBuilder();
+          break;
+        case 97:
+          internalGetValue97FieldBuilder();
+          break;
+        case 98:
+          internalGetValue98FieldBuilder();
+          break;
+        case 99:
+          internalGetValue99FieldBuilder();
+          break;
+        case 100:
+          internalGetValue100FieldBuilder();
+          break;
+        case 101:
+          internalGetValue101FieldBuilder();
+          break;
+        case 102:
+          internalGetValue102FieldBuilder();
+          break;
+        case 103:
+          internalGetValue103FieldBuilder();
+          break;
+        case 104:
+          internalGetValue104FieldBuilder();
+          break;
+        case 105:
+          internalGetValue105FieldBuilder();
+          break;
+        case 106:
+          internalGetValue106FieldBuilder();
+          break;
+        case 107:
+          internalGetValue107FieldBuilder();
+          break;
+        case 108:
+          internalGetValue108FieldBuilder();
+          break;
+        case 109:
+          internalGetValue109FieldBuilder();
+          break;
+        case 110:
+          internalGetValue110FieldBuilder();
+          break;
+        case 111:
+          internalGetValue111FieldBuilder();
+          break;
+        case 112:
+          internalGetValue112FieldBuilder();
+          break;
+        case 113:
+          internalGetValue113FieldBuilder();
+          break;
+        case 114:
+          internalGetValue114FieldBuilder();
+          break;
+        case 115:
+          internalGetValue115FieldBuilder();
+          break;
+        case 116:
+          internalGetValue116FieldBuilder();
+          break;
+        case 117:
+          internalGetValue117FieldBuilder();
+          break;
+        case 118:
+          internalGetValue118FieldBuilder();
+          break;
+        case 119:
+          internalGetValue119FieldBuilder();
+          break;
+        case 120:
+          internalGetValue120FieldBuilder();
+          break;
+        case 121:
+          internalGetValue121FieldBuilder();
+          break;
+        case 122:
+          internalGetValue122FieldBuilder();
+          break;
+        case 123:
+          internalGetValue123FieldBuilder();
+          break;
+        case 124:
+          internalGetValue124FieldBuilder();
+          break;
+        case 125:
+          internalGetValue125FieldBuilder();
+          break;
+        case 126:
+          internalGetValue126FieldBuilder();
+          break;
+        case 127:
+          internalGetValue127FieldBuilder();
+          break;
+        case 128:
+          internalGetValue128FieldBuilder();
+          break;
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:generated_code_size_test.WideMessageOneof)
   }
 
@@ -33323,19 +37754,45 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<WideMessageOneof>
-      PARSER = new com.google.protobuf.AbstractParser<WideMessageOneof>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<WideMessageOneof>() {
     @java.lang.Override
     public WideMessageOneof parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
+      java.util.Objects.requireNonNull(extensionRegistry);
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          wrapAndThrowParseException(e, builder);
+        }
+        return builder.buildPartial();
       }
-      return builder.buildPartial();
+      return (WideMessageOneof) Builder.parsePartialFrom(
+          input, extensionRegistry, false);
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.MessageOrBuilder parseAlternative(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return Builder.parsePartialFrom(input, extensionRegistry, true);
+    }
+
+    @java.lang.Override
+    protected void adopt(
+        com.google.protobuf.Message.Builder builder,
+        com.google.protobuf.Message.Builder parsed) {
+      ((Builder) builder).adopt((Builder) parsed);
+    }
+
+    @java.lang.Override
+    protected void retainParsedAlternatives(
+        com.google.protobuf.Message.Builder builder) {
+      ((Builder) builder).retainParsedAlternatives();
     }
   };
 

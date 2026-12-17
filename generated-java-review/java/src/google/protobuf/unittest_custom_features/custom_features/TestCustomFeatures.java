@@ -1075,6 +1075,13 @@ private static final long serialVersionUID = 0L;
               custom_features.TestCustomFeatures.class, custom_features.TestCustomFeatures.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using custom_features.TestCustomFeatures.newBuilder()
     private Builder() {
 
@@ -2672,6 +2679,160 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static custom_features.TestCustomFeatures parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      custom_features.TestCustomFeatures result = new custom_features.TestCustomFeatures(null);
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              result.fileFeature_ = input.readEnum();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 16: {
+              result.extensionRangeFeature_ = input.readEnum();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 16
+            case 24: {
+              result.messageFeature_ = input.readEnum();
+              bitField0_ |= 0x00000004;
+              break;
+            } // case 24
+            case 32: {
+              result.fieldFeature_ = input.readEnum();
+              bitField0_ |= 0x00000008;
+              break;
+            } // case 32
+            case 40: {
+              result.oneofFeature_ = input.readEnum();
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 40
+            case 48: {
+              result.enumFeature_ = input.readEnum();
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 48
+            case 56: {
+              result.enumEntryFeature_ = input.readEnum();
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 56
+            case 64: {
+              result.serviceFeature_ = input.readEnum();
+              bitField0_ |= 0x00000080;
+              break;
+            } // case 64
+            case 72: {
+              result.methodFeature_ = input.readEnum();
+              bitField0_ |= 0x00000100;
+              break;
+            } // case 72
+            case 80: {
+              result.multipleFeature_ = input.readEnum();
+              bitField0_ |= 0x00000200;
+              break;
+            } // case 80
+            case 88: {
+              result.boolFieldFeature_ = input.readBool();
+              bitField0_ |= 0x00000400;
+              break;
+            } // case 88
+            case 120: {
+              result.sourceFeature_ = input.readEnum();
+              bitField0_ |= 0x00000800;
+              break;
+            } // case 120
+            case 128: {
+              result.sourceFeature2_ = input.readEnum();
+              bitField0_ |= 0x00001000;
+              break;
+            } // case 128
+            case 136: {
+              result.removedFeature_ = input.readEnum();
+              bitField0_ |= 0x00002000;
+              break;
+            } // case 136
+            case 144: {
+              result.futureFeature_ = input.readEnum();
+              bitField0_ |= 0x00008000;
+              break;
+            } // case 144
+            case 152: {
+              result.legacyFeature_ = input.readEnum();
+              bitField0_ |= 0x00010000;
+              break;
+            } // case 152
+            case 160: {
+              result.valueLifetimeFeature_ = input.readEnum();
+              bitField0_ |= 0x00020000;
+              break;
+            } // case 160
+            case 168: {
+              result.sameEditionRemovedFeature_ = input.readEnum();
+              bitField0_ |= 0x00004000;
+              break;
+            } // case 168
+            case 176: {
+              result.newUnstableFeature_ = input.readEnum();
+              bitField0_ |= 0x00040000;
+              break;
+            } // case 176
+            case 184: {
+              result.unstableExistingFeature_ = input.readEnum();
+              bitField0_ |= 0x00080000;
+              break;
+            } // case 184
+            case 192: {
+              result.removedUnstableFeature_ = input.readEnum();
+              bitField0_ |= 0x00100000;
+              break;
+            } // case 192
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, unknownFields);
+    }
+
+    private static custom_features.TestCustomFeatures finishParsing(
+        java.lang.Exception failure,
+        custom_features.TestCustomFeatures result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0x001fffff;
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:custom_features.TestCustomFeatures)
   }
 
@@ -2686,19 +2847,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestCustomFeatures>
-      PARSER = new com.google.protobuf.AbstractParser<TestCustomFeatures>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestCustomFeatures>() {
     @java.lang.Override
     public TestCustomFeatures parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

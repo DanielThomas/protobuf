@@ -416,6 +416,13 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
                 google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive.class, google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -872,6 +879,153 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
         bitField0_ |= 0x00000004;
       }
 
+      static google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive result = new google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseSubField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 16: {
+                result.i_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 27: {
+                pendingTag = parseSubGroupField(result, input, extensionRegistry);
+                break;
+              } // case 27
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive buildPartial(google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseSubField(
+          google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasSub()) {
+          return 10;
+        }
+        result.sub_ = input.readMessage(google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static int parseSubGroupField(
+          google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasSubGroup()) {
+          return 27;
+        }
+        result.subGroup_ = input.readGroup(3, google.protobuf.python.internal.SelfRecursiveOuterClass.SelfRecursive.parser(),
+            extensionRegistry);
+        result.bitField0_ |= 0x00000004;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseSubField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 27: {
+              parseSubGroupField(input, extensionRegistry);
+              break;
+            } // case 27
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.SelfRecursive)
     }
 
@@ -886,19 +1040,23 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
     }
 
     private static final com.google.protobuf.Parser<SelfRecursive>
-        PARSER = new com.google.protobuf.AbstractParser<SelfRecursive>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<SelfRecursive>() {
       @java.lang.Override
       public SelfRecursive parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -1200,6 +1358,13 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
                 google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive.class, google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -1456,6 +1621,121 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
         bitField0_ |= 0x00000001;
       }
 
+      static google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive result = new google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseIntermediateField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive buildPartial(google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseIntermediateField(
+          google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasIntermediate()) {
+          return 10;
+        }
+        result.intermediate_ = input.readMessage(google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseIntermediateField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.IndirectRecursive)
     }
 
@@ -1470,19 +1750,23 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
     }
 
     private static final com.google.protobuf.Parser<IndirectRecursive>
-        PARSER = new com.google.protobuf.AbstractParser<IndirectRecursive>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<IndirectRecursive>() {
       @java.lang.Override
       public IndirectRecursive parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -1784,6 +2068,13 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
                 google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive.class, google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -2040,6 +2331,121 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
         bitField0_ |= 0x00000001;
       }
 
+      static google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive result = new google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseIndirectField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+      }
+
+      private static google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive buildPartial(google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseIndirectField(
+          google.protobuf.python.internal.SelfRecursiveOuterClass.IntermediateRecursive result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasIndirect()) {
+          return 10;
+        }
+        result.indirect_ = input.readMessage(google.protobuf.python.internal.SelfRecursiveOuterClass.IndirectRecursive.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseIndirectField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:google.protobuf.python.internal.IntermediateRecursive)
     }
 
@@ -2054,19 +2460,23 @@ public final class SelfRecursiveOuterClass extends com.google.protobuf.Generated
     }
 
     private static final com.google.protobuf.Parser<IntermediateRecursive>
-        PARSER = new com.google.protobuf.AbstractParser<IntermediateRecursive>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<IntermediateRecursive>() {
       @java.lang.Override
       public IntermediateRecursive parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

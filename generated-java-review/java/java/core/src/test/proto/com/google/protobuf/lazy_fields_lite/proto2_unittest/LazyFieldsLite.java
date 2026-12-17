@@ -683,6 +683,13 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
                 proto2_unittest.LazyFieldsLite.LazyMessageLite.class, proto2_unittest.LazyFieldsLite.LazyMessageLite.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_unittest.LazyFieldsLite.LazyMessageLite.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -1654,6 +1661,278 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
         }
       }
 
+      static proto2_unittest.LazyFieldsLite.LazyMessageLiteOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_unittest.LazyFieldsLite.LazyMessageLite result = new proto2_unittest.LazyFieldsLite.LazyMessageLite(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        java.lang.Object oneofFieldBuilder = null;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.num_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.numWithDefault_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                pendingTag = parseInnerField(result, input, extensionRegistry);
+                break;
+              } // case 26
+              case 34: {
+                proto2_unittest.LazyFieldsLite.LazyInnerMessageLite m = input.readMessage(proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.parser(), extensionRegistry);
+                ensureRepeatedInnerIsMutable(result);
+                result.repeatedInner_.add(m);
+                break;
+              } // case 34
+              case 40: {
+                pendingTag = parseOneofNum(result, input);
+                break;
+              } // case 40
+              case 50:
+              {
+                if (!hostsOneofField(result, tag)) {
+                  pendingTag = tag;
+                  done = true;
+                  break;
+                }
+                oneofFieldBuilder = parseOneofField(result, input, extensionRegistry, tag);
+                if (oneofFieldBuilder != null) {
+                  pendingTag = -1;
+                  done = true;
+                }
+                break;
+              }
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, bitField0_, oneofFieldBuilder, unknownFields);
+      }
+
+      private static proto2_unittest.LazyFieldsLite.LazyMessageLiteOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          proto2_unittest.LazyFieldsLite.LazyMessageLite result,
+          int bitField0_,
+          java.lang.Object oneofFieldBuilder,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, bitField0_, oneofFieldBuilder, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (result.repeatedInner_.isModifiable()) {
+          result.repeatedInner_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static proto2_unittest.LazyFieldsLite.LazyMessageLiteOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          proto2_unittest.LazyFieldsLite.LazyMessageLite result,
+          int bitField0_,
+          java.lang.Object oneofFieldBuilder,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (result.repeatedInner_.isModifiable()) {
+          result.repeatedInner_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        if (oneofFieldBuilder != null) {
+          builder.oneofField_ = oneofFieldBuilder;
+        }
+        builder.retainParsedAlternatives();
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private proto2_unittest.LazyFieldsLite.LazyMessageLite buildPartial(proto2_unittest.LazyFieldsLite.LazyMessageLite result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseInnerField(
+          proto2_unittest.LazyFieldsLite.LazyMessageLite result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasInner()) {
+          return 26;
+        }
+        result.inner_ = input.readMessage(proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000004;
+        return 0;
+      }
+
+      static void ensureRepeatedInnerIsMutable(
+          proto2_unittest.LazyFieldsLite.LazyMessageLite result) {
+        if (!result.repeatedInner_.isModifiable()) {
+          result.repeatedInner_ = makeMutableCopy(result.repeatedInner_);
+        }
+      }
+
+      static int parseOneofNum(
+          proto2_unittest.LazyFieldsLite.LazyMessageLite result,
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return 40;
+        }
+        result.oneofField_ = input.readInt32();
+        result.oneofFieldCase_ = 5;
+        result.bitField0_ |= 0x00000010;
+        return 0;
+      }
+
+      private static boolean hostsOneofField(proto2_unittest.LazyFieldsLite.LazyMessageLite result, int tag) {
+        if (result.getOneofFieldCase().getNumber() != 0) {
+          return false;
+        }
+        switch (tag) {
+          default:
+            return parsesAlternatives(proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.parser());
+        }
+      }
+
+      private static java.lang.Object parseOneofField(
+          proto2_unittest.LazyFieldsLite.LazyMessageLite result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        com.google.protobuf.Parser<? extends com.google.protobuf.MessageLite> parser;
+        java.lang.Object value;
+        switch (tag) {
+          default:
+            parser = proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.parser();
+            value = proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.getDefaultInstance();
+        }
+        result.oneofFieldCase_ = tag >>> 3;
+        result.oneofField_ = value;
+        final int oldLimit = input.pushLimitBeforeMessage();
+        try {
+          value = parseAlternative(parser, input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          if (e.getUnfinishedMessage() != null) {
+            result.oneofField_ = e.getUnfinishedMessage();
+          }
+          throw e;
+        }
+        input.popLimitAfterMessage(oldLimit);
+        if (value instanceof com.google.protobuf.Message.Builder) {
+          return value;
+        }
+        result.oneofField_ = value;
+        return null;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        oneofFieldCase_ = parsed.oneofFieldCase_;
+        oneofField_ = parsed.oneofField_;
+        num_ = parsed.num_;
+        numWithDefault_ = parsed.numWithDefault_;
+        inner_ = parsed.inner_;
+        innerBuilder_ = parsed.innerBuilder_;
+        repeatedInner_ = parsed.repeatedInner_;
+        repeatedInnerBuilder_ = parsed.repeatedInnerBuilder_;
+        oneofInnerBuilder_ = parsed.oneofInnerBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 26: {
+              parseInnerField(input, extensionRegistry);
+              break;
+            } // case 26
+            case 40: {
+              parseOneofNum(input);
+              break;
+            } // case 40
+            case 50: {
+              parseOneofInner(input, extensionRegistry);
+              break;
+            } // case 50
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
+      private void retainParsedAlternatives() {
+        switch (oneofFieldCase_) {
+          case 6:
+            if (oneofField_ instanceof com.google.protobuf.Message.Builder) {
+              com.google.protobuf.Message.Builder parsed =
+                  (com.google.protobuf.Message.Builder) oneofField_;
+              oneofField_ = proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.getDefaultInstance();
+              adopt(proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.parser(),
+                  internalGetOneofInnerFieldBuilder().getBuilder(), parsed);
+            } else {
+              retainParsedAlternatives(proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.parser(),
+                  internalGetOneofInnerFieldBuilder().getBuilder());
+            }
+            break;
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_unittest.LazyMessageLite)
     }
 
@@ -1668,19 +1947,45 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<LazyMessageLite>
-        PARSER = new com.google.protobuf.AbstractParser<LazyMessageLite>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<LazyMessageLite>() {
       @java.lang.Override
       public LazyMessageLite parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (LazyMessageLite) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
+        ((Builder) builder).retainParsedAlternatives();
       }
     };
 
@@ -2087,6 +2392,13 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
         return proto2_unittest.LazyFieldsLite.internal_static_proto2_unittest_LazyInnerMessageLite_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.class, proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using proto2_unittest.LazyFieldsLite.LazyInnerMessageLite.newBuilder()
@@ -2823,6 +3135,13 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
                 proto2_unittest.LazyFieldsLite.LazyExtension.class, proto2_unittest.LazyFieldsLite.LazyExtension.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_unittest.LazyFieldsLite.LazyExtension.newBuilder()
       private Builder() {
 
@@ -3022,6 +3341,60 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static proto2_unittest.LazyFieldsLite.LazyExtension parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_unittest.LazyFieldsLite.LazyExtension result = new proto2_unittest.LazyFieldsLite.LazyExtension(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.name_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static proto2_unittest.LazyFieldsLite.LazyExtension finishParsing(
+          java.lang.Exception failure,
+          proto2_unittest.LazyFieldsLite.LazyExtension result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_unittest.LazyExtension)
     }
 
@@ -3036,19 +3409,14 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<LazyExtension>
-        PARSER = new com.google.protobuf.AbstractParser<LazyExtension>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<LazyExtension>() {
       @java.lang.Override
       public LazyExtension parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -3391,6 +3759,13 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
                 proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite.class, proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite.newBuilder()
       private Builder() {
 
@@ -3601,6 +3976,65 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite result = new proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.num_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                result.numWithDefault_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite finishParsing(
+          java.lang.Exception failure,
+          proto2_unittest.LazyFieldsLite.LazyNestedInnerMessageLite result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000003;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_unittest.LazyNestedInnerMessageLite)
     }
 
@@ -3615,19 +4049,14 @@ public final class LazyFieldsLite extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<LazyNestedInnerMessageLite>
-        PARSER = new com.google.protobuf.AbstractParser<LazyNestedInnerMessageLite>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<LazyNestedInnerMessageLite>() {
       @java.lang.Override
       public LazyNestedInnerMessageLite parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

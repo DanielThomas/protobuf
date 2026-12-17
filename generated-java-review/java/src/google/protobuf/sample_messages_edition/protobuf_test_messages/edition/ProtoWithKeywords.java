@@ -373,6 +373,13 @@ private static final long serialVersionUID = 0L;
               protobuf_test_messages.edition.ProtoWithKeywords.class, protobuf_test_messages.edition.ProtoWithKeywords.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using protobuf_test_messages.edition.ProtoWithKeywords.newBuilder()
     private Builder() {
 
@@ -756,6 +763,80 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static protobuf_test_messages.edition.ProtoWithKeywords parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      protobuf_test_messages.edition.ProtoWithKeywords result = new protobuf_test_messages.edition.ProtoWithKeywords(null);
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              result.inline_ = input.readInt32();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 18: {
+              result.concept_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000002;
+              break;
+            } // case 18
+            case 26: {
+              ensureRequiresIsMutable(result);
+              result.requires_.add(input.readStringRequireUtf8());
+              break;
+            } // case 26
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, unknownFields);
+    }
+
+    private static protobuf_test_messages.edition.ProtoWithKeywords finishParsing(
+        java.lang.Exception failure,
+        protobuf_test_messages.edition.ProtoWithKeywords result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0x00000003;
+      if (result.requires_.isModifiable()) {
+        result.requires_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureRequiresIsMutable(
+        protobuf_test_messages.edition.ProtoWithKeywords result) {
+      if (!result.requires_.isModifiable()) {
+        result.requires_ = new com.google.protobuf.LazyStringArrayList(result.requires_);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:protobuf_test_messages.edition.ProtoWithKeywords)
   }
 
@@ -770,19 +851,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<ProtoWithKeywords>
-      PARSER = new com.google.protobuf.AbstractParser<ProtoWithKeywords>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<ProtoWithKeywords>() {
     @java.lang.Override
     public ProtoWithKeywords parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

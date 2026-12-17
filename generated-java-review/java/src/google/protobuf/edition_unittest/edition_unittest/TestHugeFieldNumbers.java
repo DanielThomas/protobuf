@@ -329,6 +329,13 @@ private static final long serialVersionUID = 0L;
                 edition_unittest.TestHugeFieldNumbers.OptionalGroup.class, edition_unittest.TestHugeFieldNumbers.OptionalGroup.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using edition_unittest.TestHugeFieldNumbers.OptionalGroup.newBuilder()
       private Builder() {
 
@@ -486,6 +493,60 @@ private static final long serialVersionUID = 0L;
         return this;
       }
 
+      static edition_unittest.TestHugeFieldNumbers.OptionalGroup parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        edition_unittest.TestHugeFieldNumbers.OptionalGroup result = new edition_unittest.TestHugeFieldNumbers.OptionalGroup(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case -7224: {
+                result.groupA_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case -7224
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static edition_unittest.TestHugeFieldNumbers.OptionalGroup finishParsing(
+          java.lang.Exception failure,
+          edition_unittest.TestHugeFieldNumbers.OptionalGroup result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:edition_unittest.TestHugeFieldNumbers.OptionalGroup)
     }
 
@@ -500,19 +561,14 @@ private static final long serialVersionUID = 0L;
     }
 
     private static final com.google.protobuf.Parser<OptionalGroup>
-        PARSER = new com.google.protobuf.AbstractParser<OptionalGroup>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptionalGroup>() {
       @java.lang.Override
       public OptionalGroup parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -1492,6 +1548,13 @@ java.lang.String defaultValue) {
       return edition_unittest.EditionUnittestProto.internal_static_edition_unittest_TestHugeFieldNumbers_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               edition_unittest.TestHugeFieldNumbers.class, edition_unittest.TestHugeFieldNumbers.Builder.class);
+    }
+
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
     }
 
     // Construct using edition_unittest.TestHugeFieldNumbers.newBuilder()

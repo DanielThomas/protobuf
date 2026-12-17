@@ -20356,6 +20356,13 @@ private static final long serialVersionUID = 0L;
               com.google.protobuf.LargeButSafeOneof.class, com.google.protobuf.LargeButSafeOneof.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protobuf.LargeButSafeOneof.newBuilder()
     private Builder() {
 
@@ -57249,6 +57256,10615 @@ private static final long serialVersionUID = 0L;
       }
     }
 
+    static com.google.protobuf.LargeButSafeOneof parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.google.protobuf.LargeButSafeOneof result = new com.google.protobuf.LargeButSafeOneof(null);
+      int pendingTag = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done && pendingTag == 0) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              pendingTag = parseField1(result, input);
+              break;
+            } // case 8
+            case 16: {
+              pendingTag = parseField2(result, input);
+              break;
+            } // case 16
+            case 24: {
+              pendingTag = parseField3(result, input);
+              break;
+            } // case 24
+            case 32: {
+              pendingTag = parseField4(result, input);
+              break;
+            } // case 32
+            case 40: {
+              pendingTag = parseField5(result, input);
+              break;
+            } // case 40
+            case 48: {
+              pendingTag = parseField6(result, input);
+              break;
+            } // case 48
+            case 56: {
+              pendingTag = parseField7(result, input);
+              break;
+            } // case 56
+            case 64: {
+              pendingTag = parseField8(result, input);
+              break;
+            } // case 64
+            case 72: {
+              pendingTag = parseField9(result, input);
+              break;
+            } // case 72
+            case 80: {
+              pendingTag = parseField10(result, input);
+              break;
+            } // case 80
+            case 88: {
+              pendingTag = parseField11(result, input);
+              break;
+            } // case 88
+            case 96: {
+              pendingTag = parseField12(result, input);
+              break;
+            } // case 96
+            case 104: {
+              pendingTag = parseField13(result, input);
+              break;
+            } // case 104
+            case 112: {
+              pendingTag = parseField14(result, input);
+              break;
+            } // case 112
+            case 120: {
+              pendingTag = parseField15(result, input);
+              break;
+            } // case 120
+            case 128: {
+              pendingTag = parseField16(result, input);
+              break;
+            } // case 128
+            case 136: {
+              pendingTag = parseField17(result, input);
+              break;
+            } // case 136
+            case 144: {
+              pendingTag = parseField18(result, input);
+              break;
+            } // case 144
+            case 152: {
+              pendingTag = parseField19(result, input);
+              break;
+            } // case 152
+            case 160: {
+              pendingTag = parseField20(result, input);
+              break;
+            } // case 160
+            case 168: {
+              pendingTag = parseField21(result, input);
+              break;
+            } // case 168
+            case 176: {
+              pendingTag = parseField22(result, input);
+              break;
+            } // case 176
+            case 184: {
+              pendingTag = parseField23(result, input);
+              break;
+            } // case 184
+            case 192: {
+              pendingTag = parseField24(result, input);
+              break;
+            } // case 192
+            case 200: {
+              pendingTag = parseField25(result, input);
+              break;
+            } // case 200
+            case 208: {
+              pendingTag = parseField26(result, input);
+              break;
+            } // case 208
+            case 216: {
+              pendingTag = parseField27(result, input);
+              break;
+            } // case 216
+            case 224: {
+              pendingTag = parseField28(result, input);
+              break;
+            } // case 224
+            case 232: {
+              pendingTag = parseField29(result, input);
+              break;
+            } // case 232
+            case 240: {
+              pendingTag = parseField30(result, input);
+              break;
+            } // case 240
+            case 248: {
+              pendingTag = parseField31(result, input);
+              break;
+            } // case 248
+            case 256: {
+              pendingTag = parseField32(result, input);
+              break;
+            } // case 256
+            case 264: {
+              pendingTag = parseField33(result, input);
+              break;
+            } // case 264
+            case 272: {
+              pendingTag = parseField34(result, input);
+              break;
+            } // case 272
+            case 280: {
+              pendingTag = parseField35(result, input);
+              break;
+            } // case 280
+            case 288: {
+              pendingTag = parseField36(result, input);
+              break;
+            } // case 288
+            case 296: {
+              pendingTag = parseField37(result, input);
+              break;
+            } // case 296
+            case 304: {
+              pendingTag = parseField38(result, input);
+              break;
+            } // case 304
+            case 312: {
+              pendingTag = parseField39(result, input);
+              break;
+            } // case 312
+            case 320: {
+              pendingTag = parseField40(result, input);
+              break;
+            } // case 320
+            case 328: {
+              pendingTag = parseField41(result, input);
+              break;
+            } // case 328
+            case 336: {
+              pendingTag = parseField42(result, input);
+              break;
+            } // case 336
+            case 344: {
+              pendingTag = parseField43(result, input);
+              break;
+            } // case 344
+            case 352: {
+              pendingTag = parseField44(result, input);
+              break;
+            } // case 352
+            case 360: {
+              pendingTag = parseField45(result, input);
+              break;
+            } // case 360
+            case 368: {
+              pendingTag = parseField46(result, input);
+              break;
+            } // case 368
+            case 376: {
+              pendingTag = parseField47(result, input);
+              break;
+            } // case 376
+            case 384: {
+              pendingTag = parseField48(result, input);
+              break;
+            } // case 384
+            case 392: {
+              pendingTag = parseField49(result, input);
+              break;
+            } // case 392
+            case 400: {
+              pendingTag = parseField50(result, input);
+              break;
+            } // case 400
+            case 408: {
+              pendingTag = parseField51(result, input);
+              break;
+            } // case 408
+            case 416: {
+              pendingTag = parseField52(result, input);
+              break;
+            } // case 416
+            case 424: {
+              pendingTag = parseField53(result, input);
+              break;
+            } // case 424
+            case 432: {
+              pendingTag = parseField54(result, input);
+              break;
+            } // case 432
+            case 440: {
+              pendingTag = parseField55(result, input);
+              break;
+            } // case 440
+            case 448: {
+              pendingTag = parseField56(result, input);
+              break;
+            } // case 448
+            case 456: {
+              pendingTag = parseField57(result, input);
+              break;
+            } // case 456
+            case 464: {
+              pendingTag = parseField58(result, input);
+              break;
+            } // case 464
+            case 472: {
+              pendingTag = parseField59(result, input);
+              break;
+            } // case 472
+            case 480: {
+              pendingTag = parseField60(result, input);
+              break;
+            } // case 480
+            case 488: {
+              pendingTag = parseField61(result, input);
+              break;
+            } // case 488
+            case 496: {
+              pendingTag = parseField62(result, input);
+              break;
+            } // case 496
+            case 504: {
+              pendingTag = parseField63(result, input);
+              break;
+            } // case 504
+            case 512: {
+              pendingTag = parseField64(result, input);
+              break;
+            } // case 512
+            case 520: {
+              pendingTag = parseField65(result, input);
+              break;
+            } // case 520
+            case 528: {
+              pendingTag = parseField66(result, input);
+              break;
+            } // case 528
+            case 536: {
+              pendingTag = parseField67(result, input);
+              break;
+            } // case 536
+            case 544: {
+              pendingTag = parseField68(result, input);
+              break;
+            } // case 544
+            case 552: {
+              pendingTag = parseField69(result, input);
+              break;
+            } // case 552
+            case 560: {
+              pendingTag = parseField70(result, input);
+              break;
+            } // case 560
+            case 568: {
+              pendingTag = parseField71(result, input);
+              break;
+            } // case 568
+            case 576: {
+              pendingTag = parseField72(result, input);
+              break;
+            } // case 576
+            case 584: {
+              pendingTag = parseField73(result, input);
+              break;
+            } // case 584
+            case 592: {
+              pendingTag = parseField74(result, input);
+              break;
+            } // case 592
+            case 600: {
+              pendingTag = parseField75(result, input);
+              break;
+            } // case 600
+            case 608: {
+              pendingTag = parseField76(result, input);
+              break;
+            } // case 608
+            case 616: {
+              pendingTag = parseField77(result, input);
+              break;
+            } // case 616
+            case 624: {
+              pendingTag = parseField78(result, input);
+              break;
+            } // case 624
+            case 632: {
+              pendingTag = parseField79(result, input);
+              break;
+            } // case 632
+            case 640: {
+              pendingTag = parseField80(result, input);
+              break;
+            } // case 640
+            case 648: {
+              pendingTag = parseField81(result, input);
+              break;
+            } // case 648
+            case 656: {
+              pendingTag = parseField82(result, input);
+              break;
+            } // case 656
+            case 664: {
+              pendingTag = parseField83(result, input);
+              break;
+            } // case 664
+            case 672: {
+              pendingTag = parseField84(result, input);
+              break;
+            } // case 672
+            case 680: {
+              pendingTag = parseField85(result, input);
+              break;
+            } // case 680
+            case 688: {
+              pendingTag = parseField86(result, input);
+              break;
+            } // case 688
+            case 696: {
+              pendingTag = parseField87(result, input);
+              break;
+            } // case 696
+            case 704: {
+              pendingTag = parseField88(result, input);
+              break;
+            } // case 704
+            case 712: {
+              pendingTag = parseField89(result, input);
+              break;
+            } // case 712
+            case 720: {
+              pendingTag = parseField90(result, input);
+              break;
+            } // case 720
+            case 728: {
+              pendingTag = parseField91(result, input);
+              break;
+            } // case 728
+            case 736: {
+              pendingTag = parseField92(result, input);
+              break;
+            } // case 736
+            case 744: {
+              pendingTag = parseField93(result, input);
+              break;
+            } // case 744
+            case 752: {
+              pendingTag = parseField94(result, input);
+              break;
+            } // case 752
+            case 760: {
+              pendingTag = parseField95(result, input);
+              break;
+            } // case 760
+            case 768: {
+              pendingTag = parseField96(result, input);
+              break;
+            } // case 768
+            case 776: {
+              pendingTag = parseField97(result, input);
+              break;
+            } // case 776
+            case 784: {
+              pendingTag = parseField98(result, input);
+              break;
+            } // case 784
+            case 792: {
+              pendingTag = parseField99(result, input);
+              break;
+            } // case 792
+            case 800: {
+              pendingTag = parseField100(result, input);
+              break;
+            } // case 800
+            case 808: {
+              pendingTag = parseField101(result, input);
+              break;
+            } // case 808
+            case 816: {
+              pendingTag = parseField102(result, input);
+              break;
+            } // case 816
+            case 824: {
+              pendingTag = parseField103(result, input);
+              break;
+            } // case 824
+            case 832: {
+              pendingTag = parseField104(result, input);
+              break;
+            } // case 832
+            case 840: {
+              pendingTag = parseField105(result, input);
+              break;
+            } // case 840
+            case 848: {
+              pendingTag = parseField106(result, input);
+              break;
+            } // case 848
+            case 856: {
+              pendingTag = parseField107(result, input);
+              break;
+            } // case 856
+            case 864: {
+              pendingTag = parseField108(result, input);
+              break;
+            } // case 864
+            case 872: {
+              pendingTag = parseField109(result, input);
+              break;
+            } // case 872
+            case 880: {
+              pendingTag = parseField110(result, input);
+              break;
+            } // case 880
+            case 888: {
+              pendingTag = parseField111(result, input);
+              break;
+            } // case 888
+            case 896: {
+              pendingTag = parseField112(result, input);
+              break;
+            } // case 896
+            case 904: {
+              pendingTag = parseField113(result, input);
+              break;
+            } // case 904
+            case 912: {
+              pendingTag = parseField114(result, input);
+              break;
+            } // case 912
+            case 920: {
+              pendingTag = parseField115(result, input);
+              break;
+            } // case 920
+            case 928: {
+              pendingTag = parseField116(result, input);
+              break;
+            } // case 928
+            case 936: {
+              pendingTag = parseField117(result, input);
+              break;
+            } // case 936
+            case 944: {
+              pendingTag = parseField118(result, input);
+              break;
+            } // case 944
+            case 952: {
+              pendingTag = parseField119(result, input);
+              break;
+            } // case 952
+            case 960: {
+              pendingTag = parseField120(result, input);
+              break;
+            } // case 960
+            case 968: {
+              pendingTag = parseField121(result, input);
+              break;
+            } // case 968
+            case 976: {
+              pendingTag = parseField122(result, input);
+              break;
+            } // case 976
+            case 984: {
+              pendingTag = parseField123(result, input);
+              break;
+            } // case 984
+            case 992: {
+              pendingTag = parseField124(result, input);
+              break;
+            } // case 992
+            case 1000: {
+              pendingTag = parseField125(result, input);
+              break;
+            } // case 1000
+            case 1008: {
+              pendingTag = parseField126(result, input);
+              break;
+            } // case 1008
+            case 1016: {
+              pendingTag = parseField127(result, input);
+              break;
+            } // case 1016
+            case 1024: {
+              pendingTag = parseField128(result, input);
+              break;
+            } // case 1024
+            case 1032: {
+              pendingTag = parseField129(result, input);
+              break;
+            } // case 1032
+            case 1040: {
+              pendingTag = parseField130(result, input);
+              break;
+            } // case 1040
+            case 1048: {
+              pendingTag = parseField131(result, input);
+              break;
+            } // case 1048
+            case 1056: {
+              pendingTag = parseField132(result, input);
+              break;
+            } // case 1056
+            case 1064: {
+              pendingTag = parseField133(result, input);
+              break;
+            } // case 1064
+            case 1072: {
+              pendingTag = parseField134(result, input);
+              break;
+            } // case 1072
+            case 1080: {
+              pendingTag = parseField135(result, input);
+              break;
+            } // case 1080
+            case 1088: {
+              pendingTag = parseField136(result, input);
+              break;
+            } // case 1088
+            case 1096: {
+              pendingTag = parseField137(result, input);
+              break;
+            } // case 1096
+            case 1104: {
+              pendingTag = parseField138(result, input);
+              break;
+            } // case 1104
+            case 1112: {
+              pendingTag = parseField139(result, input);
+              break;
+            } // case 1112
+            case 1120: {
+              pendingTag = parseField140(result, input);
+              break;
+            } // case 1120
+            case 1128: {
+              pendingTag = parseField141(result, input);
+              break;
+            } // case 1128
+            case 1136: {
+              pendingTag = parseField142(result, input);
+              break;
+            } // case 1136
+            case 1144: {
+              pendingTag = parseField143(result, input);
+              break;
+            } // case 1144
+            case 1152: {
+              pendingTag = parseField144(result, input);
+              break;
+            } // case 1152
+            case 1160: {
+              pendingTag = parseField145(result, input);
+              break;
+            } // case 1160
+            case 1168: {
+              pendingTag = parseField146(result, input);
+              break;
+            } // case 1168
+            case 1176: {
+              pendingTag = parseField147(result, input);
+              break;
+            } // case 1176
+            case 1184: {
+              pendingTag = parseField148(result, input);
+              break;
+            } // case 1184
+            case 1192: {
+              pendingTag = parseField149(result, input);
+              break;
+            } // case 1192
+            case 1200: {
+              pendingTag = parseField150(result, input);
+              break;
+            } // case 1200
+            case 1208: {
+              pendingTag = parseField151(result, input);
+              break;
+            } // case 1208
+            case 1216: {
+              pendingTag = parseField152(result, input);
+              break;
+            } // case 1216
+            case 1224: {
+              pendingTag = parseField153(result, input);
+              break;
+            } // case 1224
+            case 1232: {
+              pendingTag = parseField154(result, input);
+              break;
+            } // case 1232
+            case 1240: {
+              pendingTag = parseField155(result, input);
+              break;
+            } // case 1240
+            case 1248: {
+              pendingTag = parseField156(result, input);
+              break;
+            } // case 1248
+            case 1256: {
+              pendingTag = parseField157(result, input);
+              break;
+            } // case 1256
+            case 1264: {
+              pendingTag = parseField158(result, input);
+              break;
+            } // case 1264
+            case 1272: {
+              pendingTag = parseField159(result, input);
+              break;
+            } // case 1272
+            case 1280: {
+              pendingTag = parseField160(result, input);
+              break;
+            } // case 1280
+            case 1288: {
+              pendingTag = parseField161(result, input);
+              break;
+            } // case 1288
+            case 1296: {
+              pendingTag = parseField162(result, input);
+              break;
+            } // case 1296
+            case 1304: {
+              pendingTag = parseField163(result, input);
+              break;
+            } // case 1304
+            case 1312: {
+              pendingTag = parseField164(result, input);
+              break;
+            } // case 1312
+            case 1320: {
+              pendingTag = parseField165(result, input);
+              break;
+            } // case 1320
+            case 1328: {
+              pendingTag = parseField166(result, input);
+              break;
+            } // case 1328
+            case 1336: {
+              pendingTag = parseField167(result, input);
+              break;
+            } // case 1336
+            case 1344: {
+              pendingTag = parseField168(result, input);
+              break;
+            } // case 1344
+            case 1352: {
+              pendingTag = parseField169(result, input);
+              break;
+            } // case 1352
+            case 1360: {
+              pendingTag = parseField170(result, input);
+              break;
+            } // case 1360
+            case 1368: {
+              pendingTag = parseField171(result, input);
+              break;
+            } // case 1368
+            case 1376: {
+              pendingTag = parseField172(result, input);
+              break;
+            } // case 1376
+            case 1384: {
+              pendingTag = parseField173(result, input);
+              break;
+            } // case 1384
+            case 1392: {
+              pendingTag = parseField174(result, input);
+              break;
+            } // case 1392
+            case 1400: {
+              pendingTag = parseField175(result, input);
+              break;
+            } // case 1400
+            case 1408: {
+              pendingTag = parseField176(result, input);
+              break;
+            } // case 1408
+            case 1416: {
+              pendingTag = parseField177(result, input);
+              break;
+            } // case 1416
+            case 1424: {
+              pendingTag = parseField178(result, input);
+              break;
+            } // case 1424
+            case 1432: {
+              pendingTag = parseField179(result, input);
+              break;
+            } // case 1432
+            case 1440: {
+              pendingTag = parseField180(result, input);
+              break;
+            } // case 1440
+            case 1448: {
+              pendingTag = parseField181(result, input);
+              break;
+            } // case 1448
+            case 1456: {
+              pendingTag = parseField182(result, input);
+              break;
+            } // case 1456
+            case 1464: {
+              pendingTag = parseField183(result, input);
+              break;
+            } // case 1464
+            case 1472: {
+              pendingTag = parseField184(result, input);
+              break;
+            } // case 1472
+            case 1480: {
+              pendingTag = parseField185(result, input);
+              break;
+            } // case 1480
+            case 1488: {
+              pendingTag = parseField186(result, input);
+              break;
+            } // case 1488
+            case 1496: {
+              pendingTag = parseField187(result, input);
+              break;
+            } // case 1496
+            case 1504: {
+              pendingTag = parseField188(result, input);
+              break;
+            } // case 1504
+            case 1512: {
+              pendingTag = parseField189(result, input);
+              break;
+            } // case 1512
+            case 1520: {
+              pendingTag = parseField190(result, input);
+              break;
+            } // case 1520
+            case 1528: {
+              pendingTag = parseField191(result, input);
+              break;
+            } // case 1528
+            case 1536: {
+              pendingTag = parseField192(result, input);
+              break;
+            } // case 1536
+            case 1544: {
+              pendingTag = parseField193(result, input);
+              break;
+            } // case 1544
+            case 1552: {
+              pendingTag = parseField194(result, input);
+              break;
+            } // case 1552
+            case 1560: {
+              pendingTag = parseField195(result, input);
+              break;
+            } // case 1560
+            case 1568: {
+              pendingTag = parseField196(result, input);
+              break;
+            } // case 1568
+            case 1576: {
+              pendingTag = parseField197(result, input);
+              break;
+            } // case 1576
+            case 1584: {
+              pendingTag = parseField198(result, input);
+              break;
+            } // case 1584
+            case 1592: {
+              pendingTag = parseField199(result, input);
+              break;
+            } // case 1592
+            case 1600: {
+              pendingTag = parseField200(result, input);
+              break;
+            } // case 1600
+            case 1608: {
+              pendingTag = parseField201(result, input);
+              break;
+            } // case 1608
+            case 1616: {
+              pendingTag = parseField202(result, input);
+              break;
+            } // case 1616
+            case 1624: {
+              pendingTag = parseField203(result, input);
+              break;
+            } // case 1624
+            case 1632: {
+              pendingTag = parseField204(result, input);
+              break;
+            } // case 1632
+            case 1640: {
+              pendingTag = parseField205(result, input);
+              break;
+            } // case 1640
+            case 1648: {
+              pendingTag = parseField206(result, input);
+              break;
+            } // case 1648
+            case 1656: {
+              pendingTag = parseField207(result, input);
+              break;
+            } // case 1656
+            case 1664: {
+              pendingTag = parseField208(result, input);
+              break;
+            } // case 1664
+            case 1672: {
+              pendingTag = parseField209(result, input);
+              break;
+            } // case 1672
+            case 1680: {
+              pendingTag = parseField210(result, input);
+              break;
+            } // case 1680
+            case 1688: {
+              pendingTag = parseField211(result, input);
+              break;
+            } // case 1688
+            case 1696: {
+              pendingTag = parseField212(result, input);
+              break;
+            } // case 1696
+            case 1704: {
+              pendingTag = parseField213(result, input);
+              break;
+            } // case 1704
+            case 1712: {
+              pendingTag = parseField214(result, input);
+              break;
+            } // case 1712
+            case 1720: {
+              pendingTag = parseField215(result, input);
+              break;
+            } // case 1720
+            case 1728: {
+              pendingTag = parseField216(result, input);
+              break;
+            } // case 1728
+            case 1736: {
+              pendingTag = parseField217(result, input);
+              break;
+            } // case 1736
+            case 1744: {
+              pendingTag = parseField218(result, input);
+              break;
+            } // case 1744
+            case 1752: {
+              pendingTag = parseField219(result, input);
+              break;
+            } // case 1752
+            case 1760: {
+              pendingTag = parseField220(result, input);
+              break;
+            } // case 1760
+            case 1768: {
+              pendingTag = parseField221(result, input);
+              break;
+            } // case 1768
+            case 1776: {
+              pendingTag = parseField222(result, input);
+              break;
+            } // case 1776
+            case 1784: {
+              pendingTag = parseField223(result, input);
+              break;
+            } // case 1784
+            case 1792: {
+              pendingTag = parseField224(result, input);
+              break;
+            } // case 1792
+            case 1800: {
+              pendingTag = parseField225(result, input);
+              break;
+            } // case 1800
+            case 1808: {
+              pendingTag = parseField226(result, input);
+              break;
+            } // case 1808
+            case 1816: {
+              pendingTag = parseField227(result, input);
+              break;
+            } // case 1816
+            case 1824: {
+              pendingTag = parseField228(result, input);
+              break;
+            } // case 1824
+            case 1832: {
+              pendingTag = parseField229(result, input);
+              break;
+            } // case 1832
+            case 1840: {
+              pendingTag = parseField230(result, input);
+              break;
+            } // case 1840
+            case 1848: {
+              pendingTag = parseField231(result, input);
+              break;
+            } // case 1848
+            case 1856: {
+              pendingTag = parseField232(result, input);
+              break;
+            } // case 1856
+            case 1864: {
+              pendingTag = parseField233(result, input);
+              break;
+            } // case 1864
+            case 1872: {
+              pendingTag = parseField234(result, input);
+              break;
+            } // case 1872
+            case 1880: {
+              pendingTag = parseField235(result, input);
+              break;
+            } // case 1880
+            case 1888: {
+              pendingTag = parseField236(result, input);
+              break;
+            } // case 1888
+            case 1896: {
+              pendingTag = parseField237(result, input);
+              break;
+            } // case 1896
+            case 1904: {
+              pendingTag = parseField238(result, input);
+              break;
+            } // case 1904
+            case 1912: {
+              pendingTag = parseField239(result, input);
+              break;
+            } // case 1912
+            case 1920: {
+              pendingTag = parseField240(result, input);
+              break;
+            } // case 1920
+            case 1928: {
+              pendingTag = parseField241(result, input);
+              break;
+            } // case 1928
+            case 1936: {
+              pendingTag = parseField242(result, input);
+              break;
+            } // case 1936
+            case 1944: {
+              pendingTag = parseField243(result, input);
+              break;
+            } // case 1944
+            case 1952: {
+              pendingTag = parseField244(result, input);
+              break;
+            } // case 1952
+            case 1960: {
+              pendingTag = parseField245(result, input);
+              break;
+            } // case 1960
+            case 1968: {
+              pendingTag = parseField246(result, input);
+              break;
+            } // case 1968
+            case 1976: {
+              pendingTag = parseField247(result, input);
+              break;
+            } // case 1976
+            case 1984: {
+              pendingTag = parseField248(result, input);
+              break;
+            } // case 1984
+            case 1992: {
+              pendingTag = parseField249(result, input);
+              break;
+            } // case 1992
+            case 2000: {
+              pendingTag = parseField250(result, input);
+              break;
+            } // case 2000
+            case 2008: {
+              pendingTag = parseField251(result, input);
+              break;
+            } // case 2008
+            case 2016: {
+              pendingTag = parseField252(result, input);
+              break;
+            } // case 2016
+            case 2024: {
+              pendingTag = parseField253(result, input);
+              break;
+            } // case 2024
+            case 2032: {
+              pendingTag = parseField254(result, input);
+              break;
+            } // case 2032
+            case 2040: {
+              pendingTag = parseField255(result, input);
+              break;
+            } // case 2040
+            case 2048: {
+              pendingTag = parseField256(result, input);
+              break;
+            } // case 2048
+            case 2056: {
+              pendingTag = parseField257(result, input);
+              break;
+            } // case 2056
+            case 2064: {
+              pendingTag = parseField258(result, input);
+              break;
+            } // case 2064
+            case 2072: {
+              pendingTag = parseField259(result, input);
+              break;
+            } // case 2072
+            case 2080: {
+              pendingTag = parseField260(result, input);
+              break;
+            } // case 2080
+            case 2088: {
+              pendingTag = parseField261(result, input);
+              break;
+            } // case 2088
+            case 2096: {
+              pendingTag = parseField262(result, input);
+              break;
+            } // case 2096
+            case 2104: {
+              pendingTag = parseField263(result, input);
+              break;
+            } // case 2104
+            case 2112: {
+              pendingTag = parseField264(result, input);
+              break;
+            } // case 2112
+            case 2120: {
+              pendingTag = parseField265(result, input);
+              break;
+            } // case 2120
+            case 2128: {
+              pendingTag = parseField266(result, input);
+              break;
+            } // case 2128
+            case 2136: {
+              pendingTag = parseField267(result, input);
+              break;
+            } // case 2136
+            case 2144: {
+              pendingTag = parseField268(result, input);
+              break;
+            } // case 2144
+            case 2152: {
+              pendingTag = parseField269(result, input);
+              break;
+            } // case 2152
+            case 2160: {
+              pendingTag = parseField270(result, input);
+              break;
+            } // case 2160
+            case 2168: {
+              pendingTag = parseField271(result, input);
+              break;
+            } // case 2168
+            case 2176: {
+              pendingTag = parseField272(result, input);
+              break;
+            } // case 2176
+            case 2184: {
+              pendingTag = parseField273(result, input);
+              break;
+            } // case 2184
+            case 2192: {
+              pendingTag = parseField274(result, input);
+              break;
+            } // case 2192
+            case 2200: {
+              pendingTag = parseField275(result, input);
+              break;
+            } // case 2200
+            case 2208: {
+              pendingTag = parseField276(result, input);
+              break;
+            } // case 2208
+            case 2216: {
+              pendingTag = parseField277(result, input);
+              break;
+            } // case 2216
+            case 2224: {
+              pendingTag = parseField278(result, input);
+              break;
+            } // case 2224
+            case 2232: {
+              pendingTag = parseField279(result, input);
+              break;
+            } // case 2232
+            case 2240: {
+              pendingTag = parseField280(result, input);
+              break;
+            } // case 2240
+            case 2248: {
+              pendingTag = parseField281(result, input);
+              break;
+            } // case 2248
+            case 2256: {
+              pendingTag = parseField282(result, input);
+              break;
+            } // case 2256
+            case 2264: {
+              pendingTag = parseField283(result, input);
+              break;
+            } // case 2264
+            case 2272: {
+              pendingTag = parseField284(result, input);
+              break;
+            } // case 2272
+            case 2280: {
+              pendingTag = parseField285(result, input);
+              break;
+            } // case 2280
+            case 2288: {
+              pendingTag = parseField286(result, input);
+              break;
+            } // case 2288
+            case 2296: {
+              pendingTag = parseField287(result, input);
+              break;
+            } // case 2296
+            case 2304: {
+              pendingTag = parseField288(result, input);
+              break;
+            } // case 2304
+            case 2312: {
+              pendingTag = parseField289(result, input);
+              break;
+            } // case 2312
+            case 2320: {
+              pendingTag = parseField290(result, input);
+              break;
+            } // case 2320
+            case 2328: {
+              pendingTag = parseField291(result, input);
+              break;
+            } // case 2328
+            case 2336: {
+              pendingTag = parseField292(result, input);
+              break;
+            } // case 2336
+            case 2344: {
+              pendingTag = parseField293(result, input);
+              break;
+            } // case 2344
+            case 2352: {
+              pendingTag = parseField294(result, input);
+              break;
+            } // case 2352
+            case 2360: {
+              pendingTag = parseField295(result, input);
+              break;
+            } // case 2360
+            case 2368: {
+              pendingTag = parseField296(result, input);
+              break;
+            } // case 2368
+            case 2376: {
+              pendingTag = parseField297(result, input);
+              break;
+            } // case 2376
+            case 2384: {
+              pendingTag = parseField298(result, input);
+              break;
+            } // case 2384
+            case 2392: {
+              pendingTag = parseField299(result, input);
+              break;
+            } // case 2392
+            case 2400: {
+              pendingTag = parseField300(result, input);
+              break;
+            } // case 2400
+            case 2408: {
+              pendingTag = parseField301(result, input);
+              break;
+            } // case 2408
+            case 2416: {
+              pendingTag = parseField302(result, input);
+              break;
+            } // case 2416
+            case 2424: {
+              pendingTag = parseField303(result, input);
+              break;
+            } // case 2424
+            case 2432: {
+              pendingTag = parseField304(result, input);
+              break;
+            } // case 2432
+            case 2440: {
+              pendingTag = parseField305(result, input);
+              break;
+            } // case 2440
+            case 2448: {
+              pendingTag = parseField306(result, input);
+              break;
+            } // case 2448
+            case 2456: {
+              pendingTag = parseField307(result, input);
+              break;
+            } // case 2456
+            case 2464: {
+              pendingTag = parseField308(result, input);
+              break;
+            } // case 2464
+            case 2472: {
+              pendingTag = parseField309(result, input);
+              break;
+            } // case 2472
+            case 2480: {
+              pendingTag = parseField310(result, input);
+              break;
+            } // case 2480
+            case 2488: {
+              pendingTag = parseField311(result, input);
+              break;
+            } // case 2488
+            case 2496: {
+              pendingTag = parseField312(result, input);
+              break;
+            } // case 2496
+            case 2504: {
+              pendingTag = parseField313(result, input);
+              break;
+            } // case 2504
+            case 2512: {
+              pendingTag = parseField314(result, input);
+              break;
+            } // case 2512
+            case 2520: {
+              pendingTag = parseField315(result, input);
+              break;
+            } // case 2520
+            case 2528: {
+              pendingTag = parseField316(result, input);
+              break;
+            } // case 2528
+            case 2536: {
+              pendingTag = parseField317(result, input);
+              break;
+            } // case 2536
+            case 2544: {
+              pendingTag = parseField318(result, input);
+              break;
+            } // case 2544
+            case 2552: {
+              pendingTag = parseField319(result, input);
+              break;
+            } // case 2552
+            case 2560: {
+              pendingTag = parseField320(result, input);
+              break;
+            } // case 2560
+            case 2568: {
+              pendingTag = parseField321(result, input);
+              break;
+            } // case 2568
+            case 2576: {
+              pendingTag = parseField322(result, input);
+              break;
+            } // case 2576
+            case 2584: {
+              pendingTag = parseField323(result, input);
+              break;
+            } // case 2584
+            case 2592: {
+              pendingTag = parseField324(result, input);
+              break;
+            } // case 2592
+            case 2600: {
+              pendingTag = parseField325(result, input);
+              break;
+            } // case 2600
+            case 2608: {
+              pendingTag = parseField326(result, input);
+              break;
+            } // case 2608
+            case 2616: {
+              pendingTag = parseField327(result, input);
+              break;
+            } // case 2616
+            case 2624: {
+              pendingTag = parseField328(result, input);
+              break;
+            } // case 2624
+            case 2632: {
+              pendingTag = parseField329(result, input);
+              break;
+            } // case 2632
+            case 2640: {
+              pendingTag = parseField330(result, input);
+              break;
+            } // case 2640
+            case 2648: {
+              pendingTag = parseField331(result, input);
+              break;
+            } // case 2648
+            case 2656: {
+              pendingTag = parseField332(result, input);
+              break;
+            } // case 2656
+            case 2664: {
+              pendingTag = parseField333(result, input);
+              break;
+            } // case 2664
+            case 2672: {
+              pendingTag = parseField334(result, input);
+              break;
+            } // case 2672
+            case 2680: {
+              pendingTag = parseField335(result, input);
+              break;
+            } // case 2680
+            case 2688: {
+              pendingTag = parseField336(result, input);
+              break;
+            } // case 2688
+            case 2696: {
+              pendingTag = parseField337(result, input);
+              break;
+            } // case 2696
+            case 2704: {
+              pendingTag = parseField338(result, input);
+              break;
+            } // case 2704
+            case 2712: {
+              pendingTag = parseField339(result, input);
+              break;
+            } // case 2712
+            case 2720: {
+              pendingTag = parseField340(result, input);
+              break;
+            } // case 2720
+            case 2728: {
+              pendingTag = parseField341(result, input);
+              break;
+            } // case 2728
+            case 2736: {
+              pendingTag = parseField342(result, input);
+              break;
+            } // case 2736
+            case 2744: {
+              pendingTag = parseField343(result, input);
+              break;
+            } // case 2744
+            case 2752: {
+              pendingTag = parseField344(result, input);
+              break;
+            } // case 2752
+            case 2760: {
+              pendingTag = parseField345(result, input);
+              break;
+            } // case 2760
+            case 2768: {
+              pendingTag = parseField346(result, input);
+              break;
+            } // case 2768
+            case 2776: {
+              pendingTag = parseField347(result, input);
+              break;
+            } // case 2776
+            case 2784: {
+              pendingTag = parseField348(result, input);
+              break;
+            } // case 2784
+            case 2792: {
+              pendingTag = parseField349(result, input);
+              break;
+            } // case 2792
+            case 2800: {
+              pendingTag = parseField350(result, input);
+              break;
+            } // case 2800
+            case 2808: {
+              pendingTag = parseField351(result, input);
+              break;
+            } // case 2808
+            case 2816: {
+              pendingTag = parseField352(result, input);
+              break;
+            } // case 2816
+            case 2824: {
+              pendingTag = parseField353(result, input);
+              break;
+            } // case 2824
+            case 2832: {
+              pendingTag = parseField354(result, input);
+              break;
+            } // case 2832
+            case 2840: {
+              pendingTag = parseField355(result, input);
+              break;
+            } // case 2840
+            case 2848: {
+              pendingTag = parseField356(result, input);
+              break;
+            } // case 2848
+            case 2856: {
+              pendingTag = parseField357(result, input);
+              break;
+            } // case 2856
+            case 2864: {
+              pendingTag = parseField358(result, input);
+              break;
+            } // case 2864
+            case 2872: {
+              pendingTag = parseField359(result, input);
+              break;
+            } // case 2872
+            case 2880: {
+              pendingTag = parseField360(result, input);
+              break;
+            } // case 2880
+            case 2888: {
+              pendingTag = parseField361(result, input);
+              break;
+            } // case 2888
+            case 2896: {
+              pendingTag = parseField362(result, input);
+              break;
+            } // case 2896
+            case 2904: {
+              pendingTag = parseField363(result, input);
+              break;
+            } // case 2904
+            case 2912: {
+              pendingTag = parseField364(result, input);
+              break;
+            } // case 2912
+            case 2920: {
+              pendingTag = parseField365(result, input);
+              break;
+            } // case 2920
+            case 2928: {
+              pendingTag = parseField366(result, input);
+              break;
+            } // case 2928
+            case 2936: {
+              pendingTag = parseField367(result, input);
+              break;
+            } // case 2936
+            case 2944: {
+              pendingTag = parseField368(result, input);
+              break;
+            } // case 2944
+            case 2952: {
+              pendingTag = parseField369(result, input);
+              break;
+            } // case 2952
+            case 2960: {
+              pendingTag = parseField370(result, input);
+              break;
+            } // case 2960
+            case 2968: {
+              pendingTag = parseField371(result, input);
+              break;
+            } // case 2968
+            case 2976: {
+              pendingTag = parseField372(result, input);
+              break;
+            } // case 2976
+            case 2984: {
+              pendingTag = parseField373(result, input);
+              break;
+            } // case 2984
+            case 2992: {
+              pendingTag = parseField374(result, input);
+              break;
+            } // case 2992
+            case 3000: {
+              pendingTag = parseField375(result, input);
+              break;
+            } // case 3000
+            case 3008: {
+              pendingTag = parseField376(result, input);
+              break;
+            } // case 3008
+            case 3016: {
+              pendingTag = parseField377(result, input);
+              break;
+            } // case 3016
+            case 3024: {
+              pendingTag = parseField378(result, input);
+              break;
+            } // case 3024
+            case 3032: {
+              pendingTag = parseField379(result, input);
+              break;
+            } // case 3032
+            case 3040: {
+              pendingTag = parseField380(result, input);
+              break;
+            } // case 3040
+            case 3048: {
+              pendingTag = parseField381(result, input);
+              break;
+            } // case 3048
+            case 3056: {
+              pendingTag = parseField382(result, input);
+              break;
+            } // case 3056
+            case 3064: {
+              pendingTag = parseField383(result, input);
+              break;
+            } // case 3064
+            case 3072: {
+              pendingTag = parseField384(result, input);
+              break;
+            } // case 3072
+            case 3080: {
+              pendingTag = parseField385(result, input);
+              break;
+            } // case 3080
+            case 3088: {
+              pendingTag = parseField386(result, input);
+              break;
+            } // case 3088
+            case 3096: {
+              pendingTag = parseField387(result, input);
+              break;
+            } // case 3096
+            case 3104: {
+              pendingTag = parseField388(result, input);
+              break;
+            } // case 3104
+            case 3112: {
+              pendingTag = parseField389(result, input);
+              break;
+            } // case 3112
+            case 3120: {
+              pendingTag = parseField390(result, input);
+              break;
+            } // case 3120
+            case 3128: {
+              pendingTag = parseField391(result, input);
+              break;
+            } // case 3128
+            case 3136: {
+              pendingTag = parseField392(result, input);
+              break;
+            } // case 3136
+            case 3144: {
+              pendingTag = parseField393(result, input);
+              break;
+            } // case 3144
+            case 3152: {
+              pendingTag = parseField394(result, input);
+              break;
+            } // case 3152
+            case 3160: {
+              pendingTag = parseField395(result, input);
+              break;
+            } // case 3160
+            case 3168: {
+              pendingTag = parseField396(result, input);
+              break;
+            } // case 3168
+            case 3176: {
+              pendingTag = parseField397(result, input);
+              break;
+            } // case 3176
+            case 3184: {
+              pendingTag = parseField398(result, input);
+              break;
+            } // case 3184
+            case 3192: {
+              pendingTag = parseField399(result, input);
+              break;
+            } // case 3192
+            case 3200: {
+              pendingTag = parseField400(result, input);
+              break;
+            } // case 3200
+            case 3208: {
+              pendingTag = parseField401(result, input);
+              break;
+            } // case 3208
+            case 3216: {
+              pendingTag = parseField402(result, input);
+              break;
+            } // case 3216
+            case 3224: {
+              pendingTag = parseField403(result, input);
+              break;
+            } // case 3224
+            case 3232: {
+              pendingTag = parseField404(result, input);
+              break;
+            } // case 3232
+            case 3240: {
+              pendingTag = parseField405(result, input);
+              break;
+            } // case 3240
+            case 3248: {
+              pendingTag = parseField406(result, input);
+              break;
+            } // case 3248
+            case 3256: {
+              pendingTag = parseField407(result, input);
+              break;
+            } // case 3256
+            case 3264: {
+              pendingTag = parseField408(result, input);
+              break;
+            } // case 3264
+            case 3272: {
+              pendingTag = parseField409(result, input);
+              break;
+            } // case 3272
+            case 3280: {
+              pendingTag = parseField410(result, input);
+              break;
+            } // case 3280
+            case 3288: {
+              pendingTag = parseField411(result, input);
+              break;
+            } // case 3288
+            case 3296: {
+              pendingTag = parseField412(result, input);
+              break;
+            } // case 3296
+            case 3304: {
+              pendingTag = parseField413(result, input);
+              break;
+            } // case 3304
+            case 3312: {
+              pendingTag = parseField414(result, input);
+              break;
+            } // case 3312
+            case 3320: {
+              pendingTag = parseField415(result, input);
+              break;
+            } // case 3320
+            case 3328: {
+              pendingTag = parseField416(result, input);
+              break;
+            } // case 3328
+            case 3336: {
+              pendingTag = parseField417(result, input);
+              break;
+            } // case 3336
+            case 3344: {
+              pendingTag = parseField418(result, input);
+              break;
+            } // case 3344
+            case 3352: {
+              pendingTag = parseField419(result, input);
+              break;
+            } // case 3352
+            case 3360: {
+              pendingTag = parseField420(result, input);
+              break;
+            } // case 3360
+            case 3368: {
+              pendingTag = parseField421(result, input);
+              break;
+            } // case 3368
+            case 3376: {
+              pendingTag = parseField422(result, input);
+              break;
+            } // case 3376
+            case 3384: {
+              pendingTag = parseField423(result, input);
+              break;
+            } // case 3384
+            case 3392: {
+              pendingTag = parseField424(result, input);
+              break;
+            } // case 3392
+            case 3400: {
+              pendingTag = parseField425(result, input);
+              break;
+            } // case 3400
+            case 3408: {
+              pendingTag = parseField426(result, input);
+              break;
+            } // case 3408
+            case 3416: {
+              pendingTag = parseField427(result, input);
+              break;
+            } // case 3416
+            case 3424: {
+              pendingTag = parseField428(result, input);
+              break;
+            } // case 3424
+            case 3432: {
+              pendingTag = parseField429(result, input);
+              break;
+            } // case 3432
+            case 3440: {
+              pendingTag = parseField430(result, input);
+              break;
+            } // case 3440
+            case 3448: {
+              pendingTag = parseField431(result, input);
+              break;
+            } // case 3448
+            case 3456: {
+              pendingTag = parseField432(result, input);
+              break;
+            } // case 3456
+            case 3464: {
+              pendingTag = parseField433(result, input);
+              break;
+            } // case 3464
+            case 3472: {
+              pendingTag = parseField434(result, input);
+              break;
+            } // case 3472
+            case 3480: {
+              pendingTag = parseField435(result, input);
+              break;
+            } // case 3480
+            case 3488: {
+              pendingTag = parseField436(result, input);
+              break;
+            } // case 3488
+            case 3496: {
+              pendingTag = parseField437(result, input);
+              break;
+            } // case 3496
+            case 3504: {
+              pendingTag = parseField438(result, input);
+              break;
+            } // case 3504
+            case 3512: {
+              pendingTag = parseField439(result, input);
+              break;
+            } // case 3512
+            case 3520: {
+              pendingTag = parseField440(result, input);
+              break;
+            } // case 3520
+            case 3528: {
+              pendingTag = parseField441(result, input);
+              break;
+            } // case 3528
+            case 3536: {
+              pendingTag = parseField442(result, input);
+              break;
+            } // case 3536
+            case 3544: {
+              pendingTag = parseField443(result, input);
+              break;
+            } // case 3544
+            case 3552: {
+              pendingTag = parseField444(result, input);
+              break;
+            } // case 3552
+            case 3560: {
+              pendingTag = parseField445(result, input);
+              break;
+            } // case 3560
+            case 3568: {
+              pendingTag = parseField446(result, input);
+              break;
+            } // case 3568
+            case 3576: {
+              pendingTag = parseField447(result, input);
+              break;
+            } // case 3576
+            case 3584: {
+              pendingTag = parseField448(result, input);
+              break;
+            } // case 3584
+            case 3592: {
+              pendingTag = parseField449(result, input);
+              break;
+            } // case 3592
+            case 3600: {
+              pendingTag = parseField450(result, input);
+              break;
+            } // case 3600
+            case 3608: {
+              pendingTag = parseField451(result, input);
+              break;
+            } // case 3608
+            case 3616: {
+              pendingTag = parseField452(result, input);
+              break;
+            } // case 3616
+            case 3624: {
+              pendingTag = parseField453(result, input);
+              break;
+            } // case 3624
+            case 3632: {
+              pendingTag = parseField454(result, input);
+              break;
+            } // case 3632
+            case 3640: {
+              pendingTag = parseField455(result, input);
+              break;
+            } // case 3640
+            case 3648: {
+              pendingTag = parseField456(result, input);
+              break;
+            } // case 3648
+            case 3656: {
+              pendingTag = parseField457(result, input);
+              break;
+            } // case 3656
+            case 3664: {
+              pendingTag = parseField458(result, input);
+              break;
+            } // case 3664
+            case 3672: {
+              pendingTag = parseField459(result, input);
+              break;
+            } // case 3672
+            case 3680: {
+              pendingTag = parseField460(result, input);
+              break;
+            } // case 3680
+            case 3688: {
+              pendingTag = parseField461(result, input);
+              break;
+            } // case 3688
+            case 3696: {
+              pendingTag = parseField462(result, input);
+              break;
+            } // case 3696
+            case 3704: {
+              pendingTag = parseField463(result, input);
+              break;
+            } // case 3704
+            case 3712: {
+              pendingTag = parseField464(result, input);
+              break;
+            } // case 3712
+            case 3720: {
+              pendingTag = parseField465(result, input);
+              break;
+            } // case 3720
+            case 3728: {
+              pendingTag = parseField466(result, input);
+              break;
+            } // case 3728
+            case 3736: {
+              pendingTag = parseField467(result, input);
+              break;
+            } // case 3736
+            case 3744: {
+              pendingTag = parseField468(result, input);
+              break;
+            } // case 3744
+            case 3752: {
+              pendingTag = parseField469(result, input);
+              break;
+            } // case 3752
+            case 3760: {
+              pendingTag = parseField470(result, input);
+              break;
+            } // case 3760
+            case 3768: {
+              pendingTag = parseField471(result, input);
+              break;
+            } // case 3768
+            case 3776: {
+              pendingTag = parseField472(result, input);
+              break;
+            } // case 3776
+            case 3784: {
+              pendingTag = parseField473(result, input);
+              break;
+            } // case 3784
+            case 3792: {
+              pendingTag = parseField474(result, input);
+              break;
+            } // case 3792
+            case 3800: {
+              pendingTag = parseField475(result, input);
+              break;
+            } // case 3800
+            case 3808: {
+              pendingTag = parseField476(result, input);
+              break;
+            } // case 3808
+            case 3816: {
+              pendingTag = parseField477(result, input);
+              break;
+            } // case 3816
+            case 3824: {
+              pendingTag = parseField478(result, input);
+              break;
+            } // case 3824
+            case 3832: {
+              pendingTag = parseField479(result, input);
+              break;
+            } // case 3832
+            case 3840: {
+              pendingTag = parseField480(result, input);
+              break;
+            } // case 3840
+            case 3848: {
+              pendingTag = parseField481(result, input);
+              break;
+            } // case 3848
+            case 3856: {
+              pendingTag = parseField482(result, input);
+              break;
+            } // case 3856
+            case 3864: {
+              pendingTag = parseField483(result, input);
+              break;
+            } // case 3864
+            case 3872: {
+              pendingTag = parseField484(result, input);
+              break;
+            } // case 3872
+            case 3880: {
+              pendingTag = parseField485(result, input);
+              break;
+            } // case 3880
+            case 3888: {
+              pendingTag = parseField486(result, input);
+              break;
+            } // case 3888
+            case 3896: {
+              pendingTag = parseField487(result, input);
+              break;
+            } // case 3896
+            case 3904: {
+              pendingTag = parseField488(result, input);
+              break;
+            } // case 3904
+            case 3912: {
+              pendingTag = parseField489(result, input);
+              break;
+            } // case 3912
+            case 3920: {
+              pendingTag = parseField490(result, input);
+              break;
+            } // case 3920
+            case 3928: {
+              pendingTag = parseField491(result, input);
+              break;
+            } // case 3928
+            case 3936: {
+              pendingTag = parseField492(result, input);
+              break;
+            } // case 3936
+            case 3944: {
+              pendingTag = parseField493(result, input);
+              break;
+            } // case 3944
+            case 3952: {
+              pendingTag = parseField494(result, input);
+              break;
+            } // case 3952
+            case 3960: {
+              pendingTag = parseField495(result, input);
+              break;
+            } // case 3960
+            case 3968: {
+              pendingTag = parseField496(result, input);
+              break;
+            } // case 3968
+            case 3976: {
+              pendingTag = parseField497(result, input);
+              break;
+            } // case 3976
+            case 3984: {
+              pendingTag = parseField498(result, input);
+              break;
+            } // case 3984
+            case 3992: {
+              pendingTag = parseField499(result, input);
+              break;
+            } // case 3992
+            case 4000: {
+              pendingTag = parseField500(result, input);
+              break;
+            } // case 4000
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+    }
+
+    private static com.google.protobuf.LargeButSafeOneof finishParsing(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        java.lang.Exception failure,
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (pendingTag != 0) {
+        return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private static com.google.protobuf.LargeButSafeOneof handOver(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      Builder builder = new Builder();
+      builder.mergeFrom(result);
+      try {
+        builder.mergeFrom(input, extensionRegistry, pendingTag);
+      } catch (java.lang.Exception e) {
+        throwParseException(e, builder.buildPartial(result));
+      }
+      return builder.buildPartial(result);
+    }
+
+    private com.google.protobuf.LargeButSafeOneof buildPartial(com.google.protobuf.LargeButSafeOneof result) {
+      setUnknownFields(result, getUnknownFields());
+      if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+      if (bitField1_ != 0) { buildPartial_autosplit_1(result); }
+      if (bitField2_ != 0) { buildPartial_autosplit_2(result); }
+      if (bitField3_ != 0) { buildPartial_autosplit_3(result); }
+      if (bitField4_ != 0) { buildPartial_autosplit_4(result); }
+      if (bitField5_ != 0) { buildPartial_autosplit_5(result); }
+      if (bitField6_ != 0) { buildPartial_autosplit_6(result); }
+      if (bitField7_ != 0) { buildPartial_autosplit_7(result); }
+      if (bitField8_ != 0) { buildPartial_autosplit_8(result); }
+      if (bitField9_ != 0) { buildPartial_autosplit_9(result); }
+      if (bitField10_ != 0) { buildPartial_autosplit_10(result); }
+      if (bitField11_ != 0) { buildPartial_autosplit_11(result); }
+      if (bitField12_ != 0) { buildPartial_autosplit_12(result); }
+      if (bitField13_ != 0) { buildPartial_autosplit_13(result); }
+      if (bitField14_ != 0) { buildPartial_autosplit_14(result); }
+      if (bitField15_ != 0) { buildPartial_autosplit_15(result); }
+      onBuilt();
+      return result;
+    }
+
+    static int parseField1(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 8;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 1;
+      result.bitField0_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField2(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 16;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 2;
+      result.bitField0_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField3(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 24;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 3;
+      result.bitField0_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField4(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 32;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 4;
+      result.bitField0_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField5(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 40;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 5;
+      result.bitField0_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField6(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 48;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 6;
+      result.bitField0_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField7(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 56;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 7;
+      result.bitField0_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField8(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 64;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 8;
+      result.bitField0_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField9(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 72;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 9;
+      result.bitField0_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField10(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 80;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 10;
+      result.bitField0_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField11(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 88;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 11;
+      result.bitField0_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField12(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 96;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 12;
+      result.bitField0_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField13(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 104;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 13;
+      result.bitField0_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField14(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 112;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 14;
+      result.bitField0_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField15(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 120;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 15;
+      result.bitField0_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField16(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 128;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 16;
+      result.bitField0_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField17(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 136;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 17;
+      result.bitField0_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField18(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 144;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 18;
+      result.bitField0_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField19(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 152;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 19;
+      result.bitField0_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField20(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 160;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 20;
+      result.bitField0_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField21(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 168;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 21;
+      result.bitField0_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField22(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 176;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 22;
+      result.bitField0_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField23(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 184;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 23;
+      result.bitField0_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField24(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 192;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 24;
+      result.bitField0_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField25(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 200;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 25;
+      result.bitField0_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField26(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 208;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 26;
+      result.bitField0_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField27(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 216;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 27;
+      result.bitField0_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField28(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 224;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 28;
+      result.bitField0_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField29(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 232;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 29;
+      result.bitField0_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField30(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 240;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 30;
+      result.bitField0_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField31(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 248;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 31;
+      result.bitField0_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField32(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 256;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 32;
+      result.bitField0_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField33(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 264;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 33;
+      result.bitField1_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField34(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 272;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 34;
+      result.bitField1_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField35(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 280;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 35;
+      result.bitField1_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField36(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 288;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 36;
+      result.bitField1_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField37(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 296;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 37;
+      result.bitField1_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField38(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 304;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 38;
+      result.bitField1_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField39(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 312;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 39;
+      result.bitField1_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField40(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 320;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 40;
+      result.bitField1_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField41(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 328;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 41;
+      result.bitField1_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField42(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 336;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 42;
+      result.bitField1_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField43(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 344;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 43;
+      result.bitField1_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField44(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 352;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 44;
+      result.bitField1_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField45(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 360;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 45;
+      result.bitField1_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField46(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 368;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 46;
+      result.bitField1_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField47(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 376;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 47;
+      result.bitField1_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField48(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 384;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 48;
+      result.bitField1_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField49(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 392;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 49;
+      result.bitField1_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField50(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 400;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 50;
+      result.bitField1_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField51(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 408;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 51;
+      result.bitField1_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField52(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 416;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 52;
+      result.bitField1_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField53(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 424;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 53;
+      result.bitField1_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField54(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 432;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 54;
+      result.bitField1_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField55(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 440;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 55;
+      result.bitField1_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField56(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 448;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 56;
+      result.bitField1_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField57(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 456;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 57;
+      result.bitField1_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField58(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 464;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 58;
+      result.bitField1_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField59(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 472;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 59;
+      result.bitField1_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField60(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 480;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 60;
+      result.bitField1_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField61(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 488;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 61;
+      result.bitField1_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField62(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 496;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 62;
+      result.bitField1_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField63(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 504;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 63;
+      result.bitField1_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField64(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 512;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 64;
+      result.bitField1_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField65(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 520;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 65;
+      result.bitField2_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField66(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 528;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 66;
+      result.bitField2_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField67(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 536;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 67;
+      result.bitField2_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField68(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 544;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 68;
+      result.bitField2_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField69(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 552;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 69;
+      result.bitField2_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField70(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 560;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 70;
+      result.bitField2_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField71(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 568;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 71;
+      result.bitField2_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField72(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 576;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 72;
+      result.bitField2_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField73(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 584;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 73;
+      result.bitField2_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField74(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 592;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 74;
+      result.bitField2_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField75(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 600;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 75;
+      result.bitField2_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField76(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 608;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 76;
+      result.bitField2_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField77(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 616;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 77;
+      result.bitField2_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField78(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 624;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 78;
+      result.bitField2_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField79(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 632;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 79;
+      result.bitField2_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField80(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 640;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 80;
+      result.bitField2_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField81(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 648;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 81;
+      result.bitField2_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField82(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 656;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 82;
+      result.bitField2_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField83(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 664;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 83;
+      result.bitField2_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField84(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 672;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 84;
+      result.bitField2_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField85(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 680;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 85;
+      result.bitField2_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField86(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 688;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 86;
+      result.bitField2_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField87(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 696;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 87;
+      result.bitField2_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField88(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 704;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 88;
+      result.bitField2_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField89(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 712;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 89;
+      result.bitField2_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField90(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 720;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 90;
+      result.bitField2_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField91(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 728;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 91;
+      result.bitField2_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField92(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 736;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 92;
+      result.bitField2_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField93(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 744;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 93;
+      result.bitField2_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField94(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 752;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 94;
+      result.bitField2_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField95(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 760;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 95;
+      result.bitField2_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField96(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 768;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 96;
+      result.bitField2_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField97(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 776;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 97;
+      result.bitField3_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField98(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 784;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 98;
+      result.bitField3_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField99(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 792;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 99;
+      result.bitField3_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField100(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 800;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 100;
+      result.bitField3_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField101(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 808;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 101;
+      result.bitField3_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField102(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 816;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 102;
+      result.bitField3_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField103(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 824;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 103;
+      result.bitField3_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField104(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 832;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 104;
+      result.bitField3_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField105(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 840;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 105;
+      result.bitField3_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField106(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 848;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 106;
+      result.bitField3_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField107(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 856;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 107;
+      result.bitField3_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField108(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 864;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 108;
+      result.bitField3_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField109(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 872;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 109;
+      result.bitField3_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField110(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 880;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 110;
+      result.bitField3_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField111(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 888;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 111;
+      result.bitField3_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField112(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 896;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 112;
+      result.bitField3_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField113(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 904;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 113;
+      result.bitField3_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField114(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 912;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 114;
+      result.bitField3_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField115(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 920;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 115;
+      result.bitField3_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField116(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 928;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 116;
+      result.bitField3_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField117(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 936;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 117;
+      result.bitField3_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField118(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 944;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 118;
+      result.bitField3_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField119(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 952;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 119;
+      result.bitField3_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField120(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 960;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 120;
+      result.bitField3_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField121(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 968;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 121;
+      result.bitField3_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField122(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 976;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 122;
+      result.bitField3_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField123(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 984;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 123;
+      result.bitField3_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField124(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 992;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 124;
+      result.bitField3_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField125(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1000;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 125;
+      result.bitField3_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField126(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1008;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 126;
+      result.bitField3_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField127(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1016;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 127;
+      result.bitField3_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField128(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1024;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 128;
+      result.bitField3_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField129(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1032;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 129;
+      result.bitField4_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField130(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1040;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 130;
+      result.bitField4_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField131(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1048;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 131;
+      result.bitField4_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField132(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1056;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 132;
+      result.bitField4_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField133(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1064;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 133;
+      result.bitField4_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField134(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1072;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 134;
+      result.bitField4_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField135(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1080;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 135;
+      result.bitField4_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField136(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1088;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 136;
+      result.bitField4_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField137(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1096;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 137;
+      result.bitField4_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField138(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1104;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 138;
+      result.bitField4_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField139(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1112;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 139;
+      result.bitField4_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField140(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1120;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 140;
+      result.bitField4_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField141(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1128;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 141;
+      result.bitField4_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField142(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1136;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 142;
+      result.bitField4_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField143(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1144;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 143;
+      result.bitField4_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField144(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1152;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 144;
+      result.bitField4_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField145(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1160;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 145;
+      result.bitField4_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField146(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1168;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 146;
+      result.bitField4_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField147(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1176;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 147;
+      result.bitField4_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField148(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1184;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 148;
+      result.bitField4_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField149(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1192;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 149;
+      result.bitField4_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField150(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1200;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 150;
+      result.bitField4_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField151(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1208;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 151;
+      result.bitField4_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField152(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1216;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 152;
+      result.bitField4_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField153(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1224;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 153;
+      result.bitField4_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField154(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1232;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 154;
+      result.bitField4_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField155(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1240;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 155;
+      result.bitField4_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField156(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1248;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 156;
+      result.bitField4_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField157(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1256;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 157;
+      result.bitField4_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField158(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1264;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 158;
+      result.bitField4_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField159(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1272;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 159;
+      result.bitField4_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField160(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1280;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 160;
+      result.bitField4_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField161(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1288;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 161;
+      result.bitField5_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField162(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1296;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 162;
+      result.bitField5_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField163(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1304;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 163;
+      result.bitField5_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField164(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1312;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 164;
+      result.bitField5_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField165(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1320;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 165;
+      result.bitField5_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField166(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1328;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 166;
+      result.bitField5_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField167(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1336;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 167;
+      result.bitField5_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField168(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1344;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 168;
+      result.bitField5_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField169(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1352;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 169;
+      result.bitField5_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField170(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1360;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 170;
+      result.bitField5_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField171(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1368;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 171;
+      result.bitField5_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField172(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1376;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 172;
+      result.bitField5_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField173(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1384;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 173;
+      result.bitField5_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField174(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1392;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 174;
+      result.bitField5_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField175(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1400;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 175;
+      result.bitField5_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField176(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1408;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 176;
+      result.bitField5_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField177(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1416;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 177;
+      result.bitField5_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField178(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1424;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 178;
+      result.bitField5_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField179(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1432;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 179;
+      result.bitField5_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField180(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1440;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 180;
+      result.bitField5_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField181(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1448;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 181;
+      result.bitField5_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField182(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1456;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 182;
+      result.bitField5_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField183(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1464;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 183;
+      result.bitField5_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField184(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1472;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 184;
+      result.bitField5_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField185(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1480;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 185;
+      result.bitField5_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField186(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1488;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 186;
+      result.bitField5_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField187(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1496;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 187;
+      result.bitField5_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField188(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1504;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 188;
+      result.bitField5_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField189(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1512;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 189;
+      result.bitField5_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField190(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1520;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 190;
+      result.bitField5_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField191(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1528;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 191;
+      result.bitField5_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField192(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1536;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 192;
+      result.bitField5_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField193(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1544;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 193;
+      result.bitField6_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField194(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1552;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 194;
+      result.bitField6_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField195(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1560;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 195;
+      result.bitField6_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField196(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1568;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 196;
+      result.bitField6_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField197(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1576;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 197;
+      result.bitField6_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField198(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1584;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 198;
+      result.bitField6_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField199(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1592;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 199;
+      result.bitField6_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField200(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1600;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 200;
+      result.bitField6_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField201(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1608;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 201;
+      result.bitField6_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField202(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1616;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 202;
+      result.bitField6_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField203(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1624;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 203;
+      result.bitField6_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField204(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1632;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 204;
+      result.bitField6_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField205(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1640;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 205;
+      result.bitField6_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField206(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1648;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 206;
+      result.bitField6_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField207(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1656;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 207;
+      result.bitField6_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField208(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1664;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 208;
+      result.bitField6_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField209(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1672;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 209;
+      result.bitField6_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField210(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1680;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 210;
+      result.bitField6_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField211(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1688;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 211;
+      result.bitField6_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField212(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1696;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 212;
+      result.bitField6_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField213(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1704;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 213;
+      result.bitField6_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField214(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1712;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 214;
+      result.bitField6_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField215(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1720;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 215;
+      result.bitField6_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField216(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1728;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 216;
+      result.bitField6_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField217(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1736;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 217;
+      result.bitField6_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField218(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1744;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 218;
+      result.bitField6_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField219(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1752;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 219;
+      result.bitField6_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField220(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1760;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 220;
+      result.bitField6_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField221(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1768;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 221;
+      result.bitField6_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField222(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1776;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 222;
+      result.bitField6_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField223(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1784;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 223;
+      result.bitField6_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField224(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1792;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 224;
+      result.bitField6_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField225(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1800;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 225;
+      result.bitField7_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField226(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1808;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 226;
+      result.bitField7_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField227(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1816;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 227;
+      result.bitField7_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField228(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1824;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 228;
+      result.bitField7_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField229(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1832;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 229;
+      result.bitField7_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField230(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1840;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 230;
+      result.bitField7_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField231(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1848;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 231;
+      result.bitField7_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField232(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1856;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 232;
+      result.bitField7_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField233(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1864;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 233;
+      result.bitField7_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField234(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1872;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 234;
+      result.bitField7_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField235(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1880;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 235;
+      result.bitField7_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField236(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1888;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 236;
+      result.bitField7_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField237(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1896;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 237;
+      result.bitField7_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField238(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1904;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 238;
+      result.bitField7_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField239(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1912;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 239;
+      result.bitField7_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField240(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1920;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 240;
+      result.bitField7_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField241(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1928;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 241;
+      result.bitField7_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField242(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1936;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 242;
+      result.bitField7_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField243(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1944;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 243;
+      result.bitField7_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField244(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1952;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 244;
+      result.bitField7_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField245(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1960;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 245;
+      result.bitField7_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField246(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1968;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 246;
+      result.bitField7_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField247(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1976;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 247;
+      result.bitField7_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField248(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1984;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 248;
+      result.bitField7_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField249(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 1992;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 249;
+      result.bitField7_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField250(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2000;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 250;
+      result.bitField7_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField251(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2008;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 251;
+      result.bitField7_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField252(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2016;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 252;
+      result.bitField7_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField253(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2024;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 253;
+      result.bitField7_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField254(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2032;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 254;
+      result.bitField7_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField255(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2040;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 255;
+      result.bitField7_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField256(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2048;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 256;
+      result.bitField7_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField257(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2056;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 257;
+      result.bitField8_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField258(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2064;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 258;
+      result.bitField8_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField259(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2072;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 259;
+      result.bitField8_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField260(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2080;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 260;
+      result.bitField8_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField261(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2088;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 261;
+      result.bitField8_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField262(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2096;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 262;
+      result.bitField8_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField263(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2104;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 263;
+      result.bitField8_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField264(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2112;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 264;
+      result.bitField8_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField265(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2120;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 265;
+      result.bitField8_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField266(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2128;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 266;
+      result.bitField8_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField267(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2136;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 267;
+      result.bitField8_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField268(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2144;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 268;
+      result.bitField8_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField269(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2152;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 269;
+      result.bitField8_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField270(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2160;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 270;
+      result.bitField8_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField271(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2168;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 271;
+      result.bitField8_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField272(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2176;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 272;
+      result.bitField8_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField273(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2184;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 273;
+      result.bitField8_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField274(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2192;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 274;
+      result.bitField8_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField275(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2200;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 275;
+      result.bitField8_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField276(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2208;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 276;
+      result.bitField8_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField277(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2216;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 277;
+      result.bitField8_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField278(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2224;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 278;
+      result.bitField8_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField279(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2232;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 279;
+      result.bitField8_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField280(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2240;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 280;
+      result.bitField8_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField281(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2248;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 281;
+      result.bitField8_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField282(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2256;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 282;
+      result.bitField8_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField283(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2264;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 283;
+      result.bitField8_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField284(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2272;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 284;
+      result.bitField8_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField285(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2280;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 285;
+      result.bitField8_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField286(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2288;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 286;
+      result.bitField8_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField287(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2296;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 287;
+      result.bitField8_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField288(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2304;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 288;
+      result.bitField8_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField289(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2312;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 289;
+      result.bitField9_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField290(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2320;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 290;
+      result.bitField9_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField291(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2328;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 291;
+      result.bitField9_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField292(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2336;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 292;
+      result.bitField9_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField293(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2344;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 293;
+      result.bitField9_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField294(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2352;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 294;
+      result.bitField9_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField295(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2360;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 295;
+      result.bitField9_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField296(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2368;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 296;
+      result.bitField9_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField297(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2376;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 297;
+      result.bitField9_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField298(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2384;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 298;
+      result.bitField9_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField299(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2392;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 299;
+      result.bitField9_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField300(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2400;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 300;
+      result.bitField9_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField301(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2408;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 301;
+      result.bitField9_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField302(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2416;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 302;
+      result.bitField9_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField303(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2424;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 303;
+      result.bitField9_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField304(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2432;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 304;
+      result.bitField9_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField305(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2440;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 305;
+      result.bitField9_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField306(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2448;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 306;
+      result.bitField9_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField307(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2456;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 307;
+      result.bitField9_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField308(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2464;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 308;
+      result.bitField9_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField309(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2472;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 309;
+      result.bitField9_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField310(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2480;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 310;
+      result.bitField9_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField311(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2488;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 311;
+      result.bitField9_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField312(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2496;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 312;
+      result.bitField9_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField313(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2504;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 313;
+      result.bitField9_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField314(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2512;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 314;
+      result.bitField9_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField315(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2520;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 315;
+      result.bitField9_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField316(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2528;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 316;
+      result.bitField9_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField317(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2536;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 317;
+      result.bitField9_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField318(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2544;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 318;
+      result.bitField9_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField319(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2552;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 319;
+      result.bitField9_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField320(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2560;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 320;
+      result.bitField9_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField321(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2568;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 321;
+      result.bitField10_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField322(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2576;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 322;
+      result.bitField10_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField323(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2584;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 323;
+      result.bitField10_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField324(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2592;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 324;
+      result.bitField10_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField325(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2600;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 325;
+      result.bitField10_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField326(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2608;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 326;
+      result.bitField10_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField327(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2616;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 327;
+      result.bitField10_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField328(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2624;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 328;
+      result.bitField10_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField329(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2632;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 329;
+      result.bitField10_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField330(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2640;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 330;
+      result.bitField10_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField331(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2648;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 331;
+      result.bitField10_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField332(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2656;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 332;
+      result.bitField10_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField333(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2664;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 333;
+      result.bitField10_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField334(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2672;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 334;
+      result.bitField10_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField335(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2680;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 335;
+      result.bitField10_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField336(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2688;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 336;
+      result.bitField10_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField337(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2696;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 337;
+      result.bitField10_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField338(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2704;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 338;
+      result.bitField10_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField339(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2712;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 339;
+      result.bitField10_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField340(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2720;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 340;
+      result.bitField10_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField341(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2728;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 341;
+      result.bitField10_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField342(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2736;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 342;
+      result.bitField10_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField343(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2744;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 343;
+      result.bitField10_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField344(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2752;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 344;
+      result.bitField10_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField345(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2760;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 345;
+      result.bitField10_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField346(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2768;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 346;
+      result.bitField10_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField347(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2776;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 347;
+      result.bitField10_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField348(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2784;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 348;
+      result.bitField10_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField349(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2792;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 349;
+      result.bitField10_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField350(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2800;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 350;
+      result.bitField10_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField351(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2808;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 351;
+      result.bitField10_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField352(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2816;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 352;
+      result.bitField10_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField353(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2824;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 353;
+      result.bitField11_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField354(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2832;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 354;
+      result.bitField11_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField355(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2840;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 355;
+      result.bitField11_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField356(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2848;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 356;
+      result.bitField11_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField357(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2856;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 357;
+      result.bitField11_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField358(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2864;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 358;
+      result.bitField11_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField359(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2872;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 359;
+      result.bitField11_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField360(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2880;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 360;
+      result.bitField11_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField361(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2888;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 361;
+      result.bitField11_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField362(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2896;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 362;
+      result.bitField11_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField363(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2904;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 363;
+      result.bitField11_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField364(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2912;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 364;
+      result.bitField11_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField365(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2920;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 365;
+      result.bitField11_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField366(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2928;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 366;
+      result.bitField11_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField367(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2936;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 367;
+      result.bitField11_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField368(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2944;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 368;
+      result.bitField11_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField369(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2952;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 369;
+      result.bitField11_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField370(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2960;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 370;
+      result.bitField11_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField371(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2968;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 371;
+      result.bitField11_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField372(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2976;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 372;
+      result.bitField11_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField373(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2984;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 373;
+      result.bitField11_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField374(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 2992;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 374;
+      result.bitField11_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField375(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3000;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 375;
+      result.bitField11_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField376(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3008;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 376;
+      result.bitField11_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField377(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3016;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 377;
+      result.bitField11_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField378(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3024;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 378;
+      result.bitField11_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField379(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3032;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 379;
+      result.bitField11_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField380(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3040;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 380;
+      result.bitField11_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField381(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3048;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 381;
+      result.bitField11_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField382(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3056;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 382;
+      result.bitField11_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField383(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3064;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 383;
+      result.bitField11_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField384(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3072;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 384;
+      result.bitField11_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField385(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3080;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 385;
+      result.bitField12_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField386(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3088;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 386;
+      result.bitField12_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField387(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3096;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 387;
+      result.bitField12_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField388(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3104;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 388;
+      result.bitField12_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField389(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3112;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 389;
+      result.bitField12_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField390(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3120;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 390;
+      result.bitField12_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField391(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3128;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 391;
+      result.bitField12_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField392(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3136;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 392;
+      result.bitField12_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField393(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3144;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 393;
+      result.bitField12_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField394(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3152;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 394;
+      result.bitField12_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField395(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3160;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 395;
+      result.bitField12_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField396(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3168;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 396;
+      result.bitField12_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField397(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3176;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 397;
+      result.bitField12_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField398(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3184;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 398;
+      result.bitField12_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField399(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3192;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 399;
+      result.bitField12_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField400(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3200;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 400;
+      result.bitField12_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField401(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3208;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 401;
+      result.bitField12_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField402(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3216;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 402;
+      result.bitField12_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField403(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3224;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 403;
+      result.bitField12_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField404(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3232;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 404;
+      result.bitField12_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField405(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3240;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 405;
+      result.bitField12_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField406(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3248;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 406;
+      result.bitField12_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField407(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3256;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 407;
+      result.bitField12_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField408(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3264;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 408;
+      result.bitField12_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField409(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3272;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 409;
+      result.bitField12_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField410(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3280;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 410;
+      result.bitField12_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField411(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3288;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 411;
+      result.bitField12_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField412(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3296;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 412;
+      result.bitField12_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField413(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3304;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 413;
+      result.bitField12_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField414(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3312;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 414;
+      result.bitField12_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField415(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3320;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 415;
+      result.bitField12_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField416(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3328;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 416;
+      result.bitField12_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField417(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3336;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 417;
+      result.bitField13_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField418(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3344;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 418;
+      result.bitField13_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField419(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3352;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 419;
+      result.bitField13_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField420(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3360;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 420;
+      result.bitField13_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField421(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3368;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 421;
+      result.bitField13_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField422(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3376;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 422;
+      result.bitField13_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField423(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3384;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 423;
+      result.bitField13_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField424(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3392;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 424;
+      result.bitField13_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField425(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3400;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 425;
+      result.bitField13_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField426(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3408;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 426;
+      result.bitField13_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField427(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3416;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 427;
+      result.bitField13_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField428(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3424;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 428;
+      result.bitField13_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField429(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3432;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 429;
+      result.bitField13_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField430(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3440;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 430;
+      result.bitField13_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField431(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3448;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 431;
+      result.bitField13_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField432(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3456;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 432;
+      result.bitField13_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField433(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3464;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 433;
+      result.bitField13_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField434(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3472;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 434;
+      result.bitField13_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField435(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3480;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 435;
+      result.bitField13_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField436(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3488;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 436;
+      result.bitField13_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField437(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3496;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 437;
+      result.bitField13_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField438(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3504;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 438;
+      result.bitField13_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField439(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3512;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 439;
+      result.bitField13_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField440(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3520;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 440;
+      result.bitField13_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField441(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3528;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 441;
+      result.bitField13_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField442(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3536;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 442;
+      result.bitField13_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField443(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3544;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 443;
+      result.bitField13_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField444(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3552;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 444;
+      result.bitField13_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField445(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3560;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 445;
+      result.bitField13_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField446(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3568;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 446;
+      result.bitField13_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField447(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3576;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 447;
+      result.bitField13_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField448(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3584;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 448;
+      result.bitField13_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField449(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3592;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 449;
+      result.bitField14_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField450(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3600;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 450;
+      result.bitField14_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField451(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3608;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 451;
+      result.bitField14_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField452(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3616;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 452;
+      result.bitField14_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField453(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3624;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 453;
+      result.bitField14_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField454(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3632;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 454;
+      result.bitField14_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField455(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3640;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 455;
+      result.bitField14_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField456(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3648;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 456;
+      result.bitField14_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField457(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3656;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 457;
+      result.bitField14_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField458(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3664;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 458;
+      result.bitField14_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField459(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3672;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 459;
+      result.bitField14_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField460(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3680;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 460;
+      result.bitField14_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField461(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3688;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 461;
+      result.bitField14_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField462(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3696;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 462;
+      result.bitField14_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField463(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3704;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 463;
+      result.bitField14_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField464(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3712;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 464;
+      result.bitField14_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField465(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3720;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 465;
+      result.bitField14_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField466(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3728;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 466;
+      result.bitField14_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField467(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3736;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 467;
+      result.bitField14_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField468(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3744;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 468;
+      result.bitField14_ |= 0x00080000;
+      return 0;
+    }
+
+    static int parseField469(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3752;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 469;
+      result.bitField14_ |= 0x00100000;
+      return 0;
+    }
+
+    static int parseField470(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3760;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 470;
+      result.bitField14_ |= 0x00200000;
+      return 0;
+    }
+
+    static int parseField471(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3768;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 471;
+      result.bitField14_ |= 0x00400000;
+      return 0;
+    }
+
+    static int parseField472(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3776;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 472;
+      result.bitField14_ |= 0x00800000;
+      return 0;
+    }
+
+    static int parseField473(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3784;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 473;
+      result.bitField14_ |= 0x01000000;
+      return 0;
+    }
+
+    static int parseField474(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3792;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 474;
+      result.bitField14_ |= 0x02000000;
+      return 0;
+    }
+
+    static int parseField475(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3800;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 475;
+      result.bitField14_ |= 0x04000000;
+      return 0;
+    }
+
+    static int parseField476(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3808;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 476;
+      result.bitField14_ |= 0x08000000;
+      return 0;
+    }
+
+    static int parseField477(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3816;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 477;
+      result.bitField14_ |= 0x10000000;
+      return 0;
+    }
+
+    static int parseField478(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3824;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 478;
+      result.bitField14_ |= 0x20000000;
+      return 0;
+    }
+
+    static int parseField479(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3832;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 479;
+      result.bitField14_ |= 0x40000000;
+      return 0;
+    }
+
+    static int parseField480(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3840;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 480;
+      result.bitField14_ |= 0x80000000;
+      return 0;
+    }
+
+    static int parseField481(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3848;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 481;
+      result.bitField15_ |= 0x00000001;
+      return 0;
+    }
+
+    static int parseField482(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3856;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 482;
+      result.bitField15_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseField483(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3864;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 483;
+      result.bitField15_ |= 0x00000004;
+      return 0;
+    }
+
+    static int parseField484(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3872;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 484;
+      result.bitField15_ |= 0x00000008;
+      return 0;
+    }
+
+    static int parseField485(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3880;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 485;
+      result.bitField15_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseField486(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3888;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 486;
+      result.bitField15_ |= 0x00000020;
+      return 0;
+    }
+
+    static int parseField487(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3896;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 487;
+      result.bitField15_ |= 0x00000040;
+      return 0;
+    }
+
+    static int parseField488(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3904;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 488;
+      result.bitField15_ |= 0x00000080;
+      return 0;
+    }
+
+    static int parseField489(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3912;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 489;
+      result.bitField15_ |= 0x00000100;
+      return 0;
+    }
+
+    static int parseField490(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3920;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 490;
+      result.bitField15_ |= 0x00000200;
+      return 0;
+    }
+
+    static int parseField491(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3928;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 491;
+      result.bitField15_ |= 0x00000400;
+      return 0;
+    }
+
+    static int parseField492(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3936;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 492;
+      result.bitField15_ |= 0x00000800;
+      return 0;
+    }
+
+    static int parseField493(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3944;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 493;
+      result.bitField15_ |= 0x00001000;
+      return 0;
+    }
+
+    static int parseField494(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3952;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 494;
+      result.bitField15_ |= 0x00002000;
+      return 0;
+    }
+
+    static int parseField495(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3960;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 495;
+      result.bitField15_ |= 0x00004000;
+      return 0;
+    }
+
+    static int parseField496(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3968;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 496;
+      result.bitField15_ |= 0x00008000;
+      return 0;
+    }
+
+    static int parseField497(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3976;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 497;
+      result.bitField15_ |= 0x00010000;
+      return 0;
+    }
+
+    static int parseField498(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3984;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 498;
+      result.bitField15_ |= 0x00020000;
+      return 0;
+    }
+
+    static int parseField499(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 3992;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 499;
+      result.bitField15_ |= 0x00040000;
+      return 0;
+    }
+
+    static int parseField500(
+        com.google.protobuf.LargeButSafeOneof result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getSafeOneofCase().getNumber() != 0) {
+        return 4000;
+      }
+      result.safeOneof_ = input.readInt32();
+      result.safeOneofCase_ = 500;
+      result.bitField15_ |= 0x00080000;
+      return 0;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 8: {
+            parseField1(input);
+            break;
+          } // case 8
+          case 16: {
+            parseField2(input);
+            break;
+          } // case 16
+          case 24: {
+            parseField3(input);
+            break;
+          } // case 24
+          case 32: {
+            parseField4(input);
+            break;
+          } // case 32
+          case 40: {
+            parseField5(input);
+            break;
+          } // case 40
+          case 48: {
+            parseField6(input);
+            break;
+          } // case 48
+          case 56: {
+            parseField7(input);
+            break;
+          } // case 56
+          case 64: {
+            parseField8(input);
+            break;
+          } // case 64
+          case 72: {
+            parseField9(input);
+            break;
+          } // case 72
+          case 80: {
+            parseField10(input);
+            break;
+          } // case 80
+          case 88: {
+            parseField11(input);
+            break;
+          } // case 88
+          case 96: {
+            parseField12(input);
+            break;
+          } // case 96
+          case 104: {
+            parseField13(input);
+            break;
+          } // case 104
+          case 112: {
+            parseField14(input);
+            break;
+          } // case 112
+          case 120: {
+            parseField15(input);
+            break;
+          } // case 120
+          case 128: {
+            parseField16(input);
+            break;
+          } // case 128
+          case 136: {
+            parseField17(input);
+            break;
+          } // case 136
+          case 144: {
+            parseField18(input);
+            break;
+          } // case 144
+          case 152: {
+            parseField19(input);
+            break;
+          } // case 152
+          case 160: {
+            parseField20(input);
+            break;
+          } // case 160
+          case 168: {
+            parseField21(input);
+            break;
+          } // case 168
+          case 176: {
+            parseField22(input);
+            break;
+          } // case 176
+          case 184: {
+            parseField23(input);
+            break;
+          } // case 184
+          case 192: {
+            parseField24(input);
+            break;
+          } // case 192
+          case 200: {
+            parseField25(input);
+            break;
+          } // case 200
+          case 208: {
+            parseField26(input);
+            break;
+          } // case 208
+          case 216: {
+            parseField27(input);
+            break;
+          } // case 216
+          case 224: {
+            parseField28(input);
+            break;
+          } // case 224
+          case 232: {
+            parseField29(input);
+            break;
+          } // case 232
+          case 240: {
+            parseField30(input);
+            break;
+          } // case 240
+          case 248: {
+            parseField31(input);
+            break;
+          } // case 248
+          case 256: {
+            parseField32(input);
+            break;
+          } // case 256
+          case 264: {
+            parseField33(input);
+            break;
+          } // case 264
+          case 272: {
+            parseField34(input);
+            break;
+          } // case 272
+          case 280: {
+            parseField35(input);
+            break;
+          } // case 280
+          case 288: {
+            parseField36(input);
+            break;
+          } // case 288
+          case 296: {
+            parseField37(input);
+            break;
+          } // case 296
+          case 304: {
+            parseField38(input);
+            break;
+          } // case 304
+          case 312: {
+            parseField39(input);
+            break;
+          } // case 312
+          case 320: {
+            parseField40(input);
+            break;
+          } // case 320
+          case 328: {
+            parseField41(input);
+            break;
+          } // case 328
+          case 336: {
+            parseField42(input);
+            break;
+          } // case 336
+          case 344: {
+            parseField43(input);
+            break;
+          } // case 344
+          case 352: {
+            parseField44(input);
+            break;
+          } // case 352
+          case 360: {
+            parseField45(input);
+            break;
+          } // case 360
+          case 368: {
+            parseField46(input);
+            break;
+          } // case 368
+          case 376: {
+            parseField47(input);
+            break;
+          } // case 376
+          case 384: {
+            parseField48(input);
+            break;
+          } // case 384
+          case 392: {
+            parseField49(input);
+            break;
+          } // case 392
+          case 400: {
+            parseField50(input);
+            break;
+          } // case 400
+          case 408: {
+            parseField51(input);
+            break;
+          } // case 408
+          case 416: {
+            parseField52(input);
+            break;
+          } // case 416
+          case 424: {
+            parseField53(input);
+            break;
+          } // case 424
+          case 432: {
+            parseField54(input);
+            break;
+          } // case 432
+          case 440: {
+            parseField55(input);
+            break;
+          } // case 440
+          case 448: {
+            parseField56(input);
+            break;
+          } // case 448
+          case 456: {
+            parseField57(input);
+            break;
+          } // case 456
+          case 464: {
+            parseField58(input);
+            break;
+          } // case 464
+          case 472: {
+            parseField59(input);
+            break;
+          } // case 472
+          case 480: {
+            parseField60(input);
+            break;
+          } // case 480
+          case 488: {
+            parseField61(input);
+            break;
+          } // case 488
+          case 496: {
+            parseField62(input);
+            break;
+          } // case 496
+          case 504: {
+            parseField63(input);
+            break;
+          } // case 504
+          case 512: {
+            parseField64(input);
+            break;
+          } // case 512
+          case 520: {
+            parseField65(input);
+            break;
+          } // case 520
+          case 528: {
+            parseField66(input);
+            break;
+          } // case 528
+          case 536: {
+            parseField67(input);
+            break;
+          } // case 536
+          case 544: {
+            parseField68(input);
+            break;
+          } // case 544
+          case 552: {
+            parseField69(input);
+            break;
+          } // case 552
+          case 560: {
+            parseField70(input);
+            break;
+          } // case 560
+          case 568: {
+            parseField71(input);
+            break;
+          } // case 568
+          case 576: {
+            parseField72(input);
+            break;
+          } // case 576
+          case 584: {
+            parseField73(input);
+            break;
+          } // case 584
+          case 592: {
+            parseField74(input);
+            break;
+          } // case 592
+          case 600: {
+            parseField75(input);
+            break;
+          } // case 600
+          case 608: {
+            parseField76(input);
+            break;
+          } // case 608
+          case 616: {
+            parseField77(input);
+            break;
+          } // case 616
+          case 624: {
+            parseField78(input);
+            break;
+          } // case 624
+          case 632: {
+            parseField79(input);
+            break;
+          } // case 632
+          case 640: {
+            parseField80(input);
+            break;
+          } // case 640
+          case 648: {
+            parseField81(input);
+            break;
+          } // case 648
+          case 656: {
+            parseField82(input);
+            break;
+          } // case 656
+          case 664: {
+            parseField83(input);
+            break;
+          } // case 664
+          case 672: {
+            parseField84(input);
+            break;
+          } // case 672
+          case 680: {
+            parseField85(input);
+            break;
+          } // case 680
+          case 688: {
+            parseField86(input);
+            break;
+          } // case 688
+          case 696: {
+            parseField87(input);
+            break;
+          } // case 696
+          case 704: {
+            parseField88(input);
+            break;
+          } // case 704
+          case 712: {
+            parseField89(input);
+            break;
+          } // case 712
+          case 720: {
+            parseField90(input);
+            break;
+          } // case 720
+          case 728: {
+            parseField91(input);
+            break;
+          } // case 728
+          case 736: {
+            parseField92(input);
+            break;
+          } // case 736
+          case 744: {
+            parseField93(input);
+            break;
+          } // case 744
+          case 752: {
+            parseField94(input);
+            break;
+          } // case 752
+          case 760: {
+            parseField95(input);
+            break;
+          } // case 760
+          case 768: {
+            parseField96(input);
+            break;
+          } // case 768
+          case 776: {
+            parseField97(input);
+            break;
+          } // case 776
+          case 784: {
+            parseField98(input);
+            break;
+          } // case 784
+          case 792: {
+            parseField99(input);
+            break;
+          } // case 792
+          case 800: {
+            parseField100(input);
+            break;
+          } // case 800
+          case 808: {
+            parseField101(input);
+            break;
+          } // case 808
+          case 816: {
+            parseField102(input);
+            break;
+          } // case 816
+          case 824: {
+            parseField103(input);
+            break;
+          } // case 824
+          case 832: {
+            parseField104(input);
+            break;
+          } // case 832
+          case 840: {
+            parseField105(input);
+            break;
+          } // case 840
+          case 848: {
+            parseField106(input);
+            break;
+          } // case 848
+          case 856: {
+            parseField107(input);
+            break;
+          } // case 856
+          case 864: {
+            parseField108(input);
+            break;
+          } // case 864
+          case 872: {
+            parseField109(input);
+            break;
+          } // case 872
+          case 880: {
+            parseField110(input);
+            break;
+          } // case 880
+          case 888: {
+            parseField111(input);
+            break;
+          } // case 888
+          case 896: {
+            parseField112(input);
+            break;
+          } // case 896
+          case 904: {
+            parseField113(input);
+            break;
+          } // case 904
+          case 912: {
+            parseField114(input);
+            break;
+          } // case 912
+          case 920: {
+            parseField115(input);
+            break;
+          } // case 920
+          case 928: {
+            parseField116(input);
+            break;
+          } // case 928
+          case 936: {
+            parseField117(input);
+            break;
+          } // case 936
+          case 944: {
+            parseField118(input);
+            break;
+          } // case 944
+          case 952: {
+            parseField119(input);
+            break;
+          } // case 952
+          case 960: {
+            parseField120(input);
+            break;
+          } // case 960
+          case 968: {
+            parseField121(input);
+            break;
+          } // case 968
+          case 976: {
+            parseField122(input);
+            break;
+          } // case 976
+          case 984: {
+            parseField123(input);
+            break;
+          } // case 984
+          case 992: {
+            parseField124(input);
+            break;
+          } // case 992
+          case 1000: {
+            parseField125(input);
+            break;
+          } // case 1000
+          case 1008: {
+            parseField126(input);
+            break;
+          } // case 1008
+          case 1016: {
+            parseField127(input);
+            break;
+          } // case 1016
+          case 1024: {
+            parseField128(input);
+            break;
+          } // case 1024
+          case 1032: {
+            parseField129(input);
+            break;
+          } // case 1032
+          case 1040: {
+            parseField130(input);
+            break;
+          } // case 1040
+          case 1048: {
+            parseField131(input);
+            break;
+          } // case 1048
+          case 1056: {
+            parseField132(input);
+            break;
+          } // case 1056
+          case 1064: {
+            parseField133(input);
+            break;
+          } // case 1064
+          case 1072: {
+            parseField134(input);
+            break;
+          } // case 1072
+          case 1080: {
+            parseField135(input);
+            break;
+          } // case 1080
+          case 1088: {
+            parseField136(input);
+            break;
+          } // case 1088
+          case 1096: {
+            parseField137(input);
+            break;
+          } // case 1096
+          case 1104: {
+            parseField138(input);
+            break;
+          } // case 1104
+          case 1112: {
+            parseField139(input);
+            break;
+          } // case 1112
+          case 1120: {
+            parseField140(input);
+            break;
+          } // case 1120
+          case 1128: {
+            parseField141(input);
+            break;
+          } // case 1128
+          case 1136: {
+            parseField142(input);
+            break;
+          } // case 1136
+          case 1144: {
+            parseField143(input);
+            break;
+          } // case 1144
+          case 1152: {
+            parseField144(input);
+            break;
+          } // case 1152
+          case 1160: {
+            parseField145(input);
+            break;
+          } // case 1160
+          case 1168: {
+            parseField146(input);
+            break;
+          } // case 1168
+          case 1176: {
+            parseField147(input);
+            break;
+          } // case 1176
+          case 1184: {
+            parseField148(input);
+            break;
+          } // case 1184
+          case 1192: {
+            parseField149(input);
+            break;
+          } // case 1192
+          case 1200: {
+            parseField150(input);
+            break;
+          } // case 1200
+          case 1208: {
+            parseField151(input);
+            break;
+          } // case 1208
+          case 1216: {
+            parseField152(input);
+            break;
+          } // case 1216
+          case 1224: {
+            parseField153(input);
+            break;
+          } // case 1224
+          case 1232: {
+            parseField154(input);
+            break;
+          } // case 1232
+          case 1240: {
+            parseField155(input);
+            break;
+          } // case 1240
+          case 1248: {
+            parseField156(input);
+            break;
+          } // case 1248
+          case 1256: {
+            parseField157(input);
+            break;
+          } // case 1256
+          case 1264: {
+            parseField158(input);
+            break;
+          } // case 1264
+          case 1272: {
+            parseField159(input);
+            break;
+          } // case 1272
+          case 1280: {
+            parseField160(input);
+            break;
+          } // case 1280
+          case 1288: {
+            parseField161(input);
+            break;
+          } // case 1288
+          case 1296: {
+            parseField162(input);
+            break;
+          } // case 1296
+          case 1304: {
+            parseField163(input);
+            break;
+          } // case 1304
+          case 1312: {
+            parseField164(input);
+            break;
+          } // case 1312
+          case 1320: {
+            parseField165(input);
+            break;
+          } // case 1320
+          case 1328: {
+            parseField166(input);
+            break;
+          } // case 1328
+          case 1336: {
+            parseField167(input);
+            break;
+          } // case 1336
+          case 1344: {
+            parseField168(input);
+            break;
+          } // case 1344
+          case 1352: {
+            parseField169(input);
+            break;
+          } // case 1352
+          case 1360: {
+            parseField170(input);
+            break;
+          } // case 1360
+          case 1368: {
+            parseField171(input);
+            break;
+          } // case 1368
+          case 1376: {
+            parseField172(input);
+            break;
+          } // case 1376
+          case 1384: {
+            parseField173(input);
+            break;
+          } // case 1384
+          case 1392: {
+            parseField174(input);
+            break;
+          } // case 1392
+          case 1400: {
+            parseField175(input);
+            break;
+          } // case 1400
+          case 1408: {
+            parseField176(input);
+            break;
+          } // case 1408
+          case 1416: {
+            parseField177(input);
+            break;
+          } // case 1416
+          case 1424: {
+            parseField178(input);
+            break;
+          } // case 1424
+          case 1432: {
+            parseField179(input);
+            break;
+          } // case 1432
+          case 1440: {
+            parseField180(input);
+            break;
+          } // case 1440
+          case 1448: {
+            parseField181(input);
+            break;
+          } // case 1448
+          case 1456: {
+            parseField182(input);
+            break;
+          } // case 1456
+          case 1464: {
+            parseField183(input);
+            break;
+          } // case 1464
+          case 1472: {
+            parseField184(input);
+            break;
+          } // case 1472
+          case 1480: {
+            parseField185(input);
+            break;
+          } // case 1480
+          case 1488: {
+            parseField186(input);
+            break;
+          } // case 1488
+          case 1496: {
+            parseField187(input);
+            break;
+          } // case 1496
+          case 1504: {
+            parseField188(input);
+            break;
+          } // case 1504
+          case 1512: {
+            parseField189(input);
+            break;
+          } // case 1512
+          case 1520: {
+            parseField190(input);
+            break;
+          } // case 1520
+          case 1528: {
+            parseField191(input);
+            break;
+          } // case 1528
+          case 1536: {
+            parseField192(input);
+            break;
+          } // case 1536
+          case 1544: {
+            parseField193(input);
+            break;
+          } // case 1544
+          case 1552: {
+            parseField194(input);
+            break;
+          } // case 1552
+          case 1560: {
+            parseField195(input);
+            break;
+          } // case 1560
+          case 1568: {
+            parseField196(input);
+            break;
+          } // case 1568
+          case 1576: {
+            parseField197(input);
+            break;
+          } // case 1576
+          case 1584: {
+            parseField198(input);
+            break;
+          } // case 1584
+          case 1592: {
+            parseField199(input);
+            break;
+          } // case 1592
+          case 1600: {
+            parseField200(input);
+            break;
+          } // case 1600
+          case 1608: {
+            parseField201(input);
+            break;
+          } // case 1608
+          case 1616: {
+            parseField202(input);
+            break;
+          } // case 1616
+          case 1624: {
+            parseField203(input);
+            break;
+          } // case 1624
+          case 1632: {
+            parseField204(input);
+            break;
+          } // case 1632
+          case 1640: {
+            parseField205(input);
+            break;
+          } // case 1640
+          case 1648: {
+            parseField206(input);
+            break;
+          } // case 1648
+          case 1656: {
+            parseField207(input);
+            break;
+          } // case 1656
+          case 1664: {
+            parseField208(input);
+            break;
+          } // case 1664
+          case 1672: {
+            parseField209(input);
+            break;
+          } // case 1672
+          case 1680: {
+            parseField210(input);
+            break;
+          } // case 1680
+          case 1688: {
+            parseField211(input);
+            break;
+          } // case 1688
+          case 1696: {
+            parseField212(input);
+            break;
+          } // case 1696
+          case 1704: {
+            parseField213(input);
+            break;
+          } // case 1704
+          case 1712: {
+            parseField214(input);
+            break;
+          } // case 1712
+          case 1720: {
+            parseField215(input);
+            break;
+          } // case 1720
+          case 1728: {
+            parseField216(input);
+            break;
+          } // case 1728
+          case 1736: {
+            parseField217(input);
+            break;
+          } // case 1736
+          case 1744: {
+            parseField218(input);
+            break;
+          } // case 1744
+          case 1752: {
+            parseField219(input);
+            break;
+          } // case 1752
+          case 1760: {
+            parseField220(input);
+            break;
+          } // case 1760
+          case 1768: {
+            parseField221(input);
+            break;
+          } // case 1768
+          case 1776: {
+            parseField222(input);
+            break;
+          } // case 1776
+          case 1784: {
+            parseField223(input);
+            break;
+          } // case 1784
+          case 1792: {
+            parseField224(input);
+            break;
+          } // case 1792
+          case 1800: {
+            parseField225(input);
+            break;
+          } // case 1800
+          case 1808: {
+            parseField226(input);
+            break;
+          } // case 1808
+          case 1816: {
+            parseField227(input);
+            break;
+          } // case 1816
+          case 1824: {
+            parseField228(input);
+            break;
+          } // case 1824
+          case 1832: {
+            parseField229(input);
+            break;
+          } // case 1832
+          case 1840: {
+            parseField230(input);
+            break;
+          } // case 1840
+          case 1848: {
+            parseField231(input);
+            break;
+          } // case 1848
+          case 1856: {
+            parseField232(input);
+            break;
+          } // case 1856
+          case 1864: {
+            parseField233(input);
+            break;
+          } // case 1864
+          case 1872: {
+            parseField234(input);
+            break;
+          } // case 1872
+          case 1880: {
+            parseField235(input);
+            break;
+          } // case 1880
+          case 1888: {
+            parseField236(input);
+            break;
+          } // case 1888
+          case 1896: {
+            parseField237(input);
+            break;
+          } // case 1896
+          case 1904: {
+            parseField238(input);
+            break;
+          } // case 1904
+          case 1912: {
+            parseField239(input);
+            break;
+          } // case 1912
+          case 1920: {
+            parseField240(input);
+            break;
+          } // case 1920
+          case 1928: {
+            parseField241(input);
+            break;
+          } // case 1928
+          case 1936: {
+            parseField242(input);
+            break;
+          } // case 1936
+          case 1944: {
+            parseField243(input);
+            break;
+          } // case 1944
+          case 1952: {
+            parseField244(input);
+            break;
+          } // case 1952
+          case 1960: {
+            parseField245(input);
+            break;
+          } // case 1960
+          case 1968: {
+            parseField246(input);
+            break;
+          } // case 1968
+          case 1976: {
+            parseField247(input);
+            break;
+          } // case 1976
+          case 1984: {
+            parseField248(input);
+            break;
+          } // case 1984
+          case 1992: {
+            parseField249(input);
+            break;
+          } // case 1992
+          case 2000: {
+            parseField250(input);
+            break;
+          } // case 2000
+          case 2008: {
+            parseField251(input);
+            break;
+          } // case 2008
+          case 2016: {
+            parseField252(input);
+            break;
+          } // case 2016
+          case 2024: {
+            parseField253(input);
+            break;
+          } // case 2024
+          case 2032: {
+            parseField254(input);
+            break;
+          } // case 2032
+          case 2040: {
+            parseField255(input);
+            break;
+          } // case 2040
+          case 2048: {
+            parseField256(input);
+            break;
+          } // case 2048
+          case 2056: {
+            parseField257(input);
+            break;
+          } // case 2056
+          case 2064: {
+            parseField258(input);
+            break;
+          } // case 2064
+          case 2072: {
+            parseField259(input);
+            break;
+          } // case 2072
+          case 2080: {
+            parseField260(input);
+            break;
+          } // case 2080
+          case 2088: {
+            parseField261(input);
+            break;
+          } // case 2088
+          case 2096: {
+            parseField262(input);
+            break;
+          } // case 2096
+          case 2104: {
+            parseField263(input);
+            break;
+          } // case 2104
+          case 2112: {
+            parseField264(input);
+            break;
+          } // case 2112
+          case 2120: {
+            parseField265(input);
+            break;
+          } // case 2120
+          case 2128: {
+            parseField266(input);
+            break;
+          } // case 2128
+          case 2136: {
+            parseField267(input);
+            break;
+          } // case 2136
+          case 2144: {
+            parseField268(input);
+            break;
+          } // case 2144
+          case 2152: {
+            parseField269(input);
+            break;
+          } // case 2152
+          case 2160: {
+            parseField270(input);
+            break;
+          } // case 2160
+          case 2168: {
+            parseField271(input);
+            break;
+          } // case 2168
+          case 2176: {
+            parseField272(input);
+            break;
+          } // case 2176
+          case 2184: {
+            parseField273(input);
+            break;
+          } // case 2184
+          case 2192: {
+            parseField274(input);
+            break;
+          } // case 2192
+          case 2200: {
+            parseField275(input);
+            break;
+          } // case 2200
+          case 2208: {
+            parseField276(input);
+            break;
+          } // case 2208
+          case 2216: {
+            parseField277(input);
+            break;
+          } // case 2216
+          case 2224: {
+            parseField278(input);
+            break;
+          } // case 2224
+          case 2232: {
+            parseField279(input);
+            break;
+          } // case 2232
+          case 2240: {
+            parseField280(input);
+            break;
+          } // case 2240
+          case 2248: {
+            parseField281(input);
+            break;
+          } // case 2248
+          case 2256: {
+            parseField282(input);
+            break;
+          } // case 2256
+          case 2264: {
+            parseField283(input);
+            break;
+          } // case 2264
+          case 2272: {
+            parseField284(input);
+            break;
+          } // case 2272
+          case 2280: {
+            parseField285(input);
+            break;
+          } // case 2280
+          case 2288: {
+            parseField286(input);
+            break;
+          } // case 2288
+          case 2296: {
+            parseField287(input);
+            break;
+          } // case 2296
+          case 2304: {
+            parseField288(input);
+            break;
+          } // case 2304
+          case 2312: {
+            parseField289(input);
+            break;
+          } // case 2312
+          case 2320: {
+            parseField290(input);
+            break;
+          } // case 2320
+          case 2328: {
+            parseField291(input);
+            break;
+          } // case 2328
+          case 2336: {
+            parseField292(input);
+            break;
+          } // case 2336
+          case 2344: {
+            parseField293(input);
+            break;
+          } // case 2344
+          case 2352: {
+            parseField294(input);
+            break;
+          } // case 2352
+          case 2360: {
+            parseField295(input);
+            break;
+          } // case 2360
+          case 2368: {
+            parseField296(input);
+            break;
+          } // case 2368
+          case 2376: {
+            parseField297(input);
+            break;
+          } // case 2376
+          case 2384: {
+            parseField298(input);
+            break;
+          } // case 2384
+          case 2392: {
+            parseField299(input);
+            break;
+          } // case 2392
+          case 2400: {
+            parseField300(input);
+            break;
+          } // case 2400
+          case 2408: {
+            parseField301(input);
+            break;
+          } // case 2408
+          case 2416: {
+            parseField302(input);
+            break;
+          } // case 2416
+          case 2424: {
+            parseField303(input);
+            break;
+          } // case 2424
+          case 2432: {
+            parseField304(input);
+            break;
+          } // case 2432
+          case 2440: {
+            parseField305(input);
+            break;
+          } // case 2440
+          case 2448: {
+            parseField306(input);
+            break;
+          } // case 2448
+          case 2456: {
+            parseField307(input);
+            break;
+          } // case 2456
+          case 2464: {
+            parseField308(input);
+            break;
+          } // case 2464
+          case 2472: {
+            parseField309(input);
+            break;
+          } // case 2472
+          case 2480: {
+            parseField310(input);
+            break;
+          } // case 2480
+          case 2488: {
+            parseField311(input);
+            break;
+          } // case 2488
+          case 2496: {
+            parseField312(input);
+            break;
+          } // case 2496
+          case 2504: {
+            parseField313(input);
+            break;
+          } // case 2504
+          case 2512: {
+            parseField314(input);
+            break;
+          } // case 2512
+          case 2520: {
+            parseField315(input);
+            break;
+          } // case 2520
+          case 2528: {
+            parseField316(input);
+            break;
+          } // case 2528
+          case 2536: {
+            parseField317(input);
+            break;
+          } // case 2536
+          case 2544: {
+            parseField318(input);
+            break;
+          } // case 2544
+          case 2552: {
+            parseField319(input);
+            break;
+          } // case 2552
+          case 2560: {
+            parseField320(input);
+            break;
+          } // case 2560
+          case 2568: {
+            parseField321(input);
+            break;
+          } // case 2568
+          case 2576: {
+            parseField322(input);
+            break;
+          } // case 2576
+          case 2584: {
+            parseField323(input);
+            break;
+          } // case 2584
+          case 2592: {
+            parseField324(input);
+            break;
+          } // case 2592
+          case 2600: {
+            parseField325(input);
+            break;
+          } // case 2600
+          case 2608: {
+            parseField326(input);
+            break;
+          } // case 2608
+          case 2616: {
+            parseField327(input);
+            break;
+          } // case 2616
+          case 2624: {
+            parseField328(input);
+            break;
+          } // case 2624
+          case 2632: {
+            parseField329(input);
+            break;
+          } // case 2632
+          case 2640: {
+            parseField330(input);
+            break;
+          } // case 2640
+          case 2648: {
+            parseField331(input);
+            break;
+          } // case 2648
+          case 2656: {
+            parseField332(input);
+            break;
+          } // case 2656
+          case 2664: {
+            parseField333(input);
+            break;
+          } // case 2664
+          case 2672: {
+            parseField334(input);
+            break;
+          } // case 2672
+          case 2680: {
+            parseField335(input);
+            break;
+          } // case 2680
+          case 2688: {
+            parseField336(input);
+            break;
+          } // case 2688
+          case 2696: {
+            parseField337(input);
+            break;
+          } // case 2696
+          case 2704: {
+            parseField338(input);
+            break;
+          } // case 2704
+          case 2712: {
+            parseField339(input);
+            break;
+          } // case 2712
+          case 2720: {
+            parseField340(input);
+            break;
+          } // case 2720
+          case 2728: {
+            parseField341(input);
+            break;
+          } // case 2728
+          case 2736: {
+            parseField342(input);
+            break;
+          } // case 2736
+          case 2744: {
+            parseField343(input);
+            break;
+          } // case 2744
+          case 2752: {
+            parseField344(input);
+            break;
+          } // case 2752
+          case 2760: {
+            parseField345(input);
+            break;
+          } // case 2760
+          case 2768: {
+            parseField346(input);
+            break;
+          } // case 2768
+          case 2776: {
+            parseField347(input);
+            break;
+          } // case 2776
+          case 2784: {
+            parseField348(input);
+            break;
+          } // case 2784
+          case 2792: {
+            parseField349(input);
+            break;
+          } // case 2792
+          case 2800: {
+            parseField350(input);
+            break;
+          } // case 2800
+          case 2808: {
+            parseField351(input);
+            break;
+          } // case 2808
+          case 2816: {
+            parseField352(input);
+            break;
+          } // case 2816
+          case 2824: {
+            parseField353(input);
+            break;
+          } // case 2824
+          case 2832: {
+            parseField354(input);
+            break;
+          } // case 2832
+          case 2840: {
+            parseField355(input);
+            break;
+          } // case 2840
+          case 2848: {
+            parseField356(input);
+            break;
+          } // case 2848
+          case 2856: {
+            parseField357(input);
+            break;
+          } // case 2856
+          case 2864: {
+            parseField358(input);
+            break;
+          } // case 2864
+          case 2872: {
+            parseField359(input);
+            break;
+          } // case 2872
+          case 2880: {
+            parseField360(input);
+            break;
+          } // case 2880
+          case 2888: {
+            parseField361(input);
+            break;
+          } // case 2888
+          case 2896: {
+            parseField362(input);
+            break;
+          } // case 2896
+          case 2904: {
+            parseField363(input);
+            break;
+          } // case 2904
+          case 2912: {
+            parseField364(input);
+            break;
+          } // case 2912
+          case 2920: {
+            parseField365(input);
+            break;
+          } // case 2920
+          case 2928: {
+            parseField366(input);
+            break;
+          } // case 2928
+          case 2936: {
+            parseField367(input);
+            break;
+          } // case 2936
+          case 2944: {
+            parseField368(input);
+            break;
+          } // case 2944
+          case 2952: {
+            parseField369(input);
+            break;
+          } // case 2952
+          case 2960: {
+            parseField370(input);
+            break;
+          } // case 2960
+          case 2968: {
+            parseField371(input);
+            break;
+          } // case 2968
+          case 2976: {
+            parseField372(input);
+            break;
+          } // case 2976
+          case 2984: {
+            parseField373(input);
+            break;
+          } // case 2984
+          case 2992: {
+            parseField374(input);
+            break;
+          } // case 2992
+          case 3000: {
+            parseField375(input);
+            break;
+          } // case 3000
+          case 3008: {
+            parseField376(input);
+            break;
+          } // case 3008
+          case 3016: {
+            parseField377(input);
+            break;
+          } // case 3016
+          case 3024: {
+            parseField378(input);
+            break;
+          } // case 3024
+          case 3032: {
+            parseField379(input);
+            break;
+          } // case 3032
+          case 3040: {
+            parseField380(input);
+            break;
+          } // case 3040
+          case 3048: {
+            parseField381(input);
+            break;
+          } // case 3048
+          case 3056: {
+            parseField382(input);
+            break;
+          } // case 3056
+          case 3064: {
+            parseField383(input);
+            break;
+          } // case 3064
+          case 3072: {
+            parseField384(input);
+            break;
+          } // case 3072
+          case 3080: {
+            parseField385(input);
+            break;
+          } // case 3080
+          case 3088: {
+            parseField386(input);
+            break;
+          } // case 3088
+          case 3096: {
+            parseField387(input);
+            break;
+          } // case 3096
+          case 3104: {
+            parseField388(input);
+            break;
+          } // case 3104
+          case 3112: {
+            parseField389(input);
+            break;
+          } // case 3112
+          case 3120: {
+            parseField390(input);
+            break;
+          } // case 3120
+          case 3128: {
+            parseField391(input);
+            break;
+          } // case 3128
+          case 3136: {
+            parseField392(input);
+            break;
+          } // case 3136
+          case 3144: {
+            parseField393(input);
+            break;
+          } // case 3144
+          case 3152: {
+            parseField394(input);
+            break;
+          } // case 3152
+          case 3160: {
+            parseField395(input);
+            break;
+          } // case 3160
+          case 3168: {
+            parseField396(input);
+            break;
+          } // case 3168
+          case 3176: {
+            parseField397(input);
+            break;
+          } // case 3176
+          case 3184: {
+            parseField398(input);
+            break;
+          } // case 3184
+          case 3192: {
+            parseField399(input);
+            break;
+          } // case 3192
+          case 3200: {
+            parseField400(input);
+            break;
+          } // case 3200
+          case 3208: {
+            parseField401(input);
+            break;
+          } // case 3208
+          case 3216: {
+            parseField402(input);
+            break;
+          } // case 3216
+          case 3224: {
+            parseField403(input);
+            break;
+          } // case 3224
+          case 3232: {
+            parseField404(input);
+            break;
+          } // case 3232
+          case 3240: {
+            parseField405(input);
+            break;
+          } // case 3240
+          case 3248: {
+            parseField406(input);
+            break;
+          } // case 3248
+          case 3256: {
+            parseField407(input);
+            break;
+          } // case 3256
+          case 3264: {
+            parseField408(input);
+            break;
+          } // case 3264
+          case 3272: {
+            parseField409(input);
+            break;
+          } // case 3272
+          case 3280: {
+            parseField410(input);
+            break;
+          } // case 3280
+          case 3288: {
+            parseField411(input);
+            break;
+          } // case 3288
+          case 3296: {
+            parseField412(input);
+            break;
+          } // case 3296
+          case 3304: {
+            parseField413(input);
+            break;
+          } // case 3304
+          case 3312: {
+            parseField414(input);
+            break;
+          } // case 3312
+          case 3320: {
+            parseField415(input);
+            break;
+          } // case 3320
+          case 3328: {
+            parseField416(input);
+            break;
+          } // case 3328
+          case 3336: {
+            parseField417(input);
+            break;
+          } // case 3336
+          case 3344: {
+            parseField418(input);
+            break;
+          } // case 3344
+          case 3352: {
+            parseField419(input);
+            break;
+          } // case 3352
+          case 3360: {
+            parseField420(input);
+            break;
+          } // case 3360
+          case 3368: {
+            parseField421(input);
+            break;
+          } // case 3368
+          case 3376: {
+            parseField422(input);
+            break;
+          } // case 3376
+          case 3384: {
+            parseField423(input);
+            break;
+          } // case 3384
+          case 3392: {
+            parseField424(input);
+            break;
+          } // case 3392
+          case 3400: {
+            parseField425(input);
+            break;
+          } // case 3400
+          case 3408: {
+            parseField426(input);
+            break;
+          } // case 3408
+          case 3416: {
+            parseField427(input);
+            break;
+          } // case 3416
+          case 3424: {
+            parseField428(input);
+            break;
+          } // case 3424
+          case 3432: {
+            parseField429(input);
+            break;
+          } // case 3432
+          case 3440: {
+            parseField430(input);
+            break;
+          } // case 3440
+          case 3448: {
+            parseField431(input);
+            break;
+          } // case 3448
+          case 3456: {
+            parseField432(input);
+            break;
+          } // case 3456
+          case 3464: {
+            parseField433(input);
+            break;
+          } // case 3464
+          case 3472: {
+            parseField434(input);
+            break;
+          } // case 3472
+          case 3480: {
+            parseField435(input);
+            break;
+          } // case 3480
+          case 3488: {
+            parseField436(input);
+            break;
+          } // case 3488
+          case 3496: {
+            parseField437(input);
+            break;
+          } // case 3496
+          case 3504: {
+            parseField438(input);
+            break;
+          } // case 3504
+          case 3512: {
+            parseField439(input);
+            break;
+          } // case 3512
+          case 3520: {
+            parseField440(input);
+            break;
+          } // case 3520
+          case 3528: {
+            parseField441(input);
+            break;
+          } // case 3528
+          case 3536: {
+            parseField442(input);
+            break;
+          } // case 3536
+          case 3544: {
+            parseField443(input);
+            break;
+          } // case 3544
+          case 3552: {
+            parseField444(input);
+            break;
+          } // case 3552
+          case 3560: {
+            parseField445(input);
+            break;
+          } // case 3560
+          case 3568: {
+            parseField446(input);
+            break;
+          } // case 3568
+          case 3576: {
+            parseField447(input);
+            break;
+          } // case 3576
+          case 3584: {
+            parseField448(input);
+            break;
+          } // case 3584
+          case 3592: {
+            parseField449(input);
+            break;
+          } // case 3592
+          case 3600: {
+            parseField450(input);
+            break;
+          } // case 3600
+          case 3608: {
+            parseField451(input);
+            break;
+          } // case 3608
+          case 3616: {
+            parseField452(input);
+            break;
+          } // case 3616
+          case 3624: {
+            parseField453(input);
+            break;
+          } // case 3624
+          case 3632: {
+            parseField454(input);
+            break;
+          } // case 3632
+          case 3640: {
+            parseField455(input);
+            break;
+          } // case 3640
+          case 3648: {
+            parseField456(input);
+            break;
+          } // case 3648
+          case 3656: {
+            parseField457(input);
+            break;
+          } // case 3656
+          case 3664: {
+            parseField458(input);
+            break;
+          } // case 3664
+          case 3672: {
+            parseField459(input);
+            break;
+          } // case 3672
+          case 3680: {
+            parseField460(input);
+            break;
+          } // case 3680
+          case 3688: {
+            parseField461(input);
+            break;
+          } // case 3688
+          case 3696: {
+            parseField462(input);
+            break;
+          } // case 3696
+          case 3704: {
+            parseField463(input);
+            break;
+          } // case 3704
+          case 3712: {
+            parseField464(input);
+            break;
+          } // case 3712
+          case 3720: {
+            parseField465(input);
+            break;
+          } // case 3720
+          case 3728: {
+            parseField466(input);
+            break;
+          } // case 3728
+          case 3736: {
+            parseField467(input);
+            break;
+          } // case 3736
+          case 3744: {
+            parseField468(input);
+            break;
+          } // case 3744
+          case 3752: {
+            parseField469(input);
+            break;
+          } // case 3752
+          case 3760: {
+            parseField470(input);
+            break;
+          } // case 3760
+          case 3768: {
+            parseField471(input);
+            break;
+          } // case 3768
+          case 3776: {
+            parseField472(input);
+            break;
+          } // case 3776
+          case 3784: {
+            parseField473(input);
+            break;
+          } // case 3784
+          case 3792: {
+            parseField474(input);
+            break;
+          } // case 3792
+          case 3800: {
+            parseField475(input);
+            break;
+          } // case 3800
+          case 3808: {
+            parseField476(input);
+            break;
+          } // case 3808
+          case 3816: {
+            parseField477(input);
+            break;
+          } // case 3816
+          case 3824: {
+            parseField478(input);
+            break;
+          } // case 3824
+          case 3832: {
+            parseField479(input);
+            break;
+          } // case 3832
+          case 3840: {
+            parseField480(input);
+            break;
+          } // case 3840
+          case 3848: {
+            parseField481(input);
+            break;
+          } // case 3848
+          case 3856: {
+            parseField482(input);
+            break;
+          } // case 3856
+          case 3864: {
+            parseField483(input);
+            break;
+          } // case 3864
+          case 3872: {
+            parseField484(input);
+            break;
+          } // case 3872
+          case 3880: {
+            parseField485(input);
+            break;
+          } // case 3880
+          case 3888: {
+            parseField486(input);
+            break;
+          } // case 3888
+          case 3896: {
+            parseField487(input);
+            break;
+          } // case 3896
+          case 3904: {
+            parseField488(input);
+            break;
+          } // case 3904
+          case 3912: {
+            parseField489(input);
+            break;
+          } // case 3912
+          case 3920: {
+            parseField490(input);
+            break;
+          } // case 3920
+          case 3928: {
+            parseField491(input);
+            break;
+          } // case 3928
+          case 3936: {
+            parseField492(input);
+            break;
+          } // case 3936
+          case 3944: {
+            parseField493(input);
+            break;
+          } // case 3944
+          case 3952: {
+            parseField494(input);
+            break;
+          } // case 3952
+          case 3960: {
+            parseField495(input);
+            break;
+          } // case 3960
+          case 3968: {
+            parseField496(input);
+            break;
+          } // case 3968
+          case 3976: {
+            parseField497(input);
+            break;
+          } // case 3976
+          case 3984: {
+            parseField498(input);
+            break;
+          } // case 3984
+          case 3992: {
+            parseField499(input);
+            break;
+          } // case 3992
+          case 4000: {
+            parseField500(input);
+            break;
+          } // case 4000
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:merge_from_split_test.LargeButSafeOneof)
   }
 
@@ -57263,19 +67879,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<LargeButSafeOneof>
-      PARSER = new com.google.protobuf.AbstractParser<LargeButSafeOneof>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<LargeButSafeOneof>() {
     @java.lang.Override
     public LargeButSafeOneof parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

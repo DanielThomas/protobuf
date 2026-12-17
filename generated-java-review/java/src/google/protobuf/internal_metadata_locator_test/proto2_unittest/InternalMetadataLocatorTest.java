@@ -327,6 +327,13 @@ public final class InternalMetadataLocatorTest extends com.google.protobuf.Gener
                 proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField.class, proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField.newBuilder()
       private Builder() {
 
@@ -548,6 +555,79 @@ public final class InternalMetadataLocatorTest extends com.google.protobuf.Gener
         return this;
       }
 
+      static proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField result = new proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int v = input.readInt32();
+                ensureRepeatedInt32IsMutable(result, /* capacity= */ -1);
+                result.repeatedInt32_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureRepeatedInt32IsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.repeatedInt32_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField finishParsing(
+          java.lang.Exception failure,
+          proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.repeatedInt32_.isModifiable()) {
+          result.repeatedInt32_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureRepeatedInt32IsMutable(
+          proto2_unittest.InternalMetadataLocatorTest.TestOneRepeatedField result, int capacity) {
+        if (!result.repeatedInt32_.isModifiable()) {
+          result.repeatedInt32_ = makeMutableCopy(result.repeatedInt32_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_unittest.TestOneRepeatedField)
     }
 
@@ -562,19 +642,14 @@ public final class InternalMetadataLocatorTest extends com.google.protobuf.Gener
     }
 
     private static final com.google.protobuf.Parser<TestOneRepeatedField>
-        PARSER = new com.google.protobuf.AbstractParser<TestOneRepeatedField>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestOneRepeatedField>() {
       @java.lang.Override
       public TestOneRepeatedField parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

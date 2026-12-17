@@ -289,6 +289,13 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
                 protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit.class, protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit.newBuilder()
       private Builder() {
 
@@ -446,6 +453,60 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
         return this;
       }
 
+      static protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit result = new protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.foo_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelInherit result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.edition2023.Edition2023GoApiLevelInherit)
     }
 
@@ -460,19 +521,14 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
     }
 
     private static final com.google.protobuf.Parser<Edition2023GoApiLevelInherit>
-        PARSER = new com.google.protobuf.AbstractParser<Edition2023GoApiLevelInherit>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Edition2023GoApiLevelInherit>() {
       @java.lang.Override
       public Edition2023GoApiLevelInherit parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -755,6 +811,13 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
                 protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen.class, protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen.newBuilder()
       private Builder() {
 
@@ -912,6 +975,60 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
         return this;
       }
 
+      static protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen result = new protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.foo_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpen result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.edition2023.Edition2023GoApiLevelOpen)
     }
 
@@ -926,19 +1043,14 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
     }
 
     private static final com.google.protobuf.Parser<Edition2023GoApiLevelOpen>
-        PARSER = new com.google.protobuf.AbstractParser<Edition2023GoApiLevelOpen>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Edition2023GoApiLevelOpen>() {
       @java.lang.Override
       public Edition2023GoApiLevelOpen parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -1221,6 +1333,13 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
                 protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque.class, protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque.newBuilder()
       private Builder() {
 
@@ -1378,6 +1497,60 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
         return this;
       }
 
+      static protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque result = new protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.foo_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.edition2023.Edition2023GoApiLevel.Edition2023GoApiLevelOpaque result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.edition2023.Edition2023GoApiLevelOpaque)
     }
 
@@ -1392,19 +1565,14 @@ public final class Edition2023GoApiLevel extends com.google.protobuf.GeneratedFi
     }
 
     private static final com.google.protobuf.Parser<Edition2023GoApiLevelOpaque>
-        PARSER = new com.google.protobuf.AbstractParser<Edition2023GoApiLevelOpaque>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Edition2023GoApiLevelOpaque>() {
       @java.lang.Override
       public Edition2023GoApiLevelOpaque parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

@@ -319,6 +319,13 @@ public final class Proto2PackedOuterClass extends com.google.protobuf.GeneratedF
                 protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed.class, protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed.newBuilder()
       private Builder() {
 
@@ -540,6 +547,79 @@ public final class Proto2PackedOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
+      static protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed result = new protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int v = input.readInt32();
+                ensureInt32FieldIsMutable(result, /* capacity= */ -1);
+                result.int32Field_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                int count = input.countPackedVarints(length);
+                ensureInt32FieldIsMutable(result, count);
+                while (input.getBytesUntilLimit() > 0) {
+                  result.int32Field_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.int32Field_.isModifiable()) {
+          result.int32Field_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureInt32FieldIsMutable(
+          protobuf_editions_test.proto2.Proto2PackedOuterClass.Proto2Packed result, int capacity) {
+        if (!result.int32Field_.isModifiable()) {
+          result.int32Field_ = makeMutableCopy(result.int32Field_, capacity);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.proto2.Proto2Packed)
     }
 
@@ -554,19 +634,14 @@ public final class Proto2PackedOuterClass extends com.google.protobuf.GeneratedF
     }
 
     private static final com.google.protobuf.Parser<Proto2Packed>
-        PARSER = new com.google.protobuf.AbstractParser<Proto2Packed>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Proto2Packed>() {
       @java.lang.Override
       public Proto2Packed parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

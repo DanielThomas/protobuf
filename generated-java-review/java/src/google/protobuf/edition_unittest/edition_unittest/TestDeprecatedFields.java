@@ -517,6 +517,13 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestDeprecatedFields.class, edition_unittest.TestDeprecatedFields.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestDeprecatedFields.newBuilder()
     private Builder() {
       maybeForceBuilderInitialization();
@@ -1250,6 +1257,191 @@ private static final long serialVersionUID = 0L;
       bitField0_ |= 0x00000004;
     }
 
+    static edition_unittest.TestDeprecatedFields parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      edition_unittest.TestDeprecatedFields result = new edition_unittest.TestDeprecatedFields(null);
+      int pendingTag = 0;
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done && pendingTag == 0) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              result.deprecatedInt32_ = input.readInt32();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 8
+            case 16: {
+              pendingTag = parseDeprecatedInt32InOneof(result, input);
+              break;
+            } // case 16
+            case 26: {
+              pendingTag = parseDeprecatedMessageField(result, input, extensionRegistry);
+              break;
+            } // case 26
+            case 34: {
+              ensureDeprecatedRepeatedStringIsMutable(result);
+              result.deprecatedRepeatedString_.add(input.readStringRequireUtf8());
+              break;
+            } // case 34
+            case 42: {
+              pendingTag = parseNestedField(result, input, extensionRegistry);
+              break;
+            } // case 42
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+    }
+
+    private static edition_unittest.TestDeprecatedFields finishParsing(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        java.lang.Exception failure,
+        edition_unittest.TestDeprecatedFields result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (pendingTag != 0) {
+        return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+      }
+      result.bitField0_ |= bitField0_ & 0x00000001;
+      if (result.deprecatedRepeatedString_.isModifiable()) {
+        result.deprecatedRepeatedString_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    private static edition_unittest.TestDeprecatedFields handOver(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int pendingTag,
+        edition_unittest.TestDeprecatedFields result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0x00000001;
+      if (result.deprecatedRepeatedString_.isModifiable()) {
+        result.deprecatedRepeatedString_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      Builder builder = new Builder();
+      builder.mergeFrom(result);
+      try {
+        builder.mergeFrom(input, extensionRegistry, pendingTag);
+      } catch (java.lang.Exception e) {
+        throwParseException(e, builder.buildPartial(result));
+      }
+      return builder.buildPartial(result);
+    }
+
+    private edition_unittest.TestDeprecatedFields buildPartial(edition_unittest.TestDeprecatedFields result) {
+      setUnknownFields(result, getUnknownFields());
+      if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+      onBuilt();
+      return result;
+    }
+
+    static void ensureDeprecatedRepeatedStringIsMutable(
+        edition_unittest.TestDeprecatedFields result) {
+      if (!result.deprecatedRepeatedString_.isModifiable()) {
+        result.deprecatedRepeatedString_ = new com.google.protobuf.LazyStringArrayList(result.deprecatedRepeatedString_);
+      }
+    }
+
+    static int parseDeprecatedMessageField(
+        edition_unittest.TestDeprecatedFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasDeprecatedMessage()) {
+        return 26;
+      }
+      result.deprecatedMessage_ = input.readMessage(edition_unittest.TestAllTypes.NestedMessage.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000002;
+      return 0;
+    }
+
+    static int parseDeprecatedInt32InOneof(
+        edition_unittest.TestDeprecatedFields result,
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      if (result.getOneofFieldsCase().getNumber() != 0) {
+        return 16;
+      }
+      result.oneofFields_ = input.readInt32();
+      result.oneofFieldsCase_ = 2;
+      result.bitField0_ |= 0x00000010;
+      return 0;
+    }
+
+    static int parseNestedField(
+        edition_unittest.TestDeprecatedFields result,
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      if (result.hasNested()) {
+        return 42;
+      }
+      result.nested_ = input.readMessage(edition_unittest.TestDeprecatedFields.parser(), extensionRegistry);
+      result.bitField0_ |= 0x00000004;
+      return 0;
+    }
+
+    private Builder mergeFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+        int tag)
+        throws java.io.IOException {
+      try {
+        switch (tag) {
+          case 16: {
+            parseDeprecatedInt32InOneof(input);
+            break;
+          } // case 16
+          case 26: {
+            parseDeprecatedMessageField(input, extensionRegistry);
+            break;
+          } // case 26
+          case 42: {
+            parseNestedField(input, extensionRegistry);
+            break;
+          } // case 42
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.unwrapIOException();
+      }
+      return mergeFrom(input, extensionRegistry);
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestDeprecatedFields)
   }
 
@@ -1264,19 +1456,23 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestDeprecatedFields>
-      PARSER = new com.google.protobuf.AbstractParser<TestDeprecatedFields>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestDeprecatedFields>() {
     @java.lang.Override
     public TestDeprecatedFields parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
+      java.util.Objects.requireNonNull(extensionRegistry);
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          wrapAndThrowParseException(e, builder);
+        }
+        return builder.buildPartial();
       }
-      return builder.buildPartial();
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

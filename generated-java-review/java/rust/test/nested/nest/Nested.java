@@ -833,6 +833,13 @@ java.lang.String defaultValue);
                     nest.Nested.Outer.Inner.InnerSubMsg.class, nest.Nested.Outer.Inner.InnerSubMsg.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using nest.Nested.Outer.Inner.InnerSubMsg.newBuilder()
           private Builder() {
 
@@ -990,6 +997,60 @@ java.lang.String defaultValue);
             return this;
           }
 
+          static nest.Nested.Outer.Inner.InnerSubMsg parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            nest.Nested.Outer.Inner.InnerSubMsg result = new nest.Nested.Outer.Inner.InnerSubMsg(null);
+            int bitField0_ = 0;
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            java.lang.Exception failure = null;
+            try {
+              boolean done = false;
+              while (!done) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  case 8: {
+                    result.flag_ = input.readBool();
+                    bitField0_ |= 0x00000001;
+                    break;
+                  } // case 8
+                  default: {
+                    if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                        == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                      done = true;
+                    } else {
+                      unknownFields = mergeUnknownField(unknownFields, input, tag);
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            return finishParsing(failure, result, bitField0_, unknownFields);
+          }
+
+          private static nest.Nested.Outer.Inner.InnerSubMsg finishParsing(
+              java.lang.Exception failure,
+              nest.Nested.Outer.Inner.InnerSubMsg result,
+              int bitField0_,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            result.bitField0_ |= bitField0_ & 0x00000001;
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
           // @@protoc_insertion_point(builder_scope:nest.Outer.Inner.InnerSubMsg)
         }
 
@@ -1004,19 +1065,14 @@ java.lang.String defaultValue);
         }
 
         private static final com.google.protobuf.Parser<InnerSubMsg>
-            PARSER = new com.google.protobuf.AbstractParser<InnerSubMsg>() {
+            PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<InnerSubMsg>() {
           @java.lang.Override
           public InnerSubMsg parsePartialFrom(
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
-            }
-            return builder.buildPartial();
+            java.util.Objects.requireNonNull(extensionRegistry);
+            return Builder.parsePartialFrom(input, extensionRegistry);
           }
         };
 
@@ -1533,6 +1589,13 @@ java.lang.String defaultValue);
                           nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner.class, nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner.Builder.class);
                 }
 
+                // Resolve parameter types so constructor access bridges generated for
+                // targets before Java 11 can inline.
+                static {
+                  java.lang.reflect.Constructor<?>[] unused =
+                      Builder.class.getDeclaredConstructors();
+                }
+
                 // Construct using nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner.newBuilder()
                 private Builder() {
 
@@ -1690,6 +1753,60 @@ java.lang.String defaultValue);
                   return this;
                 }
 
+                static nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner parsePartialFrom(
+                    com.google.protobuf.CodedInputStream input,
+                    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                    throws com.google.protobuf.InvalidProtocolBufferException {
+                  nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner result = new nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner(null);
+                  int bitField0_ = 0;
+                  com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+                  java.lang.Exception failure = null;
+                  try {
+                    boolean done = false;
+                    while (!done) {
+                      int tag = input.readTag();
+                      switch (tag) {
+                        case 0:
+                          done = true;
+                          break;
+                        case 792: {
+                          result.num_ = input.readInt32();
+                          bitField0_ |= 0x00000001;
+                          break;
+                        } // case 792
+                        default: {
+                          if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                              == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                            done = true;
+                          } else {
+                            unknownFields = mergeUnknownField(unknownFields, input, tag);
+                          }
+                          break;
+                        } // default:
+                      } // switch (tag)
+                    } // while (!done)
+                  } catch (java.lang.Exception e) {
+                    failure = e;
+                  }
+                  return finishParsing(failure, result, bitField0_, unknownFields);
+                }
+
+                private static nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner finishParsing(
+                    java.lang.Exception failure,
+                    nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner result,
+                    int bitField0_,
+                    com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+                    throws com.google.protobuf.InvalidProtocolBufferException {
+                  result.bitField0_ |= bitField0_ & 0x00000001;
+                  if (unknownFields != null) {
+                    setUnknownFields(result, unknownFields.build());
+                  }
+                  if (failure != null) {
+                    throwParseException(failure, result);
+                  }
+                  return result;
+                }
+
                 // @@protoc_insertion_point(builder_scope:nest.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner)
               }
 
@@ -1704,19 +1821,14 @@ java.lang.String defaultValue);
               }
 
               private static final com.google.protobuf.Parser<CantBelieveItsSoInner>
-                  PARSER = new com.google.protobuf.AbstractParser<CantBelieveItsSoInner>() {
+                  PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<CantBelieveItsSoInner>() {
                 @java.lang.Override
                 public CantBelieveItsSoInner parsePartialFrom(
                     com.google.protobuf.CodedInputStream input,
                     com.google.protobuf.ExtensionRegistryLite extensionRegistry)
                     throws com.google.protobuf.InvalidProtocolBufferException {
-                  Builder builder = newBuilder();
-                  try {
-                    builder.mergeFrom(input, extensionRegistry);
-                  } catch (java.lang.Exception e) {
-                    wrapAndThrowParseException(e, builder);
-                  }
-                  return builder.buildPartial();
+                  java.util.Objects.requireNonNull(extensionRegistry);
+                  return Builder.parsePartialFrom(input, extensionRegistry);
                 }
               };
 
@@ -1901,6 +2013,13 @@ java.lang.String defaultValue);
                         nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.class, nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.Builder.class);
               }
 
+              // Resolve parameter types so constructor access bridges generated for
+              // targets before Java 11 can inline.
+              static {
+                java.lang.reflect.Constructor<?>[] unused =
+                    Builder.class.getDeclaredConstructors();
+              }
+
               // Construct using nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.newBuilder()
               private Builder() {
 
@@ -1996,6 +2115,52 @@ java.lang.String defaultValue);
                 return this;
               }
 
+              static nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner parsePartialFrom(
+                  com.google.protobuf.CodedInputStream input,
+                  com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                  throws com.google.protobuf.InvalidProtocolBufferException {
+                nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner result = new nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner(null);
+                com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+                java.lang.Exception failure = null;
+                try {
+                  boolean done = false;
+                  while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                      case 0:
+                        done = true;
+                        break;
+                      default: {
+                        if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                            == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                          done = true;
+                        } else {
+                          unknownFields = mergeUnknownField(unknownFields, input, tag);
+                        }
+                        break;
+                      } // default:
+                    } // switch (tag)
+                  } // while (!done)
+                } catch (java.lang.Exception e) {
+                  failure = e;
+                }
+                return finishParsing(failure, result, unknownFields);
+              }
+
+              private static nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner finishParsing(
+                  java.lang.Exception failure,
+                  nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner result,
+                  com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+                  throws com.google.protobuf.InvalidProtocolBufferException {
+                if (unknownFields != null) {
+                  setUnknownFields(result, unknownFields.build());
+                }
+                if (failure != null) {
+                  throwParseException(failure, result);
+                }
+                return result;
+              }
+
               // @@protoc_insertion_point(builder_scope:nest.Outer.Inner.SuperInner.DuperInner.EvenMoreInner)
             }
 
@@ -2010,19 +2175,14 @@ java.lang.String defaultValue);
             }
 
             private static final com.google.protobuf.Parser<EvenMoreInner>
-                PARSER = new com.google.protobuf.AbstractParser<EvenMoreInner>() {
+                PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<EvenMoreInner>() {
               @java.lang.Override
               public EvenMoreInner parsePartialFrom(
                   com.google.protobuf.CodedInputStream input,
                   com.google.protobuf.ExtensionRegistryLite extensionRegistry)
                   throws com.google.protobuf.InvalidProtocolBufferException {
-                Builder builder = newBuilder();
-                try {
-                  builder.mergeFrom(input, extensionRegistry);
-                } catch (java.lang.Exception e) {
-                  wrapAndThrowParseException(e, builder);
-                }
-                return builder.buildPartial();
+                java.util.Objects.requireNonNull(extensionRegistry);
+                return Builder.parsePartialFrom(input, extensionRegistry);
               }
             };
 
@@ -2207,6 +2367,13 @@ java.lang.String defaultValue);
                       nest.Nested.Outer.Inner.SuperInner.DuperInner.class, nest.Nested.Outer.Inner.SuperInner.DuperInner.Builder.class);
             }
 
+            // Resolve parameter types so constructor access bridges generated for
+            // targets before Java 11 can inline.
+            static {
+              java.lang.reflect.Constructor<?>[] unused =
+                  Builder.class.getDeclaredConstructors();
+            }
+
             // Construct using nest.Nested.Outer.Inner.SuperInner.DuperInner.newBuilder()
             private Builder() {
 
@@ -2302,6 +2469,52 @@ java.lang.String defaultValue);
               return this;
             }
 
+            static nest.Nested.Outer.Inner.SuperInner.DuperInner parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+              nest.Nested.Outer.Inner.SuperInner.DuperInner result = new nest.Nested.Outer.Inner.SuperInner.DuperInner(null);
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+              java.lang.Exception failure = null;
+              try {
+                boolean done = false;
+                while (!done) {
+                  int tag = input.readTag();
+                  switch (tag) {
+                    case 0:
+                      done = true;
+                      break;
+                    default: {
+                      if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                          == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                        done = true;
+                      } else {
+                        unknownFields = mergeUnknownField(unknownFields, input, tag);
+                      }
+                      break;
+                    } // default:
+                  } // switch (tag)
+                } // while (!done)
+              } catch (java.lang.Exception e) {
+                failure = e;
+              }
+              return finishParsing(failure, result, unknownFields);
+            }
+
+            private static nest.Nested.Outer.Inner.SuperInner.DuperInner finishParsing(
+                java.lang.Exception failure,
+                nest.Nested.Outer.Inner.SuperInner.DuperInner result,
+                com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+              if (unknownFields != null) {
+                setUnknownFields(result, unknownFields.build());
+              }
+              if (failure != null) {
+                throwParseException(failure, result);
+              }
+              return result;
+            }
+
             // @@protoc_insertion_point(builder_scope:nest.Outer.Inner.SuperInner.DuperInner)
           }
 
@@ -2316,19 +2529,14 @@ java.lang.String defaultValue);
           }
 
           private static final com.google.protobuf.Parser<DuperInner>
-              PARSER = new com.google.protobuf.AbstractParser<DuperInner>() {
+              PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<DuperInner>() {
             @java.lang.Override
             public DuperInner parsePartialFrom(
                 com.google.protobuf.CodedInputStream input,
                 com.google.protobuf.ExtensionRegistryLite extensionRegistry)
                 throws com.google.protobuf.InvalidProtocolBufferException {
-              Builder builder = newBuilder();
-              try {
-                builder.mergeFrom(input, extensionRegistry);
-              } catch (java.lang.Exception e) {
-                wrapAndThrowParseException(e, builder);
-              }
-              return builder.buildPartial();
+              java.util.Objects.requireNonNull(extensionRegistry);
+              return Builder.parsePartialFrom(input, extensionRegistry);
             }
           };
 
@@ -2513,6 +2721,13 @@ java.lang.String defaultValue);
                     nest.Nested.Outer.Inner.SuperInner.class, nest.Nested.Outer.Inner.SuperInner.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using nest.Nested.Outer.Inner.SuperInner.newBuilder()
           private Builder() {
 
@@ -2608,6 +2823,52 @@ java.lang.String defaultValue);
             return this;
           }
 
+          static nest.Nested.Outer.Inner.SuperInner parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            nest.Nested.Outer.Inner.SuperInner result = new nest.Nested.Outer.Inner.SuperInner(null);
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            java.lang.Exception failure = null;
+            try {
+              boolean done = false;
+              while (!done) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  default: {
+                    if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                        == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                      done = true;
+                    } else {
+                      unknownFields = mergeUnknownField(unknownFields, input, tag);
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            return finishParsing(failure, result, unknownFields);
+          }
+
+          private static nest.Nested.Outer.Inner.SuperInner finishParsing(
+              java.lang.Exception failure,
+              nest.Nested.Outer.Inner.SuperInner result,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
           // @@protoc_insertion_point(builder_scope:nest.Outer.Inner.SuperInner)
         }
 
@@ -2622,19 +2883,14 @@ java.lang.String defaultValue);
         }
 
         private static final com.google.protobuf.Parser<SuperInner>
-            PARSER = new com.google.protobuf.AbstractParser<SuperInner>() {
+            PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<SuperInner>() {
           @java.lang.Override
           public SuperInner parsePartialFrom(
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
-            }
-            return builder.buildPartial();
+            java.util.Objects.requireNonNull(extensionRegistry);
+            return Builder.parsePartialFrom(input, extensionRegistry);
           }
         };
 
@@ -3723,6 +3979,13 @@ java.lang.String defaultValue) {
           return nest.Nested.internal_static_nest_Outer_Inner_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   nest.Nested.Outer.Inner.class, nest.Nested.Outer.Inner.Builder.class);
+        }
+
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
         }
 
         // Construct using nest.Nested.Outer.Inner.newBuilder()
@@ -5434,6 +5697,289 @@ java.lang.String defaultValue) {
           return this;
         }
 
+        static nest.Nested.Outer.Inner parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          nest.Nested.Outer.Inner result = new nest.Nested.Outer.Inner(null);
+          int pendingTag = 0;
+          int bitField0_ = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 9: {
+                  result.double_ = input.readDouble();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 9
+                case 21: {
+                  result.float_ = input.readFloat();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 21
+                case 24: {
+                  result.int32_ = input.readInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 32: {
+                  result.int64_ = input.readInt64();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                case 40: {
+                  result.uint32_ = input.readUInt32();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 40
+                case 48: {
+                  result.uint64_ = input.readUInt64();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 48
+                case 56: {
+                  result.sint32_ = input.readSInt32();
+                  bitField0_ |= 0x00000040;
+                  break;
+                } // case 56
+                case 64: {
+                  result.sint64_ = input.readSInt64();
+                  bitField0_ |= 0x00000080;
+                  break;
+                } // case 64
+                case 77: {
+                  result.fixed32_ = input.readFixed32();
+                  bitField0_ |= 0x00000100;
+                  break;
+                } // case 77
+                case 81: {
+                  result.fixed64_ = input.readFixed64();
+                  bitField0_ |= 0x00000200;
+                  break;
+                } // case 81
+                case 93: {
+                  result.sfixed32_ = input.readSFixed32();
+                  bitField0_ |= 0x00000400;
+                  break;
+                } // case 93
+                case 97: {
+                  result.sfixed64_ = input.readSFixed64();
+                  bitField0_ |= 0x00000800;
+                  break;
+                } // case 97
+                case 104: {
+                  result.bool_ = input.readBool();
+                  bitField0_ |= 0x00001000;
+                  break;
+                } // case 104
+                case 114: {
+                  result.string_ = input.readBytes();
+                  bitField0_ |= 0x00002000;
+                  break;
+                } // case 114
+                case 122: {
+                  result.bytes_ = input.readBytes();
+                  bitField0_ |= 0x00004000;
+                  break;
+                } // case 122
+                case 130: {
+                  pendingTag = parseInnerSubmsgField(result, input, extensionRegistry);
+                  break;
+                } // case 130
+                case 136: {
+                  int tmpRaw = input.readEnum();
+                  nest.Nested.Outer.Inner.InnerEnum tmpValue =
+                      nest.Nested.Outer.Inner.InnerEnum.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    unknownFields = mergeUnknownVarintField(unknownFields, 17, tmpRaw);
+                  } else {
+                    result.innerEnum_ = tmpRaw;
+                    bitField0_ |= 0x00010000;
+                  }
+                  break;
+                } // case 136
+                case 144: {
+                  int v = input.readInt32();
+                  ensureRepeatedInt32IsMutable(result, /* capacity= */ -1);
+                  result.repeatedInt32_.addInt(v);
+                  break;
+                } // case 144
+                case 146: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  int count = input.countPackedVarints(length);
+                  ensureRepeatedInt32IsMutable(result, count);
+                  while (input.getBytesUntilLimit() > 0) {
+                    result.repeatedInt32_.addInt(input.readInt32());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 146
+                case 154: {
+                  nest.Nested.Outer.Inner.InnerSubMsg m = input.readMessage(nest.Nested.Outer.Inner.InnerSubMsg.parser(), extensionRegistry);
+                  ensureRepeatedInnerSubmsgIsMutable(result);
+                  result.repeatedInnerSubmsg_.add(m);
+                  break;
+                } // case 154
+                case 162: {
+                  com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+                  stringMap__ = input.readMessage(
+                      StringMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                  internalGetMutableStringMap(result, bitField0_).getMutableMap().put(
+                      stringMap__.getKey(), stringMap__.getValue());
+                  bitField0_ |= 0x00080000;
+                  break;
+                } // case 162
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+        }
+
+        private static nest.Nested.Outer.Inner finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            java.lang.Exception failure,
+            nest.Nested.Outer.Inner result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+          }
+          result.bitField0_ |= bitField0_ & 0x00017fff;
+          if (result.repeatedInt32_.isModifiable()) {
+            result.repeatedInt32_.makeImmutable();
+          }
+          if (result.repeatedInnerSubmsg_.isModifiable()) {
+            result.repeatedInnerSubmsg_.makeImmutable();
+          }
+          if (((bitField0_ & 0x00080000) != 0)) {
+            result.internalGetStringMap().makeImmutable();
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static nest.Nested.Outer.Inner handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            nest.Nested.Outer.Inner result,
+            int bitField0_,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          result.bitField0_ |= bitField0_ & 0x00017fff;
+          if (result.repeatedInt32_.isModifiable()) {
+            result.repeatedInt32_.makeImmutable();
+          }
+          if (result.repeatedInnerSubmsg_.isModifiable()) {
+            result.repeatedInnerSubmsg_.makeImmutable();
+          }
+          if (((bitField0_ & 0x00080000) != 0)) {
+            result.internalGetStringMap().makeImmutable();
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return builder.buildPartial(result);
+        }
+
+        private nest.Nested.Outer.Inner buildPartial(nest.Nested.Outer.Inner result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseInnerSubmsgField(
+            nest.Nested.Outer.Inner result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasInnerSubmsg()) {
+            return 130;
+          }
+          result.innerSubmsg_ = input.readMessage(nest.Nested.Outer.Inner.InnerSubMsg.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00008000;
+          return 0;
+        }
+
+        static void ensureRepeatedInt32IsMutable(
+            nest.Nested.Outer.Inner result, int capacity) {
+          if (!result.repeatedInt32_.isModifiable()) {
+            result.repeatedInt32_ = makeMutableCopy(result.repeatedInt32_, capacity);
+          }
+        }
+
+        static void ensureRepeatedInnerSubmsgIsMutable(
+            nest.Nested.Outer.Inner result) {
+          if (!result.repeatedInnerSubmsg_.isModifiable()) {
+            result.repeatedInnerSubmsg_ = makeMutableCopy(result.repeatedInnerSubmsg_);
+          }
+        }
+
+        static com.google.protobuf.MapField<java.lang.String, java.lang.String>
+            internalGetMutableStringMap(
+                nest.Nested.Outer.Inner result, int from_bitField0_) {
+          if (((from_bitField0_ & 0x00080000) != 0)) {
+            return result.internalGetStringMap();
+          }
+          com.google.protobuf.MapField<java.lang.String, java.lang.String> map =
+              com.google.protobuf.MapField.newMapField(StringMapDefaultEntryHolder.defaultEntry);
+          result.stringMap_ = map;
+          return map;
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 130: {
+                parseInnerSubmsgField(input, extensionRegistry);
+                break;
+              } // case 130
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:nest.Outer.Inner)
       }
 
@@ -5448,19 +5994,23 @@ java.lang.String defaultValue) {
       }
 
       private static final com.google.protobuf.Parser<Inner>
-          PARSER = new com.google.protobuf.AbstractParser<Inner>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Inner>() {
         @java.lang.Override
         public Inner parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -5832,6 +6382,13 @@ java.lang.String defaultValue) {
         return nest.Nested.internal_static_nest_Outer_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 nest.Nested.Outer.class, nest.Nested.Outer.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using nest.Nested.Outer.newBuilder()
@@ -6444,6 +7001,180 @@ java.lang.String defaultValue) {
         bitField0_ |= 0x00000008;
       }
 
+      static nest.Nested.Outer parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        nest.Nested.Outer result = new nest.Nested.Outer(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseInnerField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 18: {
+                pendingTag = parseDeepField(result, input, extensionRegistry);
+                break;
+              } // case 18
+              case 26: {
+                pendingTag = parseNotinsideField(result, input, extensionRegistry);
+                break;
+              } // case 26
+              case 32: {
+                int tmpRaw = input.readEnum();
+                nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.JustWayTooInner tmpValue =
+                    nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.JustWayTooInner.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 4, tmpRaw);
+                } else {
+                  result.deepEnum_ = tmpRaw;
+                  bitField0_ |= 0x00000004;
+                }
+                break;
+              } // case 32
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static nest.Nested.Outer finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          nest.Nested.Outer result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000004;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static nest.Nested.Outer handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          nest.Nested.Outer result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000004;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private nest.Nested.Outer buildPartial(nest.Nested.Outer result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseInnerField(
+          nest.Nested.Outer result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasInner()) {
+          return 10;
+        }
+        result.inner_ = input.readMessage(nest.Nested.Outer.Inner.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      static int parseDeepField(
+          nest.Nested.Outer result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasDeep()) {
+          return 18;
+        }
+        result.deep_ = input.readMessage(nest.Nested.Outer.Inner.SuperInner.DuperInner.EvenMoreInner.CantBelieveItsSoInner.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000002;
+        return 0;
+      }
+
+      static int parseNotinsideField(
+          nest.Nested.Outer result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasNotinside()) {
+          return 26;
+        }
+        result.notinside_ = input.readMessage(nest.Nested.NotInside.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000008;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseInnerField(input, extensionRegistry);
+              break;
+            } // case 10
+            case 18: {
+              parseDeepField(input, extensionRegistry);
+              break;
+            } // case 18
+            case 26: {
+              parseNotinsideField(input, extensionRegistry);
+              break;
+            } // case 26
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:nest.Outer)
     }
 
@@ -6458,19 +7189,23 @@ java.lang.String defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<Outer>
-        PARSER = new com.google.protobuf.AbstractParser<Outer>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Outer>() {
       @java.lang.Override
       public Outer parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -6753,6 +7488,13 @@ java.lang.String defaultValue) {
                 nest.Nested.NotInside.class, nest.Nested.NotInside.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using nest.Nested.NotInside.newBuilder()
       private Builder() {
 
@@ -6910,6 +7652,60 @@ java.lang.String defaultValue) {
         return this;
       }
 
+      static nest.Nested.NotInside parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        nest.Nested.NotInside result = new nest.Nested.NotInside(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.num_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static nest.Nested.NotInside finishParsing(
+          java.lang.Exception failure,
+          nest.Nested.NotInside result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000001;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:nest.NotInside)
     }
 
@@ -6924,19 +7720,14 @@ java.lang.String defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<NotInside>
-        PARSER = new com.google.protobuf.AbstractParser<NotInside>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<NotInside>() {
       @java.lang.Override
       public NotInside parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -7284,6 +8075,13 @@ java.lang.String defaultValue) {
                 nest.Nested.Recursive.class, nest.Nested.Recursive.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using nest.Nested.Recursive.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -7593,6 +8391,131 @@ java.lang.String defaultValue) {
         return this;
       }
 
+      static nest.Nested.Recursive parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        nest.Nested.Recursive result = new nest.Nested.Recursive(null);
+        int pendingTag = 0;
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseRecField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              case 16: {
+                result.num_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, failure, result, bitField0_, unknownFields);
+      }
+
+      private static nest.Nested.Recursive finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          java.lang.Exception failure,
+          nest.Nested.Recursive result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, result, bitField0_, unknownFields);
+        }
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static nest.Nested.Recursive handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          nest.Nested.Recursive result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x00000002;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return builder.buildPartial(result);
+      }
+
+      private nest.Nested.Recursive buildPartial(nest.Nested.Recursive result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseRecField(
+          nest.Nested.Recursive result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasRec()) {
+          return 10;
+        }
+        result.rec_ = input.readMessage(nest.Nested.Recursive.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseRecField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:nest.Recursive)
     }
 
@@ -7607,19 +8530,23 @@ java.lang.String defaultValue) {
     }
 
     private static final com.google.protobuf.Parser<Recursive>
-        PARSER = new com.google.protobuf.AbstractParser<Recursive>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Recursive>() {
       @java.lang.Override
       public Recursive parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

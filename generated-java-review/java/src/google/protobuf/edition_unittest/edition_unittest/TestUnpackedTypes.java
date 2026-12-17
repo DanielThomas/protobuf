@@ -918,6 +918,13 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestUnpackedTypes.class, edition_unittest.TestUnpackedTypes.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestUnpackedTypes.newBuilder()
     private Builder() {
 
@@ -2670,6 +2677,443 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static edition_unittest.TestUnpackedTypes parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      edition_unittest.TestUnpackedTypes result = new edition_unittest.TestUnpackedTypes(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 720: {
+              int v = input.readInt32();
+              ensureUnpackedInt32IsMutable(result, /* capacity= */ -1);
+              result.unpackedInt32_.addInt(v);
+              break;
+            } // case 720
+            case 722: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureUnpackedInt32IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedInt32_.addInt(input.readInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 722
+            case 728: {
+              long v = input.readInt64();
+              ensureUnpackedInt64IsMutable(result, /* capacity= */ -1);
+              result.unpackedInt64_.addLong(v);
+              break;
+            } // case 728
+            case 730: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureUnpackedInt64IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedInt64_.addLong(input.readInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 730
+            case 736: {
+              int v = input.readUInt32();
+              ensureUnpackedUint32IsMutable(result, /* capacity= */ -1);
+              result.unpackedUint32_.addInt(v);
+              break;
+            } // case 736
+            case 738: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureUnpackedUint32IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedUint32_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 738
+            case 744: {
+              long v = input.readUInt64();
+              ensureUnpackedUint64IsMutable(result, /* capacity= */ -1);
+              result.unpackedUint64_.addLong(v);
+              break;
+            } // case 744
+            case 746: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureUnpackedUint64IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedUint64_.addLong(input.readUInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 746
+            case 752: {
+              int v = input.readSInt32();
+              ensureUnpackedSint32IsMutable(result, /* capacity= */ -1);
+              result.unpackedSint32_.addInt(v);
+              break;
+            } // case 752
+            case 754: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureUnpackedSint32IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedSint32_.addInt(input.readSInt32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 754
+            case 760: {
+              long v = input.readSInt64();
+              ensureUnpackedSint64IsMutable(result, /* capacity= */ -1);
+              result.unpackedSint64_.addLong(v);
+              break;
+            } // case 760
+            case 762: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureUnpackedSint64IsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedSint64_.addLong(input.readSInt64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 762
+            case 773: {
+              int v = input.readFixed32();
+              ensureUnpackedFixed32IsMutable(result, /* capacity= */ -1);
+              result.unpackedFixed32_.addInt(v);
+              break;
+            } // case 773
+            case 770: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureUnpackedFixed32IsMutable(result, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedFixed32_.addInt(input.readFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 770
+            case 777: {
+              long v = input.readFixed64();
+              ensureUnpackedFixed64IsMutable(result, /* capacity= */ -1);
+              result.unpackedFixed64_.addLong(v);
+              break;
+            } // case 777
+            case 778: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureUnpackedFixed64IsMutable(result, alloc / 8);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedFixed64_.addLong(input.readFixed64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 778
+            case 789: {
+              int v = input.readSFixed32();
+              ensureUnpackedSfixed32IsMutable(result, /* capacity= */ -1);
+              result.unpackedSfixed32_.addInt(v);
+              break;
+            } // case 789
+            case 786: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureUnpackedSfixed32IsMutable(result, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedSfixed32_.addInt(input.readSFixed32());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 786
+            case 793: {
+              long v = input.readSFixed64();
+              ensureUnpackedSfixed64IsMutable(result, /* capacity= */ -1);
+              result.unpackedSfixed64_.addLong(v);
+              break;
+            } // case 793
+            case 794: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureUnpackedSfixed64IsMutable(result, alloc / 8);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedSfixed64_.addLong(input.readSFixed64());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 794
+            case 805: {
+              float v = input.readFloat();
+              ensureUnpackedFloatIsMutable(result, /* capacity= */ -1);
+              result.unpackedFloat_.addFloat(v);
+              break;
+            } // case 805
+            case 802: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureUnpackedFloatIsMutable(result, alloc / 4);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedFloat_.addFloat(input.readFloat());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 802
+            case 809: {
+              double v = input.readDouble();
+              ensureUnpackedDoubleIsMutable(result, /* capacity= */ -1);
+              result.unpackedDouble_.addDouble(v);
+              break;
+            } // case 809
+            case 810: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureUnpackedDoubleIsMutable(result, alloc / 8);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedDouble_.addDouble(input.readDouble());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 810
+            case 816: {
+              boolean v = input.readBool();
+              ensureUnpackedBoolIsMutable(result, /* capacity= */ -1);
+              result.unpackedBool_.addBoolean(v);
+              break;
+            } // case 816
+            case 818: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int alloc = length > 4096 ? 4096 : length;
+              ensureUnpackedBoolIsMutable(result, alloc / 1);
+              while (input.getBytesUntilLimit() > 0) {
+                result.unpackedBool_.addBoolean(input.readBool());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 818
+            case 824: {
+              int tmpRaw = input.readEnum();
+              edition_unittest.ForeignEnum tmpValue =
+                  edition_unittest.ForeignEnum.forNumber(tmpRaw);
+              if (tmpValue == null) {
+                unknownFields = mergeUnknownVarintField(unknownFields, 103, tmpRaw);
+              } else {
+                ensureUnpackedEnumIsMutable(result, /* capacity= */ -1);
+                result.unpackedEnum_.addInt(tmpRaw);
+              }
+              break;
+            } // case 824
+            case 826: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureUnpackedEnumIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                int tmpRaw = input.readEnum();
+                edition_unittest.ForeignEnum tmpValue =
+                    edition_unittest.ForeignEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 103, tmpRaw);
+                } else {
+                  result.unpackedEnum_.addInt(tmpRaw);
+                }
+              }
+              input.popLimit(limit);
+              break;
+            } // case 826
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static edition_unittest.TestUnpackedTypes finishParsing(
+        java.lang.Exception failure,
+        edition_unittest.TestUnpackedTypes result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.unpackedInt32_.isModifiable()) {
+        result.unpackedInt32_.makeImmutable();
+      }
+      if (result.unpackedInt64_.isModifiable()) {
+        result.unpackedInt64_.makeImmutable();
+      }
+      if (result.unpackedUint32_.isModifiable()) {
+        result.unpackedUint32_.makeImmutable();
+      }
+      if (result.unpackedUint64_.isModifiable()) {
+        result.unpackedUint64_.makeImmutable();
+      }
+      if (result.unpackedSint32_.isModifiable()) {
+        result.unpackedSint32_.makeImmutable();
+      }
+      if (result.unpackedSint64_.isModifiable()) {
+        result.unpackedSint64_.makeImmutable();
+      }
+      if (result.unpackedFixed32_.isModifiable()) {
+        result.unpackedFixed32_.makeImmutable();
+      }
+      if (result.unpackedFixed64_.isModifiable()) {
+        result.unpackedFixed64_.makeImmutable();
+      }
+      if (result.unpackedSfixed32_.isModifiable()) {
+        result.unpackedSfixed32_.makeImmutable();
+      }
+      if (result.unpackedSfixed64_.isModifiable()) {
+        result.unpackedSfixed64_.makeImmutable();
+      }
+      if (result.unpackedFloat_.isModifiable()) {
+        result.unpackedFloat_.makeImmutable();
+      }
+      if (result.unpackedDouble_.isModifiable()) {
+        result.unpackedDouble_.makeImmutable();
+      }
+      if (result.unpackedBool_.isModifiable()) {
+        result.unpackedBool_.makeImmutable();
+      }
+      if (result.unpackedEnum_.isModifiable()) {
+        result.unpackedEnum_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureUnpackedInt32IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedInt32_.isModifiable()) {
+        result.unpackedInt32_ = makeMutableCopy(result.unpackedInt32_, capacity);
+      }
+    }
+
+    static void ensureUnpackedInt64IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedInt64_.isModifiable()) {
+        result.unpackedInt64_ = makeMutableCopy(result.unpackedInt64_, capacity);
+      }
+    }
+
+    static void ensureUnpackedUint32IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedUint32_.isModifiable()) {
+        result.unpackedUint32_ = makeMutableCopy(result.unpackedUint32_, capacity);
+      }
+    }
+
+    static void ensureUnpackedUint64IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedUint64_.isModifiable()) {
+        result.unpackedUint64_ = makeMutableCopy(result.unpackedUint64_, capacity);
+      }
+    }
+
+    static void ensureUnpackedSint32IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedSint32_.isModifiable()) {
+        result.unpackedSint32_ = makeMutableCopy(result.unpackedSint32_, capacity);
+      }
+    }
+
+    static void ensureUnpackedSint64IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedSint64_.isModifiable()) {
+        result.unpackedSint64_ = makeMutableCopy(result.unpackedSint64_, capacity);
+      }
+    }
+
+    static void ensureUnpackedFixed32IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedFixed32_.isModifiable()) {
+        result.unpackedFixed32_ = makeMutableCopy(result.unpackedFixed32_, capacity);
+      }
+    }
+
+    static void ensureUnpackedFixed64IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedFixed64_.isModifiable()) {
+        result.unpackedFixed64_ = makeMutableCopy(result.unpackedFixed64_, capacity);
+      }
+    }
+
+    static void ensureUnpackedSfixed32IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedSfixed32_.isModifiable()) {
+        result.unpackedSfixed32_ = makeMutableCopy(result.unpackedSfixed32_, capacity);
+      }
+    }
+
+    static void ensureUnpackedSfixed64IsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedSfixed64_.isModifiable()) {
+        result.unpackedSfixed64_ = makeMutableCopy(result.unpackedSfixed64_, capacity);
+      }
+    }
+
+    static void ensureUnpackedFloatIsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedFloat_.isModifiable()) {
+        result.unpackedFloat_ = makeMutableCopy(result.unpackedFloat_, capacity);
+      }
+    }
+
+    static void ensureUnpackedDoubleIsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedDouble_.isModifiable()) {
+        result.unpackedDouble_ = makeMutableCopy(result.unpackedDouble_, capacity);
+      }
+    }
+
+    static void ensureUnpackedBoolIsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedBool_.isModifiable()) {
+        result.unpackedBool_ = makeMutableCopy(result.unpackedBool_, capacity);
+      }
+    }
+
+    static void ensureUnpackedEnumIsMutable(
+        edition_unittest.TestUnpackedTypes result, int capacity) {
+      if (!result.unpackedEnum_.isModifiable()) {
+        result.unpackedEnum_ = makeMutableCopy(result.unpackedEnum_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestUnpackedTypes)
   }
 
@@ -2684,19 +3128,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestUnpackedTypes>
-      PARSER = new com.google.protobuf.AbstractParser<TestUnpackedTypes>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestUnpackedTypes>() {
     @java.lang.Override
     public TestUnpackedTypes parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

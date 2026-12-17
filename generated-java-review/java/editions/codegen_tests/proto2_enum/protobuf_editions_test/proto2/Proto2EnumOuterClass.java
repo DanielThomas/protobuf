@@ -633,6 +633,13 @@ public final class Proto2EnumOuterClass extends com.google.protobuf.GeneratedFil
                 protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage.class, protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage.newBuilder()
       private Builder() {
 
@@ -977,6 +984,103 @@ public final class Proto2EnumOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
+      static protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage result = new protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage(null);
+        int bitField0_ = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2Enum tmpValue =
+                    protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 1, tmpRaw);
+                } else {
+                  result.enumField_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              case 16: {
+                int tmpRaw = input.readEnum();
+                protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2Enum tmpValue =
+                    protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2Enum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 2, tmpRaw);
+                } else {
+                  result.enumFieldDefault_ = tmpRaw;
+                  bitField0_ |= 0x00000002;
+                }
+                break;
+              } // case 16
+              case 24: {
+                int tmpRaw = input.readEnum();
+                protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage.Proto2NestedEnum tmpValue =
+                    protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage.Proto2NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 3, tmpRaw);
+                } else {
+                  result.nestedEnumField_ = tmpRaw;
+                  bitField0_ |= 0x00000004;
+                }
+                break;
+              } // case 24
+              case 32: {
+                int tmpRaw = input.readEnum();
+                protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage.Proto2NestedEnum tmpValue =
+                    protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage.Proto2NestedEnum.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  unknownFields = mergeUnknownVarintField(unknownFields, 4, tmpRaw);
+                } else {
+                  result.nestedEnumFieldDefault_ = tmpRaw;
+                  bitField0_ |= 0x00000008;
+                }
+                break;
+              } // case 32
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, bitField0_, unknownFields);
+      }
+
+      private static protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage finishParsing(
+          java.lang.Exception failure,
+          protobuf_editions_test.proto2.Proto2EnumOuterClass.Proto2EnumMessage result,
+          int bitField0_,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        result.bitField0_ |= bitField0_ & 0x0000000f;
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:protobuf_editions_test.proto2.Proto2EnumMessage)
     }
 
@@ -991,19 +1095,14 @@ public final class Proto2EnumOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     private static final com.google.protobuf.Parser<Proto2EnumMessage>
-        PARSER = new com.google.protobuf.AbstractParser<Proto2EnumMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Proto2EnumMessage>() {
       @java.lang.Override
       public Proto2EnumMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

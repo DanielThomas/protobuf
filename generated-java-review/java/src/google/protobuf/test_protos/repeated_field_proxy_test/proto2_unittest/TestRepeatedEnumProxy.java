@@ -527,6 +527,13 @@ private static final long serialVersionUID = 0L;
               proto2_unittest.TestRepeatedEnumProxy.class, proto2_unittest.TestRepeatedEnumProxy.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using proto2_unittest.TestRepeatedEnumProxy.newBuilder()
     private Builder() {
 
@@ -973,6 +980,106 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static proto2_unittest.TestRepeatedEnumProxy parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      proto2_unittest.TestRepeatedEnumProxy result = new proto2_unittest.TestRepeatedEnumProxy(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 8: {
+              int tmpRaw = input.readEnum();
+              ensureEnumsIsMutable(result, /* capacity= */ -1);
+              result.enums_.addInt(tmpRaw);
+              break;
+            } // case 8
+            case 10: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureEnumsIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.enums_.addInt(input.readEnum());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 10
+            case 16: {
+              int tmpRaw = input.readEnum();
+              ensureEnumsProxyIsMutable(result, /* capacity= */ -1);
+              result.enumsProxy_.addInt(tmpRaw);
+              break;
+            } // case 16
+            case 18: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              int count = input.countPackedVarints(length);
+              ensureEnumsProxyIsMutable(result, count);
+              while (input.getBytesUntilLimit() > 0) {
+                result.enumsProxy_.addInt(input.readEnum());
+              }
+              input.popLimit(limit);
+              break;
+            } // case 18
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static proto2_unittest.TestRepeatedEnumProxy finishParsing(
+        java.lang.Exception failure,
+        proto2_unittest.TestRepeatedEnumProxy result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.enums_.isModifiable()) {
+        result.enums_.makeImmutable();
+      }
+      if (result.enumsProxy_.isModifiable()) {
+        result.enumsProxy_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureEnumsIsMutable(
+        proto2_unittest.TestRepeatedEnumProxy result, int capacity) {
+      if (!result.enums_.isModifiable()) {
+        result.enums_ = makeMutableCopy(result.enums_, capacity);
+      }
+    }
+
+    static void ensureEnumsProxyIsMutable(
+        proto2_unittest.TestRepeatedEnumProxy result, int capacity) {
+      if (!result.enumsProxy_.isModifiable()) {
+        result.enumsProxy_ = makeMutableCopy(result.enumsProxy_, capacity);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:proto2_unittest.TestRepeatedEnumProxy)
   }
 
@@ -987,19 +1094,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestRepeatedEnumProxy>
-      PARSER = new com.google.protobuf.AbstractParser<TestRepeatedEnumProxy>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestRepeatedEnumProxy>() {
     @java.lang.Override
     public TestRepeatedEnumProxy parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

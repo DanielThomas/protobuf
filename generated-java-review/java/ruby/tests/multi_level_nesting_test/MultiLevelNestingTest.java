@@ -594,6 +594,13 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
                     MultiLevelNestingTest.Function.Parameter.Value.class, MultiLevelNestingTest.Function.Parameter.Value.Builder.class);
           }
 
+          // Resolve parameter types so constructor access bridges generated for
+          // targets before Java 11 can inline.
+          static {
+            java.lang.reflect.Constructor<?>[] unused =
+                Builder.class.getDeclaredConstructors();
+          }
+
           // Construct using MultiLevelNestingTest.Function.Parameter.Value.newBuilder()
           private Builder() {
 
@@ -943,6 +950,142 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
             }
           }
 
+          static MultiLevelNestingTest.Function.Parameter.Value parsePartialFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            MultiLevelNestingTest.Function.Parameter.Value result = new MultiLevelNestingTest.Function.Parameter.Value(null);
+            int pendingTag = 0;
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+            java.lang.Exception failure = null;
+            try {
+              boolean done = false;
+              while (!done && pendingTag == 0) {
+                int tag = input.readTag();
+                switch (tag) {
+                  case 0:
+                    done = true;
+                    break;
+                  case 10: {
+                    pendingTag = parseString(result, input);
+                    break;
+                  } // case 10
+                  case 16: {
+                    pendingTag = parseInteger(result, input);
+                    break;
+                  } // case 16
+                  default: {
+                    if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                        == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                      done = true;
+                    } else {
+                      unknownFields = mergeUnknownField(unknownFields, input, tag);
+                    }
+                    break;
+                  } // default:
+                } // switch (tag)
+              } // while (!done)
+            } catch (java.lang.Exception e) {
+              failure = e;
+            }
+            return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+          }
+
+          private static MultiLevelNestingTest.Function.Parameter.Value finishParsing(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int pendingTag,
+              java.lang.Exception failure,
+              MultiLevelNestingTest.Function.Parameter.Value result,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            if (pendingTag != 0) {
+              return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+            }
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            if (failure != null) {
+              throwParseException(failure, result);
+            }
+            return result;
+          }
+
+          private static MultiLevelNestingTest.Function.Parameter.Value handOver(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int pendingTag,
+              MultiLevelNestingTest.Function.Parameter.Value result,
+              com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+              throws com.google.protobuf.InvalidProtocolBufferException {
+            if (unknownFields != null) {
+              setUnknownFields(result, unknownFields.build());
+            }
+            Builder builder = new Builder();
+            builder.mergeFrom(result);
+            try {
+              builder.mergeFrom(input, extensionRegistry, pendingTag);
+            } catch (java.lang.Exception e) {
+              throwParseException(e, builder.buildPartial(result));
+            }
+            return builder.buildPartial(result);
+          }
+
+          private MultiLevelNestingTest.Function.Parameter.Value buildPartial(MultiLevelNestingTest.Function.Parameter.Value result) {
+            setUnknownFields(result, getUnknownFields());
+            if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+            onBuilt();
+            return result;
+          }
+
+          static int parseString(
+              MultiLevelNestingTest.Function.Parameter.Value result,
+              com.google.protobuf.CodedInputStream input)
+              throws java.io.IOException {
+            if (result.getTypeCase().getNumber() != 0) {
+              return 10;
+            }
+            result.typeCase_ = 1;
+            result.bitField0_ |= 0x00000001;
+            result.type_ = input.readStringRequireUtf8();
+            return 0;
+          }
+
+          static int parseInteger(
+              MultiLevelNestingTest.Function.Parameter.Value result,
+              com.google.protobuf.CodedInputStream input)
+              throws java.io.IOException {
+            if (result.getTypeCase().getNumber() != 0) {
+              return 16;
+            }
+            result.type_ = input.readInt64();
+            result.typeCase_ = 2;
+            result.bitField0_ |= 0x00000002;
+            return 0;
+          }
+
+          private Builder mergeFrom(
+              com.google.protobuf.CodedInputStream input,
+              com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+              int tag)
+              throws java.io.IOException {
+            try {
+              switch (tag) {
+                case 10: {
+                  parseString(input);
+                  break;
+                } // case 10
+                case 16: {
+                  parseInteger(input);
+                  break;
+                } // case 16
+              }
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+              throw e.unwrapIOException();
+            }
+            return mergeFrom(input, extensionRegistry);
+          }
+
           // @@protoc_insertion_point(builder_scope:Function.Parameter.Value)
         }
 
@@ -957,19 +1100,14 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
         }
 
         private static final com.google.protobuf.Parser<Value>
-            PARSER = new com.google.protobuf.AbstractParser<Value>() {
+            PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Value>() {
           @java.lang.Override
           public Value parsePartialFrom(
               com.google.protobuf.CodedInputStream input,
               com.google.protobuf.ExtensionRegistryLite extensionRegistry)
               throws com.google.protobuf.InvalidProtocolBufferException {
-            Builder builder = newBuilder();
-            try {
-              builder.mergeFrom(input, extensionRegistry);
-            } catch (java.lang.Exception e) {
-              wrapAndThrowParseException(e, builder);
-            }
-            return builder.buildPartial();
+            java.util.Objects.requireNonNull(extensionRegistry);
+            return Builder.parsePartialFrom(input, extensionRegistry);
           }
         };
 
@@ -1257,6 +1395,13 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
           return MultiLevelNestingTest.internal_static_Function_Parameter_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
                   MultiLevelNestingTest.Function.Parameter.class, MultiLevelNestingTest.Function.Parameter.Builder.class);
+        }
+
+        // Resolve parameter types so constructor access bridges generated for
+        // targets before Java 11 can inline.
+        static {
+          java.lang.reflect.Constructor<?>[] unused =
+              Builder.class.getDeclaredConstructors();
         }
 
         // Construct using MultiLevelNestingTest.Function.Parameter.newBuilder()
@@ -1602,6 +1747,126 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
           bitField0_ |= 0x00000001;
         }
 
+        static MultiLevelNestingTest.Function.Parameter parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          MultiLevelNestingTest.Function.Parameter result = new MultiLevelNestingTest.Function.Parameter(null);
+          int pendingTag = 0;
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+          java.lang.Exception failure = null;
+          try {
+            boolean done = false;
+            while (!done && pendingTag == 0) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  result.name_ = input.readStringRequireUtf8();
+
+                  break;
+                } // case 10
+                case 18: {
+                  pendingTag = parseValueField(result, input, extensionRegistry);
+                  break;
+                } // case 18
+                default: {
+                  if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                      == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                    done = true;
+                  } else {
+                    unknownFields = mergeUnknownField(unknownFields, input, tag);
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (java.lang.Exception e) {
+            failure = e;
+          }
+          return finishParsing(input, extensionRegistry, pendingTag, failure, result, unknownFields);
+        }
+
+        private static MultiLevelNestingTest.Function.Parameter finishParsing(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            java.lang.Exception failure,
+            MultiLevelNestingTest.Function.Parameter result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (pendingTag != 0) {
+            return handOver(input, extensionRegistry, pendingTag, result, unknownFields);
+          }
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          if (failure != null) {
+            throwParseException(failure, result);
+          }
+          return result;
+        }
+
+        private static MultiLevelNestingTest.Function.Parameter handOver(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int pendingTag,
+            MultiLevelNestingTest.Function.Parameter result,
+            com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          if (unknownFields != null) {
+            setUnknownFields(result, unknownFields.build());
+          }
+          Builder builder = new Builder();
+          builder.mergeFrom(result);
+          try {
+            builder.mergeFrom(input, extensionRegistry, pendingTag);
+          } catch (java.lang.Exception e) {
+            throwParseException(e, builder.buildPartial(result));
+          }
+          return builder.buildPartial(result);
+        }
+
+        private MultiLevelNestingTest.Function.Parameter buildPartial(MultiLevelNestingTest.Function.Parameter result) {
+          setUnknownFields(result, getUnknownFields());
+          if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+          onBuilt();
+          return result;
+        }
+
+        static int parseValueField(
+            MultiLevelNestingTest.Function.Parameter result,
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (result.hasValue()) {
+            return 18;
+          }
+          result.value_ = input.readMessage(MultiLevelNestingTest.Function.Parameter.Value.parser(), extensionRegistry);
+          result.bitField0_ |= 0x00000001;
+          return 0;
+        }
+
+        private Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+            int tag)
+            throws java.io.IOException {
+          try {
+            switch (tag) {
+              case 18: {
+                parseValueField(input, extensionRegistry);
+                break;
+              } // case 18
+            }
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          }
+          return mergeFrom(input, extensionRegistry);
+        }
+
         // @@protoc_insertion_point(builder_scope:Function.Parameter)
       }
 
@@ -1616,19 +1881,23 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
       }
 
       private static final com.google.protobuf.Parser<Parameter>
-          PARSER = new com.google.protobuf.AbstractParser<Parameter>() {
+          PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Parameter>() {
         @java.lang.Override
         public Parameter parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (java.lang.Exception e) {
-            wrapAndThrowParseException(e, builder);
+          java.util.Objects.requireNonNull(extensionRegistry);
+          if (alwaysUseFieldBuilders()) {
+            Builder builder = newBuilder();
+            try {
+              builder.mergeFrom(input, extensionRegistry);
+            } catch (java.lang.Exception e) {
+              wrapAndThrowParseException(e, builder);
+            }
+            return builder.buildPartial();
           }
-          return builder.buildPartial();
+          return Builder.parsePartialFrom(input, extensionRegistry);
         }
       };
 
@@ -1982,6 +2251,13 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
         return MultiLevelNestingTest.internal_static_Function_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 MultiLevelNestingTest.Function.class, MultiLevelNestingTest.Function.Builder.class);
+      }
+
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
       }
 
       // Construct using MultiLevelNestingTest.Function.newBuilder()
@@ -2553,6 +2829,78 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
         return this;
       }
 
+      static MultiLevelNestingTest.Function parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        MultiLevelNestingTest.Function result = new MultiLevelNestingTest.Function(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.name_ = input.readStringRequireUtf8();
+
+                break;
+              } // case 10
+              case 18: {
+                MultiLevelNestingTest.Function.Parameter m = input.readMessage(MultiLevelNestingTest.Function.Parameter.parser(), extensionRegistry);
+                ensureParametersIsMutable(result);
+                result.parameters_.add(m);
+                break;
+              } // case 18
+              case 26: {
+                result.returnType_ = input.readStringRequireUtf8();
+
+                break;
+              } // case 26
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static MultiLevelNestingTest.Function finishParsing(
+          java.lang.Exception failure,
+          MultiLevelNestingTest.Function result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (result.parameters_.isModifiable()) {
+          result.parameters_.makeImmutable();
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      static void ensureParametersIsMutable(
+          MultiLevelNestingTest.Function result) {
+        if (!result.parameters_.isModifiable()) {
+          result.parameters_ = makeMutableCopy(result.parameters_);
+        }
+      }
+
       // @@protoc_insertion_point(builder_scope:Function)
     }
 
@@ -2567,19 +2915,23 @@ public final class MultiLevelNestingTest extends com.google.protobuf.GeneratedFi
     }
 
     private static final com.google.protobuf.Parser<Function>
-        PARSER = new com.google.protobuf.AbstractParser<Function>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<Function>() {
       @java.lang.Override
       public Function parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

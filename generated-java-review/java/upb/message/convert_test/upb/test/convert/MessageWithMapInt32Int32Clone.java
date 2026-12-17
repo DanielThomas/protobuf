@@ -357,6 +357,13 @@ private static final long serialVersionUID = 0L;
               upb.test.convert.MessageWithMapInt32Int32Clone.class, upb.test.convert.MessageWithMapInt32Int32Clone.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using upb.test.convert.MessageWithMapInt32Int32Clone.newBuilder()
     private Builder() {
 
@@ -606,6 +613,78 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static upb.test.convert.MessageWithMapInt32Int32Clone parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      upb.test.convert.MessageWithMapInt32Int32Clone result = new upb.test.convert.MessageWithMapInt32Int32Clone(null);
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+              m__ = input.readMessage(
+                  MDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+              internalGetMutableM(result, bitField0_).getMutableMap().put(
+                  m__.getKey(), m__.getValue());
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, unknownFields);
+    }
+
+    private static upb.test.convert.MessageWithMapInt32Int32Clone finishParsing(
+        java.lang.Exception failure,
+        upb.test.convert.MessageWithMapInt32Int32Clone result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        result.internalGetM().makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+        internalGetMutableM(
+            upb.test.convert.MessageWithMapInt32Int32Clone result, int from_bitField0_) {
+      if (((from_bitField0_ & 0x00000001) != 0)) {
+        return result.internalGetM();
+      }
+      com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer> map =
+          com.google.protobuf.MapField.newMapField(MDefaultEntryHolder.defaultEntry);
+      result.m_ = map;
+      return map;
+    }
+
     // @@protoc_insertion_point(builder_scope:upb.test.convert.MessageWithMapInt32Int32Clone)
   }
 
@@ -620,19 +699,23 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<MessageWithMapInt32Int32Clone>
-      PARSER = new com.google.protobuf.AbstractParser<MessageWithMapInt32Int32Clone>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<MessageWithMapInt32Int32Clone>() {
     @java.lang.Override
     public MessageWithMapInt32Int32Clone parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
+      java.util.Objects.requireNonNull(extensionRegistry);
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          wrapAndThrowParseException(e, builder);
+        }
+        return builder.buildPartial();
       }
-      return builder.buildPartial();
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

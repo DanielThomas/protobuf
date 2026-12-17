@@ -282,6 +282,13 @@ private static final long serialVersionUID = 0L;
               optimize_for_lite_test.OptimizeForLiteTestMessage.class, optimize_for_lite_test.OptimizeForLiteTestMessage.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using optimize_for_lite_test.OptimizeForLiteTestMessage.newBuilder()
     private Builder() {
 
@@ -480,6 +487,60 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static optimize_for_lite_test.OptimizeForLiteTestMessage parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      optimize_for_lite_test.OptimizeForLiteTestMessage result = new optimize_for_lite_test.OptimizeForLiteTestMessage(null);
+      int bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              result.value_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000001;
+              break;
+            } // case 10
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, bitField0_, unknownFields);
+    }
+
+    private static optimize_for_lite_test.OptimizeForLiteTestMessage finishParsing(
+        java.lang.Exception failure,
+        optimize_for_lite_test.OptimizeForLiteTestMessage result,
+        int bitField0_,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      result.bitField0_ |= bitField0_ & 0x00000001;
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
     // @@protoc_insertion_point(builder_scope:optimize_for_lite_test.OptimizeForLiteTestMessage)
   }
 
@@ -494,19 +555,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<OptimizeForLiteTestMessage>
-      PARSER = new com.google.protobuf.AbstractParser<OptimizeForLiteTestMessage>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<OptimizeForLiteTestMessage>() {
     @java.lang.Override
     public OptimizeForLiteTestMessage parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

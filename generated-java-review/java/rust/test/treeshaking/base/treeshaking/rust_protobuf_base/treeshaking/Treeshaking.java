@@ -271,6 +271,13 @@ public final class Treeshaking extends com.google.protobuf.GeneratedFile {
                 rust_protobuf_base.treeshaking.Treeshaking.UsedMessage.class, rust_protobuf_base.treeshaking.Treeshaking.UsedMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using rust_protobuf_base.treeshaking.Treeshaking.UsedMessage.newBuilder()
       private Builder() {
 
@@ -420,6 +427,57 @@ public final class Treeshaking extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static rust_protobuf_base.treeshaking.Treeshaking.UsedMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        rust_protobuf_base.treeshaking.Treeshaking.UsedMessage result = new rust_protobuf_base.treeshaking.Treeshaking.UsedMessage(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result.id_ = input.readInt32();
+
+                break;
+              } // case 8
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static rust_protobuf_base.treeshaking.Treeshaking.UsedMessage finishParsing(
+          java.lang.Exception failure,
+          rust_protobuf_base.treeshaking.Treeshaking.UsedMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:rust_protobuf_base.treeshaking.UsedMessage)
     }
 
@@ -434,19 +492,14 @@ public final class Treeshaking extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<UsedMessage>
-        PARSER = new com.google.protobuf.AbstractParser<UsedMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<UsedMessage>() {
       @java.lang.Override
       public UsedMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 
@@ -745,6 +798,13 @@ public final class Treeshaking extends com.google.protobuf.GeneratedFile {
                 rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage.class, rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage.newBuilder()
       private Builder() {
 
@@ -936,6 +996,57 @@ public final class Treeshaking extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      static rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage result = new rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                result.secretData_ = input.readStringRequireUtf8();
+
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage finishParsing(
+          java.lang.Exception failure,
+          rust_protobuf_base.treeshaking.Treeshaking.UnusedMessage result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:rust_protobuf_base.treeshaking.UnusedMessage)
     }
 
@@ -950,19 +1061,14 @@ public final class Treeshaking extends com.google.protobuf.GeneratedFile {
     }
 
     private static final com.google.protobuf.Parser<UnusedMessage>
-        PARSER = new com.google.protobuf.AbstractParser<UnusedMessage>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<UnusedMessage>() {
       @java.lang.Override
       public UnusedMessage parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

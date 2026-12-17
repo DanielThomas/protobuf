@@ -333,6 +333,13 @@ public final class ImportPublicPrimarySrc extends com.google.protobuf.GeneratedF
                 primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg.class, primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg.newBuilder()
       private Builder() {
 
@@ -428,6 +435,52 @@ public final class ImportPublicPrimarySrc extends com.google.protobuf.GeneratedF
         return this;
       }
 
+      static primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg result = new primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg(null);
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(failure, result, unknownFields);
+      }
+
+      private static primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg finishParsing(
+          java.lang.Exception failure,
+          primary_src_testing_packages.ImportPublicPrimarySrc.PrimarySrcPubliclyImportedMsg result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
       // @@protoc_insertion_point(builder_scope:primary_src_testing_packages.PrimarySrcPubliclyImportedMsg)
     }
 
@@ -442,19 +495,14 @@ public final class ImportPublicPrimarySrc extends com.google.protobuf.GeneratedF
     }
 
     private static final com.google.protobuf.Parser<PrimarySrcPubliclyImportedMsg>
-        PARSER = new com.google.protobuf.AbstractParser<PrimarySrcPubliclyImportedMsg>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<PrimarySrcPubliclyImportedMsg>() {
       @java.lang.Override
       public PrimarySrcPubliclyImportedMsg parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
-        }
-        return builder.buildPartial();
+        java.util.Objects.requireNonNull(extensionRegistry);
+        return Builder.parsePartialFrom(input, extensionRegistry);
       }
     };
 

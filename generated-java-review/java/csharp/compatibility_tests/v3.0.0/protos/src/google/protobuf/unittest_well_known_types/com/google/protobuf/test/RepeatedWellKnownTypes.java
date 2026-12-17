@@ -1471,6 +1471,13 @@ private static final long serialVersionUID = 0L;
               com.google.protobuf.test.RepeatedWellKnownTypes.class, com.google.protobuf.test.RepeatedWellKnownTypes.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using com.google.protobuf.test.RepeatedWellKnownTypes.newBuilder()
     private Builder() {
 
@@ -6885,6 +6892,340 @@ private static final long serialVersionUID = 0L;
       return bytesFieldBuilder_;
     }
 
+    static com.google.protobuf.test.RepeatedWellKnownTypes parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      com.google.protobuf.test.RepeatedWellKnownTypes result = new com.google.protobuf.test.RepeatedWellKnownTypes(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              com.google.protobuf.Any m = input.readMessage(com.google.protobuf.Any.parser(), extensionRegistry);
+              ensureAnyFieldIsMutable(result);
+              result.anyField_.add(m);
+              break;
+            } // case 10
+            case 18: {
+              com.google.protobuf.Api m = input.readMessage(com.google.protobuf.Api.parser(), extensionRegistry);
+              ensureApiFieldIsMutable(result);
+              result.apiField_.add(m);
+              break;
+            } // case 18
+            case 26: {
+              com.google.protobuf.Duration m = input.readMessage(com.google.protobuf.Duration.parser(), extensionRegistry);
+              ensureDurationFieldIsMutable(result);
+              result.durationField_.add(m);
+              break;
+            } // case 26
+            case 34: {
+              com.google.protobuf.Empty m = input.readMessage(com.google.protobuf.Empty.parser(), extensionRegistry);
+              ensureEmptyFieldIsMutable(result);
+              result.emptyField_.add(m);
+              break;
+            } // case 34
+            case 42: {
+              com.google.protobuf.FieldMask m = input.readMessage(com.google.protobuf.FieldMask.parser(), extensionRegistry);
+              ensureFieldMaskFieldIsMutable(result);
+              result.fieldMaskField_.add(m);
+              break;
+            } // case 42
+            case 50: {
+              com.google.protobuf.SourceContext m = input.readMessage(com.google.protobuf.SourceContext.parser(), extensionRegistry);
+              ensureSourceContextFieldIsMutable(result);
+              result.sourceContextField_.add(m);
+              break;
+            } // case 50
+            case 58: {
+              com.google.protobuf.Struct m = input.readMessage(com.google.protobuf.Struct.parser(), extensionRegistry);
+              ensureStructFieldIsMutable(result);
+              result.structField_.add(m);
+              break;
+            } // case 58
+            case 66: {
+              com.google.protobuf.Timestamp m = input.readMessage(com.google.protobuf.Timestamp.parser(), extensionRegistry);
+              ensureTimestampFieldIsMutable(result);
+              result.timestampField_.add(m);
+              break;
+            } // case 66
+            case 74: {
+              com.google.protobuf.Type m = input.readMessage(com.google.protobuf.Type.parser(), extensionRegistry);
+              ensureTypeFieldIsMutable(result);
+              result.typeField_.add(m);
+              break;
+            } // case 74
+            case 82: {
+              com.google.protobuf.DoubleValue m = input.readMessage(com.google.protobuf.DoubleValue.parser(), extensionRegistry);
+              ensureDoubleFieldIsMutable(result);
+              result.doubleField_.add(m);
+              break;
+            } // case 82
+            case 90: {
+              com.google.protobuf.FloatValue m = input.readMessage(com.google.protobuf.FloatValue.parser(), extensionRegistry);
+              ensureFloatFieldIsMutable(result);
+              result.floatField_.add(m);
+              break;
+            } // case 90
+            case 98: {
+              com.google.protobuf.Int64Value m = input.readMessage(com.google.protobuf.Int64Value.parser(), extensionRegistry);
+              ensureInt64FieldIsMutable(result);
+              result.int64Field_.add(m);
+              break;
+            } // case 98
+            case 106: {
+              com.google.protobuf.UInt64Value m = input.readMessage(com.google.protobuf.UInt64Value.parser(), extensionRegistry);
+              ensureUint64FieldIsMutable(result);
+              result.uint64Field_.add(m);
+              break;
+            } // case 106
+            case 114: {
+              com.google.protobuf.Int32Value m = input.readMessage(com.google.protobuf.Int32Value.parser(), extensionRegistry);
+              ensureInt32FieldIsMutable(result);
+              result.int32Field_.add(m);
+              break;
+            } // case 114
+            case 122: {
+              com.google.protobuf.UInt32Value m = input.readMessage(com.google.protobuf.UInt32Value.parser(), extensionRegistry);
+              ensureUint32FieldIsMutable(result);
+              result.uint32Field_.add(m);
+              break;
+            } // case 122
+            case 130: {
+              com.google.protobuf.BoolValue m = input.readMessage(com.google.protobuf.BoolValue.parser(), extensionRegistry);
+              ensureBoolFieldIsMutable(result);
+              result.boolField_.add(m);
+              break;
+            } // case 130
+            case 138: {
+              com.google.protobuf.StringValue m = input.readMessage(com.google.protobuf.StringValue.parser(), extensionRegistry);
+              ensureStringFieldIsMutable(result);
+              result.stringField_.add(m);
+              break;
+            } // case 138
+            case 146: {
+              com.google.protobuf.BytesValue m = input.readMessage(com.google.protobuf.BytesValue.parser(), extensionRegistry);
+              ensureBytesFieldIsMutable(result);
+              result.bytesField_.add(m);
+              break;
+            } // case 146
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static com.google.protobuf.test.RepeatedWellKnownTypes finishParsing(
+        java.lang.Exception failure,
+        com.google.protobuf.test.RepeatedWellKnownTypes result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.anyField_.isModifiable()) {
+        result.anyField_.makeImmutable();
+      }
+      if (result.apiField_.isModifiable()) {
+        result.apiField_.makeImmutable();
+      }
+      if (result.durationField_.isModifiable()) {
+        result.durationField_.makeImmutable();
+      }
+      if (result.emptyField_.isModifiable()) {
+        result.emptyField_.makeImmutable();
+      }
+      if (result.fieldMaskField_.isModifiable()) {
+        result.fieldMaskField_.makeImmutable();
+      }
+      if (result.sourceContextField_.isModifiable()) {
+        result.sourceContextField_.makeImmutable();
+      }
+      if (result.structField_.isModifiable()) {
+        result.structField_.makeImmutable();
+      }
+      if (result.timestampField_.isModifiable()) {
+        result.timestampField_.makeImmutable();
+      }
+      if (result.typeField_.isModifiable()) {
+        result.typeField_.makeImmutable();
+      }
+      if (result.doubleField_.isModifiable()) {
+        result.doubleField_.makeImmutable();
+      }
+      if (result.floatField_.isModifiable()) {
+        result.floatField_.makeImmutable();
+      }
+      if (result.int64Field_.isModifiable()) {
+        result.int64Field_.makeImmutable();
+      }
+      if (result.uint64Field_.isModifiable()) {
+        result.uint64Field_.makeImmutable();
+      }
+      if (result.int32Field_.isModifiable()) {
+        result.int32Field_.makeImmutable();
+      }
+      if (result.uint32Field_.isModifiable()) {
+        result.uint32Field_.makeImmutable();
+      }
+      if (result.boolField_.isModifiable()) {
+        result.boolField_.makeImmutable();
+      }
+      if (result.stringField_.isModifiable()) {
+        result.stringField_.makeImmutable();
+      }
+      if (result.bytesField_.isModifiable()) {
+        result.bytesField_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureAnyFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.anyField_.isModifiable()) {
+        result.anyField_ = makeMutableCopy(result.anyField_);
+      }
+    }
+
+    static void ensureApiFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.apiField_.isModifiable()) {
+        result.apiField_ = makeMutableCopy(result.apiField_);
+      }
+    }
+
+    static void ensureDurationFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.durationField_.isModifiable()) {
+        result.durationField_ = makeMutableCopy(result.durationField_);
+      }
+    }
+
+    static void ensureEmptyFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.emptyField_.isModifiable()) {
+        result.emptyField_ = makeMutableCopy(result.emptyField_);
+      }
+    }
+
+    static void ensureFieldMaskFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.fieldMaskField_.isModifiable()) {
+        result.fieldMaskField_ = makeMutableCopy(result.fieldMaskField_);
+      }
+    }
+
+    static void ensureSourceContextFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.sourceContextField_.isModifiable()) {
+        result.sourceContextField_ = makeMutableCopy(result.sourceContextField_);
+      }
+    }
+
+    static void ensureStructFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.structField_.isModifiable()) {
+        result.structField_ = makeMutableCopy(result.structField_);
+      }
+    }
+
+    static void ensureTimestampFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.timestampField_.isModifiable()) {
+        result.timestampField_ = makeMutableCopy(result.timestampField_);
+      }
+    }
+
+    static void ensureTypeFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.typeField_.isModifiable()) {
+        result.typeField_ = makeMutableCopy(result.typeField_);
+      }
+    }
+
+    static void ensureDoubleFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.doubleField_.isModifiable()) {
+        result.doubleField_ = makeMutableCopy(result.doubleField_);
+      }
+    }
+
+    static void ensureFloatFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.floatField_.isModifiable()) {
+        result.floatField_ = makeMutableCopy(result.floatField_);
+      }
+    }
+
+    static void ensureInt64FieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.int64Field_.isModifiable()) {
+        result.int64Field_ = makeMutableCopy(result.int64Field_);
+      }
+    }
+
+    static void ensureUint64FieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.uint64Field_.isModifiable()) {
+        result.uint64Field_ = makeMutableCopy(result.uint64Field_);
+      }
+    }
+
+    static void ensureInt32FieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.int32Field_.isModifiable()) {
+        result.int32Field_ = makeMutableCopy(result.int32Field_);
+      }
+    }
+
+    static void ensureUint32FieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.uint32Field_.isModifiable()) {
+        result.uint32Field_ = makeMutableCopy(result.uint32Field_);
+      }
+    }
+
+    static void ensureBoolFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.boolField_.isModifiable()) {
+        result.boolField_ = makeMutableCopy(result.boolField_);
+      }
+    }
+
+    static void ensureStringFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.stringField_.isModifiable()) {
+        result.stringField_ = makeMutableCopy(result.stringField_);
+      }
+    }
+
+    static void ensureBytesFieldIsMutable(
+        com.google.protobuf.test.RepeatedWellKnownTypes result) {
+      if (!result.bytesField_.isModifiable()) {
+        result.bytesField_ = makeMutableCopy(result.bytesField_);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:protobuf_unittest.RepeatedWellKnownTypes)
   }
 
@@ -6899,19 +7240,23 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<RepeatedWellKnownTypes>
-      PARSER = new com.google.protobuf.AbstractParser<RepeatedWellKnownTypes>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<RepeatedWellKnownTypes>() {
     @java.lang.Override
     public RepeatedWellKnownTypes parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
+      java.util.Objects.requireNonNull(extensionRegistry);
+      if (alwaysUseFieldBuilders()) {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (java.lang.Exception e) {
+          wrapAndThrowParseException(e, builder);
+        }
+        return builder.buildPartial();
       }
-      return builder.buildPartial();
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 

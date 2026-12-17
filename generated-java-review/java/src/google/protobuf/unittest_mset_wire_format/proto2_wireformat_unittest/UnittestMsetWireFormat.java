@@ -259,6 +259,13 @@ public final class UnittestMsetWireFormat extends com.google.protobuf.GeneratedF
                 proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSet.class, proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSet.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSet.newBuilder()
       private Builder() {
 
@@ -715,6 +722,13 @@ public final class UnittestMsetWireFormat extends com.google.protobuf.GeneratedF
                 proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer.class, proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer.Builder.class);
       }
 
+      // Resolve parameter types so constructor access bridges generated for
+      // targets before Java 11 can inline.
+      static {
+        java.lang.reflect.Constructor<?>[] unused =
+            Builder.class.getDeclaredConstructors();
+      }
+
       // Construct using proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
@@ -976,6 +990,132 @@ public final class UnittestMsetWireFormat extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000001;
       }
 
+      static proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainerOrBuilder parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          boolean hosted)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer result = new proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer(null);
+        int pendingTag = 0;
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+        java.lang.Exception failure = null;
+        try {
+          boolean done = false;
+          while (!done && pendingTag == 0) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                pendingTag = parseMessageSetField(result, input, extensionRegistry);
+                break;
+              } // case 10
+              default: {
+                if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                    == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                  done = true;
+                } else {
+                  unknownFields = mergeUnknownField(unknownFields, input, tag);
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (java.lang.Exception e) {
+          failure = e;
+        }
+        return finishParsing(input, extensionRegistry, pendingTag, hosted, failure, result, unknownFields);
+      }
+
+      private static proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainerOrBuilder finishParsing(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          java.lang.Exception failure,
+          proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (pendingTag != 0) {
+          return handOver(input, extensionRegistry, pendingTag, hosted, result, unknownFields);
+        }
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        if (failure != null) {
+          throwParseException(failure, result);
+        }
+        return result;
+      }
+
+      private static proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainerOrBuilder handOver(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int pendingTag,
+          boolean hosted,
+          proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer result,
+          com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        if (unknownFields != null) {
+          setUnknownFields(result, unknownFields.build());
+        }
+        Builder builder = new Builder();
+        builder.mergeFrom(result);
+        try {
+          builder.mergeFrom(input, extensionRegistry, pendingTag);
+        } catch (java.lang.Exception e) {
+          throwParseException(e, builder.buildPartial(result));
+        }
+        return hosted ? builder : builder.buildPartial(result);
+      }
+
+      private proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer buildPartial(proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer result) {
+        setUnknownFields(result, getUnknownFields());
+        if (bitField0_ != 0) { buildPartial_autosplit_0(result); }
+        onBuilt();
+        return result;
+      }
+
+      static int parseMessageSetField(
+          proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSetWireFormatContainer result,
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (result.hasMessageSet()) {
+          return 10;
+        }
+        result.messageSet_ = input.readMessage(proto2_wireformat_unittest.UnittestMsetWireFormat.TestMessageSet.parser(), extensionRegistry);
+        result.bitField0_ |= 0x00000001;
+        return 0;
+      }
+
+      private void adopt(Builder parsed) {
+        bitField0_ = parsed.bitField0_;
+        messageSet_ = parsed.messageSet_;
+        messageSetBuilder_ = parsed.messageSetBuilder_;
+        setUnknownFields(parsed.getUnknownFields());
+        onChanged();
+      }
+
+      private Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry,
+          int tag)
+          throws java.io.IOException {
+        try {
+          switch (tag) {
+            case 10: {
+              parseMessageSetField(input, extensionRegistry);
+              break;
+            } // case 10
+          }
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        }
+        return mergeFrom(input, extensionRegistry);
+      }
+
       // @@protoc_insertion_point(builder_scope:proto2_wireformat_unittest.TestMessageSetWireFormatContainer)
     }
 
@@ -990,19 +1130,44 @@ public final class UnittestMsetWireFormat extends com.google.protobuf.GeneratedF
     }
 
     private static final com.google.protobuf.Parser<TestMessageSetWireFormatContainer>
-        PARSER = new com.google.protobuf.AbstractParser<TestMessageSetWireFormatContainer>() {
+        PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMessageSetWireFormatContainer>() {
       @java.lang.Override
       public TestMessageSetWireFormatContainer parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (java.lang.Exception e) {
-          wrapAndThrowParseException(e, builder);
+        java.util.Objects.requireNonNull(extensionRegistry);
+        if (alwaysUseFieldBuilders()) {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (java.lang.Exception e) {
+            wrapAndThrowParseException(e, builder);
+          }
+          return builder.buildPartial();
         }
-        return builder.buildPartial();
+        return (TestMessageSetWireFormatContainer) Builder.parsePartialFrom(
+            input, extensionRegistry, false);
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.MessageOrBuilder parseAlternative(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return Builder.parsePartialFrom(input, extensionRegistry, true);
+      }
+
+      @java.lang.Override
+      protected void adopt(
+          com.google.protobuf.Message.Builder builder,
+          com.google.protobuf.Message.Builder parsed) {
+        ((Builder) builder).adopt((Builder) parsed);
+      }
+
+      @java.lang.Override
+      protected void retainParsedAlternatives(
+          com.google.protobuf.Message.Builder builder) {
       }
     };
 

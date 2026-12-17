@@ -2011,6 +2011,13 @@ private static final long serialVersionUID = 0L;
               edition_unittest.TestMessageWithManyRepeatedPtrFields.class, edition_unittest.TestMessageWithManyRepeatedPtrFields.Builder.class);
     }
 
+    // Resolve parameter types so constructor access bridges generated for
+    // targets before Java 11 can inline.
+    static {
+      java.lang.reflect.Constructor<?>[] unused =
+          Builder.class.getDeclaredConstructors();
+    }
+
     // Construct using edition_unittest.TestMessageWithManyRepeatedPtrFields.newBuilder()
     private Builder() {
 
@@ -6339,6 +6346,532 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    static edition_unittest.TestMessageWithManyRepeatedPtrFields parsePartialFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      edition_unittest.TestMessageWithManyRepeatedPtrFields result = new edition_unittest.TestMessageWithManyRepeatedPtrFields(null);
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields = null;
+      java.lang.Exception failure = null;
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              ensureRepeatedString1IsMutable(result);
+              result.repeatedString1_.add(input.readStringRequireUtf8());
+              break;
+            } // case 10
+            case 18: {
+              ensureRepeatedString2IsMutable(result);
+              result.repeatedString2_.add(input.readStringRequireUtf8());
+              break;
+            } // case 18
+            case 26: {
+              ensureRepeatedString3IsMutable(result);
+              result.repeatedString3_.add(input.readStringRequireUtf8());
+              break;
+            } // case 26
+            case 34: {
+              ensureRepeatedString4IsMutable(result);
+              result.repeatedString4_.add(input.readStringRequireUtf8());
+              break;
+            } // case 34
+            case 42: {
+              ensureRepeatedString5IsMutable(result);
+              result.repeatedString5_.add(input.readStringRequireUtf8());
+              break;
+            } // case 42
+            case 50: {
+              ensureRepeatedString6IsMutable(result);
+              result.repeatedString6_.add(input.readStringRequireUtf8());
+              break;
+            } // case 50
+            case 58: {
+              ensureRepeatedString7IsMutable(result);
+              result.repeatedString7_.add(input.readStringRequireUtf8());
+              break;
+            } // case 58
+            case 66: {
+              ensureRepeatedString8IsMutable(result);
+              result.repeatedString8_.add(input.readStringRequireUtf8());
+              break;
+            } // case 66
+            case 74: {
+              ensureRepeatedString9IsMutable(result);
+              result.repeatedString9_.add(input.readStringRequireUtf8());
+              break;
+            } // case 74
+            case 82: {
+              ensureRepeatedString10IsMutable(result);
+              result.repeatedString10_.add(input.readStringRequireUtf8());
+              break;
+            } // case 82
+            case 90: {
+              ensureRepeatedString11IsMutable(result);
+              result.repeatedString11_.add(input.readStringRequireUtf8());
+              break;
+            } // case 90
+            case 98: {
+              ensureRepeatedString12IsMutable(result);
+              result.repeatedString12_.add(input.readStringRequireUtf8());
+              break;
+            } // case 98
+            case 106: {
+              ensureRepeatedString13IsMutable(result);
+              result.repeatedString13_.add(input.readStringRequireUtf8());
+              break;
+            } // case 106
+            case 114: {
+              ensureRepeatedString14IsMutable(result);
+              result.repeatedString14_.add(input.readStringRequireUtf8());
+              break;
+            } // case 114
+            case 122: {
+              ensureRepeatedString15IsMutable(result);
+              result.repeatedString15_.add(input.readStringRequireUtf8());
+              break;
+            } // case 122
+            case 130: {
+              ensureRepeatedString16IsMutable(result);
+              result.repeatedString16_.add(input.readStringRequireUtf8());
+              break;
+            } // case 130
+            case 138: {
+              ensureRepeatedString17IsMutable(result);
+              result.repeatedString17_.add(input.readStringRequireUtf8());
+              break;
+            } // case 138
+            case 146: {
+              ensureRepeatedString18IsMutable(result);
+              result.repeatedString18_.add(input.readStringRequireUtf8());
+              break;
+            } // case 146
+            case 154: {
+              ensureRepeatedString19IsMutable(result);
+              result.repeatedString19_.add(input.readStringRequireUtf8());
+              break;
+            } // case 154
+            case 162: {
+              ensureRepeatedString20IsMutable(result);
+              result.repeatedString20_.add(input.readStringRequireUtf8());
+              break;
+            } // case 162
+            case 170: {
+              ensureRepeatedString21IsMutable(result);
+              result.repeatedString21_.add(input.readStringRequireUtf8());
+              break;
+            } // case 170
+            case 178: {
+              ensureRepeatedString22IsMutable(result);
+              result.repeatedString22_.add(input.readStringRequireUtf8());
+              break;
+            } // case 178
+            case 186: {
+              ensureRepeatedString23IsMutable(result);
+              result.repeatedString23_.add(input.readStringRequireUtf8());
+              break;
+            } // case 186
+            case 194: {
+              ensureRepeatedString24IsMutable(result);
+              result.repeatedString24_.add(input.readStringRequireUtf8());
+              break;
+            } // case 194
+            case 202: {
+              ensureRepeatedString25IsMutable(result);
+              result.repeatedString25_.add(input.readStringRequireUtf8());
+              break;
+            } // case 202
+            case 210: {
+              ensureRepeatedString26IsMutable(result);
+              result.repeatedString26_.add(input.readStringRequireUtf8());
+              break;
+            } // case 210
+            case 218: {
+              ensureRepeatedString27IsMutable(result);
+              result.repeatedString27_.add(input.readStringRequireUtf8());
+              break;
+            } // case 218
+            case 226: {
+              ensureRepeatedString28IsMutable(result);
+              result.repeatedString28_.add(input.readStringRequireUtf8());
+              break;
+            } // case 226
+            case 234: {
+              ensureRepeatedString29IsMutable(result);
+              result.repeatedString29_.add(input.readStringRequireUtf8());
+              break;
+            } // case 234
+            case 242: {
+              ensureRepeatedString30IsMutable(result);
+              result.repeatedString30_.add(input.readStringRequireUtf8());
+              break;
+            } // case 242
+            case 250: {
+              ensureRepeatedString31IsMutable(result);
+              result.repeatedString31_.add(input.readStringRequireUtf8());
+              break;
+            } // case 250
+            case 258: {
+              ensureRepeatedString32IsMutable(result);
+              result.repeatedString32_.add(input.readStringRequireUtf8());
+              break;
+            } // case 258
+            default: {
+              if (com.google.protobuf.WireFormat.getTagWireType(tag)
+                  == com.google.protobuf.WireFormat.WIRETYPE_END_GROUP) {
+                done = true;
+              } else {
+                unknownFields = mergeUnknownField(unknownFields, input, tag);
+              }
+              break;
+            } // default:
+          } // switch (tag)
+        } // while (!done)
+      } catch (java.lang.Exception e) {
+        failure = e;
+      }
+      return finishParsing(failure, result, unknownFields);
+    }
+
+    private static edition_unittest.TestMessageWithManyRepeatedPtrFields finishParsing(
+        java.lang.Exception failure,
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result,
+        com.google.protobuf.UnknownFieldSet.Builder unknownFields)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      if (result.repeatedString1_.isModifiable()) {
+        result.repeatedString1_.makeImmutable();
+      }
+      if (result.repeatedString2_.isModifiable()) {
+        result.repeatedString2_.makeImmutable();
+      }
+      if (result.repeatedString3_.isModifiable()) {
+        result.repeatedString3_.makeImmutable();
+      }
+      if (result.repeatedString4_.isModifiable()) {
+        result.repeatedString4_.makeImmutable();
+      }
+      if (result.repeatedString5_.isModifiable()) {
+        result.repeatedString5_.makeImmutable();
+      }
+      if (result.repeatedString6_.isModifiable()) {
+        result.repeatedString6_.makeImmutable();
+      }
+      if (result.repeatedString7_.isModifiable()) {
+        result.repeatedString7_.makeImmutable();
+      }
+      if (result.repeatedString8_.isModifiable()) {
+        result.repeatedString8_.makeImmutable();
+      }
+      if (result.repeatedString9_.isModifiable()) {
+        result.repeatedString9_.makeImmutable();
+      }
+      if (result.repeatedString10_.isModifiable()) {
+        result.repeatedString10_.makeImmutable();
+      }
+      if (result.repeatedString11_.isModifiable()) {
+        result.repeatedString11_.makeImmutable();
+      }
+      if (result.repeatedString12_.isModifiable()) {
+        result.repeatedString12_.makeImmutable();
+      }
+      if (result.repeatedString13_.isModifiable()) {
+        result.repeatedString13_.makeImmutable();
+      }
+      if (result.repeatedString14_.isModifiable()) {
+        result.repeatedString14_.makeImmutable();
+      }
+      if (result.repeatedString15_.isModifiable()) {
+        result.repeatedString15_.makeImmutable();
+      }
+      if (result.repeatedString16_.isModifiable()) {
+        result.repeatedString16_.makeImmutable();
+      }
+      if (result.repeatedString17_.isModifiable()) {
+        result.repeatedString17_.makeImmutable();
+      }
+      if (result.repeatedString18_.isModifiable()) {
+        result.repeatedString18_.makeImmutable();
+      }
+      if (result.repeatedString19_.isModifiable()) {
+        result.repeatedString19_.makeImmutable();
+      }
+      if (result.repeatedString20_.isModifiable()) {
+        result.repeatedString20_.makeImmutable();
+      }
+      if (result.repeatedString21_.isModifiable()) {
+        result.repeatedString21_.makeImmutable();
+      }
+      if (result.repeatedString22_.isModifiable()) {
+        result.repeatedString22_.makeImmutable();
+      }
+      if (result.repeatedString23_.isModifiable()) {
+        result.repeatedString23_.makeImmutable();
+      }
+      if (result.repeatedString24_.isModifiable()) {
+        result.repeatedString24_.makeImmutable();
+      }
+      if (result.repeatedString25_.isModifiable()) {
+        result.repeatedString25_.makeImmutable();
+      }
+      if (result.repeatedString26_.isModifiable()) {
+        result.repeatedString26_.makeImmutable();
+      }
+      if (result.repeatedString27_.isModifiable()) {
+        result.repeatedString27_.makeImmutable();
+      }
+      if (result.repeatedString28_.isModifiable()) {
+        result.repeatedString28_.makeImmutable();
+      }
+      if (result.repeatedString29_.isModifiable()) {
+        result.repeatedString29_.makeImmutable();
+      }
+      if (result.repeatedString30_.isModifiable()) {
+        result.repeatedString30_.makeImmutable();
+      }
+      if (result.repeatedString31_.isModifiable()) {
+        result.repeatedString31_.makeImmutable();
+      }
+      if (result.repeatedString32_.isModifiable()) {
+        result.repeatedString32_.makeImmutable();
+      }
+      if (unknownFields != null) {
+        setUnknownFields(result, unknownFields.build());
+      }
+      if (failure != null) {
+        throwParseException(failure, result);
+      }
+      return result;
+    }
+
+    static void ensureRepeatedString1IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString1_.isModifiable()) {
+        result.repeatedString1_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString1_);
+      }
+    }
+
+    static void ensureRepeatedString2IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString2_.isModifiable()) {
+        result.repeatedString2_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString2_);
+      }
+    }
+
+    static void ensureRepeatedString3IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString3_.isModifiable()) {
+        result.repeatedString3_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString3_);
+      }
+    }
+
+    static void ensureRepeatedString4IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString4_.isModifiable()) {
+        result.repeatedString4_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString4_);
+      }
+    }
+
+    static void ensureRepeatedString5IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString5_.isModifiable()) {
+        result.repeatedString5_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString5_);
+      }
+    }
+
+    static void ensureRepeatedString6IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString6_.isModifiable()) {
+        result.repeatedString6_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString6_);
+      }
+    }
+
+    static void ensureRepeatedString7IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString7_.isModifiable()) {
+        result.repeatedString7_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString7_);
+      }
+    }
+
+    static void ensureRepeatedString8IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString8_.isModifiable()) {
+        result.repeatedString8_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString8_);
+      }
+    }
+
+    static void ensureRepeatedString9IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString9_.isModifiable()) {
+        result.repeatedString9_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString9_);
+      }
+    }
+
+    static void ensureRepeatedString10IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString10_.isModifiable()) {
+        result.repeatedString10_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString10_);
+      }
+    }
+
+    static void ensureRepeatedString11IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString11_.isModifiable()) {
+        result.repeatedString11_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString11_);
+      }
+    }
+
+    static void ensureRepeatedString12IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString12_.isModifiable()) {
+        result.repeatedString12_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString12_);
+      }
+    }
+
+    static void ensureRepeatedString13IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString13_.isModifiable()) {
+        result.repeatedString13_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString13_);
+      }
+    }
+
+    static void ensureRepeatedString14IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString14_.isModifiable()) {
+        result.repeatedString14_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString14_);
+      }
+    }
+
+    static void ensureRepeatedString15IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString15_.isModifiable()) {
+        result.repeatedString15_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString15_);
+      }
+    }
+
+    static void ensureRepeatedString16IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString16_.isModifiable()) {
+        result.repeatedString16_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString16_);
+      }
+    }
+
+    static void ensureRepeatedString17IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString17_.isModifiable()) {
+        result.repeatedString17_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString17_);
+      }
+    }
+
+    static void ensureRepeatedString18IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString18_.isModifiable()) {
+        result.repeatedString18_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString18_);
+      }
+    }
+
+    static void ensureRepeatedString19IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString19_.isModifiable()) {
+        result.repeatedString19_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString19_);
+      }
+    }
+
+    static void ensureRepeatedString20IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString20_.isModifiable()) {
+        result.repeatedString20_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString20_);
+      }
+    }
+
+    static void ensureRepeatedString21IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString21_.isModifiable()) {
+        result.repeatedString21_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString21_);
+      }
+    }
+
+    static void ensureRepeatedString22IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString22_.isModifiable()) {
+        result.repeatedString22_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString22_);
+      }
+    }
+
+    static void ensureRepeatedString23IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString23_.isModifiable()) {
+        result.repeatedString23_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString23_);
+      }
+    }
+
+    static void ensureRepeatedString24IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString24_.isModifiable()) {
+        result.repeatedString24_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString24_);
+      }
+    }
+
+    static void ensureRepeatedString25IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString25_.isModifiable()) {
+        result.repeatedString25_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString25_);
+      }
+    }
+
+    static void ensureRepeatedString26IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString26_.isModifiable()) {
+        result.repeatedString26_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString26_);
+      }
+    }
+
+    static void ensureRepeatedString27IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString27_.isModifiable()) {
+        result.repeatedString27_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString27_);
+      }
+    }
+
+    static void ensureRepeatedString28IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString28_.isModifiable()) {
+        result.repeatedString28_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString28_);
+      }
+    }
+
+    static void ensureRepeatedString29IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString29_.isModifiable()) {
+        result.repeatedString29_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString29_);
+      }
+    }
+
+    static void ensureRepeatedString30IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString30_.isModifiable()) {
+        result.repeatedString30_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString30_);
+      }
+    }
+
+    static void ensureRepeatedString31IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString31_.isModifiable()) {
+        result.repeatedString31_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString31_);
+      }
+    }
+
+    static void ensureRepeatedString32IsMutable(
+        edition_unittest.TestMessageWithManyRepeatedPtrFields result) {
+      if (!result.repeatedString32_.isModifiable()) {
+        result.repeatedString32_ = new com.google.protobuf.LazyStringArrayList(result.repeatedString32_);
+      }
+    }
+
     // @@protoc_insertion_point(builder_scope:edition_unittest.TestMessageWithManyRepeatedPtrFields)
   }
 
@@ -6353,19 +6886,14 @@ private static final long serialVersionUID = 0L;
   }
 
   private static final com.google.protobuf.Parser<TestMessageWithManyRepeatedPtrFields>
-      PARSER = new com.google.protobuf.AbstractParser<TestMessageWithManyRepeatedPtrFields>() {
+      PARSER = new com.google.protobuf.GeneratedMessage.StaticParser<TestMessageWithManyRepeatedPtrFields>() {
     @java.lang.Override
     public TestMessageWithManyRepeatedPtrFields parsePartialFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (java.lang.Exception e) {
-        wrapAndThrowParseException(e, builder);
-      }
-      return builder.buildPartial();
+      java.util.Objects.requireNonNull(extensionRegistry);
+      return Builder.parsePartialFrom(input, extensionRegistry);
     }
   };
 
