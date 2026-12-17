@@ -54,6 +54,7 @@ void SetEnumVariables(
   (*variables)["name_make_immutable"] = absl::StrCat(name, "_.makeImmutable()");
   (*variables)["field_list_type"] = "com.google.protobuf.Internal.IntList";
   (*variables)["empty_list"] = "emptyIntList()";
+  (*variables)["parser_empty_list"] = "emptyIntListForParser()";
 
   (*variables)["default"] =
       ImmutableDefaultValue(descriptor, name_resolver, context->options());
@@ -352,18 +353,18 @@ void ImmutableEnumFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   if (SupportUnknownEnumValue(descriptor_)) {
     printer->Print(variables_,
-                   "$name$_ = input.readEnum();\n"
-                   "$set_has_field_bit$\n");
+                   "$result$$name$_ = input.readEnum();\n"
+                   "$set_parsed_bit$\n");
   } else {
     printer->Print(variables_,
                    "int tmpRaw = input.readEnum();\n"
                    "$type$ tmpValue =\n"
                    "    $type$.forNumber(tmpRaw);\n"
                    "if (tmpValue == null) {\n"
-                   "  mergeUnknownVarintField($number$, tmpRaw);\n"
+                   "  $merge_unknown_varint$$number$, tmpRaw);\n"
                    "} else {\n"
-                   "  $name$_ = tmpRaw;\n"
-                   "  $set_has_field_bit$\n"
+                   "  $result$$name$_ = tmpRaw;\n"
+                   "  $set_parsed_bit$\n"
                    "}\n");
   }
 }
@@ -662,6 +663,48 @@ void ImmutableEnumOneofFieldGenerator::GenerateBuilderParseMethod(
   printer->Print("}\n");
 }
 
+// A first value. A second hands over to the Builder.
+void ImmutableEnumOneofFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 SupportUnknownEnumValue(descriptor_)
+                     ? "pendingTag = parse$capitalized_name$(result, input);\n"
+                     : "unknownFields = parse$capitalized_name$(result, input, "
+                       "unknownFields);\n");
+}
+
+void ImmutableEnumOneofFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  if (!SupportUnknownEnumValue(descriptor_)) {
+    // An unknown value goes to the unknown fields, which the static parser
+    // holds in a local, so the static parser checks for a repeat itself.
+    printer->Print(
+        variables_,
+        "\n"
+        "static com.google.protobuf.UnknownFieldSet.Builder parse$capitalized_name$(\n"
+        "    $result_type$ result,\n"
+        "    com.google.protobuf.CodedInputStream input,\n"
+        "    com.google.protobuf.UnknownFieldSet.Builder unknownFields)\n"
+        "    throws java.io.IOException {\n"
+        "  int rawValue = input.readEnum();\n"
+        "  $type$ value =\n"
+        "      $type$.forNumber(rawValue);\n"
+        "  if (value == null) {\n"
+        "    return mergeUnknownVarintField(unknownFields, $number$, rawValue);\n"
+        "  }\n"
+        "  result.$set_oneof_case_message$;\n"
+        "  result.$set_has_field_bit$\n"
+        "  result.$oneof_name$_ = rawValue;\n"
+        "  return unknownFields;\n"
+        "}\n");
+    return;
+  }
+  GenerateStaticOneofParseMethod(printer,
+                                 "result.$oneof_name$_ = input.readEnum();\n"
+                                 "result.$set_oneof_case_message$;\n"
+                                 "$set_message_bit$;\n");
+}
+
 void ImmutableEnumOneofFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_, "parse$capitalized_name$(input);\n");
@@ -889,6 +932,26 @@ void RepeatedImmutableEnumFieldGenerator::GenerateEnsureIsMutableMethod(
       "  }\n"
       "  $set_has_field_bit$\n"
       "}\n");
+}
+
+// The static parser's ensure$capitalized_name$IsMutable, on the message.
+absl::flat_hash_map<std::string, std::string>
+RepeatedImmutableEnumFieldGenerator::StaticParsingCallVars() const {
+  return {{"ensure_mutable",
+           absl::StrCat("ensure", variables_.at("capitalized_name"),
+                        "IsMutable(result, ")}};
+}
+
+void RepeatedImmutableEnumFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "\n"
+                 "static void ensure$capitalized_name$IsMutable(\n"
+                 "    $result_type$ result, int capacity) {\n"
+                 "  if (!result.$name$_.isModifiable()) {\n"
+                 "    result.$name$_ = makeMutableCopy(result.$name$_, capacity);\n"
+                 "  }\n"
+                 "}\n");
 }
 
 void RepeatedImmutableEnumFieldGenerator::GenerateBuilderGetListMethod(
@@ -1154,18 +1217,18 @@ void RepeatedImmutableEnumFieldGenerator::GenerateBuilderParsingCode(
   if (SupportUnknownEnumValue(descriptor_)) {
     printer->Print(variables_,
                    "int tmpRaw = input.readEnum();\n"
-                   "ensure$capitalized_name$IsMutable(/* capacity= */ -1);\n"
-                   "$name$_.addInt(tmpRaw);\n");
+                   "$ensure_mutable$/* capacity= */ -1);\n"
+                   "$result$$name$_.addInt(tmpRaw);\n");
   } else {
     printer->Print(variables_,
                    "int tmpRaw = input.readEnum();\n"
                    "$type$ tmpValue =\n"
                    "    $type$.forNumber(tmpRaw);\n"
                    "if (tmpValue == null) {\n"
-                   "  mergeUnknownVarintField($number$, tmpRaw);\n"
+                   "  $merge_unknown_varint$$number$, tmpRaw);\n"
                    "} else {\n"
-                   "  ensure$capitalized_name$IsMutable(/* capacity= */ -1);\n"
-                   "  $name$_.addInt(tmpRaw);\n"
+                   "  $ensure_mutable$/* capacity= */ -1);\n"
+                   "  $result$$name$_.addInt(tmpRaw);\n"
                    "}\n");
   }
 }
@@ -1194,9 +1257,9 @@ void RepeatedImmutableEnumFieldGenerator::GenerateBuilderParsingCodeFromPacked(
                      "int length = input.readRawVarint32();\n"
                      "int limit = input.pushLimit(length);\n"
                      "int count = input.countPackedVarints(length);\n"
-                     "ensure$capitalized_name$IsMutable(count);\n"
+                     "$ensure_mutable$count);\n"
                      "while (input.getBytesUntilLimit() > 0) {\n"
-                     "  $name$_.addInt(input.readEnum());\n"
+                     "  $result$$name$_.addInt(input.readEnum());\n"
                      "}\n"
                      "input.popLimit(limit);\n");
     }
@@ -1205,15 +1268,15 @@ void RepeatedImmutableEnumFieldGenerator::GenerateBuilderParsingCodeFromPacked(
                    "int length = input.readRawVarint32();\n"
                    "int limit = input.pushLimit(length);\n"
                    "int count = input.countPackedVarints(length);\n"
-                   "ensure$capitalized_name$IsMutable(count);\n"
+                   "$ensure_mutable$count);\n"
                    "while (input.getBytesUntilLimit() > 0) {\n"
                    "  int tmpRaw = input.readEnum();\n"
                    "  $type$ tmpValue =\n"
                    "      $type$.forNumber(tmpRaw);\n"
                    "  if (tmpValue == null) {\n"
-                   "    mergeUnknownVarintField($number$, tmpRaw);\n"
+                   "    $merge_unknown_varint$$number$, tmpRaw);\n"
                    "  } else {\n"
-                   "    $name$_.addInt(tmpRaw);\n"
+                   "    $result$$name$_.addInt(tmpRaw);\n"
                    "  }\n"
                    "}\n"
                    "input.popLimit(limit);\n");

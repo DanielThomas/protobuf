@@ -498,6 +498,45 @@ void ImmutableMessageFieldGenerator::GenerateBuildingCode(
                  "}\n");
 }
 
+// A first occurrence, as the Builder parses it. The static parser hands a later
+// one to the Builder.
+void ImmutableMessageFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "pendingTag = parse$capitalized_name$Field(result, input, "
+                 "extensionRegistry);\n");
+}
+
+void ImmutableMessageFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  auto vars = printer->WithVars(
+      {{"tag", absl::StrCat(static_cast<int32_t>(
+                   internal::WireFormat::MakeTag(descriptor_)))},
+       {"set_message_bit", absl::StrCat("result.", GenerateSetBit(bit_index_))}});
+  printer->Print(
+      variables_,
+      "\n"
+      "static int parse$capitalized_name$Field(\n"
+      "    $result_type$ result,\n"
+      "    com.google.protobuf.CodedInputStream input,\n"
+      "    com.google.protobuf.ExtensionRegistryLite extensionRegistry)\n"
+      "    throws java.io.IOException {\n"
+      "  if (result.has$capitalized_name$()) {\n"
+      "    return $tag$;\n"
+      "  }\n");
+  printer->Print(
+      variables_,
+      GetType(descriptor_) == FieldDescriptor::TYPE_GROUP
+          ? "  result.$name$_ = input.readGroup($number$, $type$.parser(),\n"
+            "      extensionRegistry);\n"
+          : "  result.$name$_ = input.readMessage($type$.parser(), "
+            "extensionRegistry);\n");
+  printer->Print(
+      "  $set_message_bit$;\n"
+      "  return 0;\n"
+      "}\n");
+}
+
 void ImmutableMessageFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_,
@@ -863,6 +902,45 @@ void ImmutableMessageOneofFieldGenerator::GenerateBuilderClearCode(
                  "}\n");
 }
 
+void ImmutableMessageOneofFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "pendingTag = parse$capitalized_name$(result, input, "
+                 "extensionRegistry);\n");
+}
+
+// As the Builder, the case is set before the payload, and a failure leaves the
+// partial message as the value.
+void ImmutableMessageOneofFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  GenerateStaticOneofParseMethod(
+      printer,
+      GetType(descriptor_) == FieldDescriptor::TYPE_GROUP
+          ? "result.$set_oneof_case_message$;\n"
+            "result.$oneof_name$_ = $type$.getDefaultInstance();\n"
+            "try {\n"
+            "  result.$oneof_name$_ = input.readGroup($number$, $type$.parser(),\n"
+            "      extensionRegistry);\n"
+            "} catch (com.google.protobuf.InvalidProtocolBufferException e) {\n"
+            "  if (e.getUnfinishedMessage() != null) {\n"
+            "    result.$oneof_name$_ = e.getUnfinishedMessage();\n"
+            "  }\n"
+            "  throw e;\n"
+            "}\n"
+          : "result.$set_oneof_case_message$;\n"
+            "result.$oneof_name$_ = $type$.getDefaultInstance();\n"
+            "try {\n"
+            "  result.$oneof_name$_ = input.readMessage($type$.parser(), "
+            "extensionRegistry);\n"
+            "} catch (com.google.protobuf.InvalidProtocolBufferException e) {\n"
+            "  if (e.getUnfinishedMessage() != null) {\n"
+            "    result.$oneof_name$_ = e.getUnfinishedMessage();\n"
+            "  }\n"
+            "  throw e;\n"
+            "}\n",
+      /*registry=*/true);
+}
+
 void ImmutableMessageOneofFieldGenerator::GenerateBuildingCode(
     io::Printer* printer) const {
   printer->Print(variables_,
@@ -1125,6 +1203,26 @@ void RepeatedImmutableMessageFieldGenerator::GenerateEnsureIsMutableMethod(
                  "    $name$_ = makeMutableCopy($name$_);\n"
                  "  }\n"
                  "  $set_has_field_bit$\n"
+                 "}\n");
+}
+
+// The static parser's ensure$capitalized_name$IsMutable, on the message.
+absl::flat_hash_map<std::string, std::string>
+RepeatedImmutableMessageFieldGenerator::StaticParsingCallVars() const {
+  return {{"ensure_mutable",
+           absl::StrCat("ensure", variables_.at("capitalized_name"),
+                        "IsMutable(result")}};
+}
+
+void RepeatedImmutableMessageFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "\n"
+                 "static void ensure$capitalized_name$IsMutable(\n"
+                 "    $result_type$ result) {\n"
+                 "  if (!result.$name$_.isModifiable()) {\n"
+                 "    result.$name$_ = makeMutableCopy(result.$name$_);\n"
+                 "  }\n"
                  "}\n");
 }
 
@@ -1575,11 +1673,26 @@ void RepeatedImmutableMessageFieldGenerator::GenerateBuilderParsingCode(
                    "input.popLimitAfterMessage(oldLimit);\n");
   }
   PrintNestedBuilderCondition(printer,
-                              "ensure$capitalized_name$IsMutable();\n"
+                              "$ensure_mutable$);\n"
                               "$name$_.add(m);\n",
                               "$name$Builder_.addMessage(m);\n"
                               "$set_has_field_bit$\n"
-                              "$on_changed$\n");
+                              "$builder_on_changed$\n");
+}
+
+// As the Builder parses it without field builders, which the static parser
+// never has.
+void RepeatedImmutableMessageFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 GetType(descriptor_) == FieldDescriptor::TYPE_GROUP
+                     ? "$type$ m = input.readGroup($number$,\n"
+                       "    $type$.$get_parser$, extensionRegistry);\n"
+                     : "$type$ m = input.readMessage($type$.parser(), "
+                       "extensionRegistry);\n");
+  printer->Print(variables_,
+                 "$ensure_mutable$);\n"
+                 "result.$name$_.add(m);\n");
 }
 
 void RepeatedImmutableMessageFieldGenerator::GenerateSerializationCode(

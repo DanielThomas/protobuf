@@ -40,6 +40,11 @@ namespace {
 using internal::WireFormat;
 using Semantic = ::google::protobuf::io::AnnotationCollector::Semantic;
 
+bool HasBytesDefault(const FieldDescriptor* descriptor) {
+  return GetJavaType(descriptor) == JAVATYPE_BYTES &&
+         descriptor->has_default_value();
+}
+
 // Adds two variables to (*variables) that operate on a particular field value,
 // both for use locally and on another instance named 'other'. This ensures that
 // we treat these values the same way, whether it's in the current instance or
@@ -82,6 +87,8 @@ void SetPrimitiveVariables(
         absl::StrCat("com.google.protobuf.Internal.", capitalized_type, "List");
     (*variables)["empty_list"] =
         absl::StrCat("empty", capitalized_type, "List()");
+    (*variables)["parser_empty_list"] =
+        absl::StrCat("empty", capitalized_type, "ListForParser()");
     (*variables)["repeated_get"] =
         absl::StrCat(name, "_.get", capitalized_type);
     (*variables)["repeated_add"] =
@@ -94,6 +101,8 @@ void SetPrimitiveVariables(
         "ByteString>";
     (*variables)["empty_list"] =
         "emptyList(com.google.protobuf.ByteString.class)";
+    (*variables)["parser_empty_list"] =
+        "emptyList(com.google.protobuf.ByteString.class)";
     (*variables)["repeated_get"] = absl::StrCat(name, "_.get");
     (*variables)["repeated_add"] = absl::StrCat(name, "_.add");
     (*variables)["repeated_set"] = absl::StrCat(name, "_.set");
@@ -101,6 +110,10 @@ void SetPrimitiveVariables(
 
   (*variables)["default"] =
       ImmutableDefaultValue(descriptor, name_resolver, context->options());
+  (*variables)["builder_default"] =
+      HasBytesDefault(descriptor)
+          ? absl::StrCat("getDefaultInstance().get", info->capitalized_name, "()")
+          : (*variables)["default"];
   (*variables)["default_init"] =
       IsDefaultValueJavaDefault(descriptor)
           ? ""
@@ -252,7 +265,9 @@ void ImmutablePrimitiveFieldGenerator::GenerateGetMethod(
 
 void ImmutablePrimitiveFieldGenerator::GenerateMembers(
     io::Printer* printer) const {
-  printer->Print(variables_, "private $field_type$ $name$_ = $default$;\n");
+  printer->Print(variables_, HasBytesDefault(descriptor_)
+                                 ? "private $field_type$ $name$_;\n"
+                                 : "private $field_type$ $name$_ = $default$;\n");
   PrintExtraFieldInfo(variables_, printer);
   GenerateHasMethod(printer);
   GenerateGetMethod(printer);
@@ -330,7 +345,9 @@ void ImmutablePrimitiveFieldGenerator::GenerateBuilderClearMethod(
 
 void ImmutablePrimitiveFieldGenerator::GenerateBuilderMembers(
     io::Printer* printer) const {
-  printer->Print(variables_, "private $field_type$ $name$_ $default_init$;\n");
+  printer->Print(variables_, HasBytesDefault(descriptor_)
+                                 ? "private $field_type$ $name$_;\n"
+                                 : "private $field_type$ $name$_ $default_init$;\n");
   GenerateBuilderHasMethod(printer);
   GenerateBuilderGetMethod(printer);
   GenerateBuilderSetMethod(printer);
@@ -349,10 +366,25 @@ void ImmutablePrimitiveFieldGenerator::GenerateInitializationCode(
   }
 }
 
+void ImmutablePrimitiveFieldGenerator::GenerateConstructorInitializationCode(
+    io::Printer* printer) const {
+  if (HasBytesDefault(descriptor_)) {
+    // The no-argument constructor initializes the default instance itself.
+    printer->Print(variables_, "$name$_ = DEFAULT_INSTANCE.$name$_;\n");
+  }
+}
+
+void ImmutablePrimitiveFieldGenerator::GenerateBuilderInitializationCode(
+    io::Printer* printer) const {
+  if (HasBytesDefault(descriptor_)) {
+    printer->Print(variables_, "$name$_ = $builder_default$;\n");
+  }
+}
+
 void ImmutablePrimitiveFieldGenerator::GenerateBuilderClearCode(
     io::Printer* printer) const {
   // No need to clear the has-bit since we clear the bitField ints all at once.
-  printer->Print(variables_, "$name$_ = $default$;\n");
+  printer->Print(variables_, "$name$_ = $builder_default$;\n");
 }
 
 void ImmutablePrimitiveFieldGenerator::GenerateMergingCode(
@@ -377,8 +409,8 @@ void ImmutablePrimitiveFieldGenerator::GenerateBuildingCode(
 void ImmutablePrimitiveFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_,
-                 "$name$_ = input.read$capitalized_type$();\n"
-                 "$set_has_field_bit$\n");
+                 "$result$$name$_ = input.read$capitalized_type$();\n"
+                 "$set_parsed_bit$\n");
 }
 
 void ImmutablePrimitiveFieldGenerator::GenerateSerializationCode(
@@ -659,6 +691,21 @@ void ImmutablePrimitiveOneofFieldGenerator::GenerateBuilderParseMethod(
                  "}\n");
 }
 
+// A first value. A second hands over to the Builder.
+void ImmutablePrimitiveOneofFieldGenerator::GenerateInlineParsingCode(
+    io::Printer* printer) const {
+  printer->Print(variables_, "pendingTag = parse$capitalized_name$(result, input);\n");
+}
+
+void ImmutablePrimitiveOneofFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  GenerateStaticOneofParseMethod(
+      printer,
+      "result.$oneof_name$_ = input.read$capitalized_type$();\n"
+      "result.$set_oneof_case_message$;\n"
+      "$set_message_bit$;\n");
+}
+
 void ImmutablePrimitiveOneofFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_, "parse$capitalized_name$(input);\n");
@@ -806,6 +853,26 @@ void RepeatedImmutablePrimitiveFieldGenerator::GenerateEnsureIsMutableMethod(
       "  }\n"
       "  $set_has_field_bit$\n"
       "}\n");
+}
+
+// The static parser's ensure$capitalized_name$IsMutable, on the message.
+absl::flat_hash_map<std::string, std::string>
+RepeatedImmutablePrimitiveFieldGenerator::StaticParsingCallVars() const {
+  return {{"ensure_mutable",
+           absl::StrCat("ensure", variables_.at("capitalized_name"),
+                        "IsMutable(result, ")}};
+}
+
+void RepeatedImmutablePrimitiveFieldGenerator::GenerateStaticParseMethod(
+    io::Printer* printer) const {
+  printer->Print(variables_,
+                 "\n"
+                 "static void ensure$capitalized_name$IsMutable(\n"
+                 "    $result_type$ result, int capacity) {\n"
+                 "  if (!result.$name$_.isModifiable()) {\n"
+                 "    result.$name$_ = makeMutableCopy(result.$name$_, capacity);\n"
+                 "  }\n"
+                 "}\n");
 }
 
 void RepeatedImmutablePrimitiveFieldGenerator::GenerateBuilderGetListMethod(
@@ -979,8 +1046,8 @@ void RepeatedImmutablePrimitiveFieldGenerator::GenerateBuilderParsingCode(
     io::Printer* printer) const {
   printer->Print(variables_,
                  "$type$ v = input.read$capitalized_type$();\n"
-                 "ensure$capitalized_name$IsMutable(/* capacity= */ -1);\n"
-                 "$repeated_add$(v);\n");
+                 "$ensure_mutable$/* capacity= */ -1);\n"
+                 "$result$$repeated_add$(v);\n");
 }
 
 void RepeatedImmutablePrimitiveFieldGenerator::
@@ -1035,9 +1102,9 @@ void RepeatedImmutablePrimitiveFieldGenerator::
                    "int length = input.readRawVarint32();\n"
                    "int limit = input.pushLimit(length);\n"
                    "int alloc = length > 4096 ? 4096 : length;\n"
-                   "ensure$capitalized_name$IsMutable(alloc / $fixed_size$);\n"
+                   "$ensure_mutable$alloc / $fixed_size$);\n"
                    "while (input.getBytesUntilLimit() > 0) {\n"
-                   "  $repeated_add$(input.read$capitalized_type$());\n"
+                   "  $result$$repeated_add$(input.read$capitalized_type$());\n"
                    "}\n"
                    "input.popLimit(limit);\n");
   } else {
@@ -1045,9 +1112,9 @@ void RepeatedImmutablePrimitiveFieldGenerator::
                    "int length = input.readRawVarint32();\n"
                    "int limit = input.pushLimit(length);\n"
                    "int count = input.countPackedVarints(length);\n"
-                   "ensure$capitalized_name$IsMutable(count);\n"
+                   "$ensure_mutable$count);\n"
                    "while (input.getBytesUntilLimit() > 0) {\n"
-                   "  $repeated_add$(input.read$capitalized_type$());\n"
+                   "  $result$$repeated_add$(input.read$capitalized_type$());\n"
                    "}\n"
                    "input.popLimit(limit);\n");
   }

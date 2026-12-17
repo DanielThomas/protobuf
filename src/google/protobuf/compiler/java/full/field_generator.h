@@ -9,6 +9,7 @@
 #define GOOGLE_PROTOBUF_COMPILER_JAVA_IMMUTABLE_FIELD_GENERATOR_H__
 
 #include <string>
+#include <vector>
 
 #include "absl/container/flat_hash_map.h"
 #include "absl/strings/string_view.h"
@@ -33,16 +34,33 @@ class ImmutableFieldGenerator : public FieldGenerator {
   bool HasHasbit() const;
   bool IsRealOneof() const;
 
+  const FieldDescriptor* descriptor() const { return descriptor_; }
   int GetBitIndex() const { return bit_index_; }
   constexpr int GetNumBits() const { return 1; }
   virtual void GenerateInterfaceMembers(io::Printer* printer) const = 0;
   virtual void GenerateMembers(io::Printer* printer) const = 0;
   virtual void GenerateBuilderMembers(io::Printer* printer) const = 0;
   virtual void GenerateInitializationCode(io::Printer* printer) const = 0;
+  virtual void GenerateConstructorInitializationCode(io::Printer* printer) const {}
+  virtual void GenerateBuilderInitializationCode(io::Printer* printer) const {}
   virtual void GenerateBuilderClearCode(io::Printer* printer) const = 0;
   virtual void GenerateMergingCode(io::Printer* printer) const = 0;
   virtual void GenerateBuildingCode(io::Printer* printer) const = 0;
   virtual void GenerateBuilderParsingCode(io::Printer* printer) const = 0;
+  // The static parser's counterpart of a Builder parse method, which parses a
+  // first occurrence into the message or returns the tag to hand over at.
+  virtual void GenerateStaticParseMethod(io::Printer* printer) const {}
+  // The parsing code for a first occurrence of the field, in the static parser,
+  // which can't call the Builder's parse methods.
+  virtual void GenerateInlineParsingCode(io::Printer* printer) const {
+    GenerateBuilderParsingCode(printer);
+  }
+  // The static parser's steps for the Builder methods the parsing code calls,
+  // performed on its locals.
+  virtual absl::flat_hash_map<std::string, std::string> StaticParsingCallVars()
+      const {
+    return {};
+  }
   virtual void GenerateSerializedSizeCode(io::Printer* printer) const = 0;
   virtual void GenerateFieldBuilderInitializationCode(
       io::Printer* printer) const = 0;
@@ -58,6 +76,12 @@ class ImmutableFieldGenerator : public FieldGenerator {
   virtual std::string GetBoxedType() const = 0;
 
  protected:
+  // The static counterpart of a oneof alternative's parse method, around the
+  // body that parses a first value into the message.
+  void GenerateStaticOneofParseMethod(io::Printer* printer,
+                                      absl::string_view body,
+                                      bool registry = false) const;
+
   const FieldDescriptor* descriptor_;
   int bit_index_;
   Context* context_;
